@@ -1,0 +1,638 @@
+{
+  "summary": {
+    "n_proteins": 74,
+    "status_by_variant": {
+      "trim_11": {
+        "VALID": 1,
+        "INVALID_GEOMETRY": 66,
+        "TOO_HOT_OR_DIVERGED": 7,
+        "TOO_COLD": 0,
+        "NA_BY_DESIGN": 0
+      },
+      "trim_N2": {
+        "VALID": 1,
+        "INVALID_GEOMETRY": 66,
+        "TOO_HOT_OR_DIVERGED": 7,
+        "TOO_COLD": 0,
+        "NA_BY_DESIGN": 0
+      },
+      "trim_C2": {
+        "VALID": 1,
+        "INVALID_GEOMETRY": 68,
+        "TOO_HOT_OR_DIVERGED": 5,
+        "TOO_COLD": 0,
+        "NA_BY_DESIGN": 0
+      }
+    },
+    "which_guardrail_fails": {
+      "trim_11": {
+        "clash_frac": 29,
+        "ca_bad_bond": 51
+      },
+      "trim_N2": {
+        "clash_frac": 29,
+        "ca_bad_bond": 52
+      },
+      "trim_C2": {
+        "clash_frac": 29,
+        "ca_bad_bond": 56
+      }
+    },
+    "clash_model_minus_ref_median": 0.111,
+    "verdict": "trim-invariant (all 3 variants ~equal) => NOT adapter trim; geometry failure is intrinsic to ProTDyn-dynamics output"
+  },
+  "per_protein": [
+    {
+      "key": "5znj_A",
+      "model_L": 569,
+      "ref_L": 567,
+      "clash_model": 1.0,
+      "clash_ref_max": 1.0,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6d7y_A",
+      "model_L": 98,
+      "ref_L": 96,
+      "clash_model": 0.567,
+      "clash_ref_max": 0.594,
+      "status": "TOO_HOT_OR_DIVERGED"
+    },
+    {
+      "key": "6d7y_B",
+      "model_L": 157,
+      "ref_L": 155,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.99,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6e7e_A",
+      "model_L": 171,
+      "ref_L": 169,
+      "clash_model": 0.767,
+      "clash_ref_max": 0.109,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6gus_A",
+      "model_L": 157,
+      "ref_L": 155,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.465,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6h49_A",
+      "model_L": 159,
+      "ref_L": 157,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.327,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6h86_A",
+      "model_L": 90,
+      "ref_L": 88,
+      "clash_model": 0.2,
+      "clash_ref_max": 0.01,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6iah_A",
+      "model_L": 242,
+      "ref_L": 240,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.931,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6in7_A",
+      "model_L": 83,
+      "ref_L": 81,
+      "clash_model": 0.4,
+      "clash_ref_max": 0.604,
+      "status": "VALID"
+    },
+    {
+      "key": "6j56_A",
+      "model_L": 131,
+      "ref_L": 129,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.129,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6jpt_A",
+      "model_L": 124,
+      "ref_L": 122,
+      "clash_model": 0.9,
+      "clash_ref_max": 0.584,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6jv8_A",
+      "model_L": 78,
+      "ref_L": 76,
+      "clash_model": 0.6,
+      "clash_ref_max": 0.079,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6jwh_A",
+      "model_L": 475,
+      "ref_L": 473,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.911,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6kty_A",
+      "model_L": 198,
+      "ref_L": 196,
+      "clash_model": 1.0,
+      "clash_ref_max": 1.0,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6l34_A",
+      "model_L": 70,
+      "ref_L": 68,
+      "clash_model": 0.5,
+      "clash_ref_max": 0.0,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6l4l_A",
+      "model_L": 283,
+      "ref_L": 281,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.822,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6l4p_B",
+      "model_L": 147,
+      "ref_L": 145,
+      "clash_model": 0.967,
+      "clash_ref_max": 0.396,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6lus_A",
+      "model_L": 135,
+      "ref_L": 133,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.04,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6ndw_B",
+      "model_L": 180,
+      "ref_L": 178,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.96,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6o2v_A",
+      "model_L": 137,
+      "ref_L": 135,
+      "clash_model": 1.0,
+      "clash_ref_max": 1.0,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6o6y_A",
+      "model_L": 442,
+      "ref_L": 440,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.861,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6odd_B",
+      "model_L": 76,
+      "ref_L": 74,
+      "clash_model": 0.133,
+      "clash_ref_max": 0.02,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6okd_C",
+      "model_L": 53,
+      "ref_L": 51,
+      "clash_model": 0.367,
+      "clash_ref_max": 0.059,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6ono_C",
+      "model_L": 78,
+      "ref_L": 76,
+      "clash_model": 0.667,
+      "clash_ref_max": 0.624,
+      "status": "TOO_HOT_OR_DIVERGED"
+    },
+    {
+      "key": "6ovk_R",
+      "model_L": 221,
+      "ref_L": 219,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.941,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6p5h_A",
+      "model_L": 107,
+      "ref_L": 105,
+      "clash_model": 0.433,
+      "clash_ref_max": 0.653,
+      "status": "TOO_HOT_OR_DIVERGED"
+    },
+    {
+      "key": "6p5x_B",
+      "model_L": 459,
+      "ref_L": 457,
+      "clash_model": 1.0,
+      "clash_ref_max": 1.0,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6pce_B",
+      "model_L": 72,
+      "ref_L": 70,
+      "clash_model": 0.267,
+      "clash_ref_max": 0.01,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6pnv_A",
+      "model_L": 413,
+      "ref_L": 411,
+      "clash_model": 1.0,
+      "clash_ref_max": 1.0,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6pxz_B",
+      "model_L": 106,
+      "ref_L": 104,
+      "clash_model": 0.6,
+      "clash_ref_max": 0.762,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6q10_A",
+      "model_L": 157,
+      "ref_L": 155,
+      "clash_model": 0.967,
+      "clash_ref_max": 0.772,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6q9c_A",
+      "model_L": 157,
+      "ref_L": 155,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.218,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6q9c_B",
+      "model_L": 420,
+      "ref_L": 418,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.99,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6qj0_A",
+      "model_L": 414,
+      "ref_L": 412,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.851,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6ro6_A",
+      "model_L": 60,
+      "ref_L": 58,
+      "clash_model": 0.233,
+      "clash_ref_max": 0.267,
+      "status": "TOO_HOT_OR_DIVERGED"
+    },
+    {
+      "key": "6rrv_A",
+      "model_L": 129,
+      "ref_L": 127,
+      "clash_model": 0.8,
+      "clash_ref_max": 0.109,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6rwt_A",
+      "model_L": 186,
+      "ref_L": 184,
+      "clash_model": 0.967,
+      "clash_ref_max": 0.158,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6tgk_C",
+      "model_L": 107,
+      "ref_L": 105,
+      "clash_model": 0.933,
+      "clash_ref_max": 0.149,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6tly_A",
+      "model_L": 101,
+      "ref_L": 99,
+      "clash_model": 0.933,
+      "clash_ref_max": 0.545,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6uof_A",
+      "model_L": 121,
+      "ref_L": 119,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.851,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6vjg_A",
+      "model_L": 112,
+      "ref_L": 110,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.861,
+      "status": "TOO_HOT_OR_DIVERGED"
+    },
+    {
+      "key": "6xb3_H",
+      "model_L": 243,
+      "ref_L": 241,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.941,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6xds_A",
+      "model_L": 494,
+      "ref_L": 492,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.98,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6xrx_A",
+      "model_L": 556,
+      "ref_L": 554,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.97,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6y2x_A",
+      "model_L": 237,
+      "ref_L": 235,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.891,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6yhu_B",
+      "model_L": 119,
+      "ref_L": 117,
+      "clash_model": 0.967,
+      "clash_ref_max": 0.356,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "6ypi_A",
+      "model_L": 99,
+      "ref_L": 97,
+      "clash_model": 0.5,
+      "clash_ref_max": 0.287,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "7a66_B",
+      "model_L": 88,
+      "ref_L": 86,
+      "clash_model": 0.667,
+      "clash_ref_max": 0.446,
+      "status": "TOO_HOT_OR_DIVERGED"
+    },
+    {
+      "key": "7aex_A",
+      "model_L": 277,
+      "ref_L": 275,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.406,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "7aqx_A",
+      "model_L": 366,
+      "ref_L": 364,
+      "clash_model": 0.967,
+      "clash_ref_max": 0.97,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "7buy_A",
+      "model_L": 308,
+      "ref_L": 306,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.921,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "7bwf_B",
+      "model_L": 94,
+      "ref_L": 92,
+      "clash_model": 0.667,
+      "clash_ref_max": 0.05,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "7c45_A",
+      "model_L": 304,
+      "ref_L": 302,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.96,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "7dmn_A",
+      "model_L": 379,
+      "ref_L": 377,
+      "clash_model": 1.0,
+      "clash_ref_max": 1.0,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "7e2s_A",
+      "model_L": 235,
+      "ref_L": 233,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.178,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "7ead_A",
+      "model_L": 137,
+      "ref_L": 135,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.901,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "7ec1_A",
+      "model_L": 507,
+      "ref_L": 505,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.98,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "7jfl_C",
+      "model_L": 49,
+      "ref_L": 47,
+      "clash_model": 0.133,
+      "clash_ref_max": 0.02,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "7jrq_A",
+      "model_L": 133,
+      "ref_L": 131,
+      "clash_model": 0.9,
+      "clash_ref_max": 0.03,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "7k7p_B",
+      "model_L": 120,
+      "ref_L": 118,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.248,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "7la6_A",
+      "model_L": 223,
+      "ref_L": 221,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.485,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "7lao_A",
+      "model_L": 273,
+      "ref_L": 271,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.911,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "7lp1_A",
+      "model_L": 41,
+      "ref_L": 39,
+      "clash_model": 0.0,
+      "clash_ref_max": 0.02,
+      "status": "TOO_HOT_OR_DIVERGED"
+    },
+    {
+      "key": "7mf4_A",
+      "model_L": 556,
+      "ref_L": 554,
+      "clash_model": 1.0,
+      "clash_ref_max": 1.0,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "7n0j_E",
+      "model_L": 103,
+      "ref_L": 101,
+      "clash_model": 0.933,
+      "clash_ref_max": 0.267,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "7ned_A",
+      "model_L": 548,
+      "ref_L": 546,
+      "clash_model": 1.0,
+      "clash_ref_max": 1.0,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "7nmq_A",
+      "model_L": 367,
+      "ref_L": 365,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.931,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "7onn_A",
+      "model_L": 412,
+      "ref_L": 410,
+      "clash_model": 1.0,
+      "clash_ref_max": 1.0,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "7p41_D",
+      "model_L": 450,
+      "ref_L": 448,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.851,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "7p46_A",
+      "model_L": 284,
+      "ref_L": 282,
+      "clash_model": 1.0,
+      "clash_ref_max": 0.535,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "7qsu_A",
+      "model_L": 376,
+      "ref_L": 374,
+      "clash_model": 1.0,
+      "clash_ref_max": 1.0,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "7rm7_A",
+      "model_L": 230,
+      "ref_L": 228,
+      "clash_model": 0.933,
+      "clash_ref_max": 1.0,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "7s86_A",
+      "model_L": 101,
+      "ref_L": 99,
+      "clash_model": 0.967,
+      "clash_ref_max": 0.931,
+      "status": "INVALID_GEOMETRY"
+    },
+    {
+      "key": "7wab_A",
+      "model_L": 486,
+      "ref_L": 484,
+      "clash_model": 1.0,
+      "clash_ref_max": 1.0,
+      "status": "INVALID_GEOMETRY"
+    }
+  ]
+}

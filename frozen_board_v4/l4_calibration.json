@@ -1,0 +1,57 @@
+{
+ "calibration_principle": "L4 geom guardrails are per-protein data-driven (ref_min/ref_max from that protein OWN reference replicates); a held-out real MD replicate sits inside its envelope by construction => threshold cannot be stricter than real MD.",
+ "classical_md_REAL_MD": {
+  "status": {
+   "VALID": 28
+  },
+  "n": 28,
+  "geom": {
+   "clash_frac_median_max": [
+    0.1089,
+    0.9109
+   ],
+   "ca_bad_bond_median_max": [
+    0.0,
+    0.001
+   ]
+  },
+  "reading": "real MD passes L4 ~100% => envelope is meaningful & not over-strict"
+ },
+ "confrover": {
+  "status": {
+   "TOO_COLD": 4,
+   "VALID": 30,
+   "INVALID_GEOMETRY": 18
+  },
+  "n": 52,
+  "geom": {
+   "clash_frac_median_max": [
+    0.86,
+    1.0
+   ],
+   "ca_bad_bond_median_max": [
+    0.0001,
+    0.0049
+   ]
+  },
+  "reading": "18 INVALID_GEOMETRY are GENUINE model geometry failures, not threshold artifact"
+ },
+ "bioemu": {
+  "status": {
+   "VALID": 47,
+   "INVALID_GEOMETRY": 24,
+   "TOO_HOT_OR_DIVERGED": 11
+  },
+  "n": 82,
+  "geom": {
+   "clash_frac_median_max": [
+    0.8781,
+    1.0
+   ],
+   "ca_bad_bond_median_max": [
+    0.0001,
+    0.0088
+   ]
+  }
+ }
+}

@@ -1,0 +1,165 @@
+{
+  "dataset": "microsoft/timewarp",
+  "subset": "AD-3 (alanine dipeptide)",
+  "source": {
+    "hub": "huggingface.co/datasets/microsoft/timewarp",
+    "mirror": "https://hf-mirror.com",
+    "repo_type": "dataset"
+  },
+  "files": {
+    "test/ad2-traj-arrays.npz": {
+      "sha256": "d76741027f348feebae47350ea27f06ea72db45b7635f5738f1a9dd9bac22673",
+      "bytes": 299733849
+    },
+    "test/ad2-traj-state0.pdb": {
+      "sha256": "ccd093751c9ec4a50e59f7677c5e2775727f47e45757aad7909599d19b39cfac",
+      "bytes": 2296
+    },
+    "train/ad1-traj-arrays.npz": {
+      "sha256": "172187b260e3a07f24cd3eaa7528a1d1b9737526116015df5850966fa44b523c",
+      "bytes": 599596278
+    },
+    "train/ad1-traj-state0.pdb": {
+      "sha256": "ccd093751c9ec4a50e59f7677c5e2775727f47e45757aad7909599d19b39cfac",
+      "bytes": 2296
+    }
+  },
+  "observable": "all heavy-atom pairwise distances (CA degenerate for a 2-residue peptide); identical TICA/timescale machine as protein scoring",
+  "stride": 100,
+  "native_dt_ps": 0.25,
+  "native_frames": 800000,
+  "oracle_construction": "cross-replicate: ad1(train) vs ad2(test) = two INDEPENDENT long MD trajectories -> gold oracle",
+  "iid_floor": "dynbench iid_equilibrium baseline (frame-shuffled equilibrium draw)",
+  "leaderboard": {
+    "subset": "AD-3",
+    "n_peptides": 1,
+    "oracle_kind": "cross-replicate (independent ad1 vs ad2)",
+    "stride": 100,
+    "board": {
+      "classical_md": {
+        "L1": {
+          "pass_informative": 1.0,
+          "partial_informative": 0.0,
+          "saturated": 0.0,
+          "n": 1,
+          "n_informative": 1
+        },
+        "L2": {
+          "pass_informative": 1.0,
+          "partial_informative": 0.0,
+          "saturated": 0.2857142857142857,
+          "n": 7,
+          "n_informative": 5
+        },
+        "L3": {
+          "pass_informative": 0.7142857142857143,
+          "partial_informative": 0.0,
+          "saturated": 0.125,
+          "n": 8,
+          "n_informative": 7
+        },
+        "L4": {
+          "valid": 1.0,
+          "invalid_geometry": 0.0,
+          "n": 1
+        },
+        "like_vs_is_gap": 0.2857142857142857,
+        "real_dynamics_pass": 1.0,
+        "real_dynamics_n": 1
+      },
+      "msm_generative": {
+        "L1": {
+          "pass_informative": 1.0,
+          "partial_informative": 0.0,
+          "saturated": 0.0,
+          "n": 1,
+          "n_informative": 1
+        },
+        "L2": {
+          "pass_informative": 1.0,
+          "partial_informative": 0.0,
+          "saturated": 0.2857142857142857,
+          "n": 7,
+          "n_informative": 5
+        },
+        "L3": {
+          "pass_informative": 0.0,
+          "partial_informative": 0.2857142857142857,
+          "saturated": 0.125,
+          "n": 8,
+          "n_informative": 7
+        },
+        "L4": {
+          "valid": 1.0,
+          "invalid_geometry": 0.0,
+          "n": 1
+        },
+        "like_vs_is_gap": 1.0,
+        "real_dynamics_pass": 0.0,
+        "real_dynamics_n": 1
+      },
+      "tica_ou": {
+        "L1": {
+          "pass_informative": 0.0,
+          "partial_informative": 1.0,
+          "saturated": 0.0,
+          "n": 1,
+          "n_informative": 1
+        },
+        "L2": {
+          "pass_informative": 0.8,
+          "partial_informative": 0.0,
+          "saturated": 0.2857142857142857,
+          "n": 7,
+          "n_informative": 5
+        },
+        "L3": {
+          "pass_informative": 0.14285714285714285,
+          "partial_informative": 0.14285714285714285,
+          "saturated": 0.125,
+          "n": 8,
+          "n_informative": 7
+        },
+        "L4": {
+          "valid": 1.0,
+          "invalid_geometry": 0.0,
+          "n": 1
+        },
+        "like_vs_is_gap": 0.6571428571428573,
+        "real_dynamics_pass": 0.0,
+        "real_dynamics_n": 1
+      },
+      "iid_equilibrium": {
+        "L1": {
+          "pass_informative": 1.0,
+          "partial_informative": 0.0,
+          "saturated": 0.0,
+          "n": 1,
+          "n_informative": 1
+        },
+        "L2": {
+          "pass_informative": 1.0,
+          "partial_informative": 0.0,
+          "saturated": 0.2857142857142857,
+          "n": 7,
+          "n_informative": 5
+        },
+        "L3": {
+          "pass_informative": 0.0,
+          "partial_informative": 0.0,
+          "saturated": 0.125,
+          "n": 8,
+          "n_informative": 7
+        },
+        "L4": {
+          "valid": 1.0,
+          "invalid_geometry": 0.0,
+          "n": 1
+        },
+        "like_vs_is_gap": 1.0,
+        "real_dynamics_pass": 0.0,
+        "real_dynamics_n": 1
+      }
+    }
+  }
+}

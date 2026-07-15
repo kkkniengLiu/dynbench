@@ -1,0 +1,143 @@
+{
+ "dataset": "PTM 10ns v0 (phospho-modified proteins; chemical-modification scenario, positive control)",
+ "role": "external-protein oracle ladder + positive control \u2014 replicate-calibrated oracle recovers kinetics, iid floor is 0; baselines only, NO deep model scored here",
+ "source": {
+  "data": "PTM 10ns v0 LMDB (85 proteins x 3 replicates, phospho-Ser SEP; CA at atom14 slot 1, A)",
+  "board_file": "bench_out_ptm/leaderboard.json",
+  "board_sha256": "1bfd396b796e545fdf6760306a1a260c094fe7d3a426414dc6e8825310894199"
+ },
+ "n_proteins": 85,
+ "n_replicates_per_protein": 3,
+ "observable": "CA coordinates (T,L,3), atom14 slot 1; same protein pipeline as ATLAS",
+ "oracle_construction": "cross-replicate (held-out MD replicate; 3 independent replicates per protein)",
+ "iid_floor": "dynbench iid_equilibrium baseline",
+ "n_modes": 10,
+ "board": {
+  "classical_md": {
+   "L1": {
+    "pass_informative": NaN,
+    "partial_informative": NaN,
+    "saturated": 1.0,
+    "n": 85,
+    "n_informative": 0
+   },
+   "L2": {
+    "pass_informative": 0.9324324324324325,
+    "partial_informative": 0.06756756756756757,
+    "saturated": 0.253781512605042,
+    "n": 595,
+    "n_informative": 444
+   },
+   "L3": {
+    "pass_informative": 0.867237687366167,
+    "partial_informative": 0.10278372591006424,
+    "saturated": 0.29985007496251875,
+    "n": 667,
+    "n_informative": 467
+   },
+   "L4": {
+    "valid": 1.0,
+    "invalid_geometry": 0.0,
+    "n": 85
+   },
+   "like_vs_is_gap": 0.06519474506626544,
+   "real_dynamics_pass": 0.9764705882352941,
+   "real_dynamics_n": 85
+  },
+  "msm_generative": {
+   "L1": {
+    "pass_informative": NaN,
+    "partial_informative": NaN,
+    "saturated": 1.0,
+    "n": 85,
+    "n_informative": 0
+   },
+   "L2": {
+    "pass_informative": 0.7454954954954955,
+    "partial_informative": 0.19369369369369369,
+    "saturated": 0.253781512605042,
+    "n": 595,
+    "n_informative": 444
+   },
+   "L3": {
+    "pass_informative": 0.35,
+    "partial_informative": 0.4043478260869565,
+    "saturated": 0.30197268588770865,
+    "n": 659,
+    "n_informative": 460
+   },
+   "L4": {
+    "valid": 0.9882352941176471,
+    "invalid_geometry": 0.0,
+    "n": 85
+   },
+   "like_vs_is_gap": 0.39549549549549556,
+   "real_dynamics_pass": 0.17647058823529413,
+   "real_dynamics_n": 85
+  },
+  "tica_ou": {
+   "L1": {
+    "pass_informative": NaN,
+    "partial_informative": NaN,
+    "saturated": 1.0,
+    "n": 85,
+    "n_informative": 0
+   },
+   "L2": {
+    "pass_informative": 0.8063063063063063,
+    "partial_informative": 0.18468468468468469,
+    "saturated": 0.253781512605042,
+    "n": 595,
+    "n_informative": 444
+   },
+   "L3": {
+    "pass_informative": 0.8725701943844493,
+    "partial_informative": 0.06479481641468683,
+    "saturated": 0.29954614220877457,
+    "n": 661,
+    "n_informative": 463
+   },
+   "L4": {
+    "valid": 0.5176470588235295,
+    "invalid_geometry": 0.4823529411764706,
+    "n": 85
+   },
+   "like_vs_is_gap": -0.06626388807814299,
+   "real_dynamics_pass": 0.5176470588235295,
+   "real_dynamics_n": 85
+  },
+  "iid_equilibrium": {
+   "L1": {
+    "pass_informative": NaN,
+    "partial_informative": NaN,
+    "saturated": 1.0,
+    "n": 85,
+    "n_informative": 0
+   },
+   "L2": {
+    "pass_informative": 1.0,
+    "partial_informative": 0.0,
+    "saturated": 0.253781512605042,
+    "n": 595,
+    "n_informative": 444
+   },
+   "L3": {
+    "pass_informative": 0.0,
+    "partial_informative": 0.0,
+    "saturated": 0.29985007496251875,
+    "n": 667,
+    "n_informative": 467
+   },
+   "L4": {
+    "valid": 1.0,
+    "invalid_geometry": 0.0,
+    "n": 85
+   },
+   "like_vs_is_gap": 1.0,
+   "real_dynamics_pass": 0.0,
+   "real_dynamics_n": 85
+  }
+ },
+ "stride": 1,
+ "stride_note": "no subsampling: the 10-ns replicates are read at their native 100-ps frame spacing (T = 101 frames), so the kinetic lag is 100 ps, not the 1-ns lag used on ATLAS"
+}

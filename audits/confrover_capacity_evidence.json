@@ -1,0 +1,100 @@
+{
+  "description": "ConfRover cannot complete a 100-frame rollout for the 9 largest ATLAS-82 proteins on a 48 GB GPU. GPU memory accumulates over the autoregressive rollout as frames x L^2; the 9 controlled failures give the constant, and it predicts the observed coverage cutoff.",
+  "hardware": "1x RTX 4090 48GB (47.37 GiB usable), exclusive; host 503 GB RAM",
+  "config": {
+    "n_frames": 100,
+    "stride_in_10ps": 100,
+    "batch_size": 1,
+    "use_kernel": false,
+    "kv_cache_type": "offloaded",
+    "diffusion_steps": 200,
+    "note": "use_kernel matches the configuration of the 73 scored proteins; it was also tested as true and made no difference (724 aa died at frame 59 either way)"
+  },
+  "failures": [
+    {
+      "protein": "5znj_A",
+      "length": 567,
+      "frame_reached": 97,
+      "frames_requested": 100,
+      "peak_gpu_gib": 39.4,
+      "frames_x_L2": 31184433
+    },
+    {
+      "protein": "7asg_A",
+      "length": 594,
+      "frame_reached": 88,
+      "frames_requested": 100,
+      "peak_gpu_gib": 39.46,
+      "frames_x_L2": 31049568
+    },
+    {
+      "protein": "6nl2_A",
+      "length": 594,
+      "frame_reached": 88,
+      "frames_requested": 100,
+      "peak_gpu_gib": 39.46,
+      "frames_x_L2": 31049568
+    },
+    {
+      "protein": "6zsl_B",
+      "length": 603,
+      "frame_reached": 86,
+      "frames_requested": 100,
+      "peak_gpu_gib": 39.54,
+      "frames_x_L2": 31270374
+    },
+    {
+      "protein": "6oz1_A",
+      "length": 643,
+      "frame_reached": 75,
+      "frames_requested": 100,
+      "peak_gpu_gib": 39.42,
+      "frames_x_L2": 31008675
+    },
+    {
+      "protein": "6l8s_A",
+      "length": 650,
+      "frame_reached": 74,
+      "frames_requested": 100,
+      "peak_gpu_gib": 39.74,
+      "frames_x_L2": 31265000
+    },
+    {
+      "protein": "6l3r_E",
+      "length": 669,
+      "frame_reached": 69,
+      "frames_requested": 100,
+      "peak_gpu_gib": 39.46,
+      "frames_x_L2": 30881709
+    },
+    {
+      "protein": "6lrd_A",
+      "length": 705,
+      "frame_reached": 62,
+      "frames_requested": 100,
+      "peak_gpu_gib": 39.52,
+      "frames_x_L2": 30815550
+    },
+    {
+      "protein": "6sms_A",
+      "length": 724,
+      "frame_reached": 59,
+      "frames_requested": 100,
+      "peak_gpu_gib": 39.58,
+      "frames_x_L2": 30926384
+    }
+  ],
+  "scaling_law": {
+    "invariant": "frames_reached x L^2",
+    "mean": 31050140.111111112,
+    "std": 153890.09866167078,
+    "rel_std": 0.004956180491005324,
+    "implied_max_length_for_100_frames": 557.2265258502247
+  },
+  "coverage_cutoff": {
+    "largest_completed_residues": 554,
+    "smallest_failed_residues": 567,
+    "predicted_cutoff_residues": 557.2265258502247,
+    "interpretation": "the predicted cutoff falls between the largest protein ConfRover completed and the smallest it could not, so its 73/82 coverage is the model's own capability boundary, not an arbitrary or incomplete run"
+  }
+}

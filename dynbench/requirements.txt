@@ -1,0 +1,5 @@
+# dynbench scoring + figures — minimal dependencies (verified against actual imports)
+numpy>=1.24
+h5py>=3.10        # read the CA reference bundle / reference h5
+mdtraj>=1.10      # trajectory/PDB I/O in adapters and peptide featurisation
+matplotlib>=3.7   # figures/make_figures.py only (not needed to score)

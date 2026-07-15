@@ -1,0 +1,30 @@
+# --- pytest / python caches (这些是之前堆积垃圾的根源) ---
+.pytest_cache/
+pytest-cache-files-*/
+_pytest_run_*/
+__pycache__/
+*.pyc
+*.pyo
+
+# --- 大数据 / 训练产物(不进 git) ---
+data_external/
+runs/
+*.tar.gz
+*.lmdb
+*.h5
+*.pt
+*.ckpt
+*.npz
+
+# --- 编辑器 / OS ---
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+
+# --- 大二进制(代码镜像不收,太大) ---
+*.pdf
+*.pptx
+*.docx
+*.xlsx
+.codex_ppt_extract/
+.agents/

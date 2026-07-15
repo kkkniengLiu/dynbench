@@ -1,0 +1,146 @@
+{
+ "dataset": "mdCATH (external protein set; temperature/structure diversity)",
+ "role": "external-protein oracle ladder \u2014 generality check that the floor->oracle dissociation is not ATLAS-specific; NO deep model scored here (baselines only)",
+ "source": {
+  "public_repository": "https://huggingface.co/datasets/compsciencelab/mdCATH",
+  "viewer": "https://open.playmolecule.org/mdcath",
+  "publication_doi": "10.1038/s41597-024-04140-z",
+  "local_mirror_used_for_scoring": "/teams/.../Latent_space/data_external/mdcath_raw",
+  "source_file_sha256": null,
+  "source_hash_note": "per-file SHA-256 of the upstream mdCATH archives was NOT recorded at ingest; what is content-addressed here is the SCORED BOARD (board_sha256 below). The domain list under `domains` plus the public repository above reproduce the input set.",
+  "board_file": "bench_mdcath_out/mdcath_board.json",
+  "board_sha256": "d19e8ef03fadf75b2b1d38602ef464ac74e2ffaf3f1e57958f29b569c5302e6e"
+ },
+ "n_domains": 82,
+ "temperature_K": "320",
+ "stride": 4,
+ "observable": "CA coordinates (T,L,3); same protein pipeline as ATLAS",
+ "oracle_construction": "held-out temperature-matched MD replica (mdCATH provides multiple replicas per domain/temperature)",
+ "iid_floor": "dynbench iid_equilibrium baseline",
+ "board": {
+  "classical_md": {
+   "L1": {
+    "pass_informative": 0.9863013698630136,
+    "partial_informative": 0.0136986301369863,
+    "saturated": 0.10975609756097561,
+    "n": 82,
+    "n_informative": 73
+   },
+   "L2": {
+    "pass_informative": 0.954,
+    "partial_informative": 0.038,
+    "saturated": 0.1289198606271777,
+    "n": 574,
+    "n_informative": 500
+   },
+   "L3": {
+    "pass_informative": 0.8498896247240618,
+    "partial_informative": 0.05077262693156733,
+    "saturated": 0.2854889589905363,
+    "n": 634,
+    "n_informative": 453
+   },
+   "L4": {
+    "valid": 1.0,
+    "invalid_geometry": 0.0,
+    "n": 82
+   },
+   "like_vs_is_gap": 0.10411037527593814,
+   "real_dynamics_pass": 0.975609756097561,
+   "real_dynamics_n": 82
+  },
+  "msm_generative": {
+   "L1": {
+    "pass_informative": 1.0,
+    "partial_informative": 0.0,
+    "saturated": 0.10975609756097561,
+    "n": 82,
+    "n_informative": 73
+   },
+   "L2": {
+    "pass_informative": 0.962,
+    "partial_informative": 0.028,
+    "saturated": 0.1289198606271777,
+    "n": 574,
+    "n_informative": 500
+   },
+   "L3": {
+    "pass_informative": 0.35476718403547675,
+    "partial_informative": 0.4035476718403548,
+    "saturated": 0.28526148969889065,
+    "n": 631,
+    "n_informative": 451
+   },
+   "L4": {
+    "valid": 0.9878048780487805,
+    "invalid_geometry": 0.0,
+    "n": 82
+   },
+   "like_vs_is_gap": 0.6072328159645233,
+   "real_dynamics_pass": 0.2804878048780488,
+   "real_dynamics_n": 82
+  },
+  "tica_ou": {
+   "L1": {
+    "pass_informative": 0.0410958904109589,
+    "partial_informative": 0.9315068493150684,
+    "saturated": 0.10975609756097561,
+    "n": 82,
+    "n_informative": 73
+   },
+   "L2": {
+    "pass_informative": 0.654,
+    "partial_informative": 0.182,
+    "saturated": 0.1289198606271777,
+    "n": 574,
+    "n_informative": 500
+   },
+   "L3": {
+    "pass_informative": 0.7293064876957495,
+    "partial_informative": 0.10514541387024609,
+    "saturated": 0.28365384615384615,
+    "n": 624,
+    "n_informative": 447
+   },
+   "L4": {
+    "valid": 0.0,
+    "invalid_geometry": 1.0,
+    "n": 82
+   },
+   "like_vs_is_gap": -0.07530648769574944,
+   "real_dynamics_pass": 0.0,
+   "real_dynamics_n": 82
+  },
+  "iid_equilibrium": {
+   "L1": {
+    "pass_informative": 1.0,
+    "partial_informative": 0.0,
+    "saturated": 0.10975609756097561,
+    "n": 82,
+    "n_informative": 73
+   },
+   "L2": {
+    "pass_informative": 0.994,
+    "partial_informative": 0.0,
+    "saturated": 0.1289198606271777,
+    "n": 574,
+    "n_informative": 500
+   },
+   "L3": {
+    "pass_informative": 0.0,
+    "partial_informative": 0.0,
+    "saturated": 0.2854889589905363,
+    "n": 634,
+    "n_informative": 453
+   },
+   "L4": {
+    "valid": 1.0,
+    "invalid_geometry": 0.0,
+    "n": 82
+   },
+   "like_vs_is_gap": 0.994,
+   "real_dynamics_pass": 0.0,
+   "real_dynamics_n": 82
+  }
+ }
+}

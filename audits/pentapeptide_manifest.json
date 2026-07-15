@@ -1,0 +1,171 @@
+{
+ "dataset": "MDshare pentapeptide (WLALL, 25x500ns implicit solvent)",
+ "role": "intermediate-complexity positive control (5 residues) \u2014 fills the learnability complexity axis between alanine dipeptide (2 res) and full proteins (50-700 res)",
+ "source": {
+  "base_url": "http://ftp.imp.fu-berlin.de/pub/cmb-data/",
+  "files": [
+   "pentapeptide-00-500ns-impl-solv.xtc",
+   "pentapeptide-01-500ns-impl-solv.xtc",
+   "pentapeptide-02-500ns-impl-solv.xtc",
+   "pentapeptide-03-500ns-impl-solv.xtc",
+   "pentapeptide-04-500ns-impl-solv.xtc",
+   "pentapeptide-05-500ns-impl-solv.xtc",
+   "pentapeptide-06-500ns-impl-solv.xtc",
+   "pentapeptide-07-500ns-impl-solv.xtc",
+   "pentapeptide-08-500ns-impl-solv.xtc",
+   "pentapeptide-09-500ns-impl-solv.xtc",
+   "pentapeptide-10-500ns-impl-solv.xtc",
+   "pentapeptide-11-500ns-impl-solv.xtc",
+   "pentapeptide-12-500ns-impl-solv.xtc",
+   "pentapeptide-13-500ns-impl-solv.xtc",
+   "pentapeptide-14-500ns-impl-solv.xtc",
+   "pentapeptide-15-500ns-impl-solv.xtc",
+   "pentapeptide-16-500ns-impl-solv.xtc",
+   "pentapeptide-17-500ns-impl-solv.xtc",
+   "pentapeptide-18-500ns-impl-solv.xtc",
+   "pentapeptide-19-500ns-impl-solv.xtc",
+   "pentapeptide-20-500ns-impl-solv.xtc",
+   "pentapeptide-21-500ns-impl-solv.xtc",
+   "pentapeptide-22-500ns-impl-solv.xtc",
+   "pentapeptide-23-500ns-impl-solv.xtc",
+   "pentapeptide-24-500ns-impl-solv.xtc",
+   "pentapeptide-impl-solv.pdb"
+  ],
+  "n_files": 26,
+  "source_file_sha256": null,
+  "source_hash_note": "per-file SHA-256 of the upstream MDshare archives was NOT recorded at ingest; the files are the canonical MDshare release fetched from the URL above, and what is content-addressed here is the SCORED BOARD (board_sha256 below).",
+  "board_file": "bench_out_pentapeptide/leaderboard.json",
+  "board_sha256": "8c2f09d85c8993885aafccd7887ec9a23a9ba62893a6b7249ff7c1572ad55e92"
+ },
+ "n_replicates": 25,
+ "stride": 25,
+ "observable": "heavy-atom pairwise distances (same TICA/timescale machine as proteins)",
+ "oracle_construction": "cross-replicate (25 independent 500 ns trajectories -> strongest peptide oracle in the study)",
+ "iid_floor": "dynbench iid_equilibrium baseline",
+ "board": {
+  "classical_md": {
+   "L1": {
+    "pass_informative": 1.0,
+    "partial_informative": 0.0,
+    "saturated": 0.0,
+    "n": 1,
+    "n_informative": 1
+   },
+   "L2": {
+    "pass_informative": 1.0,
+    "partial_informative": 0.0,
+    "saturated": 0.0,
+    "n": 7,
+    "n_informative": 7
+   },
+   "L3": {
+    "pass_informative": 1.0,
+    "partial_informative": 0.0,
+    "saturated": 0.875,
+    "n": 8,
+    "n_informative": 1
+   },
+   "L4": {
+    "valid": 1.0,
+    "invalid_geometry": 0.0,
+    "n": 1
+   },
+   "like_vs_is_gap": 0.0,
+   "real_dynamics_pass": 1.0,
+   "real_dynamics_n": 1
+  },
+  "msm_generative": {
+   "L1": {
+    "pass_informative": 1.0,
+    "partial_informative": 0.0,
+    "saturated": 0.0,
+    "n": 1,
+    "n_informative": 1
+   },
+   "L2": {
+    "pass_informative": 1.0,
+    "partial_informative": 0.0,
+    "saturated": 0.0,
+    "n": 7,
+    "n_informative": 7
+   },
+   "L3": {
+    "pass_informative": 1.0,
+    "partial_informative": 0.0,
+    "saturated": 0.875,
+    "n": 8,
+    "n_informative": 1
+   },
+   "L4": {
+    "valid": 1.0,
+    "invalid_geometry": 0.0,
+    "n": 1
+   },
+   "like_vs_is_gap": 0.0,
+   "real_dynamics_pass": 1.0,
+   "real_dynamics_n": 1
+  },
+  "tica_ou": {
+   "L1": {
+    "pass_informative": 0.0,
+    "partial_informative": 0.0,
+    "saturated": 0.0,
+    "n": 1,
+    "n_informative": 1
+   },
+   "L2": {
+    "pass_informative": 0.7142857142857143,
+    "partial_informative": 0.14285714285714285,
+    "saturated": 0.0,
+    "n": 7,
+    "n_informative": 7
+   },
+   "L3": {
+    "pass_informative": 1.0,
+    "partial_informative": 0.0,
+    "saturated": 0.875,
+    "n": 8,
+    "n_informative": 1
+   },
+   "L4": {
+    "valid": 1.0,
+    "invalid_geometry": 0.0,
+    "n": 1
+   },
+   "like_vs_is_gap": -0.2857142857142857,
+   "real_dynamics_pass": 1.0,
+   "real_dynamics_n": 1
+  },
+  "iid_equilibrium": {
+   "L1": {
+    "pass_informative": 1.0,
+    "partial_informative": 0.0,
+    "saturated": 0.0,
+    "n": 1,
+    "n_informative": 1
+   },
+   "L2": {
+    "pass_informative": 1.0,
+    "partial_informative": 0.0,
+    "saturated": 0.0,
+    "n": 7,
+    "n_informative": 7
+   },
+   "L3": {
+    "pass_informative": 0.0,
+    "partial_informative": 0.0,
+    "saturated": 0.875,
+    "n": 8,
+    "n_informative": 1
+   },
+   "L4": {
+    "valid": 1.0,
+    "invalid_geometry": 0.0,
+    "n": 1
+   },
+   "like_vs_is_gap": 1.0,
+   "real_dynamics_pass": 0.0,
+   "real_dynamics_n": 1
+  }
+ }
+}

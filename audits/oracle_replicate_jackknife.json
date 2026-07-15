@@ -1,0 +1,65 @@
+{
+ "description": "Leave-one-replicate-out oracle-ceiling stability. Each protein is re-scored with every MD replicate held out as the eval target in turn; a small classical_md realdyn swing (and iid_equilibrium == 0.00 for every hold-out) shows the trivial->oracle bracket is a data property, not an artefact of which replicate was held out.",
+ "n_proteins_scored": 82,
+ "max_replicates": 3,
+ "per_holdout": {
+  "classical_md": {
+   "0": {
+    "n_proteins": 82,
+    "realdyn": 0.9756,
+    "L4_valid": 1.0
+   },
+   "1": {
+    "n_proteins": 82,
+    "realdyn": 0.9756,
+    "L4_valid": 1.0
+   },
+   "2": {
+    "n_proteins": 82,
+    "realdyn": 0.9512,
+    "L4_valid": 1.0
+   }
+  },
+  "iid_equilibrium": {
+   "0": {
+    "n_proteins": 82,
+    "realdyn": 0.0,
+    "L4_valid": 1.0
+   },
+   "1": {
+    "n_proteins": 82,
+    "realdyn": 0.0,
+    "L4_valid": 1.0
+   },
+   "2": {
+    "n_proteins": 82,
+    "realdyn": 0.0,
+    "L4_valid": 1.0
+   }
+  }
+ },
+ "summary": {
+  "classical_md": {
+   "realdyn_by_holdout": {
+    "0": 0.9756,
+    "1": 0.9756,
+    "2": 0.9512
+   },
+   "realdyn_min": 0.9512,
+   "realdyn_max": 0.9756,
+   "realdyn_swing": 0.0244,
+   "realdyn_mean": 0.9675
+  },
+  "iid_equilibrium": {
+   "realdyn_by_holdout": {
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.0
+   },
+   "realdyn_min": 0.0,
+   "realdyn_max": 0.0,
+   "realdyn_swing": 0.0,
+   "realdyn_mean": 0.0
+  }
+ }
+}

@@ -1,0 +1,148 @@
+{
+  "dataset": "MDshare alanine-dipeptide-3x250ns (ITO / PyEMMA / deeptime training data)",
+  "source": {
+    "url": "http://ftp.imp.fu-berlin.de/pub/cmb-data/alanine-dipeptide-3x250ns-heavy-atom-positions.npz",
+    "sha256": "23441b08ad99cc04c364b7408f730f74948cdc354547d971e50f8b0be9f1bd66",
+    "bytes": 90000544
+  },
+  "structure": "3 arrays (arr_0/1/2), each (250000,30)=10 heavy atoms x3 flattened, 1 ps save, 250 ns each",
+  "observable": "all heavy-atom pairwise distances (same TICA/timescale machine as proteins)",
+  "stride": 50,
+  "frames_per_rep_after_stride": 5000,
+  "oracle_construction": "cross-replicate: 3 INDEPENDENT 250 ns trajectories (stronger than Timewarp AD-3 which has 2)",
+  "iid_floor": "dynbench iid_equilibrium baseline",
+  "role": "independent robustness check on the Timewarp-AD positive control (different sim, different lineage)",
+  "leaderboard": {
+    "dataset": "MDshare alanine-dipeptide-3x250ns",
+    "n_replicates": 3,
+    "stride": 50,
+    "unit_note": "nm->A (median adjacent spacing was 0.151 nm)",
+    "oracle_kind": "cross-replicate (3 independent)",
+    "board": {
+      "classical_md": {
+        "L1": {
+          "pass_informative": 1.0,
+          "partial_informative": 0.0,
+          "saturated": 0.0,
+          "n": 1,
+          "n_informative": 1
+        },
+        "L2": {
+          "pass_informative": 1.0,
+          "partial_informative": 0.0,
+          "saturated": 0.14285714285714285,
+          "n": 7,
+          "n_informative": 6
+        },
+        "L3": {
+          "pass_informative": 1.0,
+          "partial_informative": 0.0,
+          "saturated": 0.25,
+          "n": 8,
+          "n_informative": 6
+        },
+        "L4": {
+          "valid": 1.0,
+          "invalid_geometry": 0.0,
+          "n": 1
+        },
+        "like_vs_is_gap": 0.0,
+        "real_dynamics_pass": 1.0,
+        "real_dynamics_n": 1
+      },
+      "msm_generative": {
+        "L1": {
+          "pass_informative": 1.0,
+          "partial_informative": 0.0,
+          "saturated": 0.0,
+          "n": 1,
+          "n_informative": 1
+        },
+        "L2": {
+          "pass_informative": 1.0,
+          "partial_informative": 0.0,
+          "saturated": 0.14285714285714285,
+          "n": 7,
+          "n_informative": 6
+        },
+        "L3": {
+          "pass_informative": 1.0,
+          "partial_informative": 0.0,
+          "saturated": 0.25,
+          "n": 8,
+          "n_informative": 6
+        },
+        "L4": {
+          "valid": 1.0,
+          "invalid_geometry": 0.0,
+          "n": 1
+        },
+        "like_vs_is_gap": 0.0,
+        "real_dynamics_pass": 1.0,
+        "real_dynamics_n": 1
+      },
+      "tica_ou": {
+        "L1": {
+          "pass_informative": 0.0,
+          "partial_informative": 0.0,
+          "saturated": 0.0,
+          "n": 1,
+          "n_informative": 1
+        },
+        "L2": {
+          "pass_informative": 0.5,
+          "partial_informative": 0.3333333333333333,
+          "saturated": 0.14285714285714285,
+          "n": 7,
+          "n_informative": 6
+        },
+        "L3": {
+          "pass_informative": 0.8333333333333334,
+          "partial_informative": 0.0,
+          "saturated": 0.25,
+          "n": 8,
+          "n_informative": 6
+        },
+        "L4": {
+          "valid": 1.0,
+          "invalid_geometry": 0.0,
+          "n": 1
+        },
+        "like_vs_is_gap": -0.33333333333333337,
+        "real_dynamics_pass": 1.0,
+        "real_dynamics_n": 1
+      },
+      "iid_equilibrium": {
+        "L1": {
+          "pass_informative": 1.0,
+          "partial_informative": 0.0,
+          "saturated": 0.0,
+          "n": 1,
+          "n_informative": 1
+        },
+        "L2": {
+          "pass_informative": 1.0,
+          "partial_informative": 0.0,
+          "saturated": 0.14285714285714285,
+          "n": 7,
+          "n_informative": 6
+        },
+        "L3": {
+          "pass_informative": 0.0,
+          "partial_informative": 0.0,
+          "saturated": 0.25,
+          "n": 8,
+          "n_informative": 6
+        },
+        "L4": {
+          "valid": 1.0,
+          "invalid_geometry": 0.0,
+          "n": 1
+        },
+        "like_vs_is_gap": 1.0,
+        "real_dynamics_pass": 0.0,
+        "real_dynamics_n": 1
+      }
+    }
+  }
+}

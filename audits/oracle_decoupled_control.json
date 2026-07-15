@@ -1,0 +1,23 @@
+{
+ "description": "Decoupled-oracle control for the informative-selection circularity. coupled = scored oracle is the same replicate that defines the informative noise floor (standard classical_md); decoupled = scored oracle is a DIFFERENT replicate (model_pred=reps[1]) from the floor replicate (reps[0]), eval=reps[-1]. If decoupled realdyn ~= coupled, selection does not inflate the oracle ceiling.",
+ "n_proteins": 82,
+ "coupled_classical_md": {
+  "realdyn": 0.9512,
+  "rd_n": 82,
+  "L4_valid": 1.0,
+  "L3_pass_informative": 0.8417
+ },
+ "decoupled_classical_md": {
+  "realdyn": 0.9634,
+  "rd_n": 82,
+  "L4_valid": 1.0,
+  "L3_pass_informative": 0.8318
+ },
+ "iid_floor": {
+  "realdyn": 0.0,
+  "rd_n": 82,
+  "L4_valid": 1.0,
+  "L3_pass_informative": 0.0
+ },
+ "realdyn_delta_decoupled_minus_coupled": 0.0122
+}

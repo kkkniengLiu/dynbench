@@ -1,0 +1,174 @@
+{
+ "description": "Informative Layer-3 metric-count distribution and realdyn robustness (addresses reviewer concern that a majority vote over 2-3 metrics is brittle).",
+ "n_temporal_metrics_max": 7,
+ "temporal_metrics": [
+  "dir_predict_r2_absdiff",
+  "mfpt_logw1",
+  "tacf_w1",
+  "timescale_logcorr",
+  "timescale_logw1",
+  "transition_matrix_l1",
+  "vamp2_reldiff"
+ ],
+ "models": {
+  "classical_md": {
+   "rd_n": 82,
+   "informative_count_hist": {
+    "1": 0,
+    "2": 2,
+    "3": 13,
+    "4": 32,
+    "5": 23,
+    "6": 11,
+    "7": 1
+   },
+   "median_informative": 4.0,
+   "mean_informative": 4.38,
+   "frac_ge2_informative": 1.0,
+   "realdyn_threshold_sweep": {
+    "0.3": 0.988,
+    "0.4": 0.963,
+    "0.5": 0.951,
+    "0.6": 0.866,
+    "0.7": 0.793
+   }
+  },
+  "iid_equilibrium": {
+   "rd_n": 82,
+   "informative_count_hist": {
+    "1": 0,
+    "2": 2,
+    "3": 13,
+    "4": 32,
+    "5": 23,
+    "6": 11,
+    "7": 1
+   },
+   "median_informative": 4.0,
+   "mean_informative": 4.38,
+   "frac_ge2_informative": 1.0,
+   "realdyn_threshold_sweep": {
+    "0.3": 0.0,
+    "0.4": 0.0,
+    "0.5": 0.0,
+    "0.6": 0.0,
+    "0.7": 0.0
+   }
+  },
+  "msm_generative": {
+   "rd_n": 82,
+   "informative_count_hist": {
+    "1": 0,
+    "2": 2,
+    "3": 13,
+    "4": 34,
+    "5": 22,
+    "6": 10,
+    "7": 1
+   },
+   "median_informative": 4.0,
+   "mean_informative": 4.34,
+   "frac_ge2_informative": 1.0,
+   "realdyn_threshold_sweep": {
+    "0.3": 0.439,
+    "0.4": 0.378,
+    "0.5": 0.317,
+    "0.6": 0.159,
+    "0.7": 0.085
+   }
+  },
+  "tica_ou": {
+   "rd_n": 82,
+   "informative_count_hist": {
+    "1": 0,
+    "2": 2,
+    "3": 13,
+    "4": 33,
+    "5": 22,
+    "6": 11,
+    "7": 1
+   },
+   "median_informative": 4.0,
+   "mean_informative": 4.37,
+   "frac_ge2_informative": 1.0,
+   "realdyn_threshold_sweep": {
+    "0.3": 0.378,
+    "0.4": 0.378,
+    "0.5": 0.378,
+    "0.6": 0.317,
+    "0.7": 0.268
+   }
+  },
+  "ConfRover": {
+   "rd_n": 73,
+   "informative_count_hist": {
+    "1": 0,
+    "2": 3,
+    "3": 16,
+    "4": 30,
+    "5": 19,
+    "6": 5,
+    "7": 0
+   },
+   "median_informative": 4.0,
+   "mean_informative": 4.1,
+   "frac_ge2_informative": 1.0,
+   "realdyn_threshold_sweep": {
+    "0.3": 0.329,
+    "0.4": 0.26,
+    "0.5": 0.219,
+    "0.6": 0.082,
+    "0.7": 0.014
+   }
+  },
+  "MDGen": {
+   "rd_n": 82,
+   "informative_count_hist": {
+    "1": 0,
+    "2": 2,
+    "3": 14,
+    "4": 31,
+    "5": 23,
+    "6": 11,
+    "7": 1
+   },
+   "median_informative": 4.0,
+   "mean_informative": 4.37,
+   "frac_ge2_informative": 1.0,
+   "realdyn_threshold_sweep": {
+    "0.3": 0.122,
+    "0.4": 0.11,
+    "0.5": 0.11,
+    "0.6": 0.073,
+    "0.7": 0.012
+   }
+  },
+  "MarS-FM": {
+   "rd_n": 82,
+   "informative_count_hist": {
+    "1": 0,
+    "2": 2,
+    "3": 13,
+    "4": 33,
+    "5": 23,
+    "6": 10,
+    "7": 1
+   },
+   "median_informative": 4.0,
+   "mean_informative": 4.35,
+   "frac_ge2_informative": 1.0,
+   "realdyn_threshold_sweep": {
+    "0.3": 0.0,
+    "0.4": 0.0,
+    "0.5": 0.0,
+    "0.6": 0.0,
+    "0.7": 0.0
+   }
+  }
+ },
+ "headline": {
+  "median_informative_L3_per_protein": 4,
+  "all_models_frac_ge2": "1.000 (every scored protein has >=2 informative L3 metrics; the majority vote is never decided by a single metric)",
+  "central_dissociation_threshold_stable": "oracle stays >=0.79 and iid_equilibrium == 0.000 at every cut 0.3-0.7; ordering invariant"
+ }
+}
