@@ -34,21 +34,30 @@ def scorecard(results):
     MD, or ensemble metrics on a rigid protein) does NOT count as a model failure. saturated =
     fraction SATURATED (how often the layer is uninformative on this data). The L2-L3 gap is on
     pass_informative -- the 'looks like vs is the same process' axis."""
-    card = {}
-    for layer in ("L1", "L2", "L3"):
+    def _card(metrics):
         verdicts = [r["metrics"].get(m, {}).get("verdict")
-                    for r in results for m in _layer_metrics(layer)]
+                    for r in results for m in metrics]
         verdicts = [v for v in verdicts if v and v != "NA"]
         total = len(verdicts)
         sat = sum(v == "SATURATED" for v in verdicts)
         informative = total - sat
         ok = sum(v in _PASS for v in verdicts)
-        card[layer] = {
+        return {
             "pass_informative": (ok / informative) if informative else float("nan"),
             "partial_informative": (sum(v in _PARTIAL for v in verdicts) / informative)
                                    if informative else float("nan"),
             "saturated": (sat / total) if total else float("nan"),
             "n": total, "n_informative": informative}
+
+    card = {}
+    for layer in ("L1", "L2", "L3"):
+        card[layer] = _card(_layer_metrics(layer))
+    # L3 aggregates all of class B, which includes the order-INVARIANT anm_disp_w1, so it is
+    # NOT the statistic realdyn gates on (TEMPORAL_METRICS only -- see the headline block
+    # below). Reporting L3 as "kinetics" therefore names a different quantity from the one the
+    # gate consumes. L3_temporal is that gate input, exposed as its own field so the two are
+    # never conflated. Additive: no existing field changes value.
+    card["L3_temporal"] = _card([m for m in _layer_metrics("L3") if m in TEMPORAL_METRICS])
     st = [r.get("l4_validity", {}).get("status", "NA") for r in results]
     n4 = max(len(st), 1)
     card["L4"] = {"valid": sum(s == "VALID" for s in st) / n4,
@@ -68,17 +77,27 @@ def scorecard(results):
     # Consequence: an unordered ensemble model (ordered=False) has all temporal metrics absent ->
     # rd_n=0 -> real_dynamics_pass = NaN ('--'): kinetics is N/A for it, not pass and not fail.
     l3_metrics = [m for m in _layer_metrics("L3") if m in TEMPORAL_METRICS]
+    # Sensitivity arm: realdyn treats DATA-LIMITED (the reference itself carries no learnable
+    # signal on that metric) as a non-pass inside the denominator, which is deliberately
+    # conservative but invites the objection "why does the model lose points for the data's
+    # silence?". The _excl arm drops those cells from the denominator instead, so the two
+    # bracket the choice rather than leaving it to the reader's inference.
+    rd_pass_x, rd_n_x = 0, 0
     for r in results:
-        inf = [v for v in (r["metrics"].get(m, {}).get("verdict") for m in l3_metrics)
+        raw = [v for v in (r["metrics"].get(m, {}).get("verdict") for m in l3_metrics)
                if v and v not in ("NA", "SATURATED")]
-        if not inf:
-            continue
-        rd_n += 1
-        l3_ok = sum(v in _PASS for v in inf) / len(inf) >= 0.5
         valid = r.get("l4_validity", {}).get("status") == "VALID"
-        rd_pass += int(l3_ok and valid)
+        if raw:
+            rd_n += 1
+            rd_pass += int((sum(v in _PASS for v in raw) / len(raw) >= 0.5) and valid)
+        xinf = [v for v in raw if v != "DATA-LIMITED"]
+        if xinf:
+            rd_n_x += 1
+            rd_pass_x += int((sum(v in _PASS for v in xinf) / len(xinf) >= 0.5) and valid)
     card["real_dynamics_pass"] = (rd_pass / rd_n) if rd_n else float("nan")
     card["real_dynamics_n"] = rd_n
+    card["real_dynamics_pass_excl_data_limited"] = (rd_pass_x / rd_n_x) if rd_n_x else float("nan")
+    card["real_dynamics_n_excl_data_limited"] = rd_n_x
     return card
 
 

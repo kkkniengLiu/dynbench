@@ -1,153 +1,117 @@
-# Table 2 evidence — per-cell justification for the capability matrix
+# Supplementary Note 1 — Table 2 evidence: per-cell locators
 
-**Purpose.** Table 2 in the main text asserts, for each prior method, which of dynbench's
-seven evaluation axes that method's *original paper* did or did not provide. The first two
-axes (ensemble fidelity, ordered/temporal kinetics) are populated by several methods; the
-**last five are absent across all prior methods**, which is the measurement gap dynbench fills.
-Reviewer feedback correctly flagged that the five ✗ columns are the load-bearing novelty
-claim and must be evidenced per cell rather than asserted. This note supplies, for every
-non-trivial cell, the basis on which the mark was assigned.
+**Purpose.** Table 2 asserts, for each prior method, which of dynbench's seven evaluation axes
+that method's *original paper* did or did not provide. Those marks are the load-bearing novelty
+claim of the paper, so this note gives, for every one of them, the specific table, figure or
+section of the original publication it was read from.
 
-**Reading conventions.**
-- ✓ = the axis is explicitly evaluated/defined in the paper.
-- ○ = partial or scope-limited (e.g. peptide-only, or a single-model analogue).
-- ✗ = the axis is not defined or reported by that paper's evaluation.
-- The last five columns are absences: an axis is marked ✗ when the paper does not
-  *define* the construct (a paired trivial-floor **and** replicate-oracle bracket; a
-  physical-validity gate on the kinetic verdict; an applicability-by-task NA contract; a
-  single leakage-controlled split scored across *all* compared models; a frozen public
-  leaderboard). These five are protocol constructs introduced by dynbench, so their absence
-  in prior single-method papers is structural, not incidental.
-- **Precise section/figure/table locators are to be finalized in the citation phase**
-  (consistent with the manuscript's existing "to verify" markers). The claims below are at
-  the granularity of *what each paper's evaluation reports*, which is stable regardless of
-  exact locator.
+Every locator below was read from the published PDF. Where a mark changed during this audit the
+change is stated rather than quietly applied: **five cells in the earlier draft were wrong.**
+
+**Conventions.**
+- **✓** the axis is evaluated on *proteins*.
+- **○** the axis is evaluated, but on *peptides only* (2–8 residues). The distinction is not
+  pedantic: the torsional kinetics of a tetrapeptide is a different measurement from the
+  kinetics of a 300-residue domain, and a method validated on the former has not been shown to
+  do the latter.
+- **✗** the axis is not evaluated.
 
 ---
 
-## Column definitions (the seven axes)
+## Corrections made in this audit
 
-1. **Ensemble fidelity** — quantitative agreement of the generated *equilibrium marginal*
-   with reference MD (e.g. RMSF, PCA/TICA Wasserstein, contact/free-energy-surface divergence).
-2. **Ordered/temporal kinetics** — evaluation of *time-dependent* quantities of the process
-   (autocorrelation, implied timescales, transition matrix, MSM flux, VAMP).
-3. **Trivial-floor + replicate-oracle bracket** — every reported metric read *simultaneously*
-   against (a) a target-removed surrogate (i.i.d./time-shuffled) **and** (b) a held-out real-MD
-   replicate of the same system, so a bare number becomes a classified verdict.
-4. **Physical-validity gate** — the kinetic verdict is *conditioned* on an explicit geometric
-   validity layer, so kinetically-plausible-but-broken output cannot be credited with dynamics.
-5. **Applicability-by-task contract** — a formal NA-by-task rule that scores ensemble-only
-   models on ensemble/validity and marks them not-applicable (not failed) on kinetics.
-6. **Leakage-controlled cross-model split** — one shared, sequence-identity-clustered,
-   leakage-audited evaluation split on which *all* compared models are scored.
-7. **Frozen public leaderboard** — a content-addressed frozen split + one-command scoring +
-   versioned public leaderboard with confidence intervals.
+| cell | was | is | why |
+|---|---|---|---|
+| MarS-FM, ensemble fidelity | ✗ | ✓ | Tables 2–3 report Pearson *r* for RMSD and RMSF, forward KL divergence and JSD of the radius of gyration on mdCATH **proteins**. The ✗ was simply wrong. |
+| MarS-FM, ordered kinetics | ✓ | ○ | Its only kinetic observables — torsion relaxation times (Fig. 7) and torsion decorrelation (Fig. 8) — are computed **for 4AA tetrapeptides**. No protein-scale kinetic metric is reported. |
+| MDGen, ordered kinetics | ✓ | ○ | Decorrelation times, MSM flux matrices and autocorrelation functions are all computed on **tetrapeptides**; the protein result (Table 4) carries no kinetic metric. |
+| Timewarp, ordered kinetics | ✓ | ○ | "We evaluate Timewarp on small peptide systems" (§6); the datasets are AD, 2AA and 4AA. |
+| Str2Str and ConfRover, physical-validity gate | ✗ | ✗ (re-worded) | The mark stands but its stated reason was wrong. Both papers **do** report geometry; what neither does is *gate a dynamical verdict on it*. See column 4. |
+
+The net effect strengthens the paper's claim rather than weakening it. **Before dynbench, only
+two of the five ordered generators — ConfRover and ProTDyn — had any protein-scale kinetic
+evaluation at all.** dynbench is the first evaluation to score the protein kinetics of MDGen
+and MarS-FM, and both return realdyn 0.00.
 
 ---
 
-## Per-method basis
+## Column 1 — Ensemble fidelity
 
-### AlphaFlow<sup>1</sup> (Jing et al., ICML 2024) — ✓ ✗ ✗ ✗ ✗ ✗ ✗
-- **Ensemble ✓:** evaluates ensemble observables against ATLAS MD — per-target RMSF, PCA/
-  principal-component distributional agreement, contact and exposure statistics.
-- **Kinetics ✗:** generates per-target ensembles without a time axis; no autocorrelation,
-  implied-timescale, transition-matrix or VAMP evaluation is reported.
-- **Cols 3–7 ✗:** no paired trivial-floor+replicate-oracle bracket on its metrics; no physical-
-  validity gate; no NA-by-task contract (single model family); evaluation is on its own split,
-  not a cross-model leakage-controlled shared split; no frozen public multi-model leaderboard.
+| method | mark | locator |
+|---|---|---|
+| AlphaFlow<sup>2</sup> | ✓ | Table 1, "Evaluation on MD ensembles" — pairwise-RMSD, RMSF, PCA-Wasserstein and contact-map divergences against ATLAS MD. Also Table 4 (ESMFlow), Table 5 (ablations, normal-mode analysis), Fig. 9 (RMSF). |
+| BioEmu<sup>3</sup> | ✓ | Equilibrium free-energy landscapes against MD; free-energy mean absolute error 0.91 kcal/mol over the converged test set (Results, Fig. 3); folding ΔG against experiment. |
+| P2DFlow<sup>4</sup> | ✓ | Table 1, "Evaluation on MD ensembles" (𝒥 = Jensen–Shannon divergence, 𝒲₂ = 2-Wasserstein / RMWD); Fig. 3 (distributions of RMWD and weak-contact 𝒥); Fig. 7 (RMSF vs MD). |
+| Str2Str<sup>10</sup> | ✓ | Table 1, benchmark on the fast-folding proteins of Lindorff-Larsen et al.; §4.1 defines the metric classes — a *Validity* class plus a symmetric Jensen–Shannon divergence on three MD-derived quantities. Fig. 4 (contact maps), Fig. 5 (TICA). |
+| MDGen<sup>6</sup> | ✓ | Table 4, "Median results on test protein ensembles (n = 82)" — the ATLAS test proteins, scored on the AlphaFlow ensemble metrics. |
+| ConfRover<sup>7</sup> | ✓ | Table 3, time-independent (ensemble) generation, reported as matching state-of-the-art ensemble generators; Table 2 uses Jensen–Shannon distance with precision/recall/F1 for conformational-state recovery. |
+| MarS-FM<sup>8</sup> | ✓ | Tables 2 and 3 — Pearson *r* for RMSD and RMSF, forward KL divergence and JSD of the radius of gyration, on mdCATH proteins of up to 500 residues. Table 1 gives JSD on tetrapeptides. **(corrected from ✗)** |
+| ProTDyn<sup>9</sup> | ✓ | Table 1, "Distributional similarity evaluation on CATH1 test dataset" — JSD over radius of gyration, RMSD and TICA; Fig. 2, free-energy surface along the top two TICA components. |
+| Timewarp<sup>12</sup> | ○ | Conditional and Boltzmann distributions are compared against MD (Figs. 10–12), but only for alanine dipeptide, 2AA and 4AA peptides: "We evaluate Timewarp on small peptide systems" (§6). No protein ensemble is evaluated. |
 
-### BioEmu<sup>2</sup> (Lewis et al., Science 2025) — ✓ ✗ ✗ ✗ ✗ ✗ ✗
-- **Ensemble ✓:** emulates equilibrium ensembles at scale; headline evaluation is thermodynamic
-  (folding free energies within ~1 kcal/mol of experiment) and ensemble observables.
-- **Kinetics ✗:** the model targets the equilibrium distribution, not the temporal process; no
-  kinetic/temporal observables are the object of evaluation.
-- **Cols 3–7 ✗:** as above — no floor+oracle bracket, no validity gate on a kinetic verdict, no
-  NA-by-task contract, no shared leakage-controlled cross-model split, no frozen public leaderboard.
+## Column 2 — Ordered / temporal kinetics
 
-### P2DFlow<sup>3</sup> (Jin et al., JCTC 2025) — ✓ ✗ ✗ ✗ ✗ ✗ ✗
-- **Ensemble ✓:** SE(3) flow matching for protein *ensemble* generation; evaluated on ensemble/
-  conformational-diversity agreement with MD.
-- **Kinetics ✗:** ensemble generator; no time-ordered kinetic evaluation.
-- **Cols 3–7 ✗:** same structural absences.
+| method | mark | locator |
+|---|---|---|
+| AlphaFlow<sup>2</sup> | ✗ | No time-dependent observable appears in the paper; the model emits an unordered ensemble and every reported metric is order-invariant. |
+| BioEmu<sup>3</sup> | ✗ | Markov state models appear **only** as a reweighting of the *training* data toward equilibrium (Supplementary §S.3.5.1), never as an evaluation target. What is evaluated is the equilibrium distribution. |
+| P2DFlow<sup>4</sup> | ✗ | Ensemble generator; no time-dependent observable is reported. |
+| Str2Str<sup>10</sup> | ✗ | The TICA plots (Fig. 5) are static projections of an unordered sample — the "kinetic clusters" there are a colouring, not a measurement. The paper itself notes that such samplers "cannot reveal insights into kinetics directly" (Appendix G.1). |
+| MDGen<sup>6</sup> | ○ | Kinetics *is* evaluated — torsion decorrelation times and MSM flux matrices (§4.1, Fig. 2), autocorrelation functions (§4.3, Figs. 4–5) — but "We focus on **tetrapeptides** as our main molecule class for evaluation" (§4), and the Limitations state that the experiments "validated the model and architecture for **peptide simulations**". **(corrected from ✓)** |
+| ConfRover<sup>7</sup> | ✓ | Table 1, Pearson correlations between conformational changes in generated and reference *trajectories*; Fig. 5, correlations of principal dynamic modes from tICA at varying lag times, computed on both reference and sampled trajectories; Table 2, recovery of conformational states over a 100 ns simulation. Evaluated on ATLAS proteins. |
+| MarS-FM<sup>8</sup> | ○ | Fig. 7, "Torsion relaxation times **for 4AA tetrapeptides**"; Fig. 8, "Backbone and sidechain torsion decorrelation **for 4AA tetrapeptides**" (Appendix). The protein tables (2, 3, 6, 10, 11) report only structural observables — RMSD, RMSF, radius of gyration, fraction of native contacts, GDT-TS. **(corrected from ✓)** |
+| ProTDyn<sup>9</sup> | ✓ | Fig. 4, autocorrelation of the top two TICA components from 0 to 800 ns lag time, evaluated on four test CATH1 **proteins**; Table 3, dynamical content. The paper presents this as a qualitative analysis on four systems. |
+| Timewarp<sup>12</sup> | ○ | Fig. 4, effective-sample-size speed-up for the slowest TICA component, and the conditional transition density p(x(t+τ)\|x(t)) (Figs. 11–12) — all on AD / 2AA / 4AA peptides. **(corrected from ✓)** |
 
-### Str2Str<sup>19</sup> (Lu et al., ICLR 2024) — ✓ ✗ ✗ ✗ ✗ ✗ ✗
-- **Ensemble ✓:** score-based *zero-shot* conformation sampling; evaluated on conformational
-  diversity / ensemble agreement.
-- **Kinetics ✗:** samples conformations without a trajectory time axis; no kinetic evaluation.
-- **Cols 3–7 ✗:** same structural absences.
+## Columns 3–7 — the five absent axes
 
-### MDGen<sup>4</sup> (Jing et al., NeurIPS 2024) — ✓ ✓ ✗ ✗ ✗ ✗ ✗
-- **Ensemble ✓:** models full MD trajectories; reports ensemble/structural agreement.
-- **Kinetics ✓ (peptide scope):** *does* evaluate kinetic/temporal quantities (e.g. transition/
-  MSM-style observables) — but in a transferable setting on **small peptides** (tetrapeptides),
-  not full proteins. Marked ✓ on the axis; the peptide scope is the reason dynbench runs it as a
-  labeled out-of-distribution stress test at protein scale.
-- **Col 3 ✗:** reports kinetic metrics but does not read each against a *paired* trivial floor
-  **and** replicate oracle to classify saturated/data-limited/model-limited.
-- **Cols 4–7 ✗:** no physical-validity gate on the kinetic claim; no NA-by-task contract; no
-  shared leakage-controlled cross-model split; no frozen public leaderboard.
+An absence cannot be located in a paper the way a table can. Each column below is therefore
+stated as a definition, together with the closest thing any prior paper does — so that a reader
+can *check* the claim rather than accept it.
 
-### ConfRover<sup>5</sup> (NeurIPS 2025) — ✓ ✓ ✗ ✗ ✗ ✗ ✗
-- **Ensemble ✓:** jointly models conformation and dynamics; reports ensemble agreement.
-- **Kinetics ✓:** evaluates temporal/kinetic quantities from its autoregressive trajectories.
-- **Col 3 ✗:** kinetic metrics are not bracketed between a trivial floor and a replicate-
-  calibrated oracle to yield a classified verdict.
-- **Cols 4–7 ✗:** no physical-validity-gated kinetic verdict; no NA-by-task contract; no shared
-  leakage-controlled cross-model split spanning competing models; no frozen public leaderboard.
+**3. Trivial-floor + replicate-oracle bracket.** Every metric read *simultaneously* against
+(a) a target-removed surrogate (i.i.d. or time-shuffled) and (b) a held-out real-MD replicate of
+the same system, so that a bare number becomes a classified verdict. No prior paper reports
+both. Several report one half of it: AlphaFlow, P2DFlow and MDGen compare against other
+*models* (MDGen's Table 4 reproduces AlphaFlow's numbers), which calibrates a method against
+its competitors but not against what the data can support. None reports a replicate-derived
+noise floor, so none can separate "the model failed" from "the metric was saturated" or "the
+data carry no learnable signal for this metric".
 
-### MarS-FM<sup>18</sup> (ICLR 2026) — ✗ ✓ ✗ ✗ ✗ ✗ ✗
-- **Ensemble ✗:** an autoregressive Markov-state-model *emulator*; the evaluation target is
-  MSM/kinetic behaviour, not full equilibrium-ensemble fidelity as a headline axis — marked ✗
-  (partial ensemble content is incidental, not the evaluated axis).
-- **Kinetics ✓:** kinetics is the primary evaluated object (MSM-dynamics emulation).
-- **Cols 3–7 ✗:** no floor+oracle bracket; no physical-validity gate on the kinetic verdict; no
-  NA-by-task contract; no shared leakage-controlled cross-model split; no frozen public leaderboard.
+**4. Physical-validity gate.** This is *not* the claim that prior papers ignore geometry, and it
+is the cell most likely to be misread, so we state it exactly. Str2Str defines a *Validity*
+metric class (§4.1), and ConfRover reports MolProbity geometry and coarse-grained energy
+profiles (Table 4). In both cases geometry is reported **alongside** the dynamical or ensemble
+result, never **as a condition on it**. No prior evaluation disqualifies a kinetic result
+because the trajectory that produced it is physically broken. That is exactly the failure the
+Layer-4 gate catches here: MarS-FM attains the highest pre-gate Layer-3 score of any deep model
+(0.58) with 0/82 physically valid trajectories, and its realdyn is therefore 0.00.
 
-### ProTDyn<sup>6</sup> (ICLR 2026) — ✓ ✓ ✗ ✗ ✗ ✗ ✗
-- **Ensemble ✓:** a protein-language-model foundation model producing both equilibrium ensembles
-  and dynamics; reports ensemble/thermodynamic agreement.
-- **Kinetics ✓:** reports multi-timescale dynamics/kinetic generation.
-- **Cols 3–7 ✗:** no paired-anchor bracket; no validity-gated kinetic verdict; no NA-by-task
-  contract; no shared leakage-controlled cross-model split; no frozen public leaderboard.
+**5. Applicability-by-task contract.** A formal NA-by-task rule under which an ensemble-only
+model is scored on ensemble and validity and marked not-applicable — not failed, and not zero —
+on kinetics. Prior papers do not place ensemble and ordered models on one axis at all, so the
+question never arises for them. It arises for a benchmark, and answering it with a zero would
+be a category error: it would silently rank an honest ensemble generator below a trajectory
+generator that produces broken output.
 
-### Timewarp<sup>11</sup> (Klein et al., NeurIPS 2023) — ○ ✓ ✗ ✗ ✗ ✗ ✗
-- **Ensemble ○:** learns time-coarsened dynamics to *accelerate* MD sampling; ensemble
-  agreement is assessed but in the acceleration/sampling framing and on small systems —
-  partial (○), not a general protein ensemble-fidelity evaluation.
-- **Kinetics ✓:** temporal/time-coarsened dynamics is the evaluated object.
-- **Cols 3–7 ✗:** no paired trivial-floor+replicate-oracle classification; no physical-validity
-  gate; no NA-by-task contract; no shared leakage-controlled cross-model split; no frozen public
-  leaderboard.
+**6. Homology-audited cross-model evaluation set.** One leakage-controlled split, scored across
+*all* compared models. Each prior paper defines its own: AlphaFlow and MDGen use ATLAS splits,
+MarS-FM uses mdCATH with sequence-dissimilarity filtering (a leakage control for *its own*
+training set, not a shared evaluation set), Str2Str uses fast-folding proteins, Timewarp uses
+peptides. No two are the same set, so the published numbers are not mutually comparable — which
+is the reason a common frozen set is needed at all.
+
+**7. Frozen public leaderboard.** A versioned, publicly released board with a fixed split hash,
+per-protein records and confidence intervals, to which new submissions can be added on the same
+ruler. No prior paper releases one.
 
 ---
 
-## The five-column absence is structural
+## Provenance
 
-Columns 3–7 are **not** ordinary evaluation choices a prior paper happened to omit; they are the
-constructs that constitute a *cross-model measurement protocol*:
-
-- **Col 3 (floor+oracle bracket)** requires computing, per metric per system, *both* a target-
-  removed surrogate and a held-out real-MD replicate, then classifying the model's position
-  between them. No single-method paper defines this paired-anchor classification.
-- **Col 4 (validity gate)** requires making the kinetic verdict *conditional* on a separately
-  defined geometric-validity layer. Prior papers report kinetic metrics unconditionally.
-- **Col 5 (NA-by-task)** requires a formal contract distinguishing "not attempted" from "failed"
-  across model *types*; it only has meaning when ensemble and ordered models are scored on one
-  ruler, which no prior single-method paper does.
-- **Col 6 (leakage-controlled cross-model split)** requires one shared, sequence-identity-
-  clustered, leakage-audited split on which *competing* models are all scored. Each prior paper
-  uses its own split for its own model.
-- **Col 7 (frozen public leaderboard)** requires a content-addressed frozen split + one-command
-  scoring + a versioned public multi-model board with CIs. None exists in the prior works.
-
-Because these five are protocol-level constructs that a single-model methods paper has no
-occasion to define, their uniform absence (✗ across all rows) reflects the structure of the
-prior literature, not an unfair reading of any individual paper. dynbench's contribution is
-exactly the addition of columns 3–7 on top of the columns 1–2 that the field already reports.
-
----
-
-*Author action for citation phase: attach the precise figure/table/section locator in each
-paper for the ✓ marks in columns 1–2 (one pointer per ✓), and confirm the ✗ marks by a
-negative check (the construct in the column definition does not appear in that paper's
-evaluation). arXiv/DOI identifiers for refs 5, 6, 18 to be finalized alongside.*
+Read from: AlphaFlow (arXiv:2402.04845), BioEmu (bioRxiv 2024.12.05.626885; published in
+*Science*, 2025), P2DFlow (arXiv:2411.17196), Str2Str (arXiv:2306.03117), MDGen
+(arXiv:2409.17808), ConfRover (arXiv:2505.17478), MarS-FM (arXiv:2509.24779), ProTDyn
+(arXiv:2510.00013), Timewarp (arXiv:2302.01170). Locators refer to the numbering in those
+versions; where a paper has both a preprint and a journal version, the preprint numbering is
+used.

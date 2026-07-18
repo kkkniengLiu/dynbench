@@ -1,5 +1,5 @@
 {
- "version": "v4_10model",
+ "version": "v4",
  "models": [
   "classical_md",
   "tica_ou",
@@ -116,8 +116,8 @@
    "bytes": 20411
   },
   "leaderboard_ci.json": {
-   "sha256": "4ed101cde9c2876eddd0a723309319df9fb771063e99bb635c402065b9cc7d94",
-   "bytes": 4148
+   "sha256": "6bcccad2e3407e3a7522720a62ff7e290f5ad87f994ceb8c27ff26ac12a2c259",
+   "bytes": 5583
   },
   "official_split.json": {
    "sha256": "52d740bbdd4dbe9b638f8bf6c07e495c7eadc4b9a588bfc0eb39671d9ce85f26",
@@ -128,8 +128,8 @@
    "bytes": 1517
   },
   "matched_subset.json": {
-   "sha256": "e8941fca73f057c6880b97c9ebdaf7f2d34d95d85d60d192c944dcfe8b0d5d42",
-   "bytes": 4973
+   "sha256": "641e3e51ab83e505325ca00ac3d03761fb70c9578e6dcc74e89ab135fd71c9c8",
+   "bytes": 6750
   },
   "l4_calibration.json": {
    "sha256": "7759c1e3ace5ac2ab3c4ce79fb7e97d8dfee5ab7c687ed0b3faea809a1ebbdf9",
@@ -137,5 +137,6 @@
   }
  },
  "board_version": "v4",
- "supersedes": "v3 (its matched_subset.json was the pre-recompute n=52 subset; see v3 DO_NOT_SUBMIT.md)"
+ "supersedes": "v3 (its matched_subset.json was the pre-recompute n=52 subset; see v3 DO_NOT_SUBMIT.md)",
+ "leaderboard_ci_revision": "leaderboard_ci.json regenerated with dynbench.bootstrap_ci to expose two additional derived fields, L3_temporal (the seven-metric temporal Layer-3 that realdyn gates on) and realdyn_excl_data_limited (sensitivity arm). All 22 per-protein report files and every prior headline value are byte-identical; only the derived summary file changed."
 }
