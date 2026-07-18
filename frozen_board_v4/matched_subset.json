@@ -109,21 +109,13 @@
    "gap": 0.9929742388758782,
    "realdyn": 0.0
   },
-  "bioemu": {
-   "n": 82,
-   "L2": 0.477751756440281,
-   "L3": 0.11688311688311688,
-   "L4_valid": 0.573170731707317,
-   "gap": 0.36086863955716414,
-   "realdyn": NaN
-  },
-  "alphaflow": {
-   "n": 82,
-   "L2": 0.6346604215456675,
-   "L3": 0.2597402597402597,
-   "L4_valid": 0.8048780487804879,
-   "gap": 0.37492016180540777,
-   "realdyn": NaN
+  "confrover": {
+   "n": 73,
+   "L2": 0.49340369393139843,
+   "L3": 0.3896457765667575,
+   "L4_valid": 0.6301369863013698,
+   "gap": 0.10375791736464096,
+   "realdyn": 0.2191780821917808
   },
   "mdgen": {
    "n": 82,
@@ -133,13 +125,45 @@
    "gap": -0.2790115480901236,
    "realdyn": 0.10975609756097561
   },
-  "confrover": {
-   "n": 73,
-   "L2": 0.49340369393139843,
-   "L3": 0.3896457765667575,
-   "L4_valid": 0.6301369863013698,
-   "gap": 0.10375791736464096,
-   "realdyn": 0.2191780821917808
+  "marsfm": {
+   "n": 82,
+   "L2": 0.09133489461358314,
+   "L3": 0.576036866359447,
+   "L4_valid": 0.0,
+   "gap": -0.4847019717458638,
+   "realdyn": 0.0
+  },
+  "alphaflow": {
+   "n": 82,
+   "L2": 0.6346604215456675,
+   "L3": 0.2597402597402597,
+   "L4_valid": 0.8048780487804879,
+   "gap": 0.37492016180540777,
+   "realdyn": null
+  },
+  "p2dflow": {
+   "n": 65,
+   "L2": 0.6803519061583577,
+   "L3": 0.11666666666666667,
+   "L4_valid": 0.8615384615384616,
+   "gap": 0.563685239491691,
+   "realdyn": null
+  },
+  "bioemu": {
+   "n": 82,
+   "L2": 0.477751756440281,
+   "L3": 0.11688311688311688,
+   "L4_valid": 0.573170731707317,
+   "gap": 0.36086863955716414,
+   "realdyn": null
+  },
+  "str2str": {
+   "n": 82,
+   "L2": 0.22014051522248243,
+   "L3": 0.012987012987012988,
+   "L4_valid": 0.07317073170731707,
+   "gap": 0.20715350223546944,
+   "realdyn": null
   }
  },
  "matched": {
@@ -175,21 +199,13 @@
    "gap": 0.9920844327176781,
    "realdyn": 0.0
   },
-  "bioemu": {
+  "confrover": {
    "n": 73,
-   "L2": 0.47493403693931396,
-   "L3": 0.1323529411764706,
-   "L4_valid": 0.547945205479452,
-   "gap": 0.34258109576284335,
-   "realdyn": NaN
-  },
-  "alphaflow": {
-   "n": 73,
-   "L2": 0.6306068601583114,
-   "L3": 0.2647058823529412,
-   "L4_valid": 0.7945205479452054,
-   "gap": 0.3659009778053702,
-   "realdyn": NaN
+   "L2": 0.49340369393139843,
+   "L3": 0.3896457765667575,
+   "L4_valid": 0.6301369863013698,
+   "gap": 0.10375791736464096,
+   "realdyn": 0.2191780821917808
   },
   "mdgen": {
    "n": 73,
@@ -199,48 +215,103 @@
    "gap": -0.29947923899458406,
    "realdyn": 0.0684931506849315
   },
-  "confrover": {
+  "marsfm": {
    "n": 73,
-   "L2": 0.49340369393139843,
-   "L3": 0.3896457765667575,
-   "L4_valid": 0.6301369863013698,
-   "gap": 0.10375791736464096,
-   "realdyn": 0.2191780821917808
+   "L2": 0.08179419525065963,
+   "L3": 0.5710526315789474,
+   "L4_valid": 0.0,
+   "gap": -0.48925843632828775,
+   "realdyn": 0.0
+  },
+  "alphaflow": {
+   "n": 73,
+   "L2": 0.6306068601583114,
+   "L3": 0.2647058823529412,
+   "L4_valid": 0.7945205479452054,
+   "gap": 0.3659009778053702,
+   "realdyn": null
+  },
+  "p2dflow": {
+   "n": 65,
+   "L2": 0.6803519061583577,
+   "L3": 0.11666666666666667,
+   "L4_valid": 0.8615384615384616,
+   "gap": 0.563685239491691,
+   "realdyn": null
+  },
+  "bioemu": {
+   "n": 73,
+   "L2": 0.47493403693931396,
+   "L3": 0.1323529411764706,
+   "L4_valid": 0.547945205479452,
+   "gap": 0.34258109576284335,
+   "realdyn": null
+  },
+  "str2str": {
+   "n": 73,
+   "L2": 0.22691292875989447,
+   "L3": 0.014705882352941176,
+   "L4_valid": 0.0821917808219178,
+   "gap": 0.2122070464069533,
+   "realdyn": null
   }
  },
  "matched_realdyn_ci": {
-  "classical_md": [
-   0.973,
-   0.932,
-   1.0
-  ],
-  "tica_ou": [
-   0.315,
-   0.219,
-   0.425
-  ],
-  "msm_generative": [
-   0.356,
-   0.26,
-   0.466
-  ],
-  "iid_equilibrium": [
-   0.0,
-   0.0,
-   0.0
-  ],
-  "bioemu": null,
-  "alphaflow": null,
-  "mdgen": [
-   0.068,
-   0.014,
-   0.137
-  ],
-  "confrover": [
-   0.219,
-   0.123,
-   0.315
-  ]
+  "classical_md": {
+   "point": 0.973,
+   "lo": 0.932,
+   "hi": 1.0
+  },
+  "tica_ou": {
+   "point": 0.315,
+   "lo": 0.219,
+   "hi": 0.425
+  },
+  "msm_generative": {
+   "point": 0.356,
+   "lo": 0.247,
+   "hi": 0.466
+  },
+  "iid_equilibrium": {
+   "point": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "confrover": {
+   "point": 0.219,
+   "lo": 0.137,
+   "hi": 0.315
+  },
+  "mdgen": {
+   "point": 0.068,
+   "lo": 0.014,
+   "hi": 0.137
+  },
+  "marsfm": {
+   "point": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "alphaflow": {
+   "point": null,
+   "lo": null,
+   "hi": null
+  },
+  "p2dflow": {
+   "point": null,
+   "lo": null,
+   "hi": null
+  },
+  "bioemu": {
+   "point": null,
+   "lo": null,
+   "hi": null
+  },
+  "str2str": {
+   "point": null,
+   "lo": null,
+   "hi": null
+  }
  },
  "difficulty_profile": {
   "matched_73": {
@@ -256,5 +327,6 @@
    "L_median": null
   }
  },
- "scope_note": "matched-subset recomputation for ConfRover's 73-protein coverage ONLY. P2DFlow (65 proteins <=450 res) enters no ordinal claim and is read on its own coverage, so it is not recomputed here; MarS-FM and Str2Str have full 82-protein coverage and need no matched subset."
+ "scope_note": "matched-subset recomputation for ConfRover's 73-protein coverage ONLY. P2DFlow (65 proteins <=450 res) enters no ordinal claim and is read on its own coverage, so it is not recomputed here; MarS-FM and Str2Str have full 82-protein coverage and need no matched subset.",
+ "rows_note": "All ordered and baseline rows are recomputed on the 73 ConfRover-covered proteins; ensemble rows (AlphaFlow, BioEmu, P2DFlow, Str2Str) carry NA realdyn by task and appear on their own native coverage (P2DFlow n=65), not recomputed on the 73."
 }

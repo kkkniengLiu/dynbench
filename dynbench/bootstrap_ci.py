@@ -35,9 +35,14 @@ from .leaderboard import scorecard
 _FIELDS = {
     "L2": lambda c: c["L2"]["pass_informative"],
     "L3": lambda c: c["L3"]["pass_informative"],
+    # the statistic realdyn actually gates on (class B minus the order-invariant
+    # anm_disp_w1); null for an unordered ensemble, which defines no temporal metric
+    "L3_temporal": lambda c: c["L3_temporal"]["pass_informative"],
     "L4_valid": lambda c: c["L4"]["valid"],
     "gap": lambda c: c["like_vs_is_gap"],
     "realdyn": lambda c: c["real_dynamics_pass"],
+    # sensitivity arm: realdyn with DATA-LIMITED proteins dropped from the denominator
+    "realdyn_excl_data_limited": lambda c: c["real_dynamics_pass_excl_data_limited"],
 }
 
 
