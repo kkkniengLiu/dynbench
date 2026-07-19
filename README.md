@@ -89,7 +89,7 @@ python audits/failure_stratification.py     # failure stratification by protein 
 ## Citation
 
 See `CITATION.cff`. The frozen board, CA reference bundle, external-dataset manifests and audit
-records are archived on Zenodo (DOI in the paper's Data availability statement).
+records will be archived on Zenodo at publication (reserved DOI in the paper's Data availability statement).
 
 ## License
 
