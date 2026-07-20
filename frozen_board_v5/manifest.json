@@ -1,0 +1,164 @@
+{
+  "version": "v5",
+  "board_version": "v5",
+  "supersedes": "v4; v4 remains archived and unchanged",
+  "models": [
+    "classical_md",
+    "tica_ou",
+    "msm_generative",
+    "iid_equilibrium",
+    "alphaflow",
+    "bioemu",
+    "p2dflow",
+    "str2str",
+    "confrover",
+    "mdgen",
+    "marsfm",
+    "protdyn_dynamics"
+  ],
+  "model_families": {
+    "anchors": [
+      "classical_md",
+      "tica_ou",
+      "msm_generative",
+      "iid_equilibrium"
+    ],
+    "ensemble_deep": [
+      "alphaflow",
+      "bioemu",
+      "p2dflow",
+      "str2str"
+    ],
+    "ordered_deep": [
+      "confrover",
+      "mdgen",
+      "marsfm",
+      "protdyn_dynamics"
+    ]
+  },
+  "coverage": {
+    "confrover": 73,
+    "protdyn_dynamics": 74,
+    "p2dflow": 65,
+    "_others": 82
+  },
+  "split_id": "c42f261eb93b57fb",
+  "scoring_command": "python -m dynbench.run --input_dir <subs> --out <m>_report.json --n_modes 10",
+  "ci_method": "protein-level bootstrap 1000x, 95% percentile (dynbench.bootstrap_ci, seed 0)",
+  "coverage_note": "main table = full available coverage; matched_subset.json is the n=73 ConfRover/ProTDyn-aligned recompute; P2DFlow covers 65/82 (<=450 residues) and is read on its own coverage; leakage_audit.json gives the clean-78 subset.",
+  "l4_gated_ordered_rows": [
+    "mdgen",
+    "marsfm",
+    "protdyn_dynamics"
+  ],
+  "qc_rejected_rows": [
+    "marsfm",
+    "protdyn_dynamics"
+  ],
+  "majority_l4_valid_ordered": [
+    "confrover"
+  ],
+  "protdyn_revision": "Formal v5 row: n=74; temporal L3=0.343; L4 valid=1/74; realdyn=0.000. Three trim variants returned 66/66/68 INVALID_GEOMETRY proteins.",
+  "files": {
+    "alphaflow_qc.json": {
+      "sha256": "302d53fa4bae07adc771dbddb864f5b2856ce4969dbf917b2b3be1f732cb580f",
+      "bytes": 20544
+    },
+    "alphaflow_report.json": {
+      "sha256": "baaad50a260946bb382b55b141156bbd9f810f732fb739efb14651d664136f6f",
+      "bytes": 414422
+    },
+    "bioemu_qc.json": {
+      "sha256": "33f0702e8ce97b15f4d03ef78d660dfcb29b4739d19bc5371d59a539e05f2677",
+      "bytes": 21694
+    },
+    "bioemu_report.json": {
+      "sha256": "53eaae6a83666ea82696adfb2ce08393eb9314fb93579cb93d58eae0c7857a24",
+      "bytes": 428564
+    },
+    "classical_md_report.json": {
+      "sha256": "9174e653ba1973fc6974f2e24cf1cf1bc4c7ee7cea704df84c478ee98ccf0de1",
+      "bytes": 465731
+    },
+    "confrover_qc.json": {
+      "sha256": "dbea230530d4952122200c43b3208cd79876298cd50df3035e82688b5635cfed",
+      "bytes": 19459
+    },
+    "confrover_report_73.json": {
+      "sha256": "b3694589e8569b046d0564014ab4ad0169d90e555383ac4f06f39e36d7c5aa64",
+      "bytes": 600422
+    },
+    "iid_equilibrium_report.json": {
+      "sha256": "2b83b1c1182c024d7bf63eae3d5cfcde398c9b6517eb75c5588238103f5f132b",
+      "bytes": 466753
+    },
+    "l4_calibration.json": {
+      "sha256": "7759c1e3ace5ac2ab3c4ce79fb7e97d8dfee5ab7c687ed0b3faea809a1ebbdf9",
+      "bytes": 1187
+    },
+    "leaderboard_ci.json": {
+      "sha256": "7efea0b25c6fe8bda641a9d7ffec71e670c5c17476d46cda1554024a7bfabf1b",
+      "bytes": 6538
+    },
+    "leakage_audit.json": {
+      "sha256": "653997aab190eb4c80ea9723016c71cc22c8c76baeb3a966ff58c1bf27005bbf",
+      "bytes": 1517
+    },
+    "marsfm_qc.json": {
+      "sha256": "5351a8d067bdfbff3c754e31875d08267f477385d056673f66390d374a93ff39",
+      "bytes": 21609
+    },
+    "marsfm_report.json": {
+      "sha256": "4b8a70b4ff8655645bc50befc130b69f33d30bb874857dcee5ee98ece8312c44",
+      "bytes": 671844
+    },
+    "matched_subset.json": {
+      "sha256": "bd91fc27527836b2921728b0d63756e268b492c1da4a95a80b63420511be8491",
+      "bytes": 7650
+    },
+    "mdgen_qc.json": {
+      "sha256": "77c8aee3a6282c9756a77289457d522a4bc6903143b10c5ea0046912e31b0021",
+      "bytes": 20691
+    },
+    "mdgen_report.json": {
+      "sha256": "0e33074531dd2fb1acd341bb4071674572ca1b4a0a169cfa0329eba2c85421e7",
+      "bytes": 674893
+    },
+    "msm_generative_report.json": {
+      "sha256": "862de3cc9c65453b2c2319f76fdfa528ec2ababbe6a521b38b325bcc3a0918b4",
+      "bytes": 473469
+    },
+    "official_split.json": {
+      "sha256": "52d740bbdd4dbe9b638f8bf6c07e495c7eadc4b9a588bfc0eb39671d9ce85f26",
+      "bytes": 4960
+    },
+    "p2dflow_qc.json": {
+      "sha256": "df6ef80490118fb1c9ea50d5d89ab51d747c93469b01037f05fdd3aee84cfb9d",
+      "bytes": 16656
+    },
+    "p2dflow_report.json": {
+      "sha256": "943a3469364bc7222c9e79c849b83ef680fc84e7b4e7865cb9e25ac140847165",
+      "bytes": 327724
+    },
+    "protdyn_dynamics_qc.json": {
+      "sha256": "ae4223d971a6fc52276ab6b6eaf2bccc266c9c7a61efac4daf14d3d4f91b0429",
+      "bytes": 19641
+    },
+    "protdyn_dynamics_report.json": {
+      "sha256": "ee19c79ddad5dff813a51a5cf917773a5e12cea584cbb6c22df44c330332e4f1",
+      "bytes": 607960
+    },
+    "str2str_qc.json": {
+      "sha256": "40ce69ca733e8e63e987968044f1795dc4bdd602c02d92617ac09da1654eeb85",
+      "bytes": 20411
+    },
+    "str2str_report.json": {
+      "sha256": "0b107d0aac1670c0c0edf36e472620093c05eb4246c0950db013b72e9dee7f65",
+      "bytes": 413200
+    },
+    "tica_ou_report.json": {
+      "sha256": "62113ea863044a82b20a3fb39dbc105354386dea665199f8d01b9d65c0789568",
+      "bytes": 475180
+    }
+  }
+}
