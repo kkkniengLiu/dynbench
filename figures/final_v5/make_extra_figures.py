@@ -1063,6 +1063,15 @@ def fig_ed2_merged():
 if __name__ == "__main__":
     fig_ed2_merged()
     fig1_hero()
+    # fig1_hero() produces the accepted a-c mechanism plate. Preserve that
+    # intermediate under a distinct name, then append the frozen 82-protein
+    # temporal-corruption panel. This prevents a routine figure rebuild from
+    # silently replacing the complete a-d Figure 1 with its a-c input.
+    abc = OUT / "data" / "fig1_hero_ensemble_not_dynamics_abc.svg"
+    abc.parent.mkdir(parents=True, exist_ok=True)
+    abc.write_bytes((OUT / "fig1_hero_ensemble_not_dynamics.svg").read_bytes())
+    from make_fig1_hero_with_population import main as compose_fig1
+    compose_fig1()
     fig_molecular_hero()
     fig_landscape_hero()
     fig_verdict_census()

@@ -1,5 +1,10 @@
 # dynbench scoring + figures — minimal dependencies (verified against actual imports)
 numpy>=1.24
+scipy>=1.10       # distances, clustering and statistical utilities used by scoring
 h5py>=3.10        # read the CA reference bundle / reference h5
 mdtraj>=1.10      # trajectory/PDB I/O in adapters and peptide featurisation
-matplotlib>=3.7   # figures/make_figures.py only (not needed to score)
+matplotlib>=3.7   # figure builders below are not needed for scoring
+pandas>=2.0       # frozen figure source-data tables
+cairosvg>=2.7     # publication SVG to PDF/EPS/PNG export
+Pillow>=10        # raster export validation
+tifffile>=2023.7  # 600-dpi TIFF delivery
