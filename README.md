@@ -30,7 +30,7 @@ the reference side with `dynbench.adapters.atlas_reference` + `write_submission`
 ```bash
 python -m dynbench.run --input_dir submissions/<model> --out <model>_report.json --n_modes 10
 python -m dynbench.qc_model --report <model>_report.json --subs submissions/<model> \
-    --name <model> --official frozen_board_v4/official_split.json --out qc/<model>_qc.json
+    --name <model> --official frozen_board_v5/official_split.json --out qc/<model>_qc.json
 ```
 
 To score on a machine that lacks the 7.8 GB ATLAS H5, build the ~40 MB CA reference bundle once
@@ -38,7 +38,7 @@ To score on a machine that lacks the 7.8 GB ATLAS H5, build the ~40 MB CA refere
 
 ```bash
 python -m dynbench.scripts.make_ref_bundle --h5 data.h5 \
-    --split frozen_board_v4/official_split.json --out ref_bundle_eval.npz
+    --split frozen_board_v5/official_split.json --out ref_bundle_eval.npz
 python dynbench/scripts/bioemu_to_submissions_bundle.py --bundle ref_bundle_eval.npz ...
 ```
 
@@ -55,26 +55,26 @@ python dynbench/scripts/bioemu_to_submissions_bundle.py --bundle ref_bundle_eval
 Layer-4-gated kinetic pass rate. Ensemble (`ordered=false`) submissions are not-applicable on L3 by
 contract (not scored zero).
 
-## Frozen board (v4)
+## Frozen board (v5)
 
-Eleven model rows on one frozen, homology-screened 82-protein ATLAS split: four anchors
+Twelve model rows on one frozen, sequence-overlap-screened 82-protein ATLAS split: four anchors
 (`classical_md` replicate oracle, `tica_ou`, `msm_generative`, `iid_equilibrium` trivial floor),
-four ensemble generators (`alphaflow`, `bioemu`, `p2dflow`, `str2str`), three ordered-trajectory
-generators (`confrover`, `mdgen`, `marsfm`).
+four ensemble generators (`alphaflow`, `bioemu`, `p2dflow`, `str2str`), and four ordered-trajectory
+generators (`confrover`, `mdgen`, `marsfm`, `protdyn_dynamics`).
 
-- Split: `frozen_board_v4/official_split.json` (content-hash `c42f261e`, 82 ATLAS chains,
-  leakage-controlled).
-- Board + CIs: `frozen_board_v4/leaderboard_ci.json` (1000× protein bootstrap, seed 0).
-- Matched-coverage recompute: `frozen_board_v4/matched_subset.json` (ConfRover n=73). Leakage
-  subset: `frozen_board_v4/leakage_audit.json` (clean-78). L4 calibration:
-  `frozen_board_v4/l4_calibration.json`.
-- Content manifest: `frozen_board_v4/manifest.json` (per-file SHA-256, roster, coverage, scoring
+- Split: `frozen_board_v5/official_split.json` (content-hash `c42f261e`, 82 ATLAS chains,
+  sequence-overlap-screened).
+- Board + CIs: `frozen_board_v5/leaderboard_ci.json` (1000× protein bootstrap, seed 0).
+- Matched-coverage recompute: `frozen_board_v5/matched_subset.json` (ConfRover/ProTDyn aligned,
+  n=73). Leakage subset: `frozen_board_v5/leakage_audit.json` (clean-78). L4 calibration:
+  `frozen_board_v5/l4_calibration.json`.
+- Content manifest: `frozen_board_v5/manifest.json` (per-file SHA-256, roster, coverage, scoring
   command, split id).
-- Figures: `python figures/final_v4/make_v4_figures.py` regenerates Fig 2–4 + Extended Data 1–2 from
+- Figures: `python figures/final_v5/make_v4_figures.py` regenerates Fig 2–4 + Extended Data 1–2 from
   the frozen board; Fig 1 (schematic) is built programmatically under `figures/figma_nmi/`.
 
-The `protdyn_dynamics` / `protdyn_thermo` rows are quarantined (QC-rejected on L4 physical validity;
-see `supporting_evidence/protdyn_quarantine_evidence.json` in the data deposit).
+`protdyn_dynamics` is retained as a formal QC-rejected / Layer-4-gated row (n=74, 1/74 valid,
+realdyn 0.00). The separate `protdyn_thermo` partial run remains supplementary only.
 
 ## Reproduce the robustness audits
 
@@ -89,7 +89,8 @@ python audits/failure_stratification.py     # failure stratification by protein 
 ## Citation
 
 See `CITATION.cff`. The frozen board, CA reference bundle, external-dataset manifests and audit
-records will be archived on Zenodo at publication (reserved DOI in the paper's Data availability statement).
+records will be archived on Zenodo at publication (reserved DOI in the paper's Data availability
+statement).
 
 ## License
 

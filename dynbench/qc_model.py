@@ -72,9 +72,12 @@ def qc(report_path, subs_dir, name, official_path=None):
     # failure-mode label (dominant pathology -> a reviewer-facing tag per model)
     nrep = max(len(pp), 1)
     realdyn = rep.get("scorecard", {}).get("real_dynamics_pass")
-    if collapsed:
+    # A model-level failure label should describe the dominant pathology, not be
+    # triggered by a single outlying protein. Individual collapse/blow-up cases
+    # remain listed in the geometry block below.
+    if len(collapsed) / nrep > 0.30:
         failure_mode = "GEOMETRY_COLLAPSE"
-    elif blowup:
+    elif len(blowup) / nrep > 0.30:
         failure_mode = "GEOMETRY_BLOWUP"
     elif l4.get("INVALID_GEOMETRY", 0) / nrep > 0.30:
         failure_mode = "GEOMETRY_INVALID"
