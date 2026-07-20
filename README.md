@@ -17,7 +17,7 @@ fidelity.**
 ## Install
 
 ```bash
-pip install -r dynbench/requirements.txt   # numpy, scipy, h5py, mdtraj (+ matplotlib for figures)
+pip install -r dynbench/requirements.txt   # scoring and publication-figure dependencies
 ```
 
 ## Score a model (one command)
@@ -70,8 +70,9 @@ generators (`confrover`, `mdgen`, `marsfm`, `protdyn_dynamics`).
   `frozen_board_v5/l4_calibration.json`.
 - Content manifest: `frozen_board_v5/manifest.json` (per-file SHA-256, roster, coverage, scoring
   command, split id).
-- Figures: `python figures/final_v5/make_v4_figures.py` regenerates Fig 2–4 + Extended Data 1–2 from
-  the frozen board; Fig 1 (schematic) is built programmatically under `figures/figma_nmi/`.
+- Figures: `make_v4_figures.py` and `make_extra_figures.py` regenerate the data figures from the
+  frozen board. `make_fig1_hero_with_population.py` composes the complete four-panel Fig. 1 from
+  the protein-level mechanism plate and the frozen 82-protein temporal-corruption audit.
 
 `protdyn_dynamics` is retained as a formal QC-rejected / Layer-4-gated row (n=74, 1/74 valid,
 realdyn 0.00). The separate `protdyn_thermo` partial run remains supplementary only.
