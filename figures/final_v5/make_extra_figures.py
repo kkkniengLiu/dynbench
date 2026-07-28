@@ -1,10 +1,10 @@
 #!/usr/bin/env python
 """dynbench extra display figures (v4 style, reused pipeline).
 
-Adds three showcase figures, all from the frozen board:
+Adds three showcase figures, all from the current candidate frozen board:
   E1  verdict census  — per-model composition of the five classified verdicts. The
-      contribution ("a score becomes a verdict") made visible; reconciles with the
-      main-text census (11,839 verdicts; DATA-LIMITED 243; MODEL-LIMITED 1,081).
+      contribution ("a score becomes a verdict") made visible and regenerated whenever
+      the formal roster changes.
   E2  per-protein spread — the distribution of per-protein Layer-3 pass behind each
       headline realdyn, with the 0.5 gate and Layer-4 validity shown.
   E3  ensemble-vs-dynamics schematic — same shapes, time-ordered vs shuffled: one
@@ -27,15 +27,16 @@ import numpy as np  # noqa: E402
 from matplotlib.patches import FancyArrowPatch, FancyBboxPatch, Circle  # noqa: E402
 from matplotlib.lines import Line2D  # noqa: E402
 
-# ── verdict palette: green=pass, crimson=fail (directional), amber=partial,
+# ── verdict palette: blue=pass, orange=fail (colourblind-safe), amber=partial,
 #    purple=rare data-limited, grey=non-discriminating saturated ─────────────
 VERDICTS = ["MODEL-OK", "MODEL-LIMITED", "MODEL-FAILS", "DATA-LIMITED", "SATURATED"]
-# macaron / low-saturation pastel verdict palette (directional hue kept: green pass,
-# coral fail, apricot partial) -- softer than the earlier saturated green/amber/crimson
+# macaron / low-saturation pastel verdict palette, colourblind-safe: blue pass,
+# orange fail (the deuteranope-safe axis), amber partial -- replaces the earlier
+# green/coral pairing a red-green viewer could not separate
 VC = {
-    "MODEL-OK":      "#8CC7A4",   # soft mint green (pass)
-    "MODEL-LIMITED": "#F0CB8E",   # soft apricot (partial)
-    "MODEL-FAILS":   "#E79E9B",   # soft coral (fail)
+    "MODEL-OK":      "#6FA8CE",   # soft blue (pass)
+    "MODEL-LIMITED": "#F0CB8E",   # soft amber (partial)
+    "MODEL-FAILS":   "#E0895A",   # soft orange (fail)
     "DATA-LIMITED":  "#B9A5D6",   # soft lavender
     "SATURATED":     "#D5D9DD",   # soft grey
 }
@@ -45,7 +46,8 @@ VLABEL = {"MODEL-OK": "model-ok", "MODEL-LIMITED": "model-limited",
           "SATURATED": "saturated"}
 GROUPS = [
     ("anchors",       ["classical_md", "tica_ou", "msm_generative", "iid_equilibrium"]),
-    ("ordered deep",  ["confrover", "mdgen", "marsfm", "protdyn_dynamics"]),
+    ("ordered deep",  ["confrover", "biokinema", "mdgen", "marsfm",
+                       "protdyn_dynamics"]),
     ("ensemble deep", ["alphaflow", "p2dflow", "bioemu", "str2str"]),
 ]
 
@@ -88,7 +90,7 @@ def fig_verdict_census():
     labels = [ROLE[m][0] for m in order]
 
     n = len(order)
-    fig = plt.figure(figsize=(150 * MM, 82 * MM))
+    fig = plt.figure(figsize=(150 * MM, 88 * MM))
     ax = fig.add_axes([0.235, 0.135, 0.495, 0.75])
 
     rows = []
@@ -169,9 +171,9 @@ def per_protein_L3(m):
 
 def fig_per_protein_spread():
     models = ["classical_md", "tica_ou", "msm_generative",
-              "confrover", "mdgen", "marsfm", "protdyn_dynamics",
+              "confrover", "biokinema", "mdgen", "marsfm", "protdyn_dynamics",
               "iid_equilibrium"]
-    fig = plt.figure(figsize=(150 * MM, 66 * MM))
+    fig = plt.figure(figsize=(180 * MM, 66 * MM))
     ax = fig.add_axes([0.09, 0.20, 0.88, 0.70])
     rng = np.random.default_rng(0)
     rows = []
@@ -842,6 +844,10 @@ def fig1_hero():
     cbt.set_label("trajectory time (frame)", fontsize=5.8, labelpad=1.3)
     cbt.set_ticks([0, 0.5, 1.0]); cbt.set_ticklabels(["0", "50", "100"])
     cbt.ax.tick_params(labelsize=5.4, length=2, pad=1)
+    dump("fig1a_molecular_ensemble", [
+        {"protein": "5ftw_A", "residue": i + 1, "rmsf_angstrom": float(v)}
+        for i, v in enumerate(rmsf)
+    ])
     save(fig, "fig1_hero_ensemble_not_dynamics")
 
 
@@ -860,14 +866,19 @@ def fig_ed2_merged():
     fm = [r for r in _csv.DictReader(open(D / "fig4_structural_6kty_A_frame_metrics.csv", encoding="utf-8"))]
     npz = np.load(D / "fig4_structural_6kty_A_with_marsfm.npz", allow_pickle=True)
     ca = npz["marsfm_ca"].astype(float)                    # (100, 196, 3)
-    models = ["confrover", "mdgen", "marsfm", "protdyn_dynamics"]
+    models = ["confrover", "biokinema", "mdgen", "marsfm", "protdyn_dynamics"]
     n_by_model = {
-        m: sum(r["panel"] == "rg_ratio" and r["model"] == m for r in ed)
-        for m in models
+        "confrover": 73,
+        "biokinema": 81,
+        "mdgen": 82,
+        "marsfm": 82,
+        "protdyn_dynamics": 74,
     }
     labs = [
         f"{name} (n = {n_by_model[m]})"
-        for m, name in zip(models, ["ConfRover", "MDGen", "MarS-FM", "ProTDyn"])
+        for m, name in zip(
+            models, ["ConfRover", "BioKinema", "MDGen", "MarS-FM", "ProTDyn"]
+        )
     ]
     ys = np.arange(len(models))[::-1]
 
@@ -906,6 +917,10 @@ def fig_ed2_merged():
     axb.axvspan(2.0, 12, color="#FBECEC", zorder=0)
     for y, m in zip(ys, models):
         v = np.array([float(r["value"]) for r in ed if r["panel"] == "rg_ratio" and r["model"] == m])
+        if len(v) == 0:
+            axb.text(0.13, y, "not recorded", ha="left", va="center",
+                     fontsize=5.6, color=C["muted"])
+            continue
         axb.scatter(v, y + rng.uniform(-0.22, 0.22, len(v)), s=4, color="#B7BCC2",
                     edgecolors="none", alpha=0.85, zorder=2)
         q1, med, q3 = np.quantile(v, [0.25, 0.5, 0.75])
@@ -998,10 +1013,10 @@ def fig_ed2_merged():
     image_panel([0.365, 0.425, 0.285, 0.245], render_paths["frame99"])
     image_panel([0.685, 0.445, 0.275, 0.205], render_paths["overlay"], border=True)
 
-    fig.text(0.205, 0.685, "frame 0 — folded", ha="center", fontsize=6.6,
+    fig.text(0.205, 0.685, "frame 0: folded", ha="center", fontsize=6.6,
              fontweight="bold", color=C["oracle"])
     fig.text(0.205, 0.408, "Rg 0.9× reference", ha="center", fontsize=6.2, color=C["ink"])
-    fig.text(0.525, 0.685, "frame 99 — diverged", ha="center", fontsize=6.6,
+    fig.text(0.525, 0.685, "frame 99: diverged", ha="center", fontsize=6.6,
              fontweight="bold", color=C["floor"])
     fig.text(0.525, 0.408, "Rg 8.1× reference", ha="center", fontsize=6.2, color=C["floor"])
     fig.text(0.823, 0.675, "common spatial scale", ha="center", fontsize=6.2,

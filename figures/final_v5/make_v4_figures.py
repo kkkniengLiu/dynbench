@@ -1311,9 +1311,24 @@ def ed1b():
 
 # ═══════════════════════════════ ED 2 ════════════════════════════════════════
 def ed2():
-    models = ["confrover", "mdgen", "marsfm", "protdyn_dynamics"]
-    labs = ["ConfRover", "MDGen", "MarS-FM", "ProTDyn"]
-    qc = {m: jload(ROOT / "qc" / f"{m}_qc.json") for m in models}
+    models = ["confrover", "biokinema", "mdgen", "marsfm", "protdyn_dynamics"]
+    display = {
+        "confrover": "ConfRover",
+        "biokinema": "BioKinema",
+        "mdgen": "MDGen",
+        "marsfm": "MarS-FM",
+        "protdyn_dynamics": "ProTDyn",
+    }
+    coverage = {
+        "confrover": 73,
+        "biokinema": 81,
+        "mdgen": 82,
+        "marsfm": 82,
+        "protdyn_dynamics": 74,
+    }
+    labs = [f"{display[m]}\n(n = {coverage[m]})" for m in models]
+    source_path = ROOT / "submission_NMI" / "source_data" / "ed_fig2_source_data.csv"
+    source = list(csv.DictReader(source_path.open(encoding="utf-8")))
     rows = []
     # ONE row of four groups, as in the reference
     fig = plt.figure(figsize=(W2 * MM, 138 * MM))
@@ -1347,9 +1362,14 @@ def ed2():
     for key, disp, col, hat in stat:
         vals = []
         for m in models:
-            d = qc[m].get("l4_status_dist", {})
-            n = max(sum(d.values()), 1)
-            vals.append(d.get(key, 0) / n)
+            matched = [
+                float(r["value"])
+                for r in source
+                if r["panel"] == "l4_status"
+                and r["model"] == m
+                and r["measure"] == key
+            ]
+            vals.append(matched[0] if matched else 0.0)
             rows.append({"panel": "l4_status", "model": m, "measure": key, "value": vals[-1]})
         axa.barh(ys, vals, left=left, height=0.62, color=col, edgecolor="white",
                  linewidth=0.6, label=disp, hatch=hat, zorder=2)
@@ -1361,8 +1381,7 @@ def ed2():
                 t.set_path_effects([pe.withStroke(linewidth=1.7, foreground=col)])
         left += np.asarray(vals)
     axa.set_yticks(ys)
-    axa.set_yticklabels(["ConfRover\n(n = 73)", "MDGen", "MarS-FM",
-                         "ProTDyn\n(n = 74)"], fontsize=6.6, linespacing=1.20)
+    axa.set_yticklabels(labs, fontsize=6.2, linespacing=1.10)
     axa.set_xlim(0, 1); axa.set_xticks([0, 1]); axa.set_xticklabels(["0", "1"])
     axa.set_xlabel("Fraction of scored proteins", fontsize=6.8)
     axa.legend(loc="upper left", bbox_to_anchor=(0.0, -0.22), ncol=2, handletextpad=0.35,
@@ -1373,9 +1392,23 @@ def ed2():
     def strip(ax, field, xlabel, logx, zones=None):
         rg = np.random.default_rng(20260712)
         for y, m in zip(ys, models):
-            g = qc[m].get("per_protein_geom", {})
-            v = np.array([float(x[field]) for x in g.values() if x.get(field) is not None])
+            v = np.array([
+                float(r["value"])
+                for r in source
+                if r["panel"] == field
+                and r["model"] == m
+                and r["measure"] == "per_protein"
+            ])
             if len(v) == 0:
+                ax.text(
+                    0.13 if logx else 0.03,
+                    y,
+                    "not recorded",
+                    ha="left",
+                    va="center",
+                    fontsize=5.5,
+                    color=C["muted"],
+                )
                 continue
             ax.scatter(v, y + rg.uniform(-0.24, 0.24, len(v)), s=5.0, color="#B7BCC2",
                        edgecolors="none", alpha=0.85, zorder=2)
@@ -1409,10 +1442,19 @@ def ed2():
     h = 0.30
     blow, coll = [], []
     for m in models:
-        cov = max(int(qc[m]["coverage"]["n_scored"]), 1)
-        g = qc[m].get("geometry", {})
-        blow.append(g.get("n_blowup_rg>2.0", 0) / cov)
-        coll.append(g.get("n_collapsed_rg<0.5", 0) / cov)
+        rg_values = np.array([
+            float(r["value"])
+            for r in source
+            if r["panel"] == "rg_ratio"
+            and r["model"] == m
+            and r["measure"] == "per_protein"
+        ])
+        if len(rg_values):
+            blow.append(float(np.mean(rg_values > 2.0)))
+            coll.append(float(np.mean(rg_values < 0.5)))
+        else:
+            blow.append(np.nan)
+            coll.append(np.nan)
         rows += [{"panel": "global_failure", "model": m, "measure": "blowup", "value": blow[-1]},
                  {"panel": "global_failure", "model": m, "measure": "collapse", "value": coll[-1]}]
     axd.barh(ys + h / 1.7, blow, height=h, color=C["invalid"], label="Rg > 2× ref.", zorder=2)
@@ -1421,6 +1463,10 @@ def ed2():
     # from a missing bar, which is exactly the misreading it was meant to prevent. Print it.
     for yy_, vv in ((ys + h / 1.7, blow), (ys - h / 1.7, coll)):
         for y, v in zip(yy_, vv):
+            if np.isnan(v):
+                axd.text(0.030, y, "not recorded", ha="left", va="center",
+                         fontsize=5.5, color=C["muted"])
+                continue
             if v < 0.005:
                 axd.plot([0, 0.018], [y, y], lw=2.6, color="#9AA0A6", zorder=3,
                          solid_capstyle="butt")
