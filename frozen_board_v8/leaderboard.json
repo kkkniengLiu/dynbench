@@ -1,6 +1,6 @@
 {
-  "schema_version": "dynbench-v8-native-task-candidate-v1",
-  "status": "candidate_not_frozen",
+  "schema_version": "dynbench-v8-native-task-board-v1",
+  "status": "prepared_for_deposition_not_public",
   "comparability": "Layer 2 and Layer 4 are directly comparable. Ordered temporal scores are calibrated to model-native physical intervals and must not be interpreted as a universal common-timescale ranking.",
   "validity_protocol": {
     "clash_statistic": "pair_rate",
