@@ -33,9 +33,9 @@ proteins 10/24 vs 4/24 among rigid. TOO_COLD is rare (5/73 overall). ConfRover's
 rollout **produces invalid geometry on small and anharmonic proteins**, while staying intact on
 large, rigid, collectively-moving folds.
 
-**4. Genuine model failure, not unlearnable regions.** The replicate oracle passes realdyn in
+**4. Genuine model failure, not unresolved reference regions.** The replicate oracle passes realdyn in
 **every** stratum (0.89–1.00 across all tertiles of all three descriptors), so the stratified
-collapse is a property of the model, not of an unlearnable subset.
+collapse is a property of the model, not of a subset lacking replicate-resolvable signal.
 
 ## Headline (one sentence for the draft)
 > For the one physically-valid ordered deep model, the failure is not uniform: kinetic accuracy

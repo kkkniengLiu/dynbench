@@ -1,0 +1,235 @@
+{
+  "schema_version": "dynbench-frozen-board-manifest-v1",
+  "version": "v8",
+  "status": "prepared_for_deposition_not_public",
+  "supersedes_for_manuscript": "v7-candidate",
+  "historical_boards_immutable": true,
+  "split_id": "c42f261eb93b57fb",
+  "models": [
+    "classical_md",
+    "tica_ou",
+    "msm_generative",
+    "iid_equilibrium",
+    "alphaflow",
+    "bioemu",
+    "p2dflow",
+    "str2str",
+    "confrover",
+    "mdgen",
+    "marsfm",
+    "protdyn_dynamics",
+    "biokinema"
+  ],
+  "model_families": {
+    "anchors": [
+      "classical_md",
+      "tica_ou",
+      "msm_generative",
+      "iid_equilibrium"
+    ],
+    "ensemble_deep": [
+      "alphaflow",
+      "bioemu",
+      "p2dflow",
+      "str2str"
+    ],
+    "ordered_deep": [
+      "confrover",
+      "mdgen",
+      "marsfm",
+      "protdyn_dynamics",
+      "biokinema"
+    ]
+  },
+  "coverage": {
+    "confrover": 73,
+    "protdyn_dynamics": 74,
+    "p2dflow": 65,
+    "biokinema": 81,
+    "_others": 82
+  },
+  "scoring_command": "python -m dynbench.run --input_dir <submissions> --out <model>_report.json --n_modes 10",
+  "ci_method": "protein-level bootstrap, 1000 resamples, 95% percentile, seed 0",
+  "l4_protocol": {
+    "steric_statistic": "non-adjacent C-alpha pairs below 4 A divided by all eligible frame-pair observations",
+    "absolute_ceiling": 0.0007579705338954948,
+    "reference_envelope": "per-protein reference maximum multiplied by 1.5",
+    "decision_bound": "maximum of absolute ceiling and reference envelope",
+    "radius_of_gyration": "QC diagnostic only; not a Layer-4 verdict input"
+  },
+  "time_axis_note": "Anchors use a fixed 1-ns interval. Deep ordered rows retain declared native intervals (1, 10 or approximately 50 ns) and are not a common-resolution ranking.",
+  "alpha_flow_note": "Layer 2 is retained from the available report. Layer 4 is not reported because the complete coordinate batch required for v8 rescoring was unavailable.",
+  "common_subset": {
+    "n": 72,
+    "ordered_rows": [
+      "confrover",
+      "mdgen",
+      "marsfm",
+      "protdyn_dynamics",
+      "biokinema"
+    ]
+  },
+  "sequence_overlap_note": "The primary shared-corpus sensitivity is a post hoc MMseqs2 screen at identity >=0.30 and query coverage >=0.50. It is not a per-model training-set audit and does not establish absence of homology.",
+  "files": {
+    "README.md": {
+      "sha256": "ee4b17fbe2e3ecee2554cdae59f7ed6cd2e9f7b3fea8fcf328ded3496ab5f5a8",
+      "bytes": 821
+    },
+    "alphaflow_report.json": {
+      "sha256": "baaad50a260946bb382b55b141156bbd9f810f732fb739efb14651d664136f6f",
+      "bytes": 414422
+    },
+    "bioemu_report.json": {
+      "sha256": "6e1d43212bf9bc04b020b6cbc413f969171bfa3bed30126f07300117cb2df4cf",
+      "bytes": 450349
+    },
+    "biokinema_intended_msa_provenance.json": {
+      "sha256": "8369927a5101ab86b2df8b1e3c0fe1f7f526cdc36d77cda3f166205bb0d8991f",
+      "bytes": 28568
+    },
+    "biokinema_msa_compat.patch": {
+      "sha256": "6f64f2c0b530bf8269da13ea0a83fc041994200b1fac2e471141d1fbfe2e6718",
+      "bytes": 3600
+    },
+    "biokinema_report.json": {
+      "sha256": "a2d68885c331748da04bdd9548e589b8371310bab79c00c95160a7cca4a5bbe8",
+      "bytes": 722042
+    },
+    "biokinema_training_overlap.json": {
+      "sha256": "e0e50e3ee527a0ce675d8fe9a2e3dcd84dda16c62ff63e15231f666923b3de8d",
+      "bytes": 452
+    },
+    "biokinema_v8_pair_audit.json": {
+      "sha256": "e08e613cefaf98421df6a94a123db5f92379923cbfd0a0d5079cc7f0aa28797f",
+      "bytes": 3960
+    },
+    "capability_matrix_evidence.md": {
+      "sha256": "586ac8b1ed7668a78017c22202005d918c99391bae9243b4195490dfde0d41b1",
+      "bytes": 11271
+    },
+    "clash_pair_calibration.json": {
+      "sha256": "c617050e2c99d97c248b7ec7617844f142c7a1b03fdc4646507fa1150669fbf7",
+      "bytes": 21188
+    },
+    "classical_md_report.json": {
+      "sha256": "9d4123450a1cd4b967d89909af6f77e04fd2d51d54f25951d155703c7eca9fa8",
+      "bytes": 694616
+    },
+    "common10_resolution_audit.md": {
+      "sha256": "c92805fae0f311885cb06f2b2427d83709c668be7302e117f4be7feca17ff7e6",
+      "bytes": 2151
+    },
+    "confrover_report.json": {
+      "sha256": "0fdc0d30be0157e2c509836aa3ceea9c5c55b355b4d801c788a306571d870da7",
+      "bytes": 660774
+    },
+    "failure_stratification.json": {
+      "sha256": "29a78e32f29cd251debec6aa5fdfb51874ee48d704803fd45271b159bc2b3475",
+      "bytes": 5350
+    },
+    "iid_equilibrium_report.json": {
+      "sha256": "42116e3aad2f1c5de82ec4569a072179332718a365632bfb3e9c89cbc9b808c4",
+      "bytes": 695581
+    },
+    "leaderboard.csv": {
+      "sha256": "d0295b121494e3fef077490e1492bbd411e5ed1ef5bf51e5f4be7e4f60c1c4fe",
+      "bytes": 1288
+    },
+    "leaderboard.json": {
+      "sha256": "1064f2e8954658c5c431e44936cf5750e234e35ae6884212649c9a3138b4e8e9",
+      "bytes": 12299
+    },
+    "leaderboard_ci.json": {
+      "sha256": "3cfdb00e8e90c3d4b972f1a7d54a90c75bfe04de7bad8b7a3e76f37d6fd810ae",
+      "bytes": 6539
+    },
+    "leakage_audit_version_history.json": {
+      "sha256": "183b19790d14959da5165a7de2440b93df1434ae569897e309d42e03cc7de291",
+      "bytes": 2231
+    },
+    "leakage_identity_screen.json": {
+      "sha256": "5d6426e612969009c1a24d129f1bfcb8645747e36dd5f10ebfef646bc5542109",
+      "bytes": 20648
+    },
+    "marsfm_report.json": {
+      "sha256": "14181a84a2a0912be5ca6d6598937b4578bb46faa2739ecfa0f1e12bf3c386c2",
+      "bytes": 715902
+    },
+    "matched_subset.json": {
+      "sha256": "473e96e7ced2350081e2e1cae4b6950ba7938ca47cdf68e49a811ed75247881d",
+      "bytes": 7723
+    },
+    "mdgen_report.json": {
+      "sha256": "4e549c1c96698fc8e325ae947587b4d27cb98590cab11eced848d54298b06f59",
+      "bytes": 743963
+    },
+    "mmseqs_db_provenance.json": {
+      "sha256": "46d2e8348472b6213ec319e07989cdc8a8b535a3b740ff65efb8cf2dac80c443",
+      "bytes": 430
+    },
+    "mmseqs_hits.m8": {
+      "sha256": "e39743cc18b3901e266c0cc1f123013ec432cfaa570c9258f8296716ff3a24e8",
+      "bytes": 9014
+    },
+    "msm_generative_report.json": {
+      "sha256": "01721e5c5540d057aa524bfced153de315d464e79df5cdafc373350c75d2c884",
+      "bytes": 702495
+    },
+    "official_split.json": {
+      "sha256": "52d740bbdd4dbe9b638f8bf6c07e495c7eadc4b9a588bfc0eb39671d9ce85f26",
+      "bytes": 4960
+    },
+    "p2dflow_report.json": {
+      "sha256": "74a9c333d4acab49a5947a213ef5492aa0ce3a6e336aa8f76441999b3059bf0b",
+      "bytes": 355288
+    },
+    "protdyn_dynamics_report.json": {
+      "sha256": "af33171df0586eda619936b7b867621c9c89319975a64649eab3fc4a76ea46ca",
+      "bytes": 661332
+    },
+    "realdyn_jackknife.json": {
+      "sha256": "265fb80b171a1d10aa03d136734c23ed297cc90bf5dfdc9e8e8aa3d1081c475e",
+      "bytes": 19233
+    },
+    "realdyn_threshold_sweep.json": {
+      "sha256": "e6d820cf762174e1ae3c17308f1c967cca3c4e1e7d0243022852f5d34cbd624e",
+      "bytes": 4785
+    },
+    "screened_subset_stats.json": {
+      "sha256": "d38ad67dbb9b6d7e99a4a096fde630ad103cf5f6728b2146c8ba71e8c1b038f3",
+      "bytes": 4304
+    },
+    "source_data_leakage_sensitivity_grid.csv": {
+      "sha256": "20bb6cd87954175d10459c44f1b53fb9fdc02110c6d094768a16dee0b2221b1c",
+      "bytes": 365
+    },
+    "statistical_estimand_audit.json": {
+      "sha256": "c799b31ba2356a3d952e55c6c67ad31ae652be09bdb2079b08afabfd45468bce",
+      "bytes": 9805
+    },
+    "str2str_report.json": {
+      "sha256": "407e29b179426011771ea783d46e6c04ee4bd14dd32746afb364c54de501e84d",
+      "bytes": 448598
+    },
+    "temporal_support_common10.json": {
+      "sha256": "a628ec6e4469fc869ae4b471f07e41acf248b9fb2f5c8bb3bbe2cb32f79044aa",
+      "bytes": 10404
+    },
+    "temporal_support_models.json": {
+      "sha256": "9f9d8578acd1dd042d89df13dfce043ddc25c44e0b1d8b109184d10f198caa29",
+      "bytes": 12807
+    },
+    "tica_ou_report.json": {
+      "sha256": "cc4ce27a7ec692c2c9857749d085a7115322d0b73bcd9cbba21722a79fd6f3a0",
+      "bytes": 704618
+    },
+    "time_axis_registry.json": {
+      "sha256": "6cb32f01a6dc9609f5a0ea0233563f5689d30d414175cd295f82ac4166cabe71",
+      "bytes": 2687
+    },
+    "verdict_census.json": {
+      "sha256": "29eb86c0acbf2856ab03f66eeb2931eff23443d806902ac341b2e0a5d8de38b7",
+      "bytes": 4593
+    }
+  }
+}

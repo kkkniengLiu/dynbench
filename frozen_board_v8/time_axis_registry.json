@@ -1,0 +1,64 @@
+{
+  "schema_version": "dynbench-time-axis-audit-v2",
+  "reference_grid": {
+    "dataset": "ATLAS-82",
+    "frame_dt_ns": 1.0,
+    "evidence": "submission_NMI/manuscript.md Methods; ATLAS native 10-ps frames subsampled by 100"
+  },
+  "ordered_rows": {
+    "classical_md": {
+      "time_semantics": "physical",
+      "frame_dt_ns": 1.0,
+      "evidence": "held-out ATLAS replicate on the reference grid"
+    },
+    "tica_ou": {
+      "time_semantics": "physical_reference_surrogate",
+      "frame_dt_ns": 1.0,
+      "evidence": "surrogate fitted and generated on the reference frame grid"
+    },
+    "msm_generative": {
+      "time_semantics": "physical_reference_surrogate",
+      "frame_dt_ns": 1.0,
+      "evidence": "surrogate fitted and generated on the reference frame grid"
+    },
+    "confrover": {
+      "time_semantics": "physical",
+      "frame_dt_ns": 1.0,
+      "evidence": "dynbench/scripts/confrover_prep.py fixes stride_in_10ps=100"
+    },
+    "mdgen": {
+      "time_semantics": "physical",
+      "frame_dt_ns": 0.05,
+      "evidence": "MDGen uses the ATLAS 10-ps grid; the stored production trajectory is stride-5. Version 8 thins it by a further factor of 20 to the 1-ns reference grid."
+    },
+    "marsfm": {
+      "time_semantics": "physical_transition",
+      "frame_dt_ns": 50.0,
+      "evidence": "the released mdCATH-450 checkpoint records msm_lagtime=50 on the 1-ns mdCATH grid; production tree sampling chains one generated endpoint per call. Version 8 aligns references at 50 ns and treats unresolved metrics as saturated/data-limited."
+    },
+    "protdyn": {
+      "time_semantics": "physical",
+      "frame_dt_ns": 10.0,
+      "evidence": "the production dynamics runner uses timestep=10; version 8 records this interval and downsamples ATLAS references by 10."
+    },
+    "biokinema": {
+      "time_semantics": "physical",
+      "frame_dt_ns": 10.0,
+      "evidence": "the intended-MSA production configuration uses coarse_interval=10; version 8 records this interval and downsamples ATLAS references by 10."
+    }
+  },
+  "interpretation": {
+    "physical_time_rows": [
+      "classical_md",
+      "tica_ou",
+      "msm_generative",
+      "mdgen",
+      "marsfm",
+      "protdyn",
+      "biokinema",
+      "confrover"
+    ],
+    "index_time_rows": [],
+    "claim_boundary": "Version 7 used output-index lag one for several ordered rows and therefore did not support a common physical-time ranking. Version 8 aligns each ordered row to its documented physical transition interval without interpolation. Rows whose interval is too coarse for the 100-ns ATLAS reference must resolve to saturated/data-limited/NA rather than inherit an index-time score."
+  }
+}

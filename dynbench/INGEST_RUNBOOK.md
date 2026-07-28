@@ -14,8 +14,9 @@ python -m dynbench.run --input_dir "$SUBS" --out ${M}_report.json --n_modes 10
 # 2. QC GATE — coverage / contract / Rg-bond-clash / L4 dist / collapse / failure_mode / SHA256
 python -m dynbench.qc_model --report ${M}_report.json --subs "$SUBS" --name $M \
     --official official_split.json --out qc/${M}_qc.json
-#    -> READ the card. If failure_mode == GEOMETRY_COLLAPSE/BLOWUP: STOP, the run is corrupt
-#       (the Rg guard in write_submission should already have caught it at build time).
+#    -> READ the card. If collapse/blow-up is flagged, audit units, residue mapping and checkpoint
+#       provenance. Exclude only a confirmed pipeline fault; otherwise retain the formal QC-failing
+#       row and let Layer 4 gate its kinetic credit.
 
 # 3. FULL / CLEAN / MATCHED recompute (subset-bias defense)
 python "$SCRATCH/bootstrap_ci.py"  classical_md:classical_md_report.json ... $M:${M}_report.json   # 95% CI all rows
@@ -31,8 +32,9 @@ python "$SCRATCH/freeze_version.py" v2_plus_protdyn_p2dflow <all model names ...
 - [ ] `coverage`: n / 82 stated; if partial, `matched_subset.json` row present and cited
 - [ ] `output_contract`: ordered_trajectory | unordered_ensemble (drives realdyn vs NA-by-task)
 - [ ] `failure_mode`: one of CLEAN / KINETICS_FLOOR / GEOMETRY_INVALID / TOO_HOT_DIVERGED /
-      TOO_COLD / NA_BY_TASK_kinetics / GEOMETRY_COLLAPSE(reject) / GEOMETRY_BLOWUP(reject)
-- [ ] geometry: `n_collapsed = 0` and `n_blowup = 0` (else the run is corrupt — do not score)
+      TOO_COLD / NA_BY_TASK_kinetics / GEOMETRY_COLLAPSE / GEOMETRY_BLOWUP
+- [ ] geometry: `n_collapsed` and `n_blowup` stated; any non-zero count has a provenance audit and
+      is retained as model failure unless an independent pipeline fault is demonstrated
 - [ ] CI: realdyn (or L2 for ensemble) reported with bootstrap 95% interval
 - [ ] provenance: `report_sha256`, env, exact run command, seed, input fasta/submission hashes recorded
 - [ ] full vs clean-78 vs matched-subset: any verdict that flips across these is flagged, not hidden

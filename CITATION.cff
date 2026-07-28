@@ -1,16 +1,16 @@
 cff-version: 1.2.0
 message: "If you use dynbench, please cite the paper below."
-title: "dynbench: an oracle-calibrated benchmark for protein conformational dynamics"
-version: "v4"
+title: "dynbench: a metric-calibrated benchmark for protein conformational dynamics"
+version: "v5"
 license: MIT
 repository-code: "https://github.com/kkkniengLiu/dynbench"
-date-released: "2026-07-15"
+date-released: "2026-07-20"
 keywords:
   - conformational ensembles
   - molecular dynamics
   - generative models
   - benchmark
-  - learnability
+  - replicate calibration
   - physical validity
 authors:
   - family-names: "Liu"

@@ -3,15 +3,15 @@
 Per protein, per metric we hold four error values (lower = better):
   T = trivial (time-shuffled, equilibrium-only)
   M = model
-  O = oracle_ou           (best LEARNABLE model fit on the reference's own data)
-  S = oracle_selfconsistency (noise floor; perfect-info ceiling)
+  O = class-specific operational reference (i.i.d., OU, or held-out replicate)
+  S = oracle_selfconsistency (replicate-derived noise floor)
 
 Verdict (relative to the floor-gap triv_gap = T - S):
   triv_gap <= sat_tol*scale            -> SATURATED      (metric can't discriminate)
-  else ou_closure < learn_tol          -> DATA-LIMITED   (even a learnable oracle ~ trivial
-                                                           => not learnable; kinetics lands here)
+  else ou_closure < learn_tol          -> DATA-LIMITED   (the operational reference does not
+                                                           resolve the target beyond trivial)
   else model_closure >= 0.6*ou_closure -> MODEL-OK
-  else model_closure < learn_tol       -> MODEL-FAILS    (learnable but model ~ trivial)
+  else model_closure < learn_tol       -> MODEL-FAILS    (reference resolves it, model ~ trivial)
   else                                 -> MODEL-LIMITED  (partial)
 
 where closure = (T - X) / triv_gap.
@@ -26,7 +26,7 @@ from .metrics import (ensemble_distance, dynamics_distance, anm_dynamics_distanc
 from .anchors import split_trajectory, build_anchors
 
 
-# Match-type kinetic metrics whose learnable ceiling is a real replicate (self-consistency),
+# Match-type kinetic metrics whose class-specific reference is a real replicate (self-consistency),
 # not the single-basin OU oracle: a held-out replicate reproduces the transition matrix / MFPT,
 # while OU structurally cannot represent multi-state transitions.
 REPLICATE_ORACLE_METRICS = {"transition_matrix_l1", "mfpt_logw1"}
@@ -166,10 +166,10 @@ def evaluate_protein(name, model_pred, ref_ca, replicates=None, n_modes=10, seed
         # (or blamed) on kinetics. Order-invariant metrics (ensemble A, anm_disp_w1) still score.
         if not ordered and m in TEMPORAL_METRICS:
             continue
-        # Class-aware anchors (trivial T, learnable ceiling O, noise floor S):
+        # Class-aware anchors (trivial T, operational reference O, noise floor S):
         #   A (equilibrium): T=static structure; O=i.i.d. equilibrium resample (shuffled draw).
-        #     Reproducing the marginal is the MOST an equilibrium learner can do, so A is always
-        #     "learnable" => no spurious DATA-LIMITED. Verdict reduces to SATURATED(rigid)/
+        #     Reproducing the marginal is exactly the target of this class, so A does not produce
+        #     a spurious DATA-LIMITED verdict. The result reduces to SATURATED(rigid)/
         #     MODEL-OK/MODEL-FAILS. (Using the kinetic OU oracle here mislabels flexible,
         #     anharmonic proteins DATA-LIMITED because a Gaussian-around-mean OU can't span
         #     their ensemble -- the bug this replaces.)
@@ -177,7 +177,7 @@ def evaluate_protein(name, model_pred, ref_ca, replicates=None, n_modes=10, seed
         if METRIC_CLASS.get(m, "B") in ("A", "L1"):
             triv_key, oracle_key = "trivial_static", "trivial"
         elif m in REPLICATE_ORACLE_METRICS:
-            # match-type kinetics: the learnable ceiling is a real replicate (which reproduces
+            # match-type kinetics: the operational reference is a real replicate (which reproduces
             # the transition matrix / MFPT), NOT the single-basin OU oracle (which structurally
             # cannot represent multi-state transitions and would falsely read DATA-LIMITED).
             triv_key, oracle_key = "trivial", "oracle_selfconsistency"

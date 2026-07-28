@@ -21,10 +21,12 @@ label collides with another, and one note ends up flush against its border. Each
 what it measured and why the alternative was ruled out. Verified by qa_fig1.py (6 gates).
 """
 from __future__ import annotations
+from pathlib import Path
 from lxml import etree
 
-SRC = "../figma_native_v3/Fig1_dynbench_protocol.svg"
-DST = "Fig1_dynbench_protocol.svg"
+HERE = Path(__file__).resolve().parent
+SRC = HERE.parent / "figma_native_v3" / "Fig1_dynbench_protocol.svg"
+DST = HERE / "Fig1_dynbench_protocol.svg"
 
 NS = "{http://www.w3.org/2000/svg}"
 VB_W = 1491                      # viewBox width, unchanged: we rescale type, not geometry
@@ -122,9 +124,13 @@ def main():
         if txt.get("x") == "1352":                    # the three chip labels
             txt.set("x", "1334")
 
-    # 6. 'metric-appropriate / trivial or reference baseline' is centred on its dot at x=88;
-    #    grown, its wider second line pokes 5 u past the panel's left edge.
-    _shift_text(root, at=(88.0, 661.0), dx=6.0)
+    # 6. The left baseline label is wider than the space between its dot and the panel edge.
+    #    Use an equivalent compact form and offset the label 12 u to retain a clear margin.
+    baseline_label = _find_text(root, at=(88.0, 661.0))
+    for span in baseline_label.iter(NS + "tspan"):
+        if span.text == "trivial or reference baseline":
+            span.text = "trivial/reference baseline"
+    _shift_text(root, at=(88.0, 661.0), dx=12.0)
 
     # 7. The dashed i.i.d. note is 5 lines centred in a 113 u box and, grown, its longest line
     #    wants 1.4 u more than that. Pin it to the 5.0 pt floor -- it is a secondary
@@ -154,8 +160,6 @@ def main():
     #    1.04 em instead -- normal for a Nature annotation stack, and it clears the box.
     _set_leading(root, at=(88.0, 777.0), dy=16.3)   # a different block from fix 6, same x
 
-    add_panel_e(root)
-
     tree.write(DST, xml_declaration=True, encoding="utf-8")
     print(f"wrote {DST}")
 
@@ -178,7 +182,7 @@ GREEN, PURPLE, RED, RULE = "#2C7A5A", "#76518C", "#B33E3E", "#C7C9CC"
 # data. Labelling both of them "not scored" would be false.
 LADDER = [
     ("gap ≤ 0.1 × scale",             "SATURATED",    GREY,  "not informative — excluded"),
-    ("closure(O) < 0.15",             "DATA-LIMITED", GREY,  "no learnable signal"),
+    ("closure(O) < 0.15",             "DATA-LIMITED", GREY,  "reference unresolved"),
     ("closure(M) ≥ 0.6 × closure(O)", "MODEL-OK",     GREEN, ""),
     ("closure(M) < 0.15",             "MODEL-FAILS",  RED,   ""),
 ]
@@ -227,7 +231,7 @@ def add_panel_e(root):
     # padded spaces render as a single space and the definitions run into each other.
     _text(g, 1475, Y + 36, "gap = T − S · closure(x) = (T − x) / gap · "
                            "scale = max(|T|, |S|, |O|)", 5.1, anchor="end", fill=GREY)
-    _text(g, 1475, Y + 56, "T trivial baseline · M model · O learnable ceiling · "
+    _text(g, 1475, Y + 56, "T trivial baseline · M model · O class-specific reference · "
                            "S replicate noise floor", 5.1, anchor="end", fill=GREY)
 
     W_, GAP = 250.0, 52.0                                  # 5 columns across 16..1474

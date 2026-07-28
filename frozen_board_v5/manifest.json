@@ -51,7 +51,7 @@
     "marsfm",
     "protdyn_dynamics"
   ],
-  "qc_rejected_rows": [
+  "qc_failing_rows": [
     "marsfm",
     "protdyn_dynamics"
   ],
@@ -101,8 +101,8 @@
       "bytes": 6538
     },
     "leakage_audit.json": {
-      "sha256": "653997aab190eb4c80ea9723016c71cc22c8c76baeb3a966ff58c1bf27005bbf",
-      "bytes": 1517
+      "sha256": "757faaeeb9108970a2c25883e2ff29baf974c097d8a827c2cbfe07d5c39866b3",
+      "bytes": 1692
     },
     "marsfm_qc.json": {
       "sha256": "5351a8d067bdfbff3c754e31875d08267f477385d056673f66390d374a93ff39",

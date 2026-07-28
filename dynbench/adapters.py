@@ -19,6 +19,8 @@ function that (a) loads its samples for `key` as (T,L,3) CA in the reference's r
 the reference (write_submission fails fast otherwise -- never silently NA).
 """
 
+import warnings
+
 import numpy as np
 
 
@@ -49,38 +51,66 @@ def write_submission(path, model_ca, replicates, model_bb=None, replicates_bb=No
     reps = [np.asarray(r, float) for r in replicates]
     if model_ca.ndim != 3 or model_ca.shape[2] != 3:
         raise ValueError(f"model_ca must be (T,L,3); got {model_ca.shape}")
+    if not np.isfinite(model_ca).all():
+        raise ValueError("model_ca contains NaN or infinite coordinates")
     if not reps:
         raise ValueError("need >= 1 reference replicate")
+    if reps[0].ndim != 3 or reps[0].shape[2] != 3:
+        raise ValueError(f"replicate 0 must be (T,L,3); got {reps[0].shape}")
     L = reps[0].shape[1]
     for i, r in enumerate(reps):
         if r.ndim != 3 or r.shape[1] != L:
             raise ValueError(f"replicate {i} shape {r.shape} inconsistent (expected (*,{L},3))")
+        if r.shape[2] != 3:
+            raise ValueError(f"replicate {i} must end in xyz coordinates; got {r.shape}")
+        if not np.isfinite(r).all():
+            raise ValueError(f"replicate {i} contains NaN or infinite coordinates")
     if model_ca.shape[1] != L:
         raise ValueError(f"model L={model_ca.shape[1]} != reference L={L} "
                          f"(residue order/count must match the reference)")
-    # Collapse guardrail: a diverged generator (e.g. an AF2 model loaded into a mismatched
-    # openfold arch) emits per-frame-collapsed coords -- correct local bonds but global Rg crushed
-    # to a few Angstrom regardless of L. That silently scores as catastrophic L2/L4 and looks like
-    # a real finding. Fail fast instead: compare median radius-of-gyration to the reference.
+    # Radius of gyration is a provenance/QC diagnostic, not an admission criterion. Both collapse
+    # and blow-up can be genuine model failures, so contract-valid coordinates remain scoreable.
+    # A confirmed pipeline fault may still be excluded later, but only on independent provenance.
     def _rg(ca):  # (T,L,3) -> median per-frame Rg
         return float(np.median(np.sqrt(((ca - ca.mean(1, keepdims=True)) ** 2).sum(-1).mean(-1))))
     rg_model, rg_ref = _rg(model_ca), _rg(reps[0])
-    if rg_model < 0.5 * rg_ref:
-        raise ValueError(
-            f"model Rg={rg_model:.1f}A is < 0.5x reference Rg={rg_ref:.1f}A -- structure looks "
-            f"COLLAPSED/corrupted (diverged generator or bad units), not a valid ensemble. "
-            f"Inspect the raw output before scoring.")
-    out = {"model_ca": model_ca, "ref_ca": reps[0], "ordered": np.array(bool(ordered))}
+    rg_ratio = rg_model / rg_ref if rg_ref > 0 else np.inf
+    geometry_flag = "OK"
+    if rg_ratio < 0.5:
+        geometry_flag = "COLLAPSED_RG"
+    elif rg_ratio > 2.0:
+        geometry_flag = "BLOWUP_RG"
+    if geometry_flag != "OK":
+        warnings.warn(
+            f"model median Rg is {rg_ratio:.3f}x the reference ({geometry_flag}); "
+            "the submission is retained for QC and Layer-4 scoring",
+            RuntimeWarning,
+            stacklevel=2,
+        )
+    out = {
+        "model_ca": model_ca,
+        "ref_ca": reps[0],
+        "ordered": np.array(bool(ordered)),
+        "writer_rg_ratio": np.array(rg_ratio, dtype=float),
+        "writer_geometry_flag": np.array(geometry_flag),
+    }
     for i, r in enumerate(reps):
         out[f"rep_{i}"] = r
     if model_bb is not None:
         model_bb = np.asarray(model_bb, float)
         if model_bb.shape[:2] != model_ca.shape[:2] or model_bb.shape[2] < 4:
             raise ValueError(f"model_bb must be (T,L,>=4,3) matching model_ca; got {model_bb.shape}")
+        if not np.isfinite(model_bb).all():
+            raise ValueError("model_bb contains NaN or infinite coordinates")
         out["model_bb"] = model_bb
     if replicates_bb:
         for i, b in enumerate(replicates_bb):
-            out[f"rep_bb_{i}"] = np.asarray(b, float)
+            b = np.asarray(b, float)
+            if b.ndim != 4 or b.shape[1] != L or b.shape[2] < 4 or b.shape[3] != 3:
+                raise ValueError(f"replicate backbone {i} must be (T,L,>=4,3); got {b.shape}")
+            if not np.isfinite(b).all():
+                raise ValueError(f"replicate backbone {i} contains NaN or infinite coordinates")
+            out[f"rep_bb_{i}"] = b
     np.savez(path, **out)
     return path
 

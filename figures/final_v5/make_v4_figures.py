@@ -68,6 +68,7 @@ C = {
     "mdgen": "#7E858D",
     "marsfm": "#111111",
     "protdyn_dynamics": "#B06A4A",
+    "biokinema": "#D99A00",
     "ens": "#8A9098",
     # Fig-1 layer chips: four distinct hues, light tint + saturated border
     "l1e": "#8A9096", "l1f": "#F3F4F5",
@@ -88,6 +89,7 @@ ROLE = {
     "mdgen":           ("MDGen",            C["mdgen"],  "p", 8.0),
     "marsfm":          ("MarS-FM",          C["marsfm"], "X", 8.0),
     "protdyn_dynamics": ("ProTDyn",         C["protdyn_dynamics"], "P", 7.5),
+    "biokinema":       ("BioKinema",        C["biokinema"], "h", 7.5),
     "alphaflow":       ("AlphaFlow",        C["ens"],    "s", 5.5),
     "p2dflow":         ("P2DFlow",          C["ens"],    "s", 5.5),
     "bioemu":          ("BioEmu",           C["ens"],    "s", 5.5),
@@ -151,11 +153,15 @@ def pfmt(p):
     return f"{p:.3f}".rstrip("0").rstrip(".") if p < 0.1 else f"{p:.2f}"
 
 
-CI = jload(ROOT / "figure1_frozen_v5" / "leaderboard_ci.json")
+CI = jload(ROOT / "audits" / "leaderboard_ci_v8_native_final.json")
+CI_V7 = jload(ROOT / "figure1_frozen_v7_candidate" / "leaderboard_ci.json")
 
 
 def ci(m, k):
-    v = CI[m][k]
+    aliases = {"protdyn_dynamics": "protdyn"}
+    key = aliases.get(m, m)
+    source = CI if key in CI and k in CI[key] else CI_V7
+    v = source[key if source is CI else m][k]
     return v["point"], v["lo"], v["hi"]
 
 
@@ -208,8 +214,29 @@ PASS, NONINF = {"MODEL-OK"}, {"NA", "SATURATED", None}
 
 
 def per_protein(m):
-    f = "confrover_report_73.json" if m == "confrover" else f"{m}_report.json"
-    return jload(ROOT / f)["per_protein"]
+    v8_reports = {
+        "classical_md": ROOT / "audits/baselines_v8_native_final/classical_md_report.json",
+        "tica_ou": ROOT / "audits/baselines_v8_native_final/tica_ou_report.json",
+        "msm_generative": ROOT / "audits/baselines_v8_native_final/msm_generative_report.json",
+        "iid_equilibrium": ROOT / "audits/baselines_v8_native_final/iid_equilibrium_report.json",
+        "bioemu": ROOT / "audits/bioemu_v8_pair_report.json",
+        "p2dflow": ROOT / "audits/p2dflow_v8_pair_report.json",
+        "str2str": ROOT / "audits/str2str_v8_pair_report.json",
+        "confrover": ROOT / "audits/confrover_v8_physical_pair_report.json",
+        "mdgen": ROOT / "audits/mdgen_v8_physical_pair_report.json",
+        "marsfm": ROOT / "audits/marsfm_v8_physical_pair_report.json",
+        "protdyn_dynamics": ROOT / "audits/protdyn_v8_physical_pair_report.json",
+        "biokinema": ROOT / "audits/biokinema_v8_physical_pair_report.json",
+    }
+    if m in v8_reports:
+        return jload(v8_reports[m])["per_protein"]
+    # AlphaFlow is the only retained v7 report. Its full coordinate batch is
+    # unavailable, so v8 carries Layer 2 only and does not report corrected L4.
+    if m == "alphaflow":
+        return jload(ROOT / "figure1_frozen_v7_candidate/alphaflow_report.json")[
+            "per_protein"
+        ]
+    raise KeyError(f"no v8 report registered for {m}")
 
 
 def realdyn(rows, thresh=0.5, keep=None):
@@ -457,19 +484,19 @@ def fig1():
     chip(axb, 0.060, 0.020, 0.880, 0.222, "#FBF7F7", C["floor"], lw=0.9, ls=(0, (2.6, 1.8)))
     axb.text(0.500, 0.178, "Radius of gyration is a QC diagnostic, not a Layer-4 metric",
              ha="center", fontsize=6.0, fontweight="bold", color=C["floor"])
-    axb.text(0.500, 0.085, "it guards the writer against collapsed input, and explains\n"
-                           "blow-up — but it never enters the verdict",
+    axb.text(0.500, 0.085, "it flags collapse and blow-up symmetrically for QC,\n"
+                           "but it never enters the verdict",
              ha="center", va="center", fontsize=5.6, color=C["muted"], linespacing=1.25)
 
     # ── c  Metric-specific calibration (the hero) ────────────────────────────
-    head(axc, "c", "Calibration is metric-specific — there is no universal floor-to-oracle ruler")
+    head(axc, "c", "Calibration is metric-specific: there is no universal floor-to-oracle ruler")
 
     RX0, RX1 = 0.205, 0.585                      # the rulers
     RULERS = [
         (0.800, "Equilibrium metrics", "L1, L2",
          "static\nstructure", "i.i.d. equilibrium\nresample", C["l2e"], "^"),
         (0.520, "Kinetic metrics", "most of L3",
-         "time-shuffled\nsurrogate", "per-mode\nOU oracle", C["ou"], "^"),
+         "time-shuffled\nsurrogate", "per-mode\nOU reference", C["ou"], "^"),
         (0.240, "Transition / MFPT", "L3",
          "time-shuffled\nsurrogate", "held-out real\nreplicate", C["oracle"], "o"),
     ]
@@ -489,14 +516,14 @@ def fig1():
                  fontweight="bold", linespacing=1.2)
     axc.text(RX1 + 0.012, RULERS[0][0] + 0.075, "replicate\nnoise floor", ha="center",
              va="bottom", fontsize=5.6, color="#6E7378", linespacing=1.2)
-    axc.text((RX0 + RX1) / 2, 0.085, "trivial surrogate  →  learnable ceiling  →  replicate "
+    axc.text((RX0 + RX1) / 2, 0.085, "trivial surrogate  →  class-specific reference  →  replicate "
                                      "noise floor", ha="center", fontsize=5.8,
              color=C["muted"], style="italic")
 
     # verdict bands + the two exclusions
     VX0, VX1, vy = 0.660, 0.985, 0.640
     ou_pos, ok_pos, fail_pos = 0.72, 0.6 * 0.72, 0.15
-    axc.text(VX0, 0.880, "The model's verdict is read against that ceiling",
+    axc.text(VX0, 0.880, "The model's verdict is read against that reference",
              fontsize=6.2, fontweight="bold")
     bands = [(0.00, fail_pos, "#F6DEDD", C["floor"], "MODEL-\nFAILS"),
              (fail_pos, ok_pos, "#ECEDEE", "#6E7378", "MODEL-\nLIMITED"),
@@ -510,16 +537,16 @@ def fig1():
     axc.plot([VX0, VX1], [vy + 0.105, vy + 0.105], lw=1.1, color=C["ink"], zorder=2)
     axc.plot([VX0 + ou_pos * sp], [vy + 0.105], "^", ms=5.6, color=C["ou"], mec="white",
              mew=0.5, zorder=4)
-    axc.text(VX0 + ou_pos * sp, vy + 0.145, "ceiling", ha="center", va="bottom", fontsize=5.6,
+    axc.text(VX0 + ou_pos * sp, vy + 0.145, "reference", ha="center", va="bottom", fontsize=5.6,
              color=C["ou"], fontweight="bold")
-    axc.text(VX0, vy - 0.130, "MODEL-OK needs the model to close ≥ 60% of what the ceiling closes",
+    axc.text(VX0, vy - 0.130, "MODEL-OK: model closure ≥ 60% of reference closure",
              fontsize=5.6, color=C["muted"])
 
     for i, (ttl, sub) in enumerate([
-            ("SATURATED — excluded", "the trivial surrogate already reaches the noise floor:\n"
+            ("SATURATED: excluded", "the trivial surrogate already reaches the noise floor:\n"
                                      "there is nothing on this metric to detect"),
-            ("DATA-LIMITED — excluded", "not even the ceiling closes the gap:\n"
-                                        "the data carry no learnable signal here")]):
+            ("DATA-LIMITED: non-pass", "the class-specific reference does not close the gap:\n"
+                                        "signal unresolved under this sampling")]):
         yy = 0.330 - i * 0.185
         axc.plot([VX0, VX0 + 0.030], [yy + 0.030, yy + 0.030], lw=1.1, color="#8A9096", zorder=1)
         axc.plot([VX0 + 0.006], [yy + 0.030], "o", ms=4.6, color=C["floor"], zorder=3)
@@ -555,7 +582,7 @@ def fig1():
 
 # ═══════════════════════════════ FIG 2 ═══════════════════════════════════════
 def fig2():
-    fig = plt.figure(figsize=(W2 * MM, 118 * MM))
+    fig = plt.figure(figsize=(W2 * MM, 138 * MM))
     outer = fig.add_gridspec(1, 2, width_ratios=[56, 44], wspace=0.26,
                              left=0.075, right=0.975, top=0.855, bottom=0.075)
     left = outer[0, 0].subgridspec(2, 1, height_ratios=[80, 20], hspace=0.42)
@@ -565,7 +592,7 @@ def fig2():
     axa.plot([0, 1.02], [0, 1.02], ls=(0, (5, 3)), lw=0.7, color="#C9CDD1", zorder=0)
 
     kin = ["classical_md", "tica_ou", "msm_generative", "confrover",
-           "mdgen", "marsfm", "protdyn_dynamics", "iid_equilibrium"]
+           "mdgen", "marsfm", "protdyn_dynamics", "biokinema", "iid_equilibrium"]
     # The reference drew OU/MSM on the diagonal, leaving the right half empty. At their TRUE
     # coordinates they occupy it, so labels are pinned in DATA coordinates to the corridors
     # that are actually free, with a hairline leader back to the marker.
@@ -576,6 +603,7 @@ def fig2():
            "mdgen":          (0.28, 0.095, "left"),
            "marsfm":         (0.15, -0.055, "left"),
            "protdyn_dynamics": (0.015, 0.105, "left"),
+           "biokinema":      (0.60, -0.085, "left"),
            "iid_equilibrium": (1.030, 0.045, "left")}
     rows = []
     for m in kin:
@@ -666,64 +694,71 @@ def fig2():
     plabel(fig, axa, "a", "L2 vs realdyn (main leaderboard)", dx=-0.062, dy=0.032)
 
     # ── b  gate decomposition ──
-    right = outer[0, 1].subgridspec(4, 1, hspace=0.46)
+    right = outer[0, 1].subgridspec(5, 1, hspace=0.72)
     # pre-gate marker uses L3_temporal, the exact statistic realdyn gates on (class B
     # minus the order-invariant anm_disp_w1), so panel b never plots one L3 while the
     # gate consumes another
-    stages = [("L3_temporal", "L3\npre-gate", C["ou"], "s", "white"),
+    stages = [("L3_temporal", "native-task L3\npre-gate", C["ou"], "s", "white"),
               ("L4_valid", "L4\nvalid", C["confrover"], "D", "white"),
               ("realdyn", "realdyn\n(post-gate)", C["ink"], "o", C["ink"])]
     rows_b, axes_b = [], []
-    gate_models = ["confrover", "mdgen", "marsfm", "protdyn_dynamics"]
+    gate_models = ["confrover", "biokinema", "mdgen", "protdyn_dynamics", "marsfm"]
     for i, m in enumerate(gate_models):
-        ax = fig.add_subplot(right[i, 0]); axes_b.append(ax)
-        vals = []
+        ax = fig.add_subplot(right[i, 0])
+        axes_b.append(ax)
         for j, (key, _, col, mk, fc) in enumerate(stages):
             p, lo, hi = ci(m, key)
-            vals.append(p)
-            # the CIs were computed and dumped but never drawn: a gate decomposition without
-            # them invites the reader to over-read the pre-gate/post-gate difference
-            ax.errorbar([j], [p], yerr=[[p - lo], [hi - p]], fmt="none", ecolor=col,
-                        elinewidth=1.0, capsize=1.6, capthick=0.9, zorder=3)
-            ax.plot([j], [p], mk, ms=6.5, mfc=fc, mec=col, mew=1.4, zorder=4)
-            # The model name occupies the upper-left corner of every row. Put all
-            # pre-gate values below their square marker so the four rows use one
-            # grammar and the MDGen value cannot collide with its name.
-            dy = -13 if j == 0 else 11
-            ax.annotate(f"{p:.2f}", (j, p), xytext=(0, dy), textcoords="offset points",
-                        ha="center", va="top" if dy < 0 else "bottom",
+            ax.errorbar([j], [p], yerr=[[p - lo], [hi - p]], fmt="none",
+                        ecolor=col, elinewidth=1.0, capsize=1.6,
+                        capthick=0.9, zorder=3)
+            ax.plot([j], [p], mk, ms=6.5, mfc=fc, mec=col, mew=1.4,
+                    zorder=4)
+            if p >= 0.75:
+                xytext, ha, va = (0, -13), "center", "top"
+            elif p >= 0.55:
+                xytext, ha, va = (10, 0), "left", "center"
+            else:
+                xytext, ha, va = (0, 10), "center", "bottom"
+            ax.annotate(f"{p:.2f}", (j, p), xytext=xytext,
+                        textcoords="offset points", ha=ha, va=va,
                         fontsize=6.6, fontweight="bold", color=C["ink"])
-            rows_b.append({"model": m, "stage": key, "point": p, "lo": lo, "hi": hi})
-        # NO line joining the three stages. A connector reads as a derivation, and the reader
-        # who tries to reconstruct realdyn from the first two points is led into a false
-        # formula: realdyn is a PER-PROTEIN conjunction (this protein passes the majority of
-        # its informative temporal-L3 metrics AND is L4 VALID), not the product of two
-        # population rates. MDGen makes the error obvious on the same panel
-        # (0.49 x 0.15 = 0.074, realdyn 0.11). Three independent markers, no connector.
+            rows_b.append({"model": m, "stage": key, "point": p,
+                           "lo": lo, "hi": hi})
         ax.axhline(0, lw=0.7, ls=(0, (2, 2)), color="#C9CDD1", zorder=0)
-        nlab = "(n = 73)" if m == "confrover" else "(n = 74)" if m == "protdyn_dynamics" else ""
-        ax.text(0.02, 0.91, ROLE[m][0], transform=ax.transAxes, fontsize=7.0,
-                fontweight="bold", va="center")
+        nlab = (
+            "(n = 73)" if m == "confrover"
+            else "(n = 74)" if m == "protdyn_dynamics"
+            else "(n = 81)" if m == "biokinema"
+            else ""
+        )
+        ax.text(0.02, 1.055, ROLE[m][0], transform=ax.transAxes,
+                fontsize=7.0, fontweight="bold", va="bottom", clip_on=False)
         if nlab:
-            # top-RIGHT corner: at x = 0.34 it sat on top of ConfRover's L4 value label
-            ax.text(0.99, 0.91, nlab.strip(), transform=ax.transAxes, fontsize=6.4,
-                    ha="right", va="center", color=C["muted"])
-        ax.set_xlim(-0.42, 2.42); ax.set_ylim(-0.16, 1.02)
+            ax.text(0.99, 1.055, nlab, transform=ax.transAxes, fontsize=6.4,
+                    ha="right", va="bottom", color=C["muted"], clip_on=False)
+        ax.set_xlim(-0.42, 2.42)
+        ax.set_ylim(-0.32, 1.16)
         ax.set_yticks([0.0, 0.3, 0.6])
         ax.set_xticks([0, 1, 2])
-        ax.set_xticklabels([s[1] for s in stages] if i == len(gate_models) - 1 else [],
-                           fontsize=6.4, linespacing=1.25)
-        if m == "marsfm":                      # the reference boxes this panel in red
-            for s in ("left", "bottom"):
-                ax.spines[s].set_visible(False)
-            ax.add_patch(Rectangle((0, 0), 1, 1, transform=ax.transAxes, fill=False,
-                                   ec=C["floor"], lw=1.2, zorder=6, clip_on=False))
-            pre = ci("marsfm", "L3_temporal")[0]      # pre-gate, from the board (no literal)
-            ax.annotate(f"{pre:.2f} → 0.00", (1.32, 0.42), fontsize=7.0,
-                        fontweight="bold", color=C["floor"], ha="left", va="center")
+        ax.set_xticklabels(
+            [s[1] for s in stages] if i == len(gate_models) - 1 else [],
+            fontsize=6.4, linespacing=1.25,
+        )
+        if m == "marsfm":
+            for spine in ("left", "bottom"):
+                ax.spines[spine].set_visible(False)
+            ax.add_patch(Rectangle((0.006, 0.025), 0.988, 0.950,
+                                   transform=ax.transAxes, fill=False,
+                                   ec=C["floor"], lw=1.2, zorder=6,
+                                   clip_on=False))
+            pre = ci("marsfm", "L3_temporal")[0]
+            ax.annotate(f"{pre:.2f} → 0.00", (1.30, 0.66), fontsize=7.0,
+                        fontweight="bold", color=C["floor"],
+                        ha="left", va="center")
     dump("fig2b", rows_b)
 
-    plabel(fig, axes_b[0], "b", "Effect of L4 gating on ordered models", dx=-0.045, dy=0.032)
+    plabel(fig, axes_b[0], "b", "Effect of L4 gating on ordered models",
+           dx=-0.045, dy=0.032)
     fig.legend(handles=[Line2D([0], [0], marker=mk, ms=6.0, mfc=fc, mec=col, mew=1.3,
                                ls="none", label=lab.replace("\n", " "))
                         for _, lab, col, mk, fc in stages],
@@ -822,12 +857,12 @@ def fig3():
         return blended_transform_factory(ax.transAxes, ax.transData)
 
     axa = fig.add_subplot(gs[0, 0])
-    grouped(axa, pep, "Layer-3 class-B pass rate (not the realdyn gate input)")
+    grouped(axa, pep, "Layer-3 class-B pass rate")
     axb = fig.add_subplot(gs[1, 0])
-    grouped(axb, pro, "Layer-3 class-B pass rate (not the realdyn gate input)", l4col=True)
+    grouped(axb, pro, "Layer-3 class-B pass rate", l4col=True)
 
     plabel(fig, axa, "a", "Peptide positive controls", dx=-0.175, dy=0.020,
-           sub="(heavy-atom distances; one peptide system — fraction across its informative metrics)")
+           sub="(heavy-atom distances; one peptide system, fraction across its informative metrics)")
     plabel(fig, axb, "b", "Independent protein datasets", dx=-0.175, dy=0.020,
            sub="(Cα observables; fraction across 82/85 proteins)")
 
@@ -869,7 +904,7 @@ def fig3():
         Line2D([0], [0], marker="o", ms=6, color=C["oracle"], ls="none", label="oracle L3")],
         loc="lower right", bbox_to_anchor=(1.0, 1.02), ncol=3, handletextpad=0.3,
         columnspacing=1.1, fontsize=6.2, title="Score shown", title_fontsize=6.2)
-    plabel(fig, axc, "c", "Specificity control — the same i.i.d. samples", dx=-0.175, dy=0.020)
+    plabel(fig, axc, "c", "Specificity control: the same i.i.d. samples", dx=-0.175, dy=0.020)
 
     dump("fig3ab_pass_rates", rows)
     dump("fig3c_specificity", rows_c)
@@ -881,7 +916,8 @@ def fig4():
     models = ["classical_md", "tica_ou", "msm_generative", "confrover", "iid_equilibrium"]
     SHORT = {"classical_md": "oracle", "tica_ou": "OU", "msm_generative": "MSM",
              "confrover": "ConfRover", "iid_equilibrium": "i.i.d. floor",
-             "mdgen": "MDGen", "marsfm": "MarS-FM", "protdyn_dynamics": "ProTDyn"}
+             "mdgen": "MDGen", "marsfm": "MarS-FM", "protdyn_dynamics": "ProTDyn",
+             "biokinema": "BioKinema"}
     fig = plt.figure(figsize=(W2 * MM, 108 * MM))
     # wspace was 1.00 to make room for a gutter that held c's "full -> clean" numbers AND
     # d's group braces — two panels' annotations sharing one column, so neither read as owned.
@@ -901,8 +937,8 @@ def fig4():
     sweep = {m: [realdyn(pp[m], t) for t in TH] for m in models}
     # ConfRover and the i.i.d. floor both end near 0 at the 0.7 cut, so their direct labels have
     # to be pulled apart by hand; the leader lines keep each tied to its own line.
-    nudge = {"classical_md": 0.0, "tica_ou": 0.075, "msm_generative": 0.135,
-             "confrover": 0.040, "iid_equilibrium": -0.150}
+    nudge = {"classical_md": 0.0, "tica_ou": 0.180, "msm_generative": 0.080,
+             "confrover": 0.010, "iid_equilibrium": -0.150}
     for m in models:
         lab, col, mk, ms = ROLE[m]
         axa.plot(TH, sweep[m], "-", lw=1.4, color=col, zorder=2)
@@ -930,8 +966,8 @@ def fig4():
     # They are the only thing plotted now: one dot per held-out protein, at its true deviation.
     # realdyn is per-protein, so the two heavily L4-gated ordered rows are jackknifed too and
     # shown here (Methods cite MarS-FM 0.000, MDGen 0.011); this is their source-data record.
-    models_b = models + ["mdgen", "marsfm", "protdyn_dynamics"]
-    for m in ("mdgen", "marsfm", "protdyn_dynamics"):
+    models_b = models + ["biokinema", "mdgen", "marsfm", "protdyn_dynamics"]
+    for m in ("biokinema", "mdgen", "marsfm", "protdyn_dynamics"):
         if m not in pp:
             pp[m] = per_protein(m)
     ys = np.arange(len(models_b))[::-1]
@@ -978,28 +1014,32 @@ def fig4():
     plabel(fig, axb, "b", "Leave-one-protein-out (jackknife)", dx=-0.075, dy=0.035)
     dump("fig4b_jackknife", rows_b)
 
-    # c — leakage delta about zero, "full → clean" values at the right
-    clean = set(jload(ROOT / "leakage_audit.json")["clean_for_all"])
-    lk = ["classical_md", "confrover", "iid_equilibrium"]
+    # c — post hoc alignment-screen paired differences with 95% CIs, axis centred on zero.
+    # Plotted on ONE common-coverage protein set so rows are comparable: aggregating
+    # full/screened rates measured on different denominators would not be a paired contrast.
+    st = jload(ROOT / "audits" / "screened_subset_stats_v8_native.json")
+    per = st["paired_bootstrap"]["per_row"]
+    lk = [m for m in ["classical_md", "tica_ou", "msm_generative", "confrover", "mdgen",
+                      "biokinema", "marsfm", "protdyn_dynamics", "iid_equilibrium"]
+          if per.get(m)]
     y2 = np.arange(len(lk))[::-1]
     rows_c = []
     for y, m in zip(y2, lk):
         lab, col, mk, ms = ROLE[m]
-        full = realdyn(pp[m]); cl = realdyn(pp[m], keep=clean)
-        d = cl - full
-        axc.plot([0, d], [y, y], lw=1.4, color=col, zorder=2)
-        axc.plot([d], [y], mk, ms=ms + 1.0, color=col, mec="white", mew=0.7, zorder=4)
-        axc.annotate(f"{full:.3f}  →  {cl:.3f}", (0.041, y), va="center", fontsize=6.6,
-                     color=C["ink"])
-        rows_c.append({"model": m, "full": full, "clean": cl, "delta": d})
-    axc.text(0.041, len(lk) - 0.34, "full  →  clean", fontsize=6.4, fontweight="bold")
+        b = per[m]
+        d, lo, hi = b["mean_diff"], b["ci95_lo"], b["ci95_hi"]
+        axc.plot([lo, hi], [y, y], lw=1.5, color=col, solid_capstyle="butt", zorder=2)
+        axc.plot([d], [y], mk, ms=ms + 0.6, color=col, mec="white", mew=0.7, zorder=4)
+        rows_c.append({"model": m, "paired_diff": d, "ci95_lo": lo, "ci95_hi": hi,
+                       "crosses_zero": b["crosses_zero"]})
     axc.axvline(0, lw=0.8, ls=(0, (3, 2)), color="#9AA0A6", zorder=0)
-    axc.set_yticks(y2); axc.set_yticklabels([SHORT[m] for m in lk], fontsize=6.8)
-    axc.set_xlim(-0.036, 0.105); axc.set_xticks([-0.03, 0, 0.03])
-    axc.spines["bottom"].set_bounds(-0.033, 0.033)
+    axc.set_yticks(y2); axc.set_yticklabels([SHORT[m] for m in lk], fontsize=6.0)
+    axc.set_xlim(-0.10, 0.10); axc.set_xticks([-0.08, -0.04, 0, 0.04, 0.08])
+    axc.set_xticklabels(["−0.08", "−0.04", "0", "+0.04", "+0.08"], fontsize=6.2)
+    axc.spines["bottom"].set_bounds(-0.08, 0.08)
     axc.set_ylim(-0.60, len(lk) - 0.30)
-    axc.set_xlabel("Δ realdyn (clean − full)", fontweight="bold")
-    plabel(fig, axc, "c", "Remove overlap-screen–flagged proteins", dx=-0.070, dy=0.035)
+    axc.set_xlabel("Δ realdyn (screened − full)", fontweight="bold", fontsize=6.6)
+    plabel(fig, axc, "c", "Alignment-screen paired difference (95% CI)", dx=-0.070, dy=0.035)
     dump("fig4c_leakage", rows_c)
 
     # d — replicate choice + selection coupling, grouped with curly braces
@@ -1220,9 +1260,9 @@ def ed1():
 
     # "uniform" asserts the null. The evidence (|rho| <= 0.18, all P >= 0.12, n = 73) only
     # bounds a monotone trend; it cannot demonstrate that the pass rate is flat.
-    plabel(fig, a0, "a", "ConfRover L3 — no detected trend", dx=-0.115, dy=0.030)
-    plabel(fig, b0, "b", "ConfRover L4 — stratified", dx=-0.100, dy=0.030)
-    plabel(fig, o0, "c", "Oracle control — high everywhere", dx=-0.100, dy=0.030)
+    plabel(fig, a0, "a", "ConfRover L3: no detected trend", dx=-0.115, dy=0.030)
+    plabel(fig, b0, "b", "ConfRover L4: stratified", dx=-0.100, dy=0.030)
+    plabel(fig, o0, "c", "Oracle control: high everywhere", dx=-0.100, dy=0.030)
     plabel(fig, c0, "d", "Failure mode: rollout geometry", dx=-0.100, dy=0.055)
     plabel(fig, axm, "e", "Descriptor structure", dx=-0.100, dy=0.055)
     dump("ed_fig1", rows)
@@ -1289,7 +1329,7 @@ def ed2():
     # mechanism but is NOT an input to the verdict. Say so at the top of each column.
     for x0, x1, txt, colr in (
             (0.055, 0.470, "Formal Layer-4 verdict and guardrail", C["l4e"]),
-            (0.560, 0.975, "Independent QC diagnostics — not verdict inputs", "#8A9096")):
+            (0.560, 0.975, "Independent QC diagnostics: not verdict inputs", "#8A9096")):
         fig.text((x0 + x1) / 2, 0.955, txt, ha="center", va="bottom", fontsize=7.0,
                  fontweight="bold", color=colr)
         fig.add_artist(Line2D([x0, x1], [0.945, 0.945], lw=1.1, color=colr,

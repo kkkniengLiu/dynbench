@@ -1,0 +1,173 @@
+{
+  "schema_version": "dynbench-verdict-census-v8",
+  "models": {
+    "classical_md": {
+      "report": "audits\\baselines_v8_native_final\\classical_md_report.json",
+      "n_proteins": 82,
+      "counts": {
+        "DATA-LIMITED": 31,
+        "MODEL-LIMITED": 89,
+        "MODEL-OK": 743,
+        "NA": 10,
+        "SATURATED": 439
+      }
+    },
+    "tica_ou": {
+      "report": "audits\\baselines_v8_native_final\\tica_ou_report.json",
+      "n_proteins": 82,
+      "counts": {
+        "DATA-LIMITED": 31,
+        "MODEL-FAILS": 18,
+        "MODEL-LIMITED": 78,
+        "MODEL-OK": 735,
+        "NA": 18,
+        "SATURATED": 432
+      }
+    },
+    "msm_generative": {
+      "report": "audits\\baselines_v8_native_final\\msm_generative_report.json",
+      "n_proteins": 82,
+      "counts": {
+        "DATA-LIMITED": 31,
+        "MODEL-FAILS": 75,
+        "MODEL-LIMITED": 243,
+        "MODEL-OK": 511,
+        "NA": 18,
+        "SATURATED": 434
+      }
+    },
+    "iid_equilibrium": {
+      "report": "audits\\baselines_v8_native_final\\iid_equilibrium_report.json",
+      "n_proteins": 82,
+      "counts": {
+        "DATA-LIMITED": 31,
+        "MODEL-FAILS": 408,
+        "MODEL-OK": 424,
+        "NA": 10,
+        "SATURATED": 439
+      }
+    },
+    "alphaflow": {
+      "report": "figure1_frozen_v7_candidate\\alphaflow_report.json",
+      "n_proteins": 82,
+      "counts": {
+        "DATA-LIMITED": 8,
+        "MODEL-FAILS": 115,
+        "MODEL-LIMITED": 90,
+        "MODEL-OK": 291,
+        "SATURATED": 234
+      }
+    },
+    "bioemu": {
+      "report": "audits\\bioemu_v8_pair_report.json",
+      "n_proteins": 82,
+      "counts": {
+        "DATA-LIMITED": 8,
+        "MODEL-FAILS": 217,
+        "MODEL-LIMITED": 65,
+        "MODEL-OK": 214,
+        "SATURATED": 234
+      }
+    },
+    "p2dflow": {
+      "report": "audits\\p2dflow_v8_pair_report.json",
+      "n_proteins": 65,
+      "counts": {
+        "DATA-LIMITED": 7,
+        "MODEL-FAILS": 100,
+        "MODEL-LIMITED": 55,
+        "MODEL-OK": 239,
+        "SATURATED": 184
+      }
+    },
+    "str2str": {
+      "report": "audits\\str2str_v8_pair_report.json",
+      "n_proteins": 82,
+      "counts": {
+        "DATA-LIMITED": 8,
+        "MODEL-FAILS": 332,
+        "MODEL-LIMITED": 69,
+        "MODEL-OK": 95,
+        "SATURATED": 234
+      }
+    },
+    "confrover": {
+      "report": "audits\\confrover_v8_physical_pair_report.json",
+      "n_proteins": 73,
+      "counts": {
+        "DATA-LIMITED": 26,
+        "MODEL-FAILS": 163,
+        "MODEL-LIMITED": 227,
+        "MODEL-OK": 330,
+        "NA": 51,
+        "SATURATED": 371
+      }
+    },
+    "mdgen": {
+      "report": "audits\\mdgen_v8_physical_pair_report.json",
+      "n_proteins": 82,
+      "counts": {
+        "DATA-LIMITED": 31,
+        "MODEL-FAILS": 381,
+        "MODEL-LIMITED": 98,
+        "MODEL-OK": 350,
+        "NA": 18,
+        "SATURATED": 434
+      }
+    },
+    "marsfm": {
+      "report": "audits\\marsfm_v8_physical_pair_report.json",
+      "n_proteins": 82,
+      "counts": {
+        "DATA-LIMITED": 17,
+        "MODEL-FAILS": 456,
+        "MODEL-LIMITED": 65,
+        "MODEL-OK": 88,
+        "NA": 232,
+        "SATURATED": 454
+      }
+    },
+    "protdyn": {
+      "report": "audits\\protdyn_v8_physical_pair_report.json",
+      "n_proteins": 74,
+      "counts": {
+        "DATA-LIMITED": 19,
+        "MODEL-FAILS": 512,
+        "MODEL-LIMITED": 33,
+        "MODEL-OK": 111,
+        "NA": 67,
+        "SATURATED": 442
+      }
+    },
+    "biokinema": {
+      "report": "audits\\biokinema_v8_physical_pair_report.json",
+      "n_proteins": 81,
+      "counts": {
+        "DATA-LIMITED": 19,
+        "MODEL-FAILS": 272,
+        "MODEL-LIMITED": 115,
+        "MODEL-OK": 324,
+        "NA": 104,
+        "SATURATED": 462
+      }
+    }
+  },
+  "totals": {
+    "DATA-LIMITED": 267,
+    "MODEL-FAILS": 3049,
+    "MODEL-LIMITED": 1227,
+    "MODEL-OK": 4455,
+    "NA": 528,
+    "SATURATED": 4793
+  },
+  "scored_cells": 13791,
+  "not_applicable_cells": 528,
+  "full_grid_cells": 14319,
+  "non_saturated_scored_cells": 8998,
+  "discriminating_cells": 8731,
+  "layer1_foil_cells": 1031,
+  "saturated_excluding_layer1": 3762,
+  "scored_excluding_layer1": 12760,
+  "saturated_fraction_excluding_layer1": 0.29482758620689653,
+  "alphaFlow_note": "AlphaFlow metric verdicts are carried from v7. Its corrected v8 Layer-4 status is not available and does not enter this metric-cell census."
+}

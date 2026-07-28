@@ -1,0 +1,613 @@
+{
+  "checkpoint": {
+    "bytes": 4162278374,
+    "path": "/home/liukaining/BioKinema/ckpt/BioKinema_CATH+octapeptide_beta0.25.pt",
+    "sha256": "0027239b1b744897c1cd58964b892e90b406b391261a5fb373ae6dff83df1063"
+  },
+  "claim_boundary": "This proves non-single-sequence MSA tensors entered inference for all 81 submissions. It does not prove zero training overlap or biological kinetic fidelity.",
+  "compatibility_patch": {
+    "path": "audits/downstream_closure/biokinema_msa_compat.patch",
+    "scope": "MSA cache-key collision guard plus safe residue/MSA-width bound; no checkpoint or model-architecture changes",
+    "sha256": "6f64f2c0b530bf8269da13ea0a83fc041994200b1fac2e471141d1fbfe2e6718"
+  },
+  "coverage": {
+    "excluded_atlas_ids": [
+      "7aex_A"
+    ],
+    "n_submissions": 81,
+    "n_trajectory_directories": 81
+  },
+  "dirty_worktree": [
+    " M protenix/data/msa_featurizer.py",
+    " M protenix/model/layer_norm/.ninja_deps",
+    " M protenix/model/layer_norm/.ninja_log",
+    "?? protenix/data/msa_featurizer.py.orig_bk",
+    "?? protenix/data/msa_featurizer.py.pre_cachekey"
+  ],
+  "formal_report": {
+    "bytes": 666394,
+    "path": "/data/hdd/liukaining/bk_msa81_report.json",
+    "sha256": "05176fd3614466a616eba95b7511247b859b9ce5160d12678c412408aa709214"
+  },
+  "model": "BioKinema CATH+octapeptide beta=0.25",
+  "msa_evidence": {
+    "all_gt_one": true,
+    "maximum": 12770,
+    "median": 1315,
+    "minimum": 8,
+    "n_equal_one": 0,
+    "n_gt_one": 81
+  },
+  "per_protein": {
+    "5znj_A": {
+      "N_msa": 10889,
+      "log_path": "/data/hdd/liukaining/bk_msa_stage1/logs/5znj_A.log",
+      "log_sha256": "be113f0917f58d646e07ad12f099bd96445cb798029f726d2c437b98aad8d418",
+      "submission_bytes": 6873527,
+      "submission_sha256": "3b56c1dbfa7505d1195a21fe9f6f7c7285ad7b6011a4208631fafad6e499da6e"
+    },
+    "6d7y_A": {
+      "N_msa": 370,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6d7y_A.log",
+      "log_sha256": "83e6b7d407e70abe622f0149ca6ceb16d88425d06a165b0bf669507a455b2241",
+      "submission_bytes": 1165007,
+      "submission_sha256": "7fd97368da2e0e2fc414e0e282727654aa04a0dccc69f7f9234622b1832b0ce8"
+    },
+    "6d7y_B": {
+      "N_msa": 95,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6d7y_B.log",
+      "log_sha256": "8e380e502f45576be30213149e615e74bb43414228edaaa9c6e1f4e337c2a3fd",
+      "submission_bytes": 1880087,
+      "submission_sha256": "d8827754f4ac6b73a391bac894b1fabfc3144d4f25921a02989801654bfa2a4a"
+    },
+    "6e7e_A": {
+      "N_msa": 21,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6e7e_A.log",
+      "log_sha256": "bcf57446a4a1ab32ec37a65a7762711853201ea0bdfb006a39bac7cad6911f6d",
+      "submission_bytes": 2049767,
+      "submission_sha256": "4792bf78f7e41d809a79ad1dd91ce8c341dca7154cb43707f879e261e5bad1fe"
+    },
+    "6gus_A": {
+      "N_msa": 33,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6gus_A.log",
+      "log_sha256": "0563fbc23580537f5e07d6b3320efe3f113ff42237b13a0c2239d8fd589dd32a",
+      "submission_bytes": 1880087,
+      "submission_sha256": "3e03a157ef3d591efb03f4a482813b0c3e881340ccbfabb9f5e21832d23648f6"
+    },
+    "6h49_A": {
+      "N_msa": 3110,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6h49_A.log",
+      "log_sha256": "b2c8da6d81ff089214c123690bc399c22bfce398ac7a87ee033554200d0d4cb0",
+      "submission_bytes": 1904327,
+      "submission_sha256": "a6d304fb0431d8c5b8dccb8bb84ce82e151ce85d76f0d93cf5926f3806f47160"
+    },
+    "6h86_A": {
+      "N_msa": 31,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6h86_A.log",
+      "log_sha256": "61be293148c3b72157d2c60485e5745703bce004c2bb9dfdeed3cde4fb1dc882",
+      "submission_bytes": 1068047,
+      "submission_sha256": "092012eb142202aafd5896301c1f1c9d53caec99363da60a997e79cda2b3c248"
+    },
+    "6iah_A": {
+      "N_msa": 1315,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6iah_A.log",
+      "log_sha256": "76848b3b9b88dbaf2d67ea5739c4bf41ceec6230793de109e4165ec82c82f547",
+      "submission_bytes": 2910287,
+      "submission_sha256": "ab3f1fffcde764e482c0989d76604b9b92ab0acb3eb20c8cbc0429729e35f263"
+    },
+    "6in7_A": {
+      "N_msa": 2495,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6in7_A.log",
+      "log_sha256": "35ded88f97ec05ea19015b83f79f50abd638b942125bbb8fa4005a31d4344de3",
+      "submission_bytes": 983207,
+      "submission_sha256": "d7d59d652378286731f9dc2b7cab482297f881274f4632593dfb5134fd7c7228"
+    },
+    "6j56_A": {
+      "N_msa": 225,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6j56_A.log",
+      "log_sha256": "cb9b66f61056772514918c2c06d63573ba44c39e2a417507bd7a11da32615769",
+      "submission_bytes": 1564967,
+      "submission_sha256": "2ebf66c99a73f6d818bc8b7fedf541da817b766f41ef2f8828636f5f3f4fb2a4"
+    },
+    "6jpt_A": {
+      "N_msa": 599,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6jpt_A.log",
+      "log_sha256": "30e3d403fe7dfe16ef4daa321cde38eded99fc42acc1363abc1f6a4974942ce2",
+      "submission_bytes": 1480127,
+      "submission_sha256": "aa7e89ed6d75275dfce1d16347705552b20c718b7ca92c09fa7055450d01162d"
+    },
+    "6jv8_A": {
+      "N_msa": 133,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6jv8_A.log",
+      "log_sha256": "7973668cfc84f1aae83a553e770e9b878a4d06aa5c0dde23df69b581db62c1a6",
+      "submission_bytes": 922607,
+      "submission_sha256": "46f7592cf35abdcae4a296025b197683a5693a837f169fd06077f7d99c68a4b2"
+    },
+    "6jwh_A": {
+      "N_msa": 948,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6jwh_A.log",
+      "log_sha256": "40a09b3c124d43d3b54d0ba2d83e3f90074d7ff2d89ffd5d96aa48560e949cd4",
+      "submission_bytes": 5734247,
+      "submission_sha256": "a8fe69c3ee4a75d4ef739a12156629f895f530d82b888e9060e540b15cecdda0"
+    },
+    "6kty_A": {
+      "N_msa": 2001,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6kty_A.log",
+      "log_sha256": "8da02c956533fd7b0514fa63957ef625a5d9ed13091268f5671e2d0d6dc6e9b0",
+      "submission_bytes": 2377007,
+      "submission_sha256": "26a54772325153ddcbe338482bde466e97de44cc725223e27116bbb3ac8e3830"
+    },
+    "6l34_A": {
+      "N_msa": 4633,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6l34_A.log",
+      "log_sha256": "96a2e7eb367e2703c697b99908370eeb208b921525241f032d42f9b5cca58c57",
+      "submission_bytes": 825647,
+      "submission_sha256": "eb00c7ebb1ffdbc50ec972d68d1f5bdd8888073a458b2e381cc3fbc10192466b"
+    },
+    "6l3r_E": {
+      "N_msa": 9757,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6l3r_E.log",
+      "log_sha256": "165d97f66b9a8fbe27b79a0700d3553412cfa9050fc6213c1b36347b3ea7a8e0",
+      "submission_bytes": 8109767,
+      "submission_sha256": "c002b7f1dd6aad752519539c1bea02d55884c23f0500c56ae7e30a99270126e1"
+    },
+    "6l4l_A": {
+      "N_msa": 271,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6l4l_A.log",
+      "log_sha256": "2da6a8f8049efbda46ea12499b97bc4622d5da52606dd9349ad13d23ec42b415",
+      "submission_bytes": 3407207,
+      "submission_sha256": "ad803398196334b9dc5ce7ddcf53f83bceedc317c288885240983adeb0700f48"
+    },
+    "6l4p_B": {
+      "N_msa": 4141,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6l4p_B.log",
+      "log_sha256": "8950dee346ad4436513796905a5bbe139d78a661898fb1e3878b5833efe9c87a",
+      "submission_bytes": 1758887,
+      "submission_sha256": "152f5e71df828d0b697bd0a2b404edc29203a8ae73d1b8d363a07a294839b9a9"
+    },
+    "6l8s_A": {
+      "N_msa": 1093,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6l8s_A.log",
+      "log_sha256": "686afd19b7732fd92e2bb656e053dadcee66577a271c9f0a8065f0c469cd1c35",
+      "submission_bytes": 7879487,
+      "submission_sha256": "f671f525423b13979e762bd22cb2dd7af504bad0ef4a491664cd3532bf7473c4"
+    },
+    "6lrd_A": {
+      "N_msa": 7818,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6lrd_A.log",
+      "log_sha256": "217ca6eb77c91d1e661329eee02773263d770e9683b5a1edc0c6ba842a7ccfef",
+      "submission_bytes": 8546087,
+      "submission_sha256": "954f9846657d0b57940f28edef34860bccd1c3891734167a901f47931ea21d3b"
+    },
+    "6lus_A": {
+      "N_msa": 9,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6lus_A.log",
+      "log_sha256": "37c6212cbd31c232c8642d3b9c2154a35896f86722c6ab78dc03b958f2347328",
+      "submission_bytes": 1613447,
+      "submission_sha256": "13feb3f5eec277624d210873882aa6f5ce380daaf1d0893b0835a5de25d5298b"
+    },
+    "6ndw_B": {
+      "N_msa": 818,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6ndw_B.log",
+      "log_sha256": "0e6d87a631062437c4a480d2dda6ef4350aae3b5e7b561287747681459c07dde",
+      "submission_bytes": 2158847,
+      "submission_sha256": "6f400ff05a8d8e3775e10bd3d4cf9ed27cf126db5c620c1c8b955fc0b170cdc6"
+    },
+    "6nl2_A": {
+      "N_msa": 1204,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6nl2_A.log",
+      "log_sha256": "02da06c7f502eee30ed05e60f76eff492efe26365b05a9bb97db6407300bc25b",
+      "submission_bytes": 7200767,
+      "submission_sha256": "7326b58f49afb7f55b7d3bd852e5e124ad626b0592dc57c5a2a7d5f3662c2e16"
+    },
+    "6o2v_A": {
+      "N_msa": 1226,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6o2v_A.log",
+      "log_sha256": "b0ca9f4a3b00fef1e99c029ce69da2c0b4ac990f90f067a3b13bd15e8a0c34bc",
+      "submission_bytes": 1637687,
+      "submission_sha256": "f6f1b3777b937e7f8c32f1358e65944d232e1653d3b42ef5e646065159f250bf"
+    },
+    "6o6y_A": {
+      "N_msa": 74,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6o6y_A.log",
+      "log_sha256": "5b3032df993e3d80bc056140a301c2c9e2ea159ef69acb9e646010ab0d6a4258",
+      "submission_bytes": 5334287,
+      "submission_sha256": "2d8df42bebcf0992ca45b70d249f291cdf680bb9811f12148d62ee4928580c0a"
+    },
+    "6odd_B": {
+      "N_msa": 2900,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6odd_B.log",
+      "log_sha256": "7099f45bd0d5e6bb702b702ab6ea26d53f42025a09c77396fcbd1bef6f025dba",
+      "submission_bytes": 898367,
+      "submission_sha256": "9ab16eaade24997aee0a82e3d8c11ae77ebf501bac9335f3cb02963a9126b606"
+    },
+    "6okd_C": {
+      "N_msa": 1014,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6okd_C.log",
+      "log_sha256": "ef373005c2fe1ea946bf7d692fe420e2477e1b6025bb05a62a82a7928f6b9fb0",
+      "submission_bytes": 619607,
+      "submission_sha256": "befd5ffb5b90402788be5b695864def9802f91fc08ca3a810aeb9374786024cf"
+    },
+    "6ono_C": {
+      "N_msa": 7373,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6ono_C.log",
+      "log_sha256": "98aa1dc85902b8f29a08471c4dc49bfb1c5eacca6fd57aa08a80a4bdf7c914b8",
+      "submission_bytes": 922607,
+      "submission_sha256": "102819d9280c4a4079fa0952d4493ce5df3de6158dd893c74df6b924d68c87de"
+    },
+    "6ovk_R": {
+      "N_msa": 4658,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6ovk_R.log",
+      "log_sha256": "5b520afb967b95ffc00edf0058cd48eb5faa713c840f722b05bcbb45c79c3245",
+      "submission_bytes": 2655767,
+      "submission_sha256": "8e33e07caebaf0fa1cafbf8800066dad702c7259719c61905943c6e59af53421"
+    },
+    "6oz1_A": {
+      "N_msa": 1063,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6oz1_A.log",
+      "log_sha256": "886c42755af0f10d1a368989addd4f753c18cf62f3d2d0683ec211582f46914c",
+      "submission_bytes": 7794647,
+      "submission_sha256": "b13240b5702f341849bef64040ee01d2b6231b10a9c47f6c0771867186e8dcee"
+    },
+    "6p5h_A": {
+      "N_msa": 22,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6p5h_A.log",
+      "log_sha256": "75839dfc5a0c4139b9f684e17cb3aebe46a04863341bdaa516871550c2b8af14",
+      "submission_bytes": 1274087,
+      "submission_sha256": "a9afde2a1ec304d87bf28c8a2e7b93e53295152a310e03ec7bf17bc0d6bdf010"
+    },
+    "6p5x_B": {
+      "N_msa": 12770,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6p5x_B.log",
+      "log_sha256": "f0649975d11466e2c6a3a0465a34ab85a140eb99734d64bfed0073af7e8e1010",
+      "submission_bytes": 5540327,
+      "submission_sha256": "e294bc328dc33256ce397f5e8456752a5dec3f16d5c01de6032fea1ba9c47b61"
+    },
+    "6pce_B": {
+      "N_msa": 1963,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6pce_B.log",
+      "log_sha256": "636eb209c3e864769d3479fcbdffee6bb81a402337da1be5bd74da400e02a16d",
+      "submission_bytes": 849887,
+      "submission_sha256": "a7808157284cb2a342bd3841f138a1350db46fa3163b62d018b833fc6dfce8c4"
+    },
+    "6pnv_A": {
+      "N_msa": 3647,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6pnv_A.log",
+      "log_sha256": "bf298a9d543a8fbd3f105cb6d9b5fb44823b5f023b98fab3ae25eaff32336b2e",
+      "submission_bytes": 4982807,
+      "submission_sha256": "949584ca6e70a0abe4974e70146d777674f08d7e05f57b42605f99bd92499a1e"
+    },
+    "6pxz_B": {
+      "N_msa": 471,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6pxz_B.log",
+      "log_sha256": "a50070f441a4cfe1b335d08725670487397642562cdb4ec7a1f98bd70c07b3dc",
+      "submission_bytes": 1261967,
+      "submission_sha256": "05c3bc7eaf17a11cf716061188c16febbb92ea91fd3f3237d613f23ba93c3314"
+    },
+    "6q10_A": {
+      "N_msa": 1109,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6q10_A.log",
+      "log_sha256": "d6213fb5b66aaab39840303a88dd72518a46c111df041f2af07b53673249f69d",
+      "submission_bytes": 1880087,
+      "submission_sha256": "86d92145cc3a0f17b55e2ceb99e559d0c4a0e74ac47015c01a320cf0ae023c23"
+    },
+    "6q9c_A": {
+      "N_msa": 4475,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6q9c_A.log",
+      "log_sha256": "96d15d5d5a396be51db4be43230a03132efaab5b1461437abddb1dcf77c38098",
+      "submission_bytes": 1880087,
+      "submission_sha256": "f6702206c0e12b9b3f344f2847035d767ccd6048299698ae5c8a19423d315a04"
+    },
+    "6q9c_B": {
+      "N_msa": 12132,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6q9c_B.log",
+      "log_sha256": "d685eb915caab6c83b9b69763b60d7ae8f02e2bffa89108a8691ca730066703b",
+      "submission_bytes": 5067647,
+      "submission_sha256": "77f72166d97032aea36c88420a532a5144e31c42a6f91f2a3b4c98afcced517f"
+    },
+    "6qj0_A": {
+      "N_msa": 6282,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6qj0_A.log",
+      "log_sha256": "9751a6c003c1ec179509fcb28985383d7d95d38b1e023449ef233645f482001e",
+      "submission_bytes": 4994927,
+      "submission_sha256": "6c5b44a4bef0bd67f5a6f694609167907c9870a2a56fc67dfe5afb718ae413ba"
+    },
+    "6ro6_A": {
+      "N_msa": 456,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6ro6_A.log",
+      "log_sha256": "def7ccad56b751a64002bbd4e32bd7d186140c76eb21b30acaad0001103d4df0",
+      "submission_bytes": 704447,
+      "submission_sha256": "7cd267781181003df631225569ab23ad0adb4da7e92d0189722fa093995451c5"
+    },
+    "6rrv_A": {
+      "N_msa": 10,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6rrv_A.log",
+      "log_sha256": "a2aa84b4028f69e0ecb80f6a089c955eb156695461b41ad3c4b590fad0a59e48",
+      "submission_bytes": 1540727,
+      "submission_sha256": "efbada4385ceec1ff2a98816c7f6004e177abc9ba2e0658cc5739314cdf16f35"
+    },
+    "6rwt_A": {
+      "N_msa": 3721,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6rwt_A.log",
+      "log_sha256": "c897d8a96720f157d3158fb5b345e326237352795acfbcfe89ef9934babfa6de",
+      "submission_bytes": 2231567,
+      "submission_sha256": "792c06f4329d657dbe44714b4ffe883ec29c7b99b3ae26c16ec8c3702eef7a38"
+    },
+    "6sms_A": {
+      "N_msa": 342,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6sms_A.log",
+      "log_sha256": "5593d0c8ee6cefb5cefb9e2e1c37f58068de2d7ec2bfeb69eab41f70ee7acd4b",
+      "submission_bytes": 8776367,
+      "submission_sha256": "3f8ac9e1e1ce8a12f62dd1714b70facbf1a1b481c3f5d488132d01dcc3468c23"
+    },
+    "6tgk_C": {
+      "N_msa": 5915,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6tgk_C.log",
+      "log_sha256": "42c072b3f6db640cb827b053fa77cfa1df302475093347b23ef9d929cbb4b175",
+      "submission_bytes": 1274087,
+      "submission_sha256": "9b0022a472cffc0d3513784c4d83b2e49f8a29cba4014db4d553abeb702304cb"
+    },
+    "6tly_A": {
+      "N_msa": 3395,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6tly_A.log",
+      "log_sha256": "954a22682a3c9d2c68a5e358b0730131f7e947ad7826aa3598003b203ad88367",
+      "submission_bytes": 1201367,
+      "submission_sha256": "444fc1989248f5f1b809798dad50dcd5c538159e1ea3e4f5ecaba70a7e6d883f"
+    },
+    "6uof_A": {
+      "N_msa": 3983,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6uof_A.log",
+      "log_sha256": "b23e3233877ef81f144a3ed10cecc1c0ba57f59e1f5c7221e8444dbe48725475",
+      "submission_bytes": 1443767,
+      "submission_sha256": "7a1007256a33fac66daba3329387a324634fbcaf5a72b6ad997eda62ba99c759"
+    },
+    "6vjg_A": {
+      "N_msa": 767,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6vjg_A.log",
+      "log_sha256": "2d08c686f8c0795a36a13add75a8708ea8cd2a67aa4fb63a69a34bec630268ec",
+      "submission_bytes": 1334687,
+      "submission_sha256": "bf78ca28180be48f51d857ff917a3edb3ffd63223a39ee3802a297d98b20b753"
+    },
+    "6xb3_H": {
+      "N_msa": 61,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6xb3_H.log",
+      "log_sha256": "800b2c3843ea23bdc6b122c53f5477907e22f7f6e21f9d9ff3abcd6c1e5a83b1",
+      "submission_bytes": 2922407,
+      "submission_sha256": "8338b86510764706da1004f412fe80a9a75f54a88fe0c2aac1d30d6c02d4a191"
+    },
+    "6xds_A": {
+      "N_msa": 2544,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6xds_A.log",
+      "log_sha256": "f27fd8a7e3079494d0b1f56d5ffd436f804f95e4f1268ee656f43e9db9185497",
+      "submission_bytes": 5964527,
+      "submission_sha256": "072afc0d3cdcb17a85776f7419774e5084ae8237ebd067db5db322079edde1a1"
+    },
+    "6xrx_A": {
+      "N_msa": 2596,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6xrx_A.log",
+      "log_sha256": "2e4e17f279508d00343bf7ef00b29f2f05817973d4bc3ebe4220e218589617ab",
+      "submission_bytes": 6715967,
+      "submission_sha256": "6ff6ba1b23f877fc79ccaf682d8bb9b7a381f43b18a0e54ba71cce2a0a6f9a78"
+    },
+    "6y2x_A": {
+      "N_msa": 2758,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6y2x_A.log",
+      "log_sha256": "3532655d524dd5f4f34a753d7a4894253cb15cadc26c23441bf0b5809f7ff28b",
+      "submission_bytes": 2849687,
+      "submission_sha256": "39b3964307a4af2c922343296e6f056a80d3409382dd95cf92540ff43417aca5"
+    },
+    "6yhu_B": {
+      "N_msa": 55,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6yhu_B.log",
+      "log_sha256": "f734c598a9dd07db960c458f73fa4252ea96f0de8d2649ea8d2803be45e88181",
+      "submission_bytes": 1419527,
+      "submission_sha256": "5ccb6ce4190fb954a43b0ff67eaa0883dcd361e290f9cc531f878fc6ffbe6305"
+    },
+    "6ypi_A": {
+      "N_msa": 214,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6ypi_A.log",
+      "log_sha256": "6986f19cd3b7398f5206e68f7fac3d3588509c9a252b5e801671b82ade2d75c2",
+      "submission_bytes": 1177127,
+      "submission_sha256": "460c294396a4e59c961c2a6ba1d64fd7cfc6ccc838926894ee36b4a2679fa5d7"
+    },
+    "6zsl_B": {
+      "N_msa": 1909,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/6zsl_B.log",
+      "log_sha256": "106a03d82e34050c694f080d5290c42a9f0969100074cff32af2565f71d23c7f",
+      "submission_bytes": 7309847,
+      "submission_sha256": "f2672533e621cebbc7eb630186ef2441e509f406b3e45decde47dd5e7352117b"
+    },
+    "7a66_B": {
+      "N_msa": 355,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/7a66_B.log",
+      "log_sha256": "bb6940a6444815b8ebbac744bce4bbabe10aaf044e7933c7f4e87acb601ff4e2",
+      "submission_bytes": 1043807,
+      "submission_sha256": "989db9da3f3e439e130053f4353b77d653d0c9fc4d63995f991925c5edd228be"
+    },
+    "7aqx_A": {
+      "N_msa": 62,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/7aqx_A.log",
+      "log_sha256": "101b5fb814676b21a09d6e2f1ff5ac9432b873523ef151091d3a57a424a59c6e",
+      "submission_bytes": 4413167,
+      "submission_sha256": "0944f57609e6ed8cb5b5b5f2c54acf2e08dcf4ee5b55971594940cf2f427f720"
+    },
+    "7asg_A": {
+      "N_msa": 11399,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/7asg_A.log",
+      "log_sha256": "14fecec3b8a13730901813bf07e4c4e75f96e48df41599c874ff269e6134aef2",
+      "submission_bytes": 7200767,
+      "submission_sha256": "0de94369d5d1a1033471ebf7a6066a6d2ae6da6e6a95fe1629f721671fa8dc40"
+    },
+    "7buy_A": {
+      "N_msa": 61,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/7buy_A.log",
+      "log_sha256": "fd11c2dc9d8790a9a8a4e4a7f1213426d5db2b7e0079b979ba686f44ae130449",
+      "submission_bytes": 3710207,
+      "submission_sha256": "a136c3f892e41459b7d2a678c343f46aa935f51db8c27754742d6b447e7e7d0b"
+    },
+    "7bwf_B": {
+      "N_msa": 3444,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/7bwf_B.log",
+      "log_sha256": "cc8e3abf234e29918b848bf320db0d9f885b62d4329a9ea36c12c3aca9d8cefb",
+      "submission_bytes": 1116527,
+      "submission_sha256": "fcfd29d3a7063d0b1a497094bc1559b1e404c854fa78e276ff92ec7fc994deb0"
+    },
+    "7c45_A": {
+      "N_msa": 438,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/7c45_A.log",
+      "log_sha256": "5401c2995281a7f8b64d9a385dbb661382ebc964900b208f6b5a9b38e5e26528",
+      "submission_bytes": 3661727,
+      "submission_sha256": "ca386b094a1d2c193f2b08eb7909016a3402cb60fbe6d1bb76db458f840e8c55"
+    },
+    "7dmn_A": {
+      "N_msa": 48,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/7dmn_A.log",
+      "log_sha256": "ed94f3ecb21f62f756a1d34592b976cfcd860916dd31c4e9c6c317d783f3751f",
+      "submission_bytes": 4570727,
+      "submission_sha256": "030e1c2b04d240e3aec97c382db4d3b6524a0dbad7f01e9644a091193c7d4ecc"
+    },
+    "7e2s_A": {
+      "N_msa": 1625,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/7e2s_A.log",
+      "log_sha256": "e5f65af5e6a7db2750e2bd4f3d3e4b65c20f63af642f8d70cd800e6cfc270b22",
+      "submission_bytes": 2825447,
+      "submission_sha256": "8828aa749b9ded35a439ce7ca5f906ec2fca260c718a2ac0a6977c684cd456a7"
+    },
+    "7ead_A": {
+      "N_msa": 4158,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/7ead_A.log",
+      "log_sha256": "90f8a6c0a9f6c14cfc8c6e907cc4533d4f7cf4404ef3e500c6b25f40b7fbf4b8",
+      "submission_bytes": 1637687,
+      "submission_sha256": "e79d4aa5788b7da4b4546221aaec3a68f50534ee937ab428e2f2bf15f6eeefb3"
+    },
+    "7ec1_A": {
+      "N_msa": 1965,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/7ec1_A.log",
+      "log_sha256": "ab56b08eb87b2d48063fb7c340c16aae2b03d6c58bd3579125e6022a41c49cce",
+      "submission_bytes": 6122087,
+      "submission_sha256": "347391544775e7fd0542d4f4bdf5d4732236d9c8fec3fe76e067ba3d904babae"
+    },
+    "7jfl_C": {
+      "N_msa": 243,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/7jfl_C.log",
+      "log_sha256": "2a229be245134f6ea9076d4858e3df039e62b16d5e5011bc91582bccf91bf7c7",
+      "submission_bytes": 571127,
+      "submission_sha256": "a4903ad953fa500cc257cde63bea9bf66ef1b25ca5856dd22635d055d222c3d5"
+    },
+    "7jrq_A": {
+      "N_msa": 52,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/7jrq_A.log",
+      "log_sha256": "2fbc704b2e0cc0d8cb66d0248957309e4339233af68165dd490abe544c42a1ec",
+      "submission_bytes": 1589207,
+      "submission_sha256": "817586b11a69bbfcb56774b328c53e09cf5462905858528a1cddb7c5318bd633"
+    },
+    "7k7p_B": {
+      "N_msa": 8,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/7k7p_B.log",
+      "log_sha256": "9c05d5b8feb84d97a92ac5bc916459358496dc99cb74046f181db5b7debab9c1",
+      "submission_bytes": 1431647,
+      "submission_sha256": "c62ce6330f6eff1af0c432d2e9edd431c42e2810c1d9bea0f36beca0b8ba933d"
+    },
+    "7la6_A": {
+      "N_msa": 81,
+      "log_path": "/data/hdd/liukaining/bk_msa_stage1/logs/7la6_A.log",
+      "log_sha256": "2505151c31ecb9f32b282579f77473fc2b45e0af53535a52c97ce0dbd5810560",
+      "submission_bytes": 2680007,
+      "submission_sha256": "7ad52fef198e587c1889df33dd7feb825c621bce659478e51238cb879c761cf7"
+    },
+    "7lao_A": {
+      "N_msa": 2955,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/7lao_A.log",
+      "log_sha256": "46781f15ad6098c10ad939ee3d3fcd8baed8ee80f739958e066a8660c93349ff",
+      "submission_bytes": 3286007,
+      "submission_sha256": "b69b6aabeb049903302803388c85a5dedf0c17f5add01fe2271388b6cfd4cedb"
+    },
+    "7lp1_A": {
+      "N_msa": 9267,
+      "log_path": "/data/hdd/liukaining/bk_msa_stage1/logs/7lp1_A.log",
+      "log_sha256": "48460723417963912070fa9e3dbeb1d915cb1bbdbf9cea06a1b876adfb2630ad",
+      "submission_bytes": 474167,
+      "submission_sha256": "31148584d635ed92c246b28f8479834a9389f0493ff9f02484630465fa3f06c6"
+    },
+    "7mf4_A": {
+      "N_msa": 7662,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/7mf4_A.log",
+      "log_sha256": "f78f0c7e2d0da05a48c04d0831840d5748b440f94edd84ef1e69e2d2e48de0ee",
+      "submission_bytes": 6715967,
+      "submission_sha256": "3b527d2c080e012f3f2e2678080e413f843110d9e85316dccfc9471e964ebd39"
+    },
+    "7n0j_E": {
+      "N_msa": 239,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/7n0j_E.log",
+      "log_sha256": "aa001f41808dc30357e3fd3c8bbc9bb93da7e0c04f100d1b52b74d7c7afaf452",
+      "submission_bytes": 1225607,
+      "submission_sha256": "fcbfa8be8c85c95d1a2defeb90053bb3da4b09fcc5c88bc6814a2189bfa1ef7a"
+    },
+    "7ned_A": {
+      "N_msa": 8241,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/7ned_A.log",
+      "log_sha256": "7a72dee69785331600f74920d1e9038f411aa7b9984b658854ddd3bdaf9b3f40",
+      "submission_bytes": 6619007,
+      "submission_sha256": "f3b3188ac9f0ea7a1d5e7376e1e28a013e2735b61091fdfa670f55f052f8c706"
+    },
+    "7nmq_A": {
+      "N_msa": 54,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/7nmq_A.log",
+      "log_sha256": "0731aacee6228f925f8494d828199ec425dc4da86c1b93065dfe6b7897c3fc84",
+      "submission_bytes": 4425287,
+      "submission_sha256": "e86141a69a82a1a4d4dfe4e8148d67b8fe50b44d94dfaf21bf1e04ae0ea545f8"
+    },
+    "7onn_A": {
+      "N_msa": 6213,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/7onn_A.log",
+      "log_sha256": "e97690852938235924c1f735216b56453226a7fdfd2db314abd96cd8bcee7d39",
+      "submission_bytes": 4970687,
+      "submission_sha256": "6a2ab86f1f55aaac513920dd8572ef0d9a8dc90167c1b7b80949dfc40c56a73f"
+    },
+    "7p41_D": {
+      "N_msa": 7296,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/7p41_D.log",
+      "log_sha256": "75d19a3089078fee77f208f29a49d3d36b7c9140989b243f6ae5886fa9d4f401",
+      "submission_bytes": 5431247,
+      "submission_sha256": "27ed580f4f826873500cff9c28d3fdb291a48da39de34f33195c24798e1bbfa9"
+    },
+    "7p46_A": {
+      "N_msa": 8056,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/7p46_A.log",
+      "log_sha256": "0ca3edcd8094eba508c0c90bc86b9cdf6943b9a853469431cd498aa71a1df1b6",
+      "submission_bytes": 3419327,
+      "submission_sha256": "b37870e148d894dde3466fa541d74ba9208b34cbe5733867012825924d6fe13f"
+    },
+    "7qsu_A": {
+      "N_msa": 1935,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/7qsu_A.log",
+      "log_sha256": "7dcec46283e4d8c3e965ec1a9d88246f03e8fb34f3f1d3e5f09ae3e983fd0a10",
+      "submission_bytes": 4534367,
+      "submission_sha256": "908585959262e1665f18844688b35419441e5d41f6fc9d94fdfebb655a60bba3"
+    },
+    "7rm7_A": {
+      "N_msa": 6610,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/7rm7_A.log",
+      "log_sha256": "bf09b91295d7ea62e471fbc169e9ad8dd87de36e003eaf4830391ea4453566aa",
+      "submission_bytes": 2764847,
+      "submission_sha256": "5a71f144707c164234a4beb41d12293884ed66e7477df8af6e12d76c8cf5d532"
+    },
+    "7s86_A": {
+      "N_msa": 1002,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/7s86_A.log",
+      "log_sha256": "44146bd2b5e1288e109b20f29ad321062cb99fe9ce73fd1f9ee26372e0fabd43",
+      "submission_bytes": 1201367,
+      "submission_sha256": "dec59b5ef45d7255ed4a2b56c86f80b4c7b8c25ecf2517c327220c33afb37489"
+    },
+    "7wab_A": {
+      "N_msa": 1698,
+      "log_path": "/data/hdd/liukaining/bk_msa81_out/logs/7wab_A.log",
+      "log_sha256": "8fadb48cf08f1800823447136dcdba6fa71648db57e8c06a0919d85cf8e131dd",
+      "submission_bytes": 5867567,
+      "submission_sha256": "02de9ad0cef2c11aa1a14c07fa83f5bc8e4327e71429e2d29ecdc4f297be6760"
+    }
+  },
+  "schema_version": "biokinema-intended-msa-provenance-v1",
+  "source_commit": "62109dd49b325a7d9a22357303220c5f2b302b48",
+  "submission_set_sha256": "6724e7220a8ab1fc658c98778df121a23c14aacacd6feaf19c0ac69e079e9cb5"
+}
