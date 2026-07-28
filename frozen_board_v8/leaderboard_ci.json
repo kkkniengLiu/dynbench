@@ -1,0 +1,446 @@
+{
+ "classical_md": {
+  "L2": {
+   "point": 0.881,
+   "lo": 0.85,
+   "hi": 0.909
+  },
+  "L3": {
+   "point": 0.842,
+   "lo": 0.801,
+   "hi": 0.878
+  },
+  "L3_temporal": {
+   "point": 0.825,
+   "lo": 0.784,
+   "hi": 0.863
+  },
+  "L4_valid": {
+   "point": 1.0,
+   "lo": 1.0,
+   "hi": 1.0
+  },
+  "gap": {
+   "point": 0.039,
+   "lo": -0.011,
+   "hi": 0.088
+  },
+  "realdyn": {
+   "point": 0.951,
+   "lo": 0.89,
+   "hi": 0.988
+  },
+  "realdyn_excl_data_limited": {
+   "point": 0.976,
+   "lo": 0.939,
+   "hi": 1.0
+  }
+ },
+ "tica_ou": {
+  "L2": {
+   "point": 0.845,
+   "lo": 0.809,
+   "hi": 0.88
+  },
+  "L3": {
+   "point": 0.86,
+   "lo": 0.827,
+   "hi": 0.891
+  },
+  "L3_temporal": {
+   "point": 0.846,
+   "lo": 0.812,
+   "hi": 0.883
+  },
+  "L4_valid": {
+   "point": 0.378,
+   "lo": 0.28,
+   "hi": 0.488
+  },
+  "gap": {
+   "point": -0.014,
+   "lo": -0.057,
+   "hi": 0.027
+  },
+  "realdyn": {
+   "point": 0.378,
+   "lo": 0.28,
+   "hi": 0.488
+  },
+  "realdyn_excl_data_limited": {
+   "point": 0.378,
+   "lo": 0.28,
+   "hi": 0.488
+  }
+ },
+ "msm_generative": {
+  "L2": {
+   "point": 0.81,
+   "lo": 0.764,
+   "hi": 0.858
+  },
+  "L3": {
+   "point": 0.381,
+   "lo": 0.328,
+   "hi": 0.438
+  },
+  "L3_temporal": {
+   "point": 0.295,
+   "lo": 0.234,
+   "hi": 0.357
+  },
+  "L4_valid": {
+   "point": 1.0,
+   "lo": 1.0,
+   "hi": 1.0
+  },
+  "gap": {
+   "point": 0.429,
+   "lo": 0.374,
+   "hi": 0.486
+  },
+  "realdyn": {
+   "point": 0.317,
+   "lo": 0.22,
+   "hi": 0.427
+  },
+  "realdyn_excl_data_limited": {
+   "point": 0.341,
+   "lo": 0.232,
+   "hi": 0.451
+  }
+ },
+ "iid_equilibrium": {
+  "L2": {
+   "point": 0.993,
+   "lo": 0.984,
+   "hi": 1.0
+  },
+  "L3": {
+   "point": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "L3_temporal": {
+   "point": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "L4_valid": {
+   "point": 1.0,
+   "lo": 1.0,
+   "hi": 1.0
+  },
+  "gap": {
+   "point": 0.993,
+   "lo": 0.984,
+   "hi": 1.0
+  },
+  "realdyn": {
+   "point": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "realdyn_excl_data_limited": {
+   "point": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  }
+ },
+ "bioemu": {
+  "L2": {
+   "point": 0.48,
+   "lo": 0.424,
+   "hi": 0.539
+  },
+  "L3": {
+   "point": 0.117,
+   "lo": 0.053,
+   "hi": 0.19
+  },
+  "L3_temporal": {
+   "point": null,
+   "lo": null,
+   "hi": null
+  },
+  "L4_valid": {
+   "point": 0.707,
+   "lo": 0.61,
+   "hi": 0.817
+  },
+  "gap": {
+   "point": 0.363,
+   "lo": 0.284,
+   "hi": 0.438
+  },
+  "realdyn": {
+   "point": null,
+   "lo": null,
+   "hi": null
+  },
+  "realdyn_excl_data_limited": {
+   "point": null,
+   "lo": null,
+   "hi": null
+  }
+ },
+ "p2dflow": {
+  "L2": {
+   "point": 0.68,
+   "lo": 0.613,
+   "hi": 0.746
+  },
+  "L3": {
+   "point": 0.117,
+   "lo": 0.047,
+   "hi": 0.21
+  },
+  "L3_temporal": {
+   "point": null,
+   "lo": null,
+   "hi": null
+  },
+  "L4_valid": {
+   "point": 0.923,
+   "lo": 0.846,
+   "hi": 0.985
+  },
+  "gap": {
+   "point": 0.564,
+   "lo": 0.443,
+   "hi": 0.68
+  },
+  "realdyn": {
+   "point": null,
+   "lo": null,
+   "hi": null
+  },
+  "realdyn_excl_data_limited": {
+   "point": null,
+   "lo": null,
+   "hi": null
+  }
+ },
+ "str2str": {
+  "L2": {
+   "point": 0.22,
+   "lo": 0.192,
+   "hi": 0.25
+  },
+  "L3": {
+   "point": 0.013,
+   "lo": 0.0,
+   "hi": 0.04
+  },
+  "L3_temporal": {
+   "point": null,
+   "lo": null,
+   "hi": null
+  },
+  "L4_valid": {
+   "point": 0.159,
+   "lo": 0.085,
+   "hi": 0.244
+  },
+  "gap": {
+   "point": 0.207,
+   "lo": 0.172,
+   "hi": 0.243
+  },
+  "realdyn": {
+   "point": null,
+   "lo": null,
+   "hi": null
+  },
+  "realdyn_excl_data_limited": {
+   "point": null,
+   "lo": null,
+   "hi": null
+  }
+ },
+ "confrover": {
+  "L2": {
+   "point": 0.493,
+   "lo": 0.45,
+   "hi": 0.538
+  },
+  "L3": {
+   "point": 0.39,
+   "lo": 0.348,
+   "hi": 0.436
+  },
+  "L3_temporal": {
+   "point": 0.301,
+   "lo": 0.255,
+   "hi": 0.353
+  },
+  "L4_valid": {
+   "point": 0.781,
+   "lo": 0.671,
+   "hi": 0.877
+  },
+  "gap": {
+   "point": 0.104,
+   "lo": 0.043,
+   "hi": 0.162
+  },
+  "realdyn": {
+   "point": 0.247,
+   "lo": 0.151,
+   "hi": 0.356
+  },
+  "realdyn_excl_data_limited": {
+   "point": 0.288,
+   "lo": 0.192,
+   "hi": 0.397
+  }
+ },
+ "mdgen": {
+  "L2": {
+   "point": 0.206,
+   "lo": 0.173,
+   "hi": 0.242
+  },
+  "L3": {
+   "point": 0.605,
+   "lo": 0.564,
+   "hi": 0.648
+  },
+  "L3_temporal": {
+   "point": 0.643,
+   "lo": 0.603,
+   "hi": 0.685
+  },
+  "L4_valid": {
+   "point": 0.146,
+   "lo": 0.073,
+   "hi": 0.22
+  },
+  "gap": {
+   "point": -0.399,
+   "lo": -0.447,
+   "hi": -0.35
+  },
+  "realdyn": {
+   "point": 0.134,
+   "lo": 0.061,
+   "hi": 0.207
+  },
+  "realdyn_excl_data_limited": {
+   "point": 0.134,
+   "lo": 0.061,
+   "hi": 0.207
+  }
+ },
+ "marsfm": {
+  "L2": {
+   "point": 0.091,
+   "lo": 0.069,
+   "hi": 0.113
+  },
+  "L3": {
+   "point": 0.246,
+   "lo": 0.187,
+   "hi": 0.311
+  },
+  "L3_temporal": {
+   "point": 0.295,
+   "lo": 0.222,
+   "hi": 0.371
+  },
+  "L4_valid": {
+   "point": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "gap": {
+   "point": -0.155,
+   "lo": -0.221,
+   "hi": -0.097
+  },
+  "realdyn": {
+   "point": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "realdyn_excl_data_limited": {
+   "point": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  }
+ },
+ "protdyn": {
+  "L2": {
+   "point": 0.146,
+   "lo": 0.116,
+   "hi": 0.18
+  },
+  "L3": {
+   "point": 0.188,
+   "lo": 0.135,
+   "hi": 0.248
+  },
+  "L3_temporal": {
+   "point": 0.238,
+   "lo": 0.17,
+   "hi": 0.311
+  },
+  "L4_valid": {
+   "point": 0.041,
+   "lo": 0.0,
+   "hi": 0.095
+  },
+  "gap": {
+   "point": -0.042,
+   "lo": -0.101,
+   "hi": 0.015
+  },
+  "realdyn": {
+   "point": 0.014,
+   "lo": 0.0,
+   "hi": 0.041
+  },
+  "realdyn_excl_data_limited": {
+   "point": 0.014,
+   "lo": 0.0,
+   "hi": 0.041
+  }
+ },
+ "biokinema": {
+  "L2": {
+   "point": 0.639,
+   "lo": 0.597,
+   "hi": 0.681
+  },
+  "L3": {
+   "point": 0.178,
+   "lo": 0.136,
+   "hi": 0.217
+  },
+  "L3_temporal": {
+   "point": 0.129,
+   "lo": 0.083,
+   "hi": 0.177
+  },
+  "L4_valid": {
+   "point": 1.0,
+   "lo": 1.0,
+   "hi": 1.0
+  },
+  "gap": {
+   "point": 0.461,
+   "lo": 0.408,
+   "hi": 0.517
+  },
+  "realdyn": {
+   "point": 0.062,
+   "lo": 0.012,
+   "hi": 0.123
+  },
+  "realdyn_excl_data_limited": {
+   "point": 0.062,
+   "lo": 0.012,
+   "hi": 0.123
+  }
+ }
+}

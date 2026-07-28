@@ -1,0 +1,14 @@
+model,category,n,temporal_interval_ns,L2,L3_temporal,L4_valid,realdyn,artifact_status
+classical_md,anchor,82,1.0,0.881,0.825,1.0,0.951,v8 rescored at documented physical interval
+tica_ou,comparator,82,1.0,0.845,0.846,0.378,0.378,v8 rescored at documented physical interval
+msm_generative,comparator,82,1.0,0.81,0.295,1.0,0.317,v8 rescored at documented physical interval
+iid_equilibrium,anchor,82,1.0,0.993,0.0,1.0,0.0,v8 rescored at documented physical interval
+alphaflow,ensemble_deep,82,,0.635,,,,L2 carried from v7; L4 not re-evaluated because full coordinates are unavailable
+bioemu,ensemble_deep,82,,0.48,,0.707,,v8 rescored; kinetics NA by task
+p2dflow,ensemble_deep,65,,0.68,,0.923,,v8 rescored; kinetics NA by task
+str2str,ensemble_deep,82,,0.22,,0.159,,v8 rescored; kinetics NA by task
+confrover,ordered_deep,73,1.0,0.493,0.301,0.781,0.247,v8 rescored at documented physical interval
+mdgen,ordered_deep,82,1.0,0.206,0.643,0.146,0.134,v8 rescored at documented physical interval
+biokinema,ordered_deep,81,10.0,0.639,0.129,1.0,0.062,v8 rescored at documented physical interval
+protdyn,ordered_deep,74,10.0,0.146,0.238,0.041,0.014,v8 rescored at documented physical interval
+marsfm,ordered_deep,82,50.0,0.091,0.295,0.0,0.0,v8 rescored at documented physical interval

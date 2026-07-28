@@ -1,0 +1,174 @@
+{
+ "screen": "MMseqs2 easy-search, identity >= 0.30 and query coverage >= 0.50",
+ "n_screened_subset": 72,
+ "common_intersection": {
+  "n": 72,
+  "n_screened": 62,
+  "members_ordered_rows": [
+   "confrover",
+   "mdgen",
+   "marsfm",
+   "protdyn_dynamics",
+   "biokinema"
+  ]
+ },
+ "rows": {
+  "classical_md": {
+   "n_full": 82,
+   "realdyn_full": 0.9512195121951219,
+   "n_screened": 72,
+   "realdyn_screened": 0.9444444444444444,
+   "n_common": 72,
+   "realdyn_common": 0.9722222222222222,
+   "n_common_screened": 62,
+   "realdyn_common_screened": 0.967741935483871
+  },
+  "iid_equilibrium": {
+   "n_full": 82,
+   "realdyn_full": 0.0,
+   "n_screened": 72,
+   "realdyn_screened": 0.0,
+   "n_common": 72,
+   "realdyn_common": 0.0,
+   "n_common_screened": 62,
+   "realdyn_common_screened": 0.0
+  },
+  "tica_ou": {
+   "n_full": 82,
+   "realdyn_full": 0.3780487804878049,
+   "n_screened": 72,
+   "realdyn_screened": 0.3611111111111111,
+   "n_common": 72,
+   "realdyn_common": 0.3194444444444444,
+   "n_common_screened": 62,
+   "realdyn_common_screened": 0.2903225806451613
+  },
+  "msm_generative": {
+   "n_full": 82,
+   "realdyn_full": 0.3170731707317073,
+   "n_screened": 72,
+   "realdyn_screened": 0.3194444444444444,
+   "n_common": 72,
+   "realdyn_common": 0.3611111111111111,
+   "n_common_screened": 62,
+   "realdyn_common_screened": 0.3709677419354839
+  },
+  "confrover": {
+   "n_full": 73,
+   "realdyn_full": 0.2465753424657534,
+   "n_screened": 63,
+   "realdyn_screened": 0.25396825396825395,
+   "n_common": 72,
+   "realdyn_common": 0.25,
+   "n_common_screened": 62,
+   "realdyn_common_screened": 0.25806451612903225
+  },
+  "mdgen": {
+   "n_full": 82,
+   "realdyn_full": 0.13414634146341464,
+   "n_screened": 72,
+   "realdyn_screened": 0.1111111111111111,
+   "n_common": 72,
+   "realdyn_common": 0.08333333333333333,
+   "n_common_screened": 62,
+   "realdyn_common_screened": 0.04838709677419355
+  },
+  "marsfm": {
+   "n_full": 82,
+   "realdyn_full": 0.0,
+   "n_screened": 72,
+   "realdyn_screened": 0.0,
+   "n_common": 72,
+   "realdyn_common": 0.0,
+   "n_common_screened": 62,
+   "realdyn_common_screened": 0.0
+  },
+  "protdyn_dynamics": {
+   "n_full": 74,
+   "realdyn_full": 0.013513513513513514,
+   "n_screened": 64,
+   "realdyn_screened": 0.015625,
+   "n_common": 72,
+   "realdyn_common": 0.013888888888888888,
+   "n_common_screened": 62,
+   "realdyn_common_screened": 0.016129032258064516
+  },
+  "biokinema": {
+   "n_full": 81,
+   "realdyn_full": 0.06172839506172839,
+   "n_screened": 71,
+   "realdyn_screened": 0.04225352112676056,
+   "n_common": 72,
+   "realdyn_common": 0.06944444444444445,
+   "n_common_screened": 62,
+   "realdyn_common_screened": 0.04838709677419355
+  }
+ },
+ "paired_bootstrap": {
+  "design": "resample proteins with replacement from the common intersection; recompute realdyn on the resample and on its screened part; report screened minus full",
+  "n_boot": 2000,
+  "seed": 0,
+  "per_row": {
+   "classical_md": {
+    "mean_diff": -0.0045,
+    "ci95_lo": -0.0134,
+    "ci95_hi": 0.0,
+    "crosses_zero": true
+   },
+   "iid_equilibrium": {
+    "mean_diff": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.0,
+    "crosses_zero": true
+   },
+   "tica_ou": {
+    "mean_diff": -0.0289,
+    "ci95_lo": -0.0806,
+    "ci95_hi": 0.0167,
+    "crosses_zero": true
+   },
+   "msm_generative": {
+    "mean_diff": 0.0101,
+    "ci95_lo": -0.0336,
+    "ci95_hi": 0.0528,
+    "crosses_zero": true
+   },
+   "confrover": {
+    "mean_diff": 0.0076,
+    "ci95_lo": -0.0326,
+    "ci95_hi": 0.0444,
+    "crosses_zero": true
+   },
+   "mdgen": {
+    "mean_diff": -0.0358,
+    "ci95_lo": -0.0838,
+    "ci95_hi": 0.0041,
+    "crosses_zero": true
+   },
+   "marsfm": {
+    "mean_diff": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.0,
+    "crosses_zero": true
+   },
+   "protdyn_dynamics": {
+    "mean_diff": 0.0023,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.0086,
+    "crosses_zero": true
+   },
+   "biokinema": {
+    "mean_diff": -0.0212,
+    "ci95_lo": -0.065,
+    "ci95_hi": 0.009,
+    "crosses_zero": true
+   }
+  },
+  "oracle_minus_floor_gap": {
+   "mean_diff": -0.0045,
+   "ci95_lo": -0.0134,
+   "ci95_hi": 0.0,
+   "crosses_zero": true
+  }
+ }
+}

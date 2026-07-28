@@ -3,7 +3,7 @@
  "n_test": 82,
  "method": "exact_id + kmer_jaccard(k=3,thresh=0.3)",
  "per_model": {
-  "ATLAS_trained(AF/MDGen/ConfRover)": {
+  "ATLAS_combined_profile": {
    "n_leaked": 4,
    "leaked_exact": [],
    "leaked_homolog": [
@@ -95,5 +95,5 @@
   "7wab_A"
  ],
  "n_clean": 78,
- "note": "BioEmu/ProTDyn/P2DFlow trained on AFDB/PDB not ATLAS -> ATLAS-train proxy is conservative; refine per-model when provenance collected."
+ "note": "Run against one combined ATLAS profile rather than model-specific training manifests. Directly relevant to methods trained on ATLAS data, including P2DFlow; for methods trained on other corpora it is only a shared-corpus sensitivity screen. k-mer Jaccard is a coarse proxy for alignment-based sequence identity, not a substitute; an MMseqs2 or CD-HIT clustering at 30 percent identity would be the rigorous instrument."
 }

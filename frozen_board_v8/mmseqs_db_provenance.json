@@ -1,0 +1,12 @@
+{
+ "query_fasta": {
+  "n": 82,
+  "sha256": "7a02103413937827fb8de71215bc03d07b1ab3349423847ba6fb347a8313fc42",
+  "source": "RCSB author-chain sequences for the frozen evaluation split"
+ },
+ "target_fasta": {
+  "n": 1266,
+  "sha256": "6b362bbddd20bb448c74d3921972bcb64232336a625ccc5f7b8b5a8ef11374b3",
+  "source": "RCSB author-chain sequences for the ATLAS training split (BioKinema scripts/splits/atlas_train.csv)"
+ }
+}

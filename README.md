@@ -1,12 +1,13 @@
 # dynbench
 
-**An oracle-calibrated benchmark for protein conformational dynamics.** dynbench is a *measurement
-protocol*, not a new model or metric: it brackets every score between a **trivial floor** and a
-**learnable ceiling chosen for that metric's class** (an i.i.d. equilibrium resample for the
-equilibrium metrics; an Ornstein–Uhlenbeck oracle for most kinetic metrics; a held-out real MD
-replicate for the transition and mean-first-passage metrics), gates the kinetic verdict on
+**A metric-calibrated benchmark for protein conformational dynamics.** dynbench is a *measurement
+protocol*, not a new model or metric: it reads every score against a **trivial floor** and a
+**class-specific operational reference** (an i.i.d. equilibrium resample for the
+equilibrium metrics; an Ornstein–Uhlenbeck operational reference for most kinetic metrics; a held-out real MD
+replicate for the transition and mean-first-passage metrics). This reference is not a theoretical
+maximum and a richer model may exceed it. dynbench also gates the kinetic verdict on
 **physical validity**, and handles ensemble vs. trajectory models under an
-**applicability-by-task** contract — so a low score is *classified* (saturated / no learnable signal /
+**applicability-by-task** contract — so a low score is *classified* (saturated / no signal resolved by the class reference /
 model-limited / model-fails) rather than merely reported.
 
 Core result: a trivial i.i.d. resample of equilibrium frames attains near-perfect ensemble fidelity
@@ -30,7 +31,7 @@ the reference side with `dynbench.adapters.atlas_reference` + `write_submission`
 ```bash
 python -m dynbench.run --input_dir submissions/<model> --out <model>_report.json --n_modes 10
 python -m dynbench.qc_model --report <model>_report.json --subs submissions/<model> \
-    --name <model> --official frozen_board_v5/official_split.json --out qc/<model>_qc.json
+    --name <model> --official frozen_board_v8/official_split.json --out qc/<model>_qc.json
 ```
 
 To score on a machine that lacks the 7.8 GB ATLAS H5, build the ~40 MB CA reference bundle once
@@ -38,7 +39,7 @@ To score on a machine that lacks the 7.8 GB ATLAS H5, build the ~40 MB CA refere
 
 ```bash
 python -m dynbench.scripts.make_ref_bundle --h5 data.h5 \
-    --split frozen_board_v5/official_split.json --out ref_bundle_eval.npz
+    --split frozen_board_v8/official_split.json --out ref_bundle_eval.npz
 python dynbench/scripts/bioemu_to_submissions_bundle.py --bundle ref_bundle_eval.npz ...
 ```
 
@@ -55,27 +56,29 @@ python dynbench/scripts/bioemu_to_submissions_bundle.py --bundle ref_bundle_eval
 Layer-4-gated kinetic pass rate. Ensemble (`ordered=false`) submissions are not-applicable on L3 by
 contract (not scored zero).
 
-## Frozen board (v5)
+## Frozen board (v8, prepared for deposition)
 
-Twelve model rows on one frozen, sequence-overlap-screened 82-protein ATLAS split: four anchors
+Thirteen model rows on one frozen 82-protein ATLAS split: four anchors
 (`classical_md` replicate oracle, `tica_ou`, `msm_generative`, `iid_equilibrium` trivial floor),
 four ensemble generators (`alphaflow`, `bioemu`, `p2dflow`, `str2str`), and four ordered-trajectory
-generators (`confrover`, `mdgen`, `marsfm`, `protdyn_dynamics`).
+generators plus BioKinema (`confrover`, `mdgen`, `marsfm`, `protdyn_dynamics`, `biokinema`).
 
-- Split: `frozen_board_v5/official_split.json` (content-hash `c42f261e`, 82 ATLAS chains,
-  sequence-overlap-screened).
-- Board + CIs: `frozen_board_v5/leaderboard_ci.json` (1000× protein bootstrap, seed 0).
-- Matched-coverage recompute: `frozen_board_v5/matched_subset.json` (ConfRover/ProTDyn aligned,
-  n=73). Leakage subset: `frozen_board_v5/leakage_audit.json` (clean-78). L4 calibration:
-  `frozen_board_v5/l4_calibration.json`.
-- Content manifest: `frozen_board_v5/manifest.json` (per-file SHA-256, roster, coverage, scoring
+- Split: `frozen_board_v8/official_split.json` (content-hash `c42f261e`, 82 ATLAS chains).
+- Board + CIs: `frozen_board_v8/leaderboard_ci.json` (1000× protein bootstrap, seed 0).
+- Matched-coverage recompute: `frozen_board_v8/matched_subset.json`
+  (the five ordered deep models and four kinetic anchors on their shared 72 proteins).
+  The active ATLAS overlap control is the post hoc MMseqs2 alignment audit; the earlier k-mer
+  result is retained as version history.
+- Content manifest: `frozen_board_v8/manifest.json` (per-file SHA-256, roster, coverage, scoring
   command, split id).
 - Figures: `make_v4_figures.py` and `make_extra_figures.py` regenerate the data figures from the
   frozen board. `make_fig1_hero_with_population.py` composes the complete four-panel Fig. 1 from
   the protein-level mechanism plate and the frozen 82-protein temporal-corruption audit.
 
-`protdyn_dynamics` is retained as a formal QC-rejected / Layer-4-gated row (n=74, 1/74 valid,
-realdyn 0.00). The separate `protdyn_thermo` partial run remains supplementary only.
+`protdyn_dynamics` is retained as a formal QC-failing / Layer-4-gated row (n=74, 3/74 valid,
+realdyn 0.014). The separate `protdyn_thermo` partial run remains supplementary only.
+BioKinema is evaluated in verified intended-MSA mode (n=81, 81/81 Layer-4 valid, realdyn 0.062);
+its preprint status and training-corpus overlap are recorded in the board manifest and audit files.
 
 ## Reproduce the robustness audits
 

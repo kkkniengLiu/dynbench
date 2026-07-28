@@ -1,0 +1,496 @@
+{
+  "interpretation": "Support is the number of non-NA, non-SATURATED temporal metrics available to vote for one protein. It describes task resolution, not model performance.",
+  "models": {
+    "biokinema_10ns": {
+      "effective_frame_dt_ns_values": [
+        10.0
+      ],
+      "metric_verdict_counts": {
+        "dir_predict_r2_absdiff": {
+          "MODEL-FAILS": 81
+        },
+        "mfpt_logw1": {
+          "MODEL-FAILS": 1,
+          "MODEL-OK": 1,
+          "NA": 47,
+          "SATURATED": 32
+        },
+        "tacf_w1": {
+          "DATA-LIMITED": 2,
+          "MODEL-FAILS": 3,
+          "MODEL-LIMITED": 1,
+          "MODEL-OK": 2,
+          "SATURATED": 73
+        },
+        "timescale_logcorr": {
+          "DATA-LIMITED": 3,
+          "MODEL-FAILS": 1,
+          "MODEL-LIMITED": 1,
+          "MODEL-OK": 4,
+          "NA": 50,
+          "SATURATED": 22
+        },
+        "timescale_logw1": {
+          "DATA-LIMITED": 6,
+          "MODEL-FAILS": 8,
+          "MODEL-LIMITED": 6,
+          "MODEL-OK": 15,
+          "NA": 7,
+          "SATURATED": 39
+        },
+        "transition_matrix_l1": {
+          "MODEL-FAILS": 5,
+          "MODEL-LIMITED": 4,
+          "MODEL-OK": 8,
+          "SATURATED": 64
+        },
+        "vamp2_reldiff": {
+          "MODEL-FAILS": 81
+        }
+      },
+      "n_proteins": 81,
+      "native_frame_dt_ns_values": [
+        10.0
+      ],
+      "proteins_with_at_least_2": 81,
+      "proteins_with_at_least_3": 53,
+      "proteins_with_at_least_4": 14,
+      "support_count_distribution": {
+        "2": 28,
+        "3": 39,
+        "4": 10,
+        "5": 4
+      },
+      "support_max": 5,
+      "support_median": 3.0,
+      "support_min": 2,
+      "temporal_protocol": {
+        "frame_dt_ns_override": 10.0,
+        "model_stride": 1,
+        "physical_time_alignment_requested": true,
+        "reference_frame_dt_ns": 1.0,
+        "time_semantics_override": "physical"
+      }
+    },
+    "confrover_10ns": {
+      "effective_frame_dt_ns_values": [
+        10.0
+      ],
+      "metric_verdict_counts": {
+        "dir_predict_r2_absdiff": {
+          "MODEL-OK": 73
+        },
+        "mfpt_logw1": {
+          "MODEL-OK": 2,
+          "NA": 37,
+          "SATURATED": 34
+        },
+        "tacf_w1": {
+          "DATA-LIMITED": 2,
+          "MODEL-FAILS": 1,
+          "MODEL-LIMITED": 1,
+          "MODEL-OK": 4,
+          "SATURATED": 65
+        },
+        "timescale_logcorr": {
+          "DATA-LIMITED": 4,
+          "MODEL-FAILS": 1,
+          "MODEL-LIMITED": 1,
+          "MODEL-OK": 2,
+          "NA": 48,
+          "SATURATED": 17
+        },
+        "timescale_logw1": {
+          "DATA-LIMITED": 4,
+          "MODEL-FAILS": 5,
+          "MODEL-LIMITED": 2,
+          "MODEL-OK": 19,
+          "NA": 10,
+          "SATURATED": 33
+        },
+        "transition_matrix_l1": {
+          "MODEL-FAILS": 5,
+          "MODEL-LIMITED": 5,
+          "MODEL-OK": 7,
+          "SATURATED": 56
+        },
+        "vamp2_reldiff": {
+          "MODEL-OK": 73
+        }
+      },
+      "n_proteins": 73,
+      "native_frame_dt_ns_values": [
+        1.0
+      ],
+      "proteins_with_at_least_2": 73,
+      "proteins_with_at_least_3": 48,
+      "proteins_with_at_least_4": 12,
+      "support_count_distribution": {
+        "2": 25,
+        "3": 36,
+        "4": 7,
+        "5": 5
+      },
+      "support_max": 5,
+      "support_median": 3.0,
+      "support_min": 2,
+      "temporal_protocol": {
+        "frame_dt_ns_override": 1.0,
+        "model_stride": 10,
+        "physical_time_alignment_requested": true,
+        "reference_frame_dt_ns": 1.0,
+        "time_semantics_override": "physical"
+      }
+    },
+    "confrover_1ns": {
+      "effective_frame_dt_ns_values": [
+        1.0
+      ],
+      "metric_verdict_counts": {
+        "dir_predict_r2_absdiff": {
+          "DATA-LIMITED": 12,
+          "MODEL-FAILS": 5,
+          "MODEL-LIMITED": 12,
+          "MODEL-OK": 30,
+          "SATURATED": 14
+        },
+        "mfpt_logw1": {
+          "MODEL-FAILS": 6,
+          "MODEL-LIMITED": 1,
+          "NA": 50,
+          "SATURATED": 16
+        },
+        "tacf_w1": {
+          "MODEL-FAILS": 8,
+          "MODEL-LIMITED": 22,
+          "MODEL-OK": 6,
+          "SATURATED": 37
+        },
+        "timescale_logcorr": {
+          "DATA-LIMITED": 7,
+          "MODEL-FAILS": 4,
+          "MODEL-LIMITED": 6,
+          "MODEL-OK": 16,
+          "NA": 1,
+          "SATURATED": 39
+        },
+        "timescale_logw1": {
+          "MODEL-FAILS": 4,
+          "MODEL-LIMITED": 37,
+          "MODEL-OK": 32
+        },
+        "transition_matrix_l1": {
+          "MODEL-FAILS": 8,
+          "MODEL-LIMITED": 8,
+          "MODEL-OK": 2,
+          "SATURATED": 55
+        },
+        "vamp2_reldiff": {
+          "MODEL-FAILS": 1,
+          "MODEL-LIMITED": 68,
+          "MODEL-OK": 4
+        }
+      },
+      "n_proteins": 73,
+      "native_frame_dt_ns_values": [
+        1.0
+      ],
+      "proteins_with_at_least_2": 73,
+      "proteins_with_at_least_3": 70,
+      "proteins_with_at_least_4": 54,
+      "support_count_distribution": {
+        "2": 3,
+        "3": 16,
+        "4": 30,
+        "5": 19,
+        "6": 5
+      },
+      "support_max": 6,
+      "support_median": 4.0,
+      "support_min": 2,
+      "temporal_protocol": {
+        "frame_dt_ns_override": 1.0,
+        "model_stride": 1,
+        "physical_time_alignment_requested": true,
+        "reference_frame_dt_ns": 1.0,
+        "time_semantics_override": "physical"
+      }
+    },
+    "marsfm_50ns": {
+      "effective_frame_dt_ns_values": [
+        50.0
+      ],
+      "metric_verdict_counts": {
+        "dir_predict_r2_absdiff": {
+          "SATURATED": 82
+        },
+        "mfpt_logw1": {
+          "MODEL-FAILS": 4,
+          "MODEL-LIMITED": 1,
+          "MODEL-OK": 2,
+          "NA": 68,
+          "SATURATED": 7
+        },
+        "tacf_w1": {
+          "DATA-LIMITED": 9,
+          "MODEL-FAILS": 13,
+          "SATURATED": 60
+        },
+        "timescale_logcorr": {
+          "NA": 82
+        },
+        "timescale_logw1": {
+          "NA": 82
+        },
+        "transition_matrix_l1": {
+          "MODEL-FAILS": 6,
+          "MODEL-LIMITED": 1,
+          "MODEL-OK": 4,
+          "SATURATED": 71
+        },
+        "vamp2_reldiff": {
+          "MODEL-FAILS": 1,
+          "MODEL-LIMITED": 51,
+          "MODEL-OK": 30
+        }
+      },
+      "n_proteins": 82,
+      "native_frame_dt_ns_values": [
+        50.0
+      ],
+      "proteins_with_at_least_2": 34,
+      "proteins_with_at_least_3": 6,
+      "proteins_with_at_least_4": 0,
+      "support_count_distribution": {
+        "1": 48,
+        "2": 28,
+        "3": 6
+      },
+      "support_max": 3,
+      "support_median": 1.0,
+      "support_min": 1,
+      "temporal_protocol": {
+        "frame_dt_ns_override": 50.0,
+        "model_stride": 1,
+        "physical_time_alignment_requested": true,
+        "reference_frame_dt_ns": 1.0,
+        "time_semantics_override": "physical"
+      }
+    },
+    "mdgen_10ns": {
+      "effective_frame_dt_ns_values": [
+        10.0
+      ],
+      "metric_verdict_counts": {
+        "dir_predict_r2_absdiff": {
+          "MODEL-OK": 82
+        },
+        "mfpt_logw1": {
+          "MODEL-FAILS": 1,
+          "MODEL-OK": 4,
+          "NA": 27,
+          "SATURATED": 50
+        },
+        "tacf_w1": {
+          "DATA-LIMITED": 2,
+          "MODEL-FAILS": 6,
+          "SATURATED": 74
+        },
+        "timescale_logcorr": {
+          "DATA-LIMITED": 5,
+          "MODEL-FAILS": 1,
+          "MODEL-LIMITED": 1,
+          "MODEL-OK": 4,
+          "NA": 45,
+          "SATURATED": 26
+        },
+        "timescale_logw1": {
+          "DATA-LIMITED": 6,
+          "MODEL-OK": 30,
+          "NA": 6,
+          "SATURATED": 40
+        },
+        "transition_matrix_l1": {
+          "MODEL-FAILS": 2,
+          "MODEL-LIMITED": 4,
+          "MODEL-OK": 12,
+          "SATURATED": 64
+        },
+        "vamp2_reldiff": {
+          "MODEL-OK": 82
+        }
+      },
+      "n_proteins": 82,
+      "native_frame_dt_ns_values": [
+        0.05
+      ],
+      "proteins_with_at_least_2": 82,
+      "proteins_with_at_least_3": 55,
+      "proteins_with_at_least_4": 18,
+      "support_count_distribution": {
+        "2": 27,
+        "3": 37,
+        "4": 13,
+        "5": 5
+      },
+      "support_max": 5,
+      "support_median": 3.0,
+      "support_min": 2,
+      "temporal_protocol": {
+        "frame_dt_ns_override": 0.05,
+        "model_stride": 200,
+        "physical_time_alignment_requested": true,
+        "reference_frame_dt_ns": 1.0,
+        "time_semantics_override": "physical"
+      }
+    },
+    "mdgen_1ns": {
+      "effective_frame_dt_ns_values": [
+        1.0
+      ],
+      "metric_verdict_counts": {
+        "dir_predict_r2_absdiff": {
+          "DATA-LIMITED": 15,
+          "MODEL-FAILS": 20,
+          "MODEL-LIMITED": 7,
+          "MODEL-OK": 26,
+          "SATURATED": 14
+        },
+        "mfpt_logw1": {
+          "MODEL-FAILS": 11,
+          "MODEL-LIMITED": 2,
+          "MODEL-OK": 9,
+          "NA": 17,
+          "SATURATED": 43
+        },
+        "tacf_w1": {
+          "MODEL-FAILS": 42,
+          "MODEL-LIMITED": 1,
+          "MODEL-OK": 1,
+          "SATURATED": 38
+        },
+        "timescale_logcorr": {
+          "DATA-LIMITED": 8,
+          "MODEL-FAILS": 8,
+          "MODEL-LIMITED": 4,
+          "MODEL-OK": 17,
+          "NA": 1,
+          "SATURATED": 44
+        },
+        "timescale_logw1": {
+          "MODEL-LIMITED": 1,
+          "MODEL-OK": 81
+        },
+        "transition_matrix_l1": {
+          "MODEL-FAILS": 2,
+          "MODEL-LIMITED": 6,
+          "MODEL-OK": 13,
+          "SATURATED": 61
+        },
+        "vamp2_reldiff": {
+          "MODEL-OK": 82
+        }
+      },
+      "n_proteins": 82,
+      "native_frame_dt_ns_values": [
+        0.05
+      ],
+      "proteins_with_at_least_2": 82,
+      "proteins_with_at_least_3": 80,
+      "proteins_with_at_least_4": 66,
+      "support_count_distribution": {
+        "2": 2,
+        "3": 14,
+        "4": 32,
+        "5": 23,
+        "6": 10,
+        "7": 1
+      },
+      "support_max": 7,
+      "support_median": 4.0,
+      "support_min": 2,
+      "temporal_protocol": {
+        "frame_dt_ns_override": 0.05,
+        "model_stride": 20,
+        "physical_time_alignment_requested": true,
+        "reference_frame_dt_ns": 1.0,
+        "time_semantics_override": "physical"
+      }
+    },
+    "protdyn_10ns": {
+      "effective_frame_dt_ns_values": [
+        10.0
+      ],
+      "metric_verdict_counts": {
+        "dir_predict_r2_absdiff": {
+          "MODEL-FAILS": 66,
+          "MODEL-OK": 8
+        },
+        "mfpt_logw1": {
+          "MODEL-FAILS": 1,
+          "MODEL-LIMITED": 1,
+          "MODEL-OK": 4,
+          "NA": 21,
+          "SATURATED": 47
+        },
+        "tacf_w1": {
+          "DATA-LIMITED": 2,
+          "MODEL-FAILS": 2,
+          "MODEL-LIMITED": 2,
+          "MODEL-OK": 2,
+          "SATURATED": 66
+        },
+        "timescale_logcorr": {
+          "DATA-LIMITED": 5,
+          "MODEL-FAILS": 2,
+          "MODEL-LIMITED": 1,
+          "MODEL-OK": 3,
+          "NA": 40,
+          "SATURATED": 23
+        },
+        "timescale_logw1": {
+          "DATA-LIMITED": 5,
+          "MODEL-FAILS": 5,
+          "MODEL-LIMITED": 4,
+          "MODEL-OK": 19,
+          "NA": 6,
+          "SATURATED": 35
+        },
+        "transition_matrix_l1": {
+          "MODEL-FAILS": 4,
+          "MODEL-LIMITED": 4,
+          "MODEL-OK": 9,
+          "SATURATED": 57
+        },
+        "vamp2_reldiff": {
+          "MODEL-FAILS": 66,
+          "MODEL-OK": 8
+        }
+      },
+      "n_proteins": 74,
+      "native_frame_dt_ns_values": [
+        10.0
+      ],
+      "proteins_with_at_least_2": 74,
+      "proteins_with_at_least_3": 51,
+      "proteins_with_at_least_4": 18,
+      "support_count_distribution": {
+        "2": 23,
+        "3": 33,
+        "4": 12,
+        "5": 6
+      },
+      "support_max": 5,
+      "support_median": 3.0,
+      "support_min": 2,
+      "temporal_protocol": {
+        "frame_dt_ns_override": 10.0,
+        "model_stride": 1,
+        "physical_time_alignment_requested": true,
+        "reference_frame_dt_ns": 1.0,
+        "time_semantics_override": "physical"
+      }
+    }
+  },
+  "schema_version": "dynbench-temporal-support-audit-v1"
+}

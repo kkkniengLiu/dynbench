@@ -1,0 +1,63 @@
+diff --git a/protenix/data/msa_featurizer.py b/protenix/data/msa_featurizer.py
+index 0f0a740..354a902 100755
+--- a/protenix/data/msa_featurizer.py
++++ b/protenix/data/msa_featurizer.py
+@@ -65,9 +65,32 @@ def msa_search(
+     """
+     do msa search with mmseqs and return result subdirs.
+     """
+-    if os.path.exists(os.path.join(msa_res_dir, "0", "non_pairing.a3m")):
+-        # print("msa already finished")
+-        return [os.path.join(msa_res_dir, "0")]
++    _cached = os.path.join(msa_res_dir, "0", "non_pairing.a3m")
++    if os.path.exists(_cached):
++        # BKFIX-CACHEKEY: the cache dir is keyed by "_".join(pdb_id.split("_")[:-1]),
++        # which is the constant "start" for every inference system in this pipeline, so
++        # all proteins collided into one cache entry and silently reused the FIRST
++        # protein's MSA. Verify the cached query sequence matches the requested one.
++        _q = ""
++        with open(_cached) as _f:
++            _ls = [l.strip() for l in _f if l.strip()]
++        for _i, _l in enumerate(_ls):
++            if _l.startswith(">"):
++                _q = _ls[_i + 1] if _i + 1 < len(_ls) else ""
++                break
++        if _q.replace("-", "").upper() == seqs[0].strip().upper():
++            return [os.path.join(msa_res_dir, "0")]
++        import shutil as _sh, time as _tm
++        logger.warning(
++            "BKFIX-CACHEKEY: MSA cache collision at %s (cached query len %d != requested len %d); re-searching.",
++            msa_res_dir, len(_q.replace("-", "")), len(seqs[0].strip()),
++        )
++        _sh.move(os.path.join(msa_res_dir, "0"),
++                 os.path.join(msa_res_dir, "stale_%d" % int(_tm.time() * 1000)))
++        for _junk in ("out.tar.gz",):
++            _jp = os.path.join(msa_res_dir, _junk)
++            if os.path.exists(_jp):
++                os.remove(_jp)
+     
+     os.makedirs(msa_res_dir, exist_ok=True)
+     tmp_fasta_fpath = os.path.join(msa_res_dir, f"tmp_{uuid.uuid4().hex}.fasta")
+@@ -874,11 +897,21 @@ def tokenize_msa(
+         Dict[str, np.ndarray]: the tokenized MSA features of the bioassembly.
+     """
+     token_center_atom_idxs = token_array.get_annotation("centre_atom_index")
++    if os.environ.get("BK_DBG_MSA"):
++        import sys
++        _d = {k: getattr(v, "shape", type(v)) for k, v in msa_feats.items()}
++        print("BKDBG msa_feats shapes:", _d, file=sys.stderr, flush=True)
++        print("BKDBG n_tokens:", len(token_center_atom_idxs), file=sys.stderr, flush=True)
++        print("BKDBG asym_id:", msa_feats["asym_id"], file=sys.stderr, flush=True)
++        print("BKDBG residue_index:", msa_feats["residue_index"], file=sys.stderr, flush=True)
++        print("BKDBG atom_array res_id uniq:", sorted(set(atom_array.res_id.tolist())), file=sys.stderr, flush=True)
++        print("BKDBG atom_array asym uniq:", sorted(set(atom_array.asym_id_int.tolist())), file=sys.stderr, flush=True)
++
+     # res_id: (asym_id, residue_index)
+     # msa_idx refers to the column number of a residue in the msa array
+     res_id_2_msa_idx = {
+         (msa_feats["asym_id"][idx], msa_feats["residue_index"][idx]): idx
+-        for idx in range(msa_feats["msa"].shape[1])
++        for idx in range(min(len(msa_feats["residue_index"]), msa_feats["msa"].shape[1]))  # BKFIX: original range(msa.shape[1]) overran residue_index for N<width; range(len(residue_index)) overran msa for N>width. idx keys residue_index AND is used as an msa column, so the safe bound is their min (this pipeline violates the len(residue_index)==msa_width contract this code assumed).
+     }
+ 
+     restypes = []

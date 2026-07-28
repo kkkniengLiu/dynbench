@@ -1,10 +1,11 @@
 # dynbench — a learnability benchmark for protein conformational dynamics
 
-dynbench scores a conformational generator's output against a real-MD reference on five layers and
-returns a **per-protein verdict**, not just a number: every metric is bracketed by a **trivial
-floor** (time-shuffled / i.i.d.) and a **replicate-calibrated oracle** (a held-out MD replicate of
-the same protein), so a failure is classified as *saturated metric* / *data has no learnable
-signal* / *model-limited* rather than left ambiguous.
+dynbench scores a conformational generator's output against a real-MD reference on four layers and
+returns a **per-protein verdict**, not just a number. Each Layer-1–3 metric is read against a
+**trivial floor**, a **class-specific operational reference** and a **replicate-derived noise
+floor**. The operational reference is not a theoretical maximum; a richer model may exceed it.
+The protocol classifies a result as saturated, unresolved by the reference, model-limited or
+model-failing rather than leaving a bare score ambiguous.
 
 The headline column is **`realdyn`** = L4-gated real-dynamics pass rate: a protein counts only if the
 model passes the majority of its informative L3 kinetic metrics **and** is physically valid (L4).
@@ -24,8 +25,10 @@ reps = atlas_reference(key)                    # list of reference replicate CA 
 write_submission(f"submissions/<model>/{key}.npz", model_ca, reps,
                  ordered=True)                 # True=trajectory, False=ensemble
 ```
-`write_submission` **fails fast** on residue-count mismatch and on collapsed/blown-up geometry
-(median Rg < 0.5× or > 2× reference) — a broken adapter cannot silently become an NA.
+`write_submission` **fails fast** on malformed arrays, residue-count mismatch and non-finite
+coordinates. It records collapsed or blown-up geometry (median Rg < 0.5× or > 2× reference) as
+QC metadata but retains both for scoring; exclusion requires independent evidence of a pipeline
+fault.
 
 **Submission schema** (`.npz` keys):
 | key | shape | meaning |
@@ -35,6 +38,8 @@ write_submission(f"submissions/<model>/{key}.npz", model_ca, reps,
 | `rep_i` | (Tr, L, 3) | reference replicate i (i = 0..R-1) |
 | `ordered` | bool | True=time-ordered trajectory, False=ensemble |
 | `model_bb` / `rep_bb_i` | (T, L, ≥4, 3) | *optional* backbone for extended L4 |
+| `writer_rg_ratio` | scalar | model/reference median Rg QC diagnostic |
+| `writer_geometry_flag` | scalar string | `OK`, `COLLAPSED_RG` or `BLOWUP_RG`; not a verdict |
 
 Adapters for common formats are provided: `pdb_ensemble_to_ca` (multi-MODEL PDB or a dir of PDBs),
 `submission_from_pdb`. See `dynbench/scripts/*_to_submissions*.py` for AlphaFlow / BioEmu / ConfRover
@@ -54,8 +59,8 @@ python -m dynbench.qc_model --report <model>_report.json --subs submissions/<mod
 - **`official_split.json`** — frozen ATLAS-82 split, content-hash `split_id` (no timestamp,
   reproducible), sequence-identity clustering with a no-leakage assertion. Publish the key lists;
   withhold the eval trajectories so the leaderboard is the arbiter.
-- **`leakage_audit.json`** — per-model training-set leakage audit (exact + kmer-Jaccard homolog).
-  The ATLAS-trained proxy flags 4/82 homolog candidates → a **clean-78** subset is provided for
+- **`leakage_audit.json`** — coarse sequence-overlap screen (exact + k-mer Jaccard).
+  The ATLAS-trained proxy flags 4/82 high-overlap candidates → a **clean-78** subset is provided for
   sensitivity.
 - **`leaderboard_ci.json`** — protein-level bootstrap (1000×) 95% CIs for every headline number.
 - **`matched_subset.json`** — recompute on any partial-coverage model's exact protein set
