@@ -1,3 +1,11 @@
 frozen_board_v4/** -text
 frozen_board_v5/** -text
 frozen_board_v8/** -text
+
+# Figure files must be stored byte-for-byte as delivered, so the GitHub copies
+# stay identical to the Zenodo archive (SVG/EPS are text-like and would
+# otherwise be line-ending normalised on commit).
+*.svg -text
+*.eps -text
+*.png -text -diff
+*.tiff -text -diff

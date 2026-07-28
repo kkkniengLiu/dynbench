@@ -71,9 +71,13 @@ generators plus BioKinema (`confrover`, `mdgen`, `marsfm`, `protdyn_dynamics`, `
   result is retained as version history.
 - Content manifest: `frozen_board_v8/manifest.json` (per-file SHA-256, roster, coverage, scoring
   command, split id).
-- Figures: `make_v4_figures.py` and `make_extra_figures.py` regenerate the data figures from the
-  frozen board. `make_fig1_hero_with_population.py` composes the complete four-panel Fig. 1 from
-  the protein-level mechanism plate and the frozen 82-protein temporal-corruption audit.
+- Guardrail sweep: `frozen_board_v8/l4_guardrail_sweep.json` (Layer-4 status replayed across the
+  guardrail constants; the frozen defaults reproduce all twelve Layer-4 rows exactly).
+- Figures: `figures/` holds all five main and three Extended Data figures as PNG and SVG; the
+  print formats (EPS, TIFF, PDF) ship in the Zenodo archive. `make_v4_figures.py` and
+  `make_extra_figures.py` regenerate the data figures from the frozen board, and
+  `make_fig1_hero_with_population.py` composes the complete four-panel Fig. 1 from the
+  protein-level mechanism plate and the frozen 82-protein temporal-corruption audit.
 
 `protdyn_dynamics` is retained as a formal QC-failing / Layer-4-gated row (n=74, 3/74 valid,
 realdyn 0.014). The separate `protdyn_thermo` partial run remains supplementary only.
@@ -84,6 +88,7 @@ its preprint status and training-corpus overlap are recorded in the board manife
 
 ```bash
 python audits/realdyn_threshold_sweep.py    # majority-threshold {0.3..0.7} stability (invariant)
+python audits/l4_guardrail_sweep.py         # Layer-4 guardrail-constant sweep (replays all 12 rows)
 python audits/oracle_robustness.py          # leave-one-protein-out jackknife (max swing 0.014)
 python dynbench/oracle_replicate_jackknife.py   # leave-one-replicate-out re-score (oracle moves 0.024)
 python dynbench/oracle_decoupled_control.py     # decoupled-control check
