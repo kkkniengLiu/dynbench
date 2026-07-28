@@ -28,3 +28,6 @@ Thumbs.db
 *.xlsx
 .codex_ppt_extract/
 .agents/
+
+# audit script run products (the authoritative copy lives in frozen_board_v8/)
+audits/l4_guardrail_sweep.json
