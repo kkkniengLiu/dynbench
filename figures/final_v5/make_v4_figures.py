@@ -27,6 +27,7 @@ Run: python figures/final_v4/make_v4_figures.py
 """
 from __future__ import annotations
 
+import argparse
 import csv
 import json
 import math
@@ -155,6 +156,27 @@ def pfmt(p):
 
 CI = jload(ROOT / "audits" / "leaderboard_ci_v8_native_final.json")
 CI_V7 = jload(ROOT / "figure1_frozen_v7_candidate" / "leaderboard_ci.json")
+FIG5_TEMP_PATH = (
+    ROOT / "submission_NMI" / "audits" / "figure5_temporal_only_summary.json"
+)
+
+
+def figure5_temporal_sources():
+    """Load Figure 5-only inputs without coupling every figure to that audit."""
+    if not FIG5_TEMP_PATH.is_file():
+        raise FileNotFoundError(
+            "Figure 5 temporal audit is missing: " + str(FIG5_TEMP_PATH)
+        )
+    document = jload(FIG5_TEMP_PATH)
+    peptide = {
+        (row["dataset"], row["model"]): row
+        for row in document["peptide_rows"]
+    }
+    protein = {
+        (row["dataset"], row["model"]): row
+        for row in document["protein_rows"]
+    }
+    return peptide, protein
 
 
 def ci(m, k):
@@ -165,17 +187,30 @@ def ci(m, k):
     return v["point"], v["lo"], v["hi"]
 
 
+SUB_GAP = 0.028   # heading-to-subtitle spacing, in figure fraction
+
+
 def plabel(fig, ax, letter, title, dx=-0.085, dy=0.052, sub=None):
-    """Panel letter + heading anchored to the axes box (never clipped, never on ticks)."""
+    """Panel letter + heading anchored to the axes box (never clipped, never on ticks).
+
+    `dy` is the clearance above the axes of the LOWEST element of the stack, so a panel
+    with a subtitle keeps that subtitle outside the axes instead of dropping it in on top
+    of the data. The subtitle used to be drawn at `dy - SUB_GAP`, which for the two Fig. 5
+    panels that pass dy=0.020 put it 0.008 BELOW the axes top, straight through the bold
+    group labels; the collision was only 9% of the long subtitle box and so sat under the
+    overlap audit's 10% filter.
+    """
     p = ax.get_position()
-    fig.text(p.x0 + dx, p.y1 + dy, letter, fontsize=8, fontweight="bold", va="bottom")
-    fig.text(p.x0 + dx + 0.022, p.y1 + dy, title, fontsize=7.0, fontweight="bold", va="bottom")
+    head = p.y1 + dy + (SUB_GAP if sub else 0.0)
+    fig.text(p.x0 + dx, head, letter, fontsize=8, fontweight="bold", va="bottom")
+    fig.text(p.x0 + dx + 0.022, head, title, fontsize=7.0, fontweight="bold", va="bottom")
     if sub:
-        fig.text(p.x0 + dx + 0.022, p.y1 + dy - 0.028, sub, fontsize=6.4,
+        fig.text(p.x0 + dx + 0.022, p.y1 + dy, sub, fontsize=6.4,
                  color=C["muted"], va="bottom")
 
 
 from qa_layout import audit as _audit
+from qa_layout import collisions as _coll
 from qa_layout import nmi_compliance as _nmi
 from qa_layout import boxfit as _boxfit
 from qa_layout import boxbounds as _bnds
@@ -183,8 +218,8 @@ PROBLEMS = {}
 
 
 def save(fig, stem, ed=False):
-    PROBLEMS[stem] = (_audit(fig, stem) + _nmi(fig, stem) + _boxfit(fig, stem)
-                      + _bnds(fig, stem))      # real font metrics, not an estimate
+    PROBLEMS[stem] = (_audit(fig, stem) + _coll(fig, stem) + _nmi(fig, stem)
+                      + _boxfit(fig, stem) + _bnds(fig, stem))   # real font metrics
     b = OUT / stem
     for e in (".pdf", ".svg", ".eps", ".png"):
         # PDF/SVG/EPS remain vector for text and line art, but any embedded
@@ -429,7 +464,7 @@ def fig1():
     axa.text(0.398, 0.895, "ordered = true", fontsize=6.2, fontweight="bold", color=C["l3e"])
     g_traj(axa, 0.405, 0.775, 0.245, 0.030, C["l3e"])
     axa.text(0.735, 0.815, "Layers 1 + 2 + 3 + 4", fontsize=6.2, ha="center")
-    axa.text(0.735, 0.720, "→ realdyn", fontsize=6.2, ha="center", fontweight="bold",
+    axa.text(0.735, 0.720, "→ kinetic pass", fontsize=6.2, ha="center", fontweight="bold",
              color=C["oracle"])
 
     chip(axa, 0.375, 0.245, 0.615, 0.315, "white", C["guide"], lw=0.9)
@@ -437,7 +472,7 @@ def fig1():
     g_cloud(axa, 0.405, 0.385, 0.245, 0.030, C["l2e"])
     axa.text(0.735, 0.425, "Layers 1 + 2 + 4", fontsize=6.2, ha="center")
     axa.text(0.735, 0.352, "(Layer 4 still runs)", fontsize=5.6, ha="center", color=C["muted"])
-    axa.text(0.735, 0.278, "→ Layer 3, realdyn = NA", fontsize=6.2, ha="center",
+    axa.text(0.735, 0.278, "→ Layer 3, kinetic pass = NA", fontsize=6.2, ha="center",
              fontweight="bold", color=C["floor"])
 
     arrow(axa, (0.316, 0.790), (0.368, 0.790), C["ink"], lw=1.2, ms=8)
@@ -568,7 +603,7 @@ def fig1():
              linespacing=1.3)
     arrow(axd, (0.592, 0.510), (0.655, 0.510), C["oracle"], lw=1.4, ms=9)
     chip(axd, 0.665, 0.310, 0.215, 0.400, "white", C["oracle"], lw=1.4)
-    axd.text(0.772, 0.510, "realdyn", ha="center", va="center", fontsize=7.0,
+    axd.text(0.772, 0.510, "kinetic pass", ha="center", va="center", fontsize=7.0,
              fontweight="bold", color=C["oracle"])
     axd.text(0.772, 0.215, "a gated kinetic pass rate,\nnot an ensemble score", ha="center",
              va="center", fontsize=5.6, color=C["muted"], linespacing=1.25, style="italic")
@@ -591,8 +626,11 @@ def fig2():
 
     axa.plot([0, 1.02], [0, 1.02], ls=(0, (5, 3)), lw=0.7, color="#C9CDD1", zorder=0)
 
+    # Only contracts with an adequate empirical oracle-floor range enter the
+    # realdyn plane. Coarse-contract rows remain visible in panel b as L3/L4
+    # diagnostics, but are not plotted as comparable realdyn estimates.
     kin = ["classical_md", "tica_ou", "msm_generative", "confrover",
-           "mdgen", "marsfm", "protdyn_dynamics", "biokinema", "iid_equilibrium"]
+           "mdgen", "iid_equilibrium"]
     # The reference drew OU/MSM on the diagonal, leaving the right half empty. At their TRUE
     # coordinates they occupy it, so labels are pinned in DATA coordinates to the corridors
     # that are actually free, with a hairline leader back to the marker.
@@ -601,9 +639,6 @@ def fig2():
            "msm_generative": (0.62, 0.125, "left"),
            "confrover":      (0.16, 0.315, "left"),
            "mdgen":          (0.28, 0.095, "left"),
-           "marsfm":         (0.15, -0.055, "left"),
-           "protdyn_dynamics": (0.015, 0.105, "left"),
-           "biokinema":      (0.60, -0.085, "left"),
            "iid_equilibrium": (1.030, 0.045, "left")}
     rows = []
     for m in kin:
@@ -625,32 +660,26 @@ def fig2():
         axa.text(tx, ty, f"{lab}\n({l2:.2f}, {rd:.2f})", ha=ha, va="center", fontsize=6.6,
                  color=tcol, fontweight="bold", linespacing=1.35, zorder=5,
                  bbox=dict(fc="white", ec="none", alpha=0.88, pad=1.0))
-        rows.append({"model": m, "L2": l2, "L2_lo": l2lo, "L2_hi": l2hi,
+        rows.append({"model": m, "contract_status": "resolved",
+                     "L2": l2, "L2_lo": l2lo, "L2_hi": l2hi,
                      "realdyn": rd, "realdyn_lo": rdlo, "realdyn_hi": rdhi})
 
-    # The gap arrow belongs at the i.i.d. floor's OWN L2 (0.99): it measures the drop from
-    # where that model would sit on the diagonal down to its realdyn of 0.00.
-    # The arrow must span the floor's ACTUAL gap: from its realdyn (0.00) to its L2 (0.993) on
-    # the diagonal. Ending it at 0.975 put the head level with the oracle's 0.95 marker, which
-    # invites the reading that the floor's ceiling IS the oracle. It is not: they are different
-    # quantities that happen to be close.
+    # The gap arrow belongs at the i.i.d. floor's own L2 (0.99). Its top is a visual
+    # ensemble-score reference, not an observed dynamical-fidelity point.
     xb = 0.993
     axa.add_patch(FancyArrowPatch((xb, 0.0), (xb, xb), arrowstyle="<|-|>",
                                   mutation_scale=9, lw=1.3, color=C["floor"], zorder=5,
                                   shrinkA=0, shrinkB=0))
-    # labels to the RIGHT of the arrow (as in the reference) — the corridor left of it is
-    # occupied once OU/MSM sit at their true, high-L2 coordinates
-    # the arrow's top is the floor's position ON THE DIAGONAL (where realdyn would equal L2),
-    # not an L2 value plotted on a realdyn axis — say so, the axes are different quantities
-    for yy, tx in ((0.80, "L2 0.99\n(on the diagonal)"), (0.52, "gap 0.99"),
-                   (0.24, "realdyn 0.00")):
+    # Labels stay to the right because the corridor left of the arrow is occupied by OU/MSM.
+    for yy, tx in ((0.80, "ensemble score 0.99"), (0.52, "gap 0.99"),
+             (0.24, "kinetic pass 0.00")):
         axa.text(xb + 0.030, yy, tx, ha="left", va="center", fontsize=6.8,
                  fontweight="bold", color=C["floor"], zorder=6, linespacing=1.25)
 
     axa.set_xlim(-0.05, 1.30); axa.set_ylim(-0.10, 1.12)
     axa.set_xticks(np.arange(0, 1.01, 0.2)); axa.set_yticks(np.arange(0, 1.01, 0.2))
     axa.set_xlabel("Ensemble fidelity (L2)", fontweight="bold")
-    axa.set_ylabel("Dynamical fidelity (realdyn)", fontweight="bold")
+    axa.set_ylabel("Post-gate kinetic pass rate", fontweight="bold")
 
     # ── the ensemble-only rail: a real axis, with its own ticks and header
     ens = ["str2str", "bioemu", "alphaflow", "p2dflow"]
@@ -665,7 +694,7 @@ def fig2():
     axr.spines["bottom"].set_position(("axes", 0.30))
     axr.spines["bottom"].set_color("#8A9098")
     axr.tick_params(axis="x", colors=C["ink"], length=2.4, width=0.8)
-    axr.text(0.5, 1.16, "ensemble-only models (L2 only; realdyn = NA)", ha="center",
+    axr.text(0.5, 1.16, "ensemble-only models (L2 only; kinetic pass = NA)", ha="center",
              va="bottom", fontsize=6.4, color=C["ink"], transform=axr.transAxes)
     # two staggered rows + leaders: AlphaFlow (0.64) and P2DFlow (0.68) are only 0.04 apart,
     # so no horizontal offset can separate labels that are ~0.18 wide.
@@ -687,11 +716,12 @@ def fig2():
         # on the rail, 0.68 next to 0.64 reads as an ordinal win that we explicitly disclaim.
         axr.text(tx, ty, f"{lab}\n({l2:.2f}, n = {ENS_N[m]})", ha="center", va=va, fontsize=6.2,
                  color=C["ink"], linespacing=1.25)
-        rows.append({"model": m, "L2": l2, "L2_lo": lo, "L2_hi": hi,
+        rows.append({"model": m, "contract_status": "NA by task",
+                     "L2": l2, "L2_lo": lo, "L2_hi": hi,
                      "realdyn": "", "realdyn_lo": "", "realdyn_hi": ""})
     dump("fig2a", rows)
 
-    plabel(fig, axa, "a", "L2 vs realdyn (main leaderboard)", dx=-0.062, dy=0.032)
+    plabel(fig, axa, "a", "Resolved contracts: L2 vs kinetic pass", dx=-0.062, dy=0.032)
 
     # ── b  gate decomposition ──
     right = outer[0, 1].subgridspec(5, 1, hspace=0.72)
@@ -700,14 +730,30 @@ def fig2():
     # gate consumes another
     stages = [("L3_temporal", "native-task L3\npre-gate", C["ou"], "s", "white"),
               ("L4_valid", "L4\nvalid", C["confrover"], "D", "white"),
-              ("realdyn", "realdyn\n(post-gate)", C["ink"], "o", C["ink"])]
+            ("realdyn", "kinetic pass\n(if resolved)", C["ink"], "o", C["ink"])]
     rows_b, axes_b = [], []
-    gate_models = ["confrover", "biokinema", "mdgen", "protdyn_dynamics", "marsfm"]
+    gate_models = ["confrover", "mdgen", "biokinema", "protdyn_dynamics", "marsfm"]
+    contract_status = {
+        "confrover": ("1 ns", "resolved"),
+        "mdgen": ("1 ns", "resolved"),
+        "biokinema": ("10 ns", "range-limited"),
+        "protdyn_dynamics": ("10 ns", "range-limited"),
+        "marsfm": ("~50 ns", "support-limited"),
+    }
     for i, m in enumerate(gate_models):
         ax = fig.add_subplot(right[i, 0])
         axes_b.append(ax)
         for j, (key, _, col, mk, fc) in enumerate(stages):
             p, lo, hi = ci(m, key)
+            interval, status = contract_status[m]
+            rows_b.append({"model": m, "contract_interval": interval,
+                           "contract_status": status, "stage": key,
+                           "point_raw": p, "lo_raw": lo, "hi_raw": hi,
+                           "formally_reported": status == "resolved" or key != "realdyn"})
+            if key == "realdyn" and status != "resolved":
+                ax.text(j, 0.055, "NR", ha="center", va="bottom", fontsize=7.2,
+                        fontweight="bold", color=C["muted"], zorder=5)
+                continue
             ax.errorbar([j], [p], yerr=[[p - lo], [hi - p]], fmt="none",
                         ecolor=col, elinewidth=1.0, capsize=1.6,
                         capthick=0.9, zorder=3)
@@ -722,8 +768,6 @@ def fig2():
             ax.annotate(f"{p:.2f}", (j, p), xytext=xytext,
                         textcoords="offset points", ha=ha, va=va,
                         fontsize=6.6, fontweight="bold", color=C["ink"])
-            rows_b.append({"model": m, "stage": key, "point": p,
-                           "lo": lo, "hi": hi})
         ax.axhline(0, lw=0.7, ls=(0, (2, 2)), color="#C9CDD1", zorder=0)
         nlab = (
             "(n = 73)" if m == "confrover"
@@ -733,11 +777,15 @@ def fig2():
         )
         ax.text(0.02, 1.055, ROLE[m][0], transform=ax.transAxes,
                 fontsize=7.0, fontweight="bold", va="bottom", clip_on=False)
-        if nlab:
-            ax.text(0.99, 1.055, nlab, transform=ax.transAxes, fontsize=6.4,
-                    ha="right", va="bottom", color=C["muted"], clip_on=False)
+        interval, status = contract_status[m]
+        right_label = f"{interval}; {status}" + (f"; {nlab}" if nlab else "")
+        ax.text(0.99, 1.055, right_label, transform=ax.transAxes, fontsize=6.1,
+                ha="right", va="bottom", color=C["muted"], clip_on=False)
         ax.set_xlim(-0.42, 2.42)
-        ax.set_ylim(-0.32, 1.16)
+        # BioKinema's L4 marker is exactly 1.00. Give this row its own extra
+        # headroom so the diamond and error-bar cap remain intact after the
+        # plate is reduced to manuscript size; preserve the other rows' scale.
+        ax.set_ylim(-0.32, 1.28 if m == "biokinema" else 1.16)
         ax.set_yticks([0.0, 0.3, 0.6])
         ax.set_xticks([0, 1, 2])
         ax.set_xticklabels(
@@ -751,13 +799,9 @@ def fig2():
                                    transform=ax.transAxes, fill=False,
                                    ec=C["floor"], lw=1.2, zorder=6,
                                    clip_on=False))
-            pre = ci("marsfm", "L3_temporal")[0]
-            ax.annotate(f"{pre:.2f} → 0.00", (1.30, 0.66), fontsize=7.0,
-                        fontweight="bold", color=C["floor"],
-                        ha="left", va="center")
     dump("fig2b", rows_b)
 
-    plabel(fig, axes_b[0], "b", "Effect of L4 gating on ordered models",
+    plabel(fig, axes_b[0], "b", "Temporal and geometric diagnosis by contract",
            dx=-0.045, dy=0.032)
     fig.legend(handles=[Line2D([0], [0], marker=mk, ms=6.0, mfc=fc, mec=col, mew=1.3,
                                ls="none", label=lab.replace("\n", " "))
@@ -773,29 +817,14 @@ def board(p):
     return d["board"] if "board" in d else d
 
 
-def _l3(bd, m):
-    try:
-        return float(bd[m]["L3"]["pass_informative"])
-    except (KeyError, TypeError):
-        return None
-
-
-def _l4(bd, m, atlas=False):
-    if atlas:
-        return ci(m, "L4_valid")[0]
-    try:
-        return float(bd[m]["L4"]["valid"])
-    except (KeyError, TypeError):
-        return None
-
-
 def fig3():
-    pep = [("Timewarp AD", board(ROOT / "bench_out_timewarp_ad" / "leaderboard.json"), False),
-           ("MDshare AD", board(ROOT / "bench_out_ito_ad" / "leaderboard.json"), False),
-           ("WLALL pentapeptide", board(ROOT / "bench_out_pentapeptide" / "leaderboard.json"), False)]
-    pro = [("ATLAS-82", None, True),
-           ("mdCATH-82", board(ROOT / "bench_mdcath_out" / "mdcath_board.json"), False),
-           ("PTM-85", board(ROOT / "bench_out_ptm" / "leaderboard.json"), False)]
+    fig5_peptide, fig5_protein = figure5_temporal_sources()
+    pep = [("Timewarp AD", "Timewarp alanine dipeptide"),
+           ("MDshare AD", "MDshare alanine dipeptide"),
+           ("WLALL pentapeptide", "MDshare WLALL pentapeptide")]
+    pro = [("ATLAS-82", "ATLAS-82"),
+           ("mdCATH-82", "mdCATH-82"),
+           ("PTM-85", "PTM-85")]
     order = ["classical_md", "tica_ou", "msm_generative", "iid_equilibrium"]
 
     # Grouped-ROW dot plot (skill Pattern 11, rotated): one full-width panel per group of
@@ -804,37 +833,40 @@ def fig3():
     # 158 mm, not 178: at 178 the figure plus its caption overran the page box and Chrome
     # pushed the caption's tail onto a blank page.
     fig = plt.figure(figsize=(W2 * MM, 158 * MM))
-    gs = fig.add_gridspec(3, 1, height_ratios=[1.0, 1.0, 0.62], hspace=0.32,
+    # hspace 0.32 -> 0.46: the panel headings each carry a subtitle line, and at 0.32 the
+    # b heading sat on panel a's bottom row of value labels. The height stays at 158 mm.
+    gs = fig.add_gridspec(3, 1, height_ratios=[1.0, 1.0, 0.62], hspace=0.46,
                           left=0.190, right=0.955, top=0.935, bottom=0.062)
     rows = []
 
-    def grouped(ax, sets, xlabel, l4col=False):
+    def grouped(ax, sets, source, xlabel, l4col=False):
         ypos, ticks, tlab = 0.0, [], []
-        for gname, bd, atlas in sets:
+        for gname, dataset in sets:
             ax.text(0.004, -(ypos), gname, transform=blend(ax), ha="left", va="center",
                     fontsize=7.0, fontweight="bold", color=C["ink"])
             ypos += 1.0
             for m in order:
                 lab, col, mk, ms = ROLE[m]
-                v = ci(m, "L3")[0] if atlas else _l3(bd, m)
+                record = source.get((dataset, m))
+                v = None if record is None else record["temporal_only_pass"]
                 y = -ypos
                 ticks.append(y); tlab.append(lab)
                 if v is None:
                     ax.text(0.012, y, "NA", va="center", fontsize=6.6, color=col,
                             fontweight="bold")
-                    rows.append({"panel": gname, "model": m, "L3": "", "L4_valid": ""})
+                    rows.append({"panel": gname, "model": m, "L3_temporal": "", "L4_valid": ""})
                 else:
                     ax.plot([0, v], [y, y], lw=1.1, color=col, zorder=1)
                     ax.plot([v], [y], mk, ms=ms, color=col, mec="white", mew=0.5, zorder=3)
                     ax.annotate(f"{v:.2f}", (v, y), xytext=(6, 0), textcoords="offset points",
                                 va="center", fontsize=6.6, color=col, fontweight="bold")
-                    rows.append({"panel": gname, "model": m, "L3": v,
-                                 "L4_valid": _l4(bd, m, atlas)})
+                    rows.append({"panel": gname, "model": m, "L3_temporal": v,
+                                 "L4_valid": record.get("l4_valid", "")})
                 # Layer 3 read alone is misleading: the OU surrogate matches or beats the
                 # oracle's Layer-3 on ATLAS and PTM, and it is Layer 4 that separates them.
                 # Print the gate next to the score instead of hiding it in the caption.
                 if l4col:
-                    v4 = _l4(bd, m, atlas)
+                    v4 = None if record is None else record.get("l4_valid")
                     if v4 is not None:
                         gated = v4 < 0.5
                         ax.text(1.205, y, f"{v4:.2f}", ha="center", va="center", fontsize=6.6,
@@ -846,9 +878,15 @@ def fig3():
         ax.set_xlim(-0.02, 1.30 if l4col else 1.12); ax.set_ylim(-(ypos - 0.3), 0.9)
         ax.set_xticks([0, 0.25, 0.5, 0.75, 1.0])
         ax.set_xlabel(xlabel, fontweight="bold")
+        ax.axvline(0.5, lw=0.7, ls=(0, (3, 2)), color="#9AA0A6", zorder=0)
         ax.xaxis.grid(True, lw=0.4, color="#EDEFF1"); ax.set_axisbelow(True)
         if l4col:
-            ax.text(1.205, 0.55, "L4 valid\n(gate)", ha="center", va="center", fontsize=6.2,
+            # Above the axes, not inside it: centred at y=0.55 the two-line header reached
+            # y=0.91 against a ylim top of 0.9, so its descender line sat on the first
+            # row's gate value. There is no headroom left inside the panel.
+            ax.text(1.205, 1.012, "L4 valid\n(gate)",
+                    transform=blended_transform_factory(ax.transData, ax.transAxes),
+                    ha="center", va="bottom", fontsize=6.2,
                     fontweight="bold", color=C["ink"], linespacing=1.2)
 
     from matplotlib.transforms import blended_transform_factory
@@ -857,27 +895,26 @@ def fig3():
         return blended_transform_factory(ax.transAxes, ax.transData)
 
     axa = fig.add_subplot(gs[0, 0])
-    grouped(axa, pep, "Layer-3 class-B pass rate")
+    grouped(axa, pep, fig5_peptide, "Temporal Layer-3 pass fraction")
     axb = fig.add_subplot(gs[1, 0])
-    grouped(axb, pro, "Layer-3 class-B pass rate", l4col=True)
+    grouped(axb, pro, fig5_protein, "Temporal Layer-3 pass fraction", l4col=True)
 
     plabel(fig, axa, "a", "Peptide positive controls", dx=-0.175, dy=0.020,
            sub="(heavy-atom distances; one peptide system, fraction across its informative metrics)")
     plabel(fig, axb, "b", "Independent protein datasets", dx=-0.175, dy=0.020,
-           sub="(Cα observables; fraction across 82/85 proteins)")
+           sub="(Cα observables; pooled informative protein-metric cells)")
 
     # ── c  specificity control ──
     axc = fig.add_subplot(gs[2, 0])
     names = [p_[0] for p_ in pro]
     ys = np.arange(len(names))[::-1]
     rows_c = []
-    for y, (nm, bd, atlas) in zip(ys, pro):
-        if atlas:
-            il2, il3, ol3 = (ci("iid_equilibrium", "L2")[0], ci("iid_equilibrium", "L3")[0],
-                             ci("classical_md", "L3")[0])
-        else:
-            il2, il3, ol3 = (float(bd["iid_equilibrium"]["L2"]["pass_informative"]),
-                             _l3(bd, "iid_equilibrium"), _l3(bd, "classical_md"))
+    for y, (nm, dataset) in zip(ys, pro):
+        iid = fig5_protein[(dataset, "iid_equilibrium")]
+        oracle = fig5_protein[(dataset, "classical_md")]
+        il2, il3, ol3 = (
+            iid["l2_ensemble"], iid["temporal_only_pass"], oracle["temporal_only_pass"]
+        )
         axc.plot([il3, il2], [y, y], lw=1.2, color=C["floor"], zorder=2)
         axc.plot([il2], [y], "o", ms=7, mfc="white", mec=C["floor"], mew=1.5, zorder=4)
         axc.plot([il3], [y], "v", ms=8, color=C["floor"], zorder=4)
@@ -889,19 +926,23 @@ def fig3():
         axc.add_patch(FancyArrowPatch((il3 + 0.20, y - 0.30), (il3 + 0.02, y - 0.30),
                                       arrowstyle="-|>", mutation_scale=7, lw=1.0,
                                       color=C["floor"], shrinkA=0, shrinkB=0, zorder=3))
-        axc.text(il3 + 0.24, y - 0.34, "fails L3", fontsize=6.4, color=C["floor"], va="center")
+        axc.text(il3 + 0.24, y - 0.34, "fails diagnostic", fontsize=6.4,
+                 color=C["floor"], va="center")
         rows_c += [{"dataset": nm, "series": "iid_L2", "value": il2},
-                   {"dataset": nm, "series": "iid_L3", "value": il3},
-                   {"dataset": nm, "series": "oracle_L3", "value": ol3}]
+                   {"dataset": nm, "series": "iid_L3_temporal", "value": il3},
+                   {"dataset": nm, "series": "oracle_L3_temporal", "value": ol3}]
     axc.set_yticks(ys); axc.set_yticklabels(names, fontsize=6.8)
     axc.set_xlim(-0.02, 1.12); axc.set_ylim(-0.70, len(names) - 0.30)
     axc.set_xticks([0, 0.25, 0.5, 0.75, 1.0])
     axc.set_xlabel("Pass rate", fontweight="bold")
     axc.xaxis.grid(True, lw=0.4, color="#EDEFF1"); axc.set_axisbelow(True)
     axc.legend(handles=[
-        Line2D([0], [0], marker="o", ms=6, mfc="white", mec=C["floor"], mew=1.4, ls="none", label="i.i.d. L2"),
-        Line2D([0], [0], marker="v", ms=6.5, color=C["floor"], ls="none", label="i.i.d. L3"),
-        Line2D([0], [0], marker="o", ms=6, color=C["oracle"], ls="none", label="oracle L3")],
+        Line2D([0], [0], marker="o", ms=6, mfc="white", mec=C["floor"], mew=1.4,
+               ls="none", label="i.i.d. ensemble"),
+        Line2D([0], [0], marker="v", ms=6.5, color=C["floor"], ls="none",
+               label="i.i.d. temporal"),
+        Line2D([0], [0], marker="o", ms=6, color=C["oracle"], ls="none",
+               label="oracle temporal")],
         loc="lower right", bbox_to_anchor=(1.0, 1.02), ncol=3, handletextpad=0.3,
         columnspacing=1.1, fontsize=6.2, title="Score shown", title_fontsize=6.2)
     plabel(fig, axc, "c", "Specificity control: the same i.i.d. samples", dx=-0.175, dy=0.020)
@@ -935,24 +976,47 @@ def fig4():
     # a — threshold sweep, direct BOLD labels at the line ends
     TH = [0.3, 0.4, 0.5, 0.6, 0.7]
     sweep = {m: [realdyn(pp[m], t) for t in TH] for m in models}
-    # ConfRover and the i.i.d. floor both end near 0 at the 0.7 cut, so their direct labels have
-    # to be pulled apart by hand; the leader lines keep each tied to its own line.
-    nudge = {"classical_md": 0.0, "tica_ou": 0.180, "msm_generative": 0.080,
-             "confrover": 0.010, "iid_equilibrium": -0.150}
-    for m in models:
+    # Three of the five curves end within 0.05 of each other at the 0.7 cut, so the direct
+    # labels have to be pulled apart. Hand-tuned offsets were doing this and could not hold:
+    # widening ConfRover away from the i.i.d. floor drove it straight into MSM. The spacing
+    # is solved instead, from the real font size and axes height, so it stays correct if
+    # either changes. The leader lines keep each label tied to its own curve.
+    YLO, YHI, LBL_PT = -0.22, 1.08, 6.8
+    ends = [sweep[m][-1] for m in models]
+    notes = []
+    for m, y0 in zip(models, ends):
         lab, col, mk, ms = ROLE[m]
         axa.plot(TH, sweep[m], "-", lw=1.4, color=col, zorder=2)
         axa.plot(TH, sweep[m], mk, ms=ms * 0.75, color=col, mec="white", mew=0.5, zorder=3)
-        y0 = sweep[m][-1]
-        axa.annotate(SHORT[m], xy=(0.705, y0), xytext=(0.722, y0 + nudge[m]),
-                     textcoords="data", va="center", ha="left", fontsize=6.8,
-                     fontweight="bold", color=C["ink"], annotation_clip=False,
-                     arrowprops=dict(arrowstyle="-", lw=0.5, color=col, shrinkA=0, shrinkB=1))
+        notes.append(axa.annotate(
+            SHORT[m], xy=(0.705, y0), xytext=(0.722, y0), textcoords="data",
+            va="center", ha="left", fontsize=LBL_PT, fontweight="bold", color=C["ink"],
+            annotation_clip=False,
+            arrowprops=dict(arrowstyle="-", lw=0.5, color=col, shrinkA=0, shrinkB=1)))
     axa.axvline(0.5, lw=0.7, ls=(0, (3, 2)), color="#9AA0A6", zorder=0)
-    axa.set_xlim(0.275, 0.725); axa.set_ylim(-0.22, 1.08)
+    axa.set_xlim(0.275, 0.725); axa.set_ylim(YLO, YHI)
+
+    # Three of the five curves end within 0.05 of each other at the 0.7 cut, so the labels
+    # must be pulled apart. Hand-tuned offsets were doing it and could not hold: widening
+    # ConfRover away from the i.i.d. floor drove it into MSM. The gap is now MEASURED from
+    # the drawn glyphs rather than predicted from the point size -- a predicted gap was too
+    # small and reintroduced all three collisions -- so it stays right if anything moves.
+    fig.canvas.draw()
+    inv = axa.transData.inverted()
+    h_px = max(n.get_window_extent(fig.canvas.get_renderer()).height for n in notes)
+    y_at = lambda py: inv.transform((0.0, py))[1]
+    min_gap = (y_at(h_px) - y_at(0.0)) * 1.12          # measured height + 12% leading
+    lab_y = list(ends)
+    for k in sorted(range(len(models)), key=lambda i: ends[i])[1:]:
+        below = [lab_y[i] for i in range(len(models)) if ends[i] < ends[k]]
+        if below and lab_y[k] - max(below) < min_gap:
+            lab_y[k] = max(below) + min_gap
+    drop = max(0.0, max(lab_y) - (YHI - min_gap / 2))
+    for n, y in zip(notes, lab_y):
+        n.set_position((0.722, y - drop))
     axa.set_xticks(TH); axa.set_yticks([0, 0.5, 1.0])
     axa.set_xlabel("majority threshold", fontweight="bold")
-    axa.set_ylabel("realdyn", fontweight="bold")
+    axa.set_ylabel("raw post-gate pass rate", fontweight="bold")
     plabel(fig, axa, "a", "Robustness to analyst choices", dx=-0.070, dy=0.035)
     dump("fig4a_threshold", [{"model": m, "threshold": t, "realdyn": v}
                              for m in models for t, v in zip(TH, sweep[m])])
@@ -1004,8 +1068,18 @@ def fig4():
               fontweight="bold", clip_on=False)
     axb.set_yticks(ys); axb.set_yticklabels([SHORT[m] for m in models_b], fontsize=6.0)
     axb.set_xlim(-0.03, 1.16); axb.set_xticks([0, 0.5, 1]); axb.set_xticklabels(["0", "0.5", "1"])
+    # The oracle sits at 0.951, and at xlim 1.16 its value label ran past the axes into the
+    # neighbouring jackknife panel, where that panel's spine and first tick struck out the
+    # final digit: the row printed as "0.95". Widen just enough that the longest label fits.
+    # A text-vs-text audit cannot see this -- the collision is with axis furniture.
+    fig.canvas.draw()
+    _r = fig.canvas.get_renderer()
+    _inv = axb.transData.inverted()
+    _right = max(_inv.transform((t.get_window_extent(_r).x1, 0.0))[0] for t in axb.texts)
+    if _right > 1.16:
+        axb.set_xlim(-0.03, _right + 0.03)
     axb.set_ylim(-0.55, len(models_b) - 0.35)
-    axb.set_xlabel("realdyn (all proteins)", fontweight="bold", fontsize=6.6)
+    axb.set_xlabel("raw post-gate pass rate\n(all proteins)", fontweight="bold", fontsize=6.6)
     axb2.set_yticks(ys); axb2.set_yticklabels([])
     axb2.set_xlim(-0.021, 0.021); axb2.set_xticks([-0.02, 0, 0.02])
     axb2.set_xticklabels(["−0.02", "0", "+0.02"], fontsize=6.2)
@@ -1038,7 +1112,8 @@ def fig4():
     axc.set_xticklabels(["−0.08", "−0.04", "0", "+0.04", "+0.08"], fontsize=6.2)
     axc.spines["bottom"].set_bounds(-0.08, 0.08)
     axc.set_ylim(-0.60, len(lk) - 0.30)
-    axc.set_xlabel("Δ realdyn (screened − full)", fontweight="bold", fontsize=6.6)
+    axc.set_xlabel("change in raw pass rate (screened - full)",
+                   fontweight="bold", fontsize=6.4)
     plabel(fig, axc, "c", "Alignment-screen paired difference (95% CI)", dx=-0.070, dy=0.035)
     dump("fig4c_leakage", rows_c)
 
@@ -1078,7 +1153,7 @@ def fig4():
     axd.set_yticks(yy); axd.set_yticklabels(labs, fontsize=6.8)
     axd.set_xlim(0.940, 1.002); axd.set_xticks([0.94, 0.96, 0.98, 1.00])
     axd.set_ylim(-0.60, 4.70)
-    axd.set_xlabel("zoomed realdyn", fontweight="bold")
+    axd.set_xlabel("zoomed kinetic pass", fontweight="bold")
     plabel(fig, axd, "d", "Oracle choice & selection coupling", dx=-0.075, dy=0.035)
     dump("fig4d_oracle", [{"control": "replicate", "condition": f"R{i+1}", "realdyn": v}
                           for i, v in enumerate(ov)] +
@@ -1170,7 +1245,7 @@ def ed1():
         axo.set_xticklabels([f"{t}\n(n = {on[j]})" for j, t in enumerate(["low", "mid", "high"])],
                             fontsize=6.2)
         axo.set_xlim(-0.45, 2.45); axo.set_ylim(-0.05, 1.08); axo.set_yticks([0, 0.5, 1.0])
-        axo.set_ylabel("Oracle realdyn", fontsize=7.0, fontweight="bold")
+        axo.set_ylabel("Oracle kinetic pass", fontsize=7.0, fontweight="bold")
         for j, r in enumerate(op):
             rows.append({"panel": "oracle_realdyn", "descriptor": key,
                          "tertile": ["low", "mid", "high"][j], "n": on[j], "rate": float(r),
@@ -1492,8 +1567,28 @@ def ed2():
 
 if __name__ == "__main__":
     sys.path.insert(0, str(Path(__file__).resolve().parent))
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "--only",
+        choices=("fig1", "fig2", "fig3_signal_detection", "fig4", "ed1", "ed1b", "ed2"),
+        help="render one figure stem; omit to rebuild the complete set",
+    )
+    cli = parser.parse_args()
     print("building dynbench figure set (v4) ->", OUT)
-    fig1(); fig2(); fig3(); fig4(); ed1(); ed1b(); ed2()
+    jobs = {
+        "fig1": fig1,
+        "fig2": fig2,
+        "fig3_signal_detection": fig3,
+        "fig4": fig4,
+        "ed1": ed1,
+        "ed1b": ed1b,
+        "ed2": ed2,
+    }
+    if cli.only:
+        jobs[cli.only]()
+    else:
+        for job in jobs.values():
+            job()
     bad = sum(len(v) for v in PROBLEMS.values())
     print("\nLAYOUT AUDIT:", "PASS" if bad == 0 else f"FAIL - {bad} problem(s)")
     raise SystemExit(1 if bad else 0)

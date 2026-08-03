@@ -1,0 +1,394 @@
+{
+  "schema_version": "dynbench-verdict-order-sensitivity-v1",
+  "frozen_board": "v8",
+  "production_order": [
+    "SATURATED",
+    "DATA-LIMITED",
+    "MODEL-OK",
+    "MODEL-FAILS",
+    "MODEL-LIMITED"
+  ],
+  "alternate_order": [
+    "SATURATED",
+    "DATA-LIMITED",
+    "MODEL-FAILS",
+    "MODEL-OK",
+    "MODEL-LIMITED"
+  ],
+  "thresholds": {
+    "sat_tol": 0.1,
+    "learn_tol": 0.15,
+    "ok_ratio": 0.6
+  },
+  "models": {
+    "classical_md": {
+      "coverage": 82,
+      "changed_cells": 0,
+      "transitions": {},
+      "changed_by_layer": {},
+      "changed_by_metric": {},
+      "scorecard": {
+        "production": {
+          "L2": 0.8805620608899297,
+          "L3_temporal": 0.8245125348189415,
+          "realdyn": 0.9512195121951219
+        },
+        "fail_first": {
+          "L2": 0.8805620608899297,
+          "L3_temporal": 0.8245125348189415,
+          "realdyn": 0.9512195121951219
+        }
+      },
+      "paired_realdyn_delta": {
+        "n_proteins": 82,
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n_changed_proteins": 0,
+        "bootstrap_draws": 2000,
+        "bootstrap_seed": 0
+      },
+      "changed_cells_detail": []
+    },
+    "tica_ou": {
+      "coverage": 82,
+      "changed_cells": 0,
+      "transitions": {},
+      "changed_by_layer": {},
+      "changed_by_metric": {},
+      "scorecard": {
+        "production": {
+          "L2": 0.8454332552693209,
+          "L3_temporal": 0.8463687150837989,
+          "realdyn": 0.3780487804878049
+        },
+        "fail_first": {
+          "L2": 0.8454332552693209,
+          "L3_temporal": 0.8463687150837989,
+          "realdyn": 0.3780487804878049
+        }
+      },
+      "paired_realdyn_delta": {
+        "n_proteins": 82,
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n_changed_proteins": 0,
+        "bootstrap_draws": 2000,
+        "bootstrap_seed": 0
+      },
+      "changed_cells_detail": []
+    },
+    "msm_generative": {
+      "coverage": 82,
+      "changed_cells": 0,
+      "transitions": {},
+      "changed_by_layer": {},
+      "changed_by_metric": {},
+      "scorecard": {
+        "production": {
+          "L2": 0.810304449648712,
+          "L3_temporal": 0.2949438202247191,
+          "realdyn": 0.3170731707317073
+        },
+        "fail_first": {
+          "L2": 0.810304449648712,
+          "L3_temporal": 0.2949438202247191,
+          "realdyn": 0.3170731707317073
+        }
+      },
+      "paired_realdyn_delta": {
+        "n_proteins": 82,
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n_changed_proteins": 0,
+        "bootstrap_draws": 2000,
+        "bootstrap_seed": 0
+      },
+      "changed_cells_detail": []
+    },
+    "iid_equilibrium": {
+      "coverage": 82,
+      "changed_cells": 0,
+      "transitions": {},
+      "changed_by_layer": {},
+      "changed_by_metric": {},
+      "scorecard": {
+        "production": {
+          "L2": 0.9929742388758782,
+          "L3_temporal": 0.0,
+          "realdyn": 0.0
+        },
+        "fail_first": {
+          "L2": 0.9929742388758782,
+          "L3_temporal": 0.0,
+          "realdyn": 0.0
+        }
+      },
+      "paired_realdyn_delta": {
+        "n_proteins": 82,
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n_changed_proteins": 0,
+        "bootstrap_draws": 2000,
+        "bootstrap_seed": 0
+      },
+      "changed_cells_detail": []
+    },
+    "alphaflow": {
+      "coverage": 82,
+      "changed_cells": 0,
+      "transitions": {},
+      "changed_by_layer": {},
+      "changed_by_metric": {},
+      "scorecard": {
+        "production": {
+          "L2": 0.6346604215456675,
+          "L3_temporal": null,
+          "realdyn": null
+        },
+        "fail_first": {
+          "L2": 0.6346604215456675,
+          "L3_temporal": null,
+          "realdyn": null
+        }
+      },
+      "paired_realdyn_delta": null,
+      "changed_cells_detail": []
+    },
+    "bioemu": {
+      "coverage": 82,
+      "changed_cells": 0,
+      "transitions": {},
+      "changed_by_layer": {},
+      "changed_by_metric": {},
+      "scorecard": {
+        "production": {
+          "L2": 0.48009367681498827,
+          "L3_temporal": null,
+          "realdyn": null
+        },
+        "fail_first": {
+          "L2": 0.48009367681498827,
+          "L3_temporal": null,
+          "realdyn": null
+        }
+      },
+      "paired_realdyn_delta": null,
+      "changed_cells_detail": []
+    },
+    "p2dflow": {
+      "coverage": 65,
+      "changed_cells": 0,
+      "transitions": {},
+      "changed_by_layer": {},
+      "changed_by_metric": {},
+      "scorecard": {
+        "production": {
+          "L2": 0.6803519061583577,
+          "L3_temporal": null,
+          "realdyn": null
+        },
+        "fail_first": {
+          "L2": 0.6803519061583577,
+          "L3_temporal": null,
+          "realdyn": null
+        }
+      },
+      "paired_realdyn_delta": null,
+      "changed_cells_detail": []
+    },
+    "str2str": {
+      "coverage": 82,
+      "changed_cells": 0,
+      "transitions": {},
+      "changed_by_layer": {},
+      "changed_by_metric": {},
+      "scorecard": {
+        "production": {
+          "L2": 0.22014051522248243,
+          "L3_temporal": null,
+          "realdyn": null
+        },
+        "fail_first": {
+          "L2": 0.22014051522248243,
+          "L3_temporal": null,
+          "realdyn": null
+        }
+      },
+      "paired_realdyn_delta": null,
+      "changed_cells_detail": []
+    },
+    "confrover": {
+      "coverage": 73,
+      "changed_cells": 0,
+      "transitions": {},
+      "changed_by_layer": {},
+      "changed_by_metric": {},
+      "scorecard": {
+        "production": {
+          "L2": 0.49340369393139843,
+          "L3_temporal": 0.3010033444816054,
+          "realdyn": 0.2465753424657534
+        },
+        "fail_first": {
+          "L2": 0.49340369393139843,
+          "L3_temporal": 0.3010033444816054,
+          "realdyn": 0.2465753424657534
+        }
+      },
+      "paired_realdyn_delta": {
+        "n_proteins": 73,
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n_changed_proteins": 0,
+        "bootstrap_draws": 2000,
+        "bootstrap_seed": 0
+      },
+      "changed_cells_detail": []
+    },
+    "mdgen": {
+      "coverage": 82,
+      "changed_cells": 0,
+      "transitions": {},
+      "changed_by_layer": {},
+      "changed_by_metric": {},
+      "scorecard": {
+        "production": {
+          "L2": 0.20608899297423888,
+          "L3_temporal": 0.6432584269662921,
+          "realdyn": 0.13414634146341464
+        },
+        "fail_first": {
+          "L2": 0.20608899297423888,
+          "L3_temporal": 0.6432584269662921,
+          "realdyn": 0.13414634146341464
+        }
+      },
+      "paired_realdyn_delta": {
+        "n_proteins": 82,
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n_changed_proteins": 0,
+        "bootstrap_draws": 2000,
+        "bootstrap_seed": 0
+      },
+      "changed_cells_detail": []
+    },
+    "marsfm": {
+      "coverage": 82,
+      "changed_cells": 0,
+      "transitions": {},
+      "changed_by_layer": {},
+      "changed_by_metric": {},
+      "scorecard": {
+        "production": {
+          "L2": 0.09133489461358314,
+          "L3_temporal": 0.29508196721311475,
+          "realdyn": 0.0
+        },
+        "fail_first": {
+          "L2": 0.09133489461358314,
+          "L3_temporal": 0.29508196721311475,
+          "realdyn": 0.0
+        }
+      },
+      "paired_realdyn_delta": {
+        "n_proteins": 82,
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n_changed_proteins": 0,
+        "bootstrap_draws": 2000,
+        "bootstrap_seed": 0
+      },
+      "changed_cells_detail": []
+    },
+    "protdyn_dynamics": {
+      "coverage": 74,
+      "changed_cells": 0,
+      "transitions": {},
+      "changed_by_layer": {},
+      "changed_by_metric": {},
+      "scorecard": {
+        "production": {
+          "L2": 0.1462140992167102,
+          "L3_temporal": 0.23766816143497757,
+          "realdyn": 0.013513513513513514
+        },
+        "fail_first": {
+          "L2": 0.1462140992167102,
+          "L3_temporal": 0.23766816143497757,
+          "realdyn": 0.013513513513513514
+        }
+      },
+      "paired_realdyn_delta": {
+        "n_proteins": 74,
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n_changed_proteins": 0,
+        "bootstrap_draws": 2000,
+        "bootstrap_seed": 0
+      },
+      "changed_cells_detail": []
+    },
+    "biokinema": {
+      "coverage": 81,
+      "changed_cells": 0,
+      "transitions": {},
+      "changed_by_layer": {},
+      "changed_by_metric": {},
+      "scorecard": {
+        "production": {
+          "L2": 0.6389548693586699,
+          "L3_temporal": 0.12875536480686695,
+          "realdyn": 0.06172839506172839
+        },
+        "fail_first": {
+          "L2": 0.6389548693586699,
+          "L3_temporal": 0.12875536480686695,
+          "realdyn": 0.06172839506172839
+        }
+      },
+      "paired_realdyn_delta": {
+        "n_proteins": 81,
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n_changed_proteins": 0,
+        "bootstrap_draws": 2000,
+        "bootstrap_seed": 0
+      },
+      "changed_cells_detail": []
+    }
+  },
+  "summary": {
+    "changed_cells": 0,
+    "transitions": {},
+    "changed_by_metric": {},
+    "interpretation": "This is a deterministic sensitivity analysis on stored metric values. It does not alter the frozen v8 board."
+  }
+}

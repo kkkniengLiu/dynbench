@@ -362,7 +362,7 @@
 <path d="M565,495 C565,499.418278 561.418278,503 557,503" fill="none" stroke="#174F8A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
 <path d="M135,503 C130.581722,503 127,499.418278 127,495" fill="none" stroke="#174F8A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
 <text x="346" y="465" font-family="'Arial Narrow', Arial, Helvetica, sans-serif" font-size="19.102" font-weight="700" fill="#174F8A" text-anchor="middle" letter-spacing="0">Ensemble-only submissions:</text>
-<text x="346" y="490" font-family="'Arial Narrow', Arial, Helvetica, sans-serif" font-size="18.573" font-weight="700" fill="#174F8A" text-anchor="middle" letter-spacing="0">L3 kinetics = NA by task; realdyn = NA by task</text>
+<text x="346" y="490" font-family="'Arial Narrow', Arial, Helvetica, sans-serif" font-size="18.573" font-weight="700" fill="#174F8A" text-anchor="middle" letter-spacing="0">L3 kinetics = NA by task; kinetic pass = NA by task</text>
 </g>
 <g id="panel_b_layered_evaluation">
 <text x="760" y="46" font-family="'Arial Narrow', Arial, Helvetica, sans-serif" font-size="23.377" font-weight="700" fill="#111111" text-anchor="start" letter-spacing="0">b</text>
@@ -387,9 +387,9 @@
 </text>
 <rect x="1300" y="90" width="171" height="303" rx="10" fill="white" stroke="#B33E3E" stroke-width="1.8"/>
 <text x="1385.5" y="117" font-family="'Arial Narrow', Arial, Helvetica, sans-serif" font-size="18.308" font-weight="700" fill="#B33E3E" text-anchor="middle" letter-spacing="0">L4 Validity</text>
-<text x="1385.5" y="140" font-family="'Arial Narrow', Arial, Helvetica, sans-serif" font-size="16.720" font-weight="400" fill="#1A1A1A" text-anchor="middle" letter-spacing="0">
-<tspan x="1385.5" dy="0">physical validity</tspan>
-</text>
+<text x="1385.5" y="134" font-family="'Arial Narrow', Arial, Helvetica, sans-serif" font-size="16.720" font-weight="400" fill="#1A1A1A" text-anchor="middle" letter-spacing="0">
+<tspan x="1385.5" dy="0">geometric and fluctuation</tspan>
+<tspan x="1385.5" dy="22.294">admissibility</tspan></text>
 <line x1="902" y1="237" x2="918" y2="237" stroke="#111111" stroke-width="1.8" stroke-linecap="round" opacity="1"/>
 <path d="M918.00,237.00 L910.50,240.60 L910.50,233.40 Z" fill="#111111" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
 <line x1="1099" y1="237" x2="1114" y2="237" stroke="#111111" stroke-width="1.8" stroke-linecap="round" opacity="1"/>
@@ -883,7 +883,7 @@
 <line x1="919" y1="851" x2="919" y2="880" stroke="#174F8A" stroke-width="2" stroke-linecap="round" opacity="1"/>
 <path d="M919.00,880.00 L915.40,872.50 L922.60,872.50 Z" fill="#174F8A" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
 <rect x="786" y="881" width="276" height="108" rx="12" fill="white" stroke="#174F8A" stroke-width="2.3"/>
-<text x="924" y="935" font-family="'Arial Narrow', Arial, Helvetica, sans-serif" font-size="20.455" font-weight="700" fill="#174F8A" text-anchor="middle" letter-spacing="0">realdyn</text>
+<text x="924" y="935" font-family="'Arial Narrow', Arial, Helvetica, sans-serif" font-size="20.455" font-weight="700" fill="#174F8A" text-anchor="middle" letter-spacing="0">kinetic pass</text>
 <text x="924" y="966" font-family="'Arial Narrow', Arial, Helvetica, sans-serif" font-size="17.779" font-weight="700" fill="#1A1A1A" text-anchor="middle" letter-spacing="0">post-gate kinetic pass rate</text>
 <rect x="1169" y="653" width="220" height="61" rx="10" fill="white" stroke="#2C7A5A" stroke-width="1.7"/>
 <text x="1279" y="690" font-family="'Arial Narrow', Arial, Helvetica, sans-serif" font-size="17.779" font-weight="700" fill="#2C7A5A" text-anchor="middle" letter-spacing="0">L3 kinetics = NA by task</text>
@@ -894,6 +894,6 @@
 <line x1="1279" y1="823" x2="1279" y2="880" stroke="#2C7A5A" stroke-width="2" stroke-linecap="round" opacity="1"/>
 <path d="M1279.00,880.00 L1275.40,872.50 L1282.60,872.50 Z" fill="#2C7A5A" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
 <rect x="1150" y="881" width="261" height="108" rx="12" fill="white" stroke="#2C7A5A" stroke-width="2.3"/>
-<text x="1280.5" y="942" font-family="'Arial Narrow', Arial, Helvetica, sans-serif" font-size="20.160" font-weight="700" fill="#2C7A5A" text-anchor="middle" letter-spacing="0">realdyn = NA by task</text>
+<text x="1280.5" y="942" font-family="'Arial Narrow', Arial, Helvetica, sans-serif" font-size="20.160" font-weight="700" fill="#2C7A5A" text-anchor="middle" letter-spacing="0">kinetic pass = NA by task</text>
 </g>
 </svg>

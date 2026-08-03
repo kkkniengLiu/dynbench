@@ -1,0 +1,121 @@
+{
+  "schema_version": "dynbench-mdcath-external-validation-v1",
+  "dataset": "mdCATH-82",
+  "contract": "4 ns per frame; 110 model frames; five reference replicates",
+  "bootstrap": {
+    "resamples": 2000,
+    "seed": 20260801,
+    "unit": "protein"
+  },
+  "scorecards": {
+    "class_specific_model": {
+      "n_proteins": 82,
+      "L2": 0.720558882235529,
+      "L3_temporal": 0.3178082191780822,
+      "L4_valid": 0.21951219512195122,
+      "post_gate_pass_rate": 0.06097560975609756
+    },
+    "replicate_referenced_model": {
+      "n_proteins": 82,
+      "L2": 0.720558882235529,
+      "L3_temporal": 0.22802197802197802,
+      "L4_valid": 0.21951219512195122,
+      "post_gate_pass_rate": 0.07317073170731707
+    },
+    "replicate_referenced_oracle": {
+      "n_proteins": 82,
+      "L2": 0.954,
+      "L3_temporal": 0.9973190348525469,
+      "L4_valid": 1.0,
+      "post_gate_pass_rate": 1.0
+    },
+    "replicate_referenced_iid_floor": {
+      "n_proteins": 82,
+      "L2": 0.994,
+      "L3_temporal": 0.0,
+      "L4_valid": 1.0,
+      "post_gate_pass_rate": 0.0
+    }
+  },
+  "paired_comparisons": {
+    "replicate_referenced_minus_class_specific_model": {
+      "n_common": 82,
+      "first_minus_second": {
+        "L3_temporal": {
+          "first": 0.22802197802197802,
+          "second": 0.3178082191780822,
+          "difference": -0.0897862411561042,
+          "ci95_low": -0.14710763655956127,
+          "ci95_high": -0.032960295834955265
+        },
+        "post_gate_pass_rate": {
+          "first": 0.07317073170731707,
+          "second": 0.06097560975609756,
+          "difference": 0.01219512195121951,
+          "ci95_low": -0.024390243902439032,
+          "ci95_high": 0.06097560975609756
+        }
+      }
+    },
+    "replicate_referenced_model_minus_iid_floor": {
+      "n_common": 82,
+      "first_minus_second": {
+        "L3_temporal": {
+          "first": 0.22802197802197802,
+          "second": 0.0,
+          "difference": 0.22802197802197802,
+          "ci95_low": 0.18258315498484037,
+          "ci95_high": 0.2768960936043258
+        },
+        "post_gate_pass_rate": {
+          "first": 0.07317073170731707,
+          "second": 0.0,
+          "difference": 0.07317073170731707,
+          "ci95_low": 0.024390243902439025,
+          "ci95_high": 0.13414634146341464
+        }
+      }
+    },
+    "oracle_minus_replicate_referenced_model": {
+      "n_common": 82,
+      "first_minus_second": {
+        "L3_temporal": {
+          "first": 0.9973190348525469,
+          "second": 0.22802197802197802,
+          "difference": 0.7692970568305689,
+          "ci95_low": 0.7228663446404688,
+          "ci95_high": 0.8145829858417211
+        },
+        "post_gate_pass_rate": {
+          "first": 1.0,
+          "second": 0.07317073170731707,
+          "difference": 0.926829268292683,
+          "ci95_low": 0.8658536585365854,
+          "ci95_high": 0.975609756097561
+        }
+      }
+    }
+  },
+  "inputs": {
+    "primary": {
+      "path": "_amp\\mdcath\\mdcath_RAW_model_report.json",
+      "sha256": "04c0e23c878e706a859a2d0a241920091ad1fba94e2cde1dcb8406de67c60577",
+      "bytes": 771851
+    },
+    "sensitivity": {
+      "path": "submission_NMI\\audits\\mdcath_external_validation\\confrover_mdcath_replicate_reference.json",
+      "sha256": "3248f183f22b2905b04b55ebca32521f839732c8b53e3c0ca7416c44d2f84be1",
+      "bytes": 768098
+    },
+    "controls": {
+      "path": "submission_NMI\\audits\\mdcath_external_validation\\mdcath_replicate_reference_controls.json",
+      "sha256": "f7c130e0e32c823053dcfa4f4a7d62f563cf2cea879e1be3a2807dfed410731a",
+      "bytes": 1576750
+    }
+  },
+  "claim_boundary": [
+    "This is an external model-level validation for ConfRover only, not a second leaderboard.",
+    "The 4-ns output is the completed primary mdCATH rollout; the failed stride-100 generation attempt supplies no sensitivity result.",
+    "The replicate-referenced audit is floor-coupled and does not replace the frozen ATLAS scorecard."
+  ]
+}

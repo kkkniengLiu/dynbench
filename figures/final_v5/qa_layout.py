@@ -31,7 +31,7 @@ def _boxes(fig):
         if min(rot, 180.0 - rot) > 1.0:      # rotated text: an axis-aligned box is meaningless
             return
         try:
-            bb = t.get_window_extent(renderer=r)
+            bb = _text_bbox(t, r)      # glyphs only; an Annotation's arrow is not text
         except Exception:
             return
         if bb.width <= 0 or bb.height <= 0:
@@ -87,6 +87,114 @@ def audit(fig, stem, thresh=0.10, pad=1.0):
     for p in probs[:10]:
         print(f"       - {p}")
     return probs
+
+
+def collisions(fig, stem, min_px2=4.0):
+    """Text-vs-text contact with nothing filtered out.
+
+    `audit` reports a pair only when the intersection exceeds 10% of the SMALLER box, and
+    it drops rotated text because an axis-aligned box is meaningless there. Both exemptions
+    hide real print defects. A bold group label whose ascenders clip the grey subtitle
+    above it covers only a few per cent of that long subtitle box, so it survived the 10%
+    filter and shipped in Fig. 5 panels a and b; a rotated y-label running into its own
+    tick labels was never measured at all.
+
+    Here every visible Text is measured as an oriented rectangle and any contact above a
+    hairline of antialiasing is reported.
+    """
+    fig.canvas.draw()
+    r = fig.canvas.get_renderer()
+    items = []
+    for t in _all_texts(fig):
+        s = (t.get_text() or "").strip()
+        if not s or not t.get_visible():
+            continue
+        try:
+            poly = _oriented(t, r)
+        except Exception:
+            continue
+        area = abs(sum(poly[i][0] * poly[(i + 1) % 4][1] - poly[(i + 1) % 4][0] * poly[i][1]
+                       for i in range(4))) / 2.0
+        if area > 0:
+            items.append((s.replace("\n", " / ")[:34], poly, area))
+
+    probs = []
+    for i in range(len(items)):
+        for j in range(i + 1, len(items)):
+            a = _poly_overlap(items[i][1], items[j][1])
+            if a < min_px2:
+                continue
+            frac = a / min(items[i][2], items[j][2])
+            probs.append((frac, f"COLLIDE {frac:5.1%} ({a:4.0f}px2)  "
+                                f"'{items[i][0]}' <-> '{items[j][0]}'"))
+    probs.sort(reverse=True, key=lambda x: x[0])
+    out = [m for _, m in probs]
+    tag = "OK" if not out else f"{len(out)} COLLISION(S)"
+    print(f"    [coll]  {stem:32s} {tag}")
+    for m in out[:10]:
+        print(f"       - {m}")
+    return out
+
+
+def _text_bbox(t, renderer):
+    """Glyph box only.
+
+    `Annotation.get_window_extent` returns the union of the label AND its leader arrow, so
+    a direct label whose leader passes under its neighbour reads as a text collision. That
+    is a normal, legible construction; measuring it as an overlap would force real labels
+    apart to satisfy an artefact. Ask the Text base class instead.
+    """
+    from matplotlib.text import Annotation, Text
+    if isinstance(t, Annotation):
+        return Text.get_window_extent(t, renderer=renderer)
+    return t.get_window_extent(renderer=renderer)
+
+
+def _oriented(t, renderer):
+    """Oriented rectangle of a Text artist, so rotated labels are measurable too."""
+    bb = _text_bbox(t, renderer)
+    ang = math.radians(float(t.get_rotation() or 0.0))
+    if abs(math.sin(ang)) < 1e-9:
+        return [(bb.x0, bb.y0), (bb.x1, bb.y0), (bb.x1, bb.y1), (bb.x0, bb.y1)]
+    # get_window_extent returns the axis-aligned hull of the rotated glyphs; solve back
+    # for the true oriented box about its centre
+    cx, cy = (bb.x0 + bb.x1) / 2.0, (bb.y0 + bb.y1) / 2.0
+    c, s = abs(math.cos(ang)), abs(math.sin(ang))
+    den = c * c - s * s
+    if abs(den) < 1e-6:
+        w, h = bb.width, bb.height
+    else:
+        w = (bb.width * c - bb.height * s) / den
+        h = (bb.height * c - bb.width * s) / den
+    w, h = max(w, 1.0), max(h, 1.0)
+    ca, sa = math.cos(ang), math.sin(ang)
+    return [(cx + dx * ca - dy * sa, cy + dx * sa + dy * ca)
+            for dx, dy in ((-w / 2, -h / 2), (w / 2, -h / 2), (w / 2, h / 2), (-w / 2, h / 2))]
+
+
+def _poly_overlap(p, q):
+    """Separating-axis test, then the axis-aligned hull overlap as the reported area.
+
+    Exact for unrotated pairs, an upper bound when a rotated label is involved; the point
+    is to surface the pair for inspection, not to integrate it precisely.
+    """
+    for poly in (p, q):
+        for i in range(len(poly)):
+            x0, y0 = poly[i]
+            x1, y1 = poly[(i + 1) % len(poly)]
+            nx, ny = -(y1 - y0), (x1 - x0)
+            n = math.hypot(nx, ny) or 1.0
+            nx, ny = nx / n, ny / n
+            pa = [x * nx + y * ny for x, y in p]
+            qa = [x * nx + y * ny for x, y in q]
+            if min(pa) >= max(qa) or min(qa) >= max(pa):
+                return 0.0
+    ax0, ax1 = min(x for x, _ in p), max(x for x, _ in p)
+    ay0, ay1 = min(y for _, y in p), max(y for _, y in p)
+    bx0, bx1 = min(x for x, _ in q), max(x for x, _ in q)
+    by0, by1 = min(y for _, y in q), max(y for _, y in q)
+    return (max(0.0, min(ax1, bx1) - max(ax0, bx0))
+            * max(0.0, min(ay1, by1) - max(ay0, by0)))
 
 
 def nmi_compliance(fig, stem):

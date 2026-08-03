@@ -46,7 +46,7 @@ def target_pt(old_pt: float) -> float:
     """
     if old_pt >= 13.0:            # panel letters a/b/c/d, 39 u
         return 8.0
-    if old_pt >= 7.5:             # panel titles + the 'realdyn' headline, already over 7 pt
+    if old_pt >= 7.5:             # panel titles + the kinetic-pass headline, already over 7 pt
         return 7.0
     return 5.0 + (old_pt - 3.31) * (6.9 - 5.0) / (6.96 - 3.31)
 
@@ -76,6 +76,40 @@ def resize(el, attr="font-size"):
 def main():
     tree = etree.parse(SRC)
     root = tree.getroot()
+
+    # Display terminology follows the manuscript. The public JSON field remains
+    # ``realdyn`` for backward compatibility, but that implementation key does not
+    # belong in the reader-facing protocol schematic.
+    replacements = {
+        "L3 kinetics = NA by task; realdyn = NA by task":
+            "L3 kinetics = NA by task; kinetic pass = NA by task",
+        "physical validity": "geometric and fluctuation",
+        "realdyn": "kinetic pass",
+        "realdyn = NA by task": "kinetic pass = NA by task",
+    }
+    counts = {old: 0 for old in replacements}
+    for el in root.iter():
+        if el.text in replacements:
+            counts[el.text] += 1
+            el.text = replacements[el.text]
+    expected = {old: 1 for old in replacements}
+    if counts != expected:
+        raise RuntimeError(f"terminology anchors moved: {counts}, expected {expected}")
+
+    # The full Layer-4 descriptor needs two lines at the 5-pt production floor.
+    # Keeping it on one line overflows the fixed column by about 4 pt.
+    l4_span = next(
+        (el for el in root.iter(NS + "tspan")
+         if el.text == "geometric and fluctuation"), None)
+    if l4_span is None:
+        raise RuntimeError("Layer-4 descriptor anchor moved")
+    l4_text = l4_span.getparent()
+    l4_text.set("y", "134")
+    l4_tail = etree.Element(NS + "tspan")
+    l4_tail.set("x", l4_span.get("x"))
+    l4_tail.set("dy", "18")
+    l4_tail.text = "admissibility"
+    l4_text.append(l4_tail)
 
     root.set("width", "180.0mm")                                     # 1
     root.set("height", f"{129.4869 * 180 / 183:.4f}mm")
@@ -266,7 +300,7 @@ def add_panel_e(root):
     # and not only in Methods: MODEL-LIMITED is 9.1% of all verdicts on the frozen board and
     # it counts against a model, not for it.
     _text(g, 16, y_out + 84,
-          "Layer score and realdyn count MODEL-OK as the only pass. SATURATED metrics leave "
+          "Layer score and kinetic pass count MODEL-OK as the only pass. SATURATED metrics leave "
           "the denominator; DATA-LIMITED and MODEL-LIMITED stay in it and count against the "
           "model.", 5.3, anchor="start", fill=INK)
 

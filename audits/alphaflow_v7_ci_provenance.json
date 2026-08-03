@@ -1,0 +1,18 @@
+{
+  "schema_version": "dynbench-claim-provenance-v1",
+  "claim": "AlphaFlow Layer-2 point estimate and 95% bootstrap confidence interval reported in Table 1",
+  "model": "alphaflow",
+  "metric": "L2",
+  "source_board": "frozen_board_v7_candidate",
+  "source_file": "release/zenodo_dynbench/frozen_board_v7_candidate/leaderboard_ci.json",
+  "source_file_sha256": "dc5963ac8164d1fb7ebde4a53f818095b6a215a1c35c61f38623b01bc89351e7",
+  "source_values": {
+    "point": 0.635,
+    "lo": 0.575,
+    "hi": 0.693
+  },
+  "manuscript_display": "0.64 (0.57-0.69)",
+  "destination": "Table 1, Layer-2 ensemble column",
+  "v8_status": "carried_forward_from_v7",
+  "claim_boundary": "This record supports only the carried-forward AlphaFlow Layer-2 value and interval. AlphaFlow has no v8 temporal score, v8 geometric-validity rescore or v8 kinetic-pass estimate."
+}

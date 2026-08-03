@@ -1,0 +1,181 @@
+{
+  "schema_version": "replicate-reference-sensitivity-analysis-v1",
+  "status": "audit_only_frozen_board_unchanged",
+  "reference_definition": "Genuinely temporal metrics use the standard replicate oracle as the operational reference while retaining the standard pooled fit-replicate floor.",
+  "fully_decoupled": false,
+  "bootstrap": {
+    "resamples": 2000,
+    "seed": 20260801,
+    "unit": "protein"
+  },
+  "models": {
+    "ConfRover": {
+      "n_common": 73,
+      "metrics": {
+        "L3_temporal": {
+          "primary": 0.3010033444816054,
+          "replicate_referenced": 0.43478260869565216,
+          "difference": 0.1337792642140468,
+          "ci95_low": 0.08637581862375682,
+          "ci95_high": 0.18182570740517756,
+          "bootstrap_draws": 2000
+        },
+        "post_gate_pass_rate": {
+          "primary": 0.2465753424657534,
+          "replicate_referenced": 0.3972602739726027,
+          "difference": 0.1506849315068493,
+          "ci95_low": 0.0547945205479452,
+          "ci95_high": 0.24657534246575347,
+          "bootstrap_draws": 2000
+        }
+      }
+    },
+    "MDGen": {
+      "n_common": 82,
+      "metrics": {
+        "L3_temporal": {
+          "primary": 0.6432584269662921,
+          "replicate_referenced": 0.6292134831460674,
+          "difference": -0.014044943820224698,
+          "ci95_low": -0.031520888910845375,
+          "ci95_high": 0.002915451895043719,
+          "bootstrap_draws": 2000
+        },
+        "post_gate_pass_rate": {
+          "primary": 0.13414634146341464,
+          "replicate_referenced": 0.12195121951219512,
+          "difference": -0.012195121951219523,
+          "ci95_low": -0.03658536585365854,
+          "ci95_high": 0.0,
+          "bootstrap_draws": 2000
+        }
+      }
+    }
+  },
+  "replicate_referenced_controls": {
+    "classical_md": {
+      "n_proteins": 82,
+      "L2": 0.8805620608899297,
+      "L3_temporal": 1.0,
+      "L4_valid": 1.0,
+      "post_gate_pass_rate": 1.0
+    },
+    "iid_equilibrium": {
+      "n_proteins": 82,
+      "L2": 0.9929742388758782,
+      "L3_temporal": 0.0,
+      "L4_valid": 1.0,
+      "post_gate_pass_rate": 0.0
+    }
+  },
+  "replicate_referenced_paired_brackets": {
+    "ConfRover_minus_iid_floor": {
+      "n_common": 73,
+      "first_minus_second": {
+        "L3_temporal": {
+          "first": 0.43478260869565216,
+          "second": 0.0,
+          "difference": 0.43478260869565216,
+          "ci95_low": 0.3707482993197279,
+          "ci95_high": 0.5034392773502842
+        },
+        "post_gate_pass_rate": {
+          "first": 0.3972602739726027,
+          "second": 0.0,
+          "difference": 0.3972602739726027,
+          "ci95_low": 0.2876712328767123,
+          "ci95_high": 0.5068493150684932
+        }
+      }
+    },
+    "oracle_minus_ConfRover": {
+      "n_common": 73,
+      "first_minus_second": {
+        "L3_temporal": {
+          "first": 1.0,
+          "second": 0.43478260869565216,
+          "difference": 0.5652173913043479,
+          "ci95_low": 0.5017292240924286,
+          "ci95_high": 0.6297605940772031
+        },
+        "post_gate_pass_rate": {
+          "first": 1.0,
+          "second": 0.3972602739726027,
+          "difference": 0.6027397260273972,
+          "ci95_low": 0.4931506849315068,
+          "ci95_high": 0.7123287671232876
+        }
+      }
+    },
+    "MDGen_minus_iid_floor": {
+      "n_common": 82,
+      "first_minus_second": {
+        "L3_temporal": {
+          "first": 0.6292134831460674,
+          "second": 0.0,
+          "difference": 0.6292134831460674,
+          "ci95_low": 0.5858310626702997,
+          "ci95_high": 0.6695408545727136
+        },
+        "post_gate_pass_rate": {
+          "first": 0.12195121951219512,
+          "second": 0.0,
+          "difference": 0.12195121951219512,
+          "ci95_low": 0.06097560975609756,
+          "ci95_high": 0.1951219512195122
+        }
+      }
+    },
+    "oracle_minus_MDGen": {
+      "n_common": 82,
+      "first_minus_second": {
+        "L3_temporal": {
+          "first": 1.0,
+          "second": 0.6292134831460674,
+          "difference": 0.3707865168539326,
+          "ci95_low": 0.32963752833039534,
+          "ci95_high": 0.4126139794280095
+        },
+        "post_gate_pass_rate": {
+          "first": 1.0,
+          "second": 0.12195121951219512,
+          "difference": 0.8780487804878049,
+          "ci95_low": 0.8048780487804879,
+          "ci95_high": 0.9390243902439024
+        }
+      }
+    }
+  },
+  "inputs": {
+    "primary_confrover": {
+      "path": "submission_NMI\\frozen_board_v8\\confrover_report.json",
+      "sha256": "0fdc0d30be0157e2c509836aa3ceea9c5c55b355b4d801c788a306571d870da7",
+      "bytes": 660774
+    },
+    "primary_mdgen": {
+      "path": "submission_NMI\\frozen_board_v8\\mdgen_report.json",
+      "sha256": "4e549c1c96698fc8e325ae947587b4d27cb98590cab11eced848d54298b06f59",
+      "bytes": 743963
+    },
+    "sensitivity_confrover": {
+      "path": "submission_NMI\\audits\\replicate_reference_sensitivity\\confrover_replicate_reference.json",
+      "sha256": "fd772a2ef9d838144547ea0fb11cfc67a684cbd7fa9c7fc052aece9463456b65",
+      "bytes": 675069
+    },
+    "sensitivity_mdgen": {
+      "path": "submission_NMI\\audits\\replicate_reference_sensitivity\\mdgen_replicate_reference.json",
+      "sha256": "bd819a25aa68166e10f6dae557c7351f39caa858eb2656294617a40fc0c83284",
+      "bytes": 760120
+    },
+    "controls": {
+      "path": "submission_NMI\\audits\\replicate_reference_sensitivity\\controls_replicate_reference.json",
+      "sha256": "acab81bb04f85b6606fbc015c6a39736e6d0f2a525367397dd24e67bef35e739",
+      "bytes": 1555819
+    }
+  },
+  "claim_boundary": [
+    "This sensitivity tests whether conclusions depend on class-specific operational references.",
+    "It is not a fully fit-decoupled replicate analysis.",
+    "It does not replace any frozen leaderboard value."
+  ]
+}

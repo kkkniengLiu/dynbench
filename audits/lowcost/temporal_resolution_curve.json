@@ -1,0 +1,8141 @@
+{
+  "schema": "atlas-temporal-resolution-curve-v1",
+  "claim_boundary": "Reference-only audit on ATLAS 101-frame, 1-ns trajectories. It maps the tested grid and does not establish a universal temporal-resolution cutoff.",
+  "roles": {
+    "fit_replicates": [
+      "rep_0",
+      "rep_1"
+    ],
+    "floor_pool": "complete native 1-ns rep_0 and rep_1 before temporal downsampling",
+    "stand_in_reference": "rep_1 (floor-coupled)",
+    "evaluation": "rep_2"
+  },
+  "rows": [
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "frames": 101,
+      "horizon_ns": 100,
+      "n_proteins": 82,
+      "n_floor_seeds": 20,
+      "oracle_kinetic_pass": 0.9634146341463414,
+      "floor_kinetic_pass_mean": 0.0024390243902439024,
+      "floor_kinetic_pass_min": 0.0,
+      "floor_kinetic_pass_max": 0.012195121951219513,
+      "oracle_minus_floor": 0.9609756097560975,
+      "gap_ci95_lo": 0.9121951219512195,
+      "gap_ci95_hi": 0.998780487804878,
+      "bootstrap_draws": 2000,
+      "bootstrap_undefined": 0,
+      "oracle_L3_temporal": 0.8123249299719888,
+      "informative_metrics_median": 4.0,
+      "informative_metrics_p10": 3.0,
+      "resolved_at_gap_0.30_support_3": true
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "frames": 51,
+      "horizon_ns": 100,
+      "n_proteins": 82,
+      "n_floor_seeds": 20,
+      "oracle_kinetic_pass": 0.8048780487804879,
+      "floor_kinetic_pass_mean": 0.037827943868212324,
+      "floor_kinetic_pass_min": 0.012195121951219513,
+      "floor_kinetic_pass_max": 0.07317073170731707,
+      "oracle_minus_floor": 0.7670501049122755,
+      "gap_ci95_lo": 0.6822651936784774,
+      "gap_ci95_hi": 0.8469141986062718,
+      "bootstrap_draws": 2000,
+      "bootstrap_undefined": 0,
+      "oracle_L3_temporal": 0.6936619718309859,
+      "informative_metrics_median": 3.0,
+      "informative_metrics_p10": 2.0,
+      "resolved_at_gap_0.30_support_3": true
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "frames": 26,
+      "horizon_ns": 100,
+      "n_proteins": 82,
+      "n_floor_seeds": 20,
+      "oracle_kinetic_pass": 0.9102564102564102,
+      "floor_kinetic_pass_mean": 0.37524177949709864,
+      "floor_kinetic_pass_min": 0.15584415584415584,
+      "floor_kinetic_pass_max": 0.5,
+      "oracle_minus_floor": 0.5350146307593115,
+      "gap_ci95_lo": 0.4443097784568373,
+      "gap_ci95_hi": 0.6164400515796591,
+      "bootstrap_draws": 2000,
+      "bootstrap_undefined": 0,
+      "oracle_L3_temporal": 0.7832512315270936,
+      "informative_metrics_median": 2.0,
+      "informative_metrics_p10": 1.0,
+      "resolved_at_gap_0.30_support_3": false
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "frames": 21,
+      "horizon_ns": 100,
+      "n_proteins": 82,
+      "n_floor_seeds": 20,
+      "oracle_kinetic_pass": 0.9078947368421053,
+      "floor_kinetic_pass_mean": 0.43617021276595747,
+      "floor_kinetic_pass_min": 0.30666666666666664,
+      "floor_kinetic_pass_max": 0.5394736842105263,
+      "oracle_minus_floor": 0.47172452407614784,
+      "gap_ci95_lo": 0.38567119866480654,
+      "gap_ci95_hi": 0.5498766228693576,
+      "bootstrap_draws": 2000,
+      "bootstrap_undefined": 0,
+      "oracle_L3_temporal": 0.7894736842105263,
+      "informative_metrics_median": 2.0,
+      "informative_metrics_p10": 1.0,
+      "resolved_at_gap_0.30_support_3": false
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "frames": 11,
+      "horizon_ns": 100,
+      "n_proteins": 82,
+      "n_floor_seeds": 20,
+      "oracle_kinetic_pass": 1.0,
+      "floor_kinetic_pass_mean": 0.9414634146341463,
+      "floor_kinetic_pass_min": 0.9146341463414634,
+      "floor_kinetic_pass_max": 0.975609756097561,
+      "oracle_minus_floor": 0.05853658536585371,
+      "gap_ci95_lo": 0.03963414634146345,
+      "gap_ci95_hi": 0.07865853658536581,
+      "bootstrap_draws": 2000,
+      "bootstrap_undefined": 0,
+      "oracle_L3_temporal": 0.8865546218487395,
+      "informative_metrics_median": 3.0,
+      "informative_metrics_p10": 2.0,
+      "resolved_at_gap_0.30_support_3": false
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "frames": 6,
+      "horizon_ns": 100,
+      "n_proteins": 82,
+      "n_floor_seeds": 20,
+      "oracle_kinetic_pass": 1.0,
+      "floor_kinetic_pass_mean": 0.9365853658536586,
+      "floor_kinetic_pass_min": 0.8780487804878049,
+      "floor_kinetic_pass_max": 0.9634146341463414,
+      "oracle_minus_floor": 0.06341463414634141,
+      "gap_ci95_lo": 0.042073170731707354,
+      "gap_ci95_hi": 0.08841463414634143,
+      "bootstrap_draws": 2000,
+      "bootstrap_undefined": 0,
+      "oracle_L3_temporal": 0.8981481481481481,
+      "informative_metrics_median": 3.0,
+      "informative_metrics_p10": 2.0,
+      "resolved_at_gap_0.30_support_3": false
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "frames": 3,
+      "horizon_ns": 100,
+      "n_proteins": 82,
+      "n_floor_seeds": 20,
+      "oracle_kinetic_pass": 0.9878048780487805,
+      "floor_kinetic_pass_mean": 0.9652439024390244,
+      "floor_kinetic_pass_min": 0.926829268292683,
+      "floor_kinetic_pass_max": 1.0,
+      "oracle_minus_floor": 0.022560975609756118,
+      "gap_ci95_lo": 0.008521341463414642,
+      "gap_ci95_hi": 0.0384146341463415,
+      "bootstrap_draws": 2000,
+      "bootstrap_undefined": 0,
+      "oracle_L3_temporal": 0.8925619834710744,
+      "informative_metrics_median": 1.0,
+      "informative_metrics_p10": 1.0,
+      "resolved_at_gap_0.30_support_3": false
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "frames": 11,
+      "horizon_ns": 10,
+      "n_proteins": 82,
+      "n_floor_seeds": 20,
+      "oracle_kinetic_pass": 1.0,
+      "floor_kinetic_pass_mean": 0.9390243902439024,
+      "floor_kinetic_pass_min": 0.8902439024390244,
+      "floor_kinetic_pass_max": 0.9878048780487805,
+      "oracle_minus_floor": 0.060975609756097615,
+      "gap_ci95_lo": 0.0384146341463415,
+      "gap_ci95_hi": 0.08780487804878045,
+      "bootstrap_draws": 2000,
+      "bootstrap_undefined": 0,
+      "oracle_L3_temporal": 0.9382716049382716,
+      "informative_metrics_median": 3.0,
+      "informative_metrics_p10": 2.0,
+      "resolved_at_gap_0.30_support_3": false
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "frames": 11,
+      "horizon_ns": 20,
+      "n_proteins": 82,
+      "n_floor_seeds": 20,
+      "oracle_kinetic_pass": 1.0,
+      "floor_kinetic_pass_mean": 0.9609756097560975,
+      "floor_kinetic_pass_min": 0.926829268292683,
+      "floor_kinetic_pass_max": 1.0,
+      "oracle_minus_floor": 0.039024390243902474,
+      "gap_ci95_lo": 0.023170731707317094,
+      "gap_ci95_hi": 0.05670731707317078,
+      "bootstrap_draws": 2000,
+      "bootstrap_undefined": 0,
+      "oracle_L3_temporal": 0.9111969111969112,
+      "informative_metrics_median": 3.0,
+      "informative_metrics_p10": 2.0,
+      "resolved_at_gap_0.30_support_3": false
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "frames": 11,
+      "horizon_ns": 40,
+      "n_proteins": 82,
+      "n_floor_seeds": 20,
+      "oracle_kinetic_pass": 1.0,
+      "floor_kinetic_pass_mean": 0.9402439024390243,
+      "floor_kinetic_pass_min": 0.9024390243902439,
+      "floor_kinetic_pass_max": 0.975609756097561,
+      "oracle_minus_floor": 0.05975609756097566,
+      "gap_ci95_lo": 0.040243902439024426,
+      "gap_ci95_hi": 0.08109756097560972,
+      "bootstrap_draws": 2000,
+      "bootstrap_undefined": 0,
+      "oracle_L3_temporal": 0.9163346613545816,
+      "informative_metrics_median": 3.0,
+      "informative_metrics_p10": 2.0,
+      "resolved_at_gap_0.30_support_3": false
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "frames": 11,
+      "horizon_ns": 50,
+      "n_proteins": 82,
+      "n_floor_seeds": 20,
+      "oracle_kinetic_pass": 1.0,
+      "floor_kinetic_pass_mean": 0.949390243902439,
+      "floor_kinetic_pass_min": 0.9024390243902439,
+      "floor_kinetic_pass_max": 0.9878048780487805,
+      "oracle_minus_floor": 0.05060975609756102,
+      "gap_ci95_lo": 0.03353658536585369,
+      "gap_ci95_hi": 0.07073170731707312,
+      "bootstrap_draws": 2000,
+      "bootstrap_undefined": 0,
+      "oracle_L3_temporal": 0.9300411522633745,
+      "informative_metrics_median": 3.0,
+      "informative_metrics_p10": 2.0,
+      "resolved_at_gap_0.30_support_3": false
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "frames": 11,
+      "horizon_ns": 100,
+      "n_proteins": 82,
+      "n_floor_seeds": 20,
+      "oracle_kinetic_pass": 1.0,
+      "floor_kinetic_pass_mean": 0.9390243902439024,
+      "floor_kinetic_pass_min": 0.8780487804878049,
+      "floor_kinetic_pass_max": 1.0,
+      "oracle_minus_floor": 0.060975609756097615,
+      "gap_ci95_lo": 0.039024390243902474,
+      "gap_ci95_hi": 0.08599085365853647,
+      "bootstrap_draws": 2000,
+      "bootstrap_undefined": 0,
+      "oracle_L3_temporal": 0.8865546218487395,
+      "informative_metrics_median": 3.0,
+      "informative_metrics_p10": 2.0,
+      "resolved_at_gap_0.30_support_3": false
+    }
+  ],
+  "per_protein": [
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "5znj_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6d7y_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6d7y_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6e7e_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6gus_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6h49_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 6
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6h86_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6iah_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6in7_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6j56_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6jpt_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6jv8_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6jwh_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6kty_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6l34_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6l3r_E",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6l4l_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 6
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6l4p_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6l8s_A",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6lrd_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 6
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6lus_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6ndw_B",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6nl2_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6o2v_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6o6y_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6odd_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6okd_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.15,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6ono_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6ovk_R",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6oz1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6p5h_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6p5x_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6pce_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6pnv_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6pxz_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 6
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6q10_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6q9c_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6q9c_B",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6qj0_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6ro6_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 6
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6rrv_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6rwt_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6sms_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 6
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6tgk_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6tly_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6uof_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6vjg_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6xb3_H",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6xds_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6xrx_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6y2x_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6yhu_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.05,
+      "informative_metrics": 6
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6ypi_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "6zsl_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "7a66_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "7aex_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "7aqx_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "7asg_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 7
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "7buy_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "7bwf_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "7c45_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "7dmn_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "7e2s_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "7ead_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "7ec1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "7jfl_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 6
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "7jrq_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "7k7p_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "7la6_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "7lao_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "7lp1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "7mf4_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "7n0j_E",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "7ned_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "7nmq_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "7onn_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "7p41_D",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "7p46_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "7qsu_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 6
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "7rm7_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 6
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "7s86_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 1,
+      "protein": "7wab_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "5znj_A",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6d7y_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6d7y_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6e7e_A",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6gus_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6h49_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6h86_A",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6iah_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.1,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6in7_A",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6j56_A",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6jpt_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.15,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6jv8_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.3,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6jwh_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6kty_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.2,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6l34_A",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6l3r_E",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.05,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6l4l_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6l4p_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6l8s_A",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6lrd_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 6
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6lus_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 6
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6ndw_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6nl2_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6o2v_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6o6y_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6odd_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6okd_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6ono_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6ovk_R",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.05,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6oz1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6p5h_A",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.05,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6p5x_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6pce_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.35,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6pnv_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6pxz_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.05,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6q10_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.05,
+      "informative_metrics": 6
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6q9c_A",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6q9c_B",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6qj0_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6ro6_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.05,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6rrv_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.2,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6rwt_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6sms_A",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6tgk_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6tly_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6uof_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6vjg_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6xb3_H",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6xds_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6xrx_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6y2x_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6yhu_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6ypi_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.1,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "6zsl_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "7a66_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "7aex_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "7aqx_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "7asg_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "7buy_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.05,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "7bwf_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 6
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "7c45_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.05,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "7dmn_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "7e2s_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "7ead_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "7ec1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.7,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "7jfl_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.05,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "7jrq_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.05,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "7k7p_B",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "7la6_A",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "7lao_A",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "7lp1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.05,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "7mf4_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.05,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "7n0j_E",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.3,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "7ned_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "7nmq_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 6
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "7onn_A",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "7p41_D",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.05,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "7p46_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "7qsu_A",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "7rm7_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.05,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "7s86_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 2,
+      "protein": "7wab_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "5znj_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6d7y_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.21052631578947367,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6d7y_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.45,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6e7e_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.4,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6gus_A",
+      "oracle_pass": null,
+      "floor_pass_mean": null,
+      "informative_metrics": 0
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6h49_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.5,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6h86_A",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6iah_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.65,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6in7_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.75,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6j56_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.6,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6jpt_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.7,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6jv8_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.6,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6jwh_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.15,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6kty_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.55,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6l34_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.5789473684210527,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6l3r_E",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.55,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6l4l_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.8,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6l4p_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.05,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6l8s_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.55,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6lrd_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.15,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6lus_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.55,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6ndw_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.15,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6nl2_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.15,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6o2v_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.25,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6o6y_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.5,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6odd_B",
+      "oracle_pass": null,
+      "floor_pass_mean": null,
+      "informative_metrics": 0
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6okd_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6ono_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.3,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6ovk_R",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.45,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6oz1_A",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6p5h_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.47058823529411764,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6p5x_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.2,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6pce_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.8,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6pnv_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.45,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6pxz_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6q10_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.6,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6q9c_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.1,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6q9c_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.3684210526315789,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6qj0_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.45,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6ro6_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.25,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6rrv_A",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.05,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6rwt_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.25,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6sms_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.4,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6tgk_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.45,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6tly_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.7,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6uof_A",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.55,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6vjg_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.55,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6xb3_H",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.55,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6xds_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.2,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6xrx_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.47368421052631576,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6y2x_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.7,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6yhu_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.1,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6ypi_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.25,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "6zsl_B",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.5,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "7a66_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.4,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "7aex_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.4,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "7aqx_A",
+      "oracle_pass": null,
+      "floor_pass_mean": null,
+      "informative_metrics": 0
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "7asg_A",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.6,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "7buy_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.2,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "7bwf_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.75,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "7c45_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "7dmn_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.25,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "7e2s_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.65,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "7ead_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.7368421052631579,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "7ec1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "7jfl_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.55,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "7jrq_A",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.05,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "7k7p_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.6,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "7la6_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.15,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "7lao_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.1,
+      "informative_metrics": 6
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "7lp1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.35,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "7mf4_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.15789473684210525,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "7n0j_E",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.35,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "7ned_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.15,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "7nmq_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.05,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "7onn_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.1,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "7p41_D",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.6,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "7p46_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.25,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "7qsu_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.35,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "7rm7_A",
+      "oracle_pass": null,
+      "floor_pass_mean": null,
+      "informative_metrics": 0
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "7s86_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.45,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 4,
+      "protein": "7wab_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.2,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "5znj_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.2,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6d7y_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.45,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6d7y_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.7368421052631579,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6e7e_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.5263157894736842,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6gus_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.4,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6h49_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6h86_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.6,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6iah_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.5,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6in7_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.5,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6j56_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.55,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6jpt_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.65,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6jv8_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.4,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6jwh_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.15,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6kty_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.6,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6l34_A",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.65,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6l3r_E",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6l4l_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.45,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6l4p_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.35,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6l8s_A",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.2,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6lrd_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.3,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6lus_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.4,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6ndw_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.15,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6nl2_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.45,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6o2v_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.35,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6o6y_A",
+      "oracle_pass": null,
+      "floor_pass_mean": null,
+      "informative_metrics": 0
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6odd_B",
+      "oracle_pass": null,
+      "floor_pass_mean": null,
+      "informative_metrics": 0
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6okd_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6ono_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.35,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6ovk_R",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6oz1_A",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6p5h_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.4,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6p5x_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6pce_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.5,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6pnv_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.65,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6pxz_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.7,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6q10_A",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.6,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6q9c_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.75,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6q9c_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.2,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6qj0_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.7,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6ro6_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.5,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6rrv_A",
+      "oracle_pass": null,
+      "floor_pass_mean": null,
+      "informative_metrics": 0
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6rwt_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.7,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6sms_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.55,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6tgk_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.3,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6tly_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.75,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6uof_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.4,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6vjg_A",
+      "oracle_pass": null,
+      "floor_pass_mean": null,
+      "informative_metrics": 0
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6xb3_H",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.3,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6xds_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.65,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6xrx_A",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6y2x_A",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6yhu_B",
+      "oracle_pass": null,
+      "floor_pass_mean": null,
+      "informative_metrics": 0
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6ypi_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.35,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "6zsl_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.1,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "7a66_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.8,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "7aex_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.35,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "7aqx_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.5,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "7asg_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.2,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "7buy_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.1,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "7bwf_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.7,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "7c45_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.1,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "7dmn_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.1,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "7e2s_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.6,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "7ead_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.45,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "7ec1_A",
+      "oracle_pass": null,
+      "floor_pass_mean": null,
+      "informative_metrics": 0
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "7jfl_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.45,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "7jrq_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.3,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "7k7p_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.45,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "7la6_A",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "7lao_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.5,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "7lp1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.75,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "7mf4_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.5294117647058824,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "7n0j_E",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.65,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "7ned_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.05,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "7nmq_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.05,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "7onn_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.1,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "7p41_D",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.2,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "7p46_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.5,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "7qsu_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.15,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "7rm7_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.7,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "7s86_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.4,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 5,
+      "protein": "7wab_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.7,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "5znj_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6d7y_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6d7y_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6e7e_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6gus_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6h49_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6h86_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6iah_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6in7_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6j56_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6jpt_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6jv8_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6jwh_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6kty_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6l34_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6l3r_E",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6l4l_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6l4p_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.75,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6l8s_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6lrd_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6lus_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6ndw_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6nl2_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.8,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6o2v_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6o6y_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6odd_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6okd_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6ono_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6ovk_R",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6oz1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6p5h_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6p5x_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6pce_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6pnv_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6pxz_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6q10_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6q9c_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6q9c_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6qj0_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6ro6_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6rrv_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6rwt_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6sms_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6tgk_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6tly_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6uof_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6vjg_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6xb3_H",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6xds_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6xrx_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6y2x_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6yhu_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6ypi_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "6zsl_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "7a66_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "7aex_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "7aqx_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "7asg_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "7buy_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "7bwf_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "7c45_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "7dmn_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.6,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "7e2s_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "7ead_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "7ec1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "7jfl_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "7jrq_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "7k7p_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "7la6_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "7lao_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "7lp1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "7mf4_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "7n0j_E",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "7ned_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "7nmq_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "7onn_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "7p41_D",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "7p46_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "7qsu_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "7rm7_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "7s86_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.8,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 10,
+      "protein": "7wab_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "5znj_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6d7y_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6d7y_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6e7e_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6gus_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6h49_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.8,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6h86_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6iah_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.8,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6in7_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6j56_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.8,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6jpt_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.45,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6jv8_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6jwh_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6kty_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6l34_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6l3r_E",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6l4l_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6l4p_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6l8s_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6lrd_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6lus_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6ndw_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6nl2_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.8,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6o2v_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6o6y_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6odd_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6okd_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6ono_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6ovk_R",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6oz1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6p5h_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6p5x_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6pce_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6pnv_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6pxz_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6q10_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6q9c_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6q9c_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6qj0_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6ro6_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6rrv_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6rwt_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6sms_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6tgk_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6tly_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6uof_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6vjg_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6xb3_H",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6xds_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6xrx_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6y2x_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6yhu_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.8,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6ypi_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "6zsl_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "7a66_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "7aex_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "7aqx_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "7asg_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "7buy_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "7bwf_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "7c45_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "7dmn_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "7e2s_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "7ead_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.75,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "7ec1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "7jfl_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "7jrq_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "7k7p_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "7la6_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "7lao_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "7lp1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "7mf4_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "7n0j_E",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "7ned_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "7nmq_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "7onn_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "7p41_D",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "7p46_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "7qsu_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "7rm7_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "7s86_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 20,
+      "protein": "7wab_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "5znj_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6d7y_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6d7y_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6e7e_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6gus_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6h49_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6h86_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6iah_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6in7_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6j56_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6jpt_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6jv8_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6jwh_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6kty_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6l34_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6l3r_E",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6l4l_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6l4p_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6l8s_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6lrd_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6lus_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6ndw_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6nl2_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6o2v_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6o6y_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.8,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6odd_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6okd_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6ono_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6ovk_R",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6oz1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6p5h_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6p5x_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6pce_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6pnv_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6pxz_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6q10_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6q9c_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6q9c_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6qj0_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6ro6_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6rrv_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6rwt_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.8,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6sms_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6tgk_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6tly_A",
+      "oracle_pass": 0,
+      "floor_pass_mean": 0.2,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6uof_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6vjg_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6xb3_H",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6xds_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6xrx_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6y2x_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6yhu_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6ypi_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "6zsl_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "7a66_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "7aex_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "7aqx_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "7asg_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "7buy_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "7bwf_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.8,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "7c45_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "7dmn_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "7e2s_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "7ead_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "7ec1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "7jfl_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "7jrq_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "7k7p_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "7la6_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "7lao_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "7lp1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "7mf4_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "7n0j_E",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "7ned_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "7nmq_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "7onn_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "7p41_D",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "7p46_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "7qsu_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "7rm7_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "7s86_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 1
+    },
+    {
+      "arm": "fixed_horizon",
+      "interval_ns": 50,
+      "protein": "7wab_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "5znj_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6d7y_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6d7y_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6e7e_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6gus_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6h49_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6h86_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6iah_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6in7_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6j56_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6jpt_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6jv8_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6jwh_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6kty_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6l34_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6l3r_E",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6l4l_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6l4p_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6l8s_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6lrd_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6lus_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6ndw_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.75,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6nl2_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6o2v_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6o6y_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6odd_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6okd_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.8,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6ono_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6ovk_R",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6oz1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6p5h_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6p5x_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6pce_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6pnv_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6pxz_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6q10_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6q9c_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6q9c_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6qj0_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6ro6_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6rrv_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6rwt_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6sms_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6tgk_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6tly_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6uof_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6vjg_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6xb3_H",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6xds_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6xrx_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6y2x_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6yhu_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6ypi_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "6zsl_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "7a66_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "7aex_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "7aqx_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "7asg_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "7buy_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "7bwf_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.7,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "7c45_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.4,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "7dmn_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "7e2s_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "7ead_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "7ec1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "7jfl_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "7jrq_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "7k7p_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "7la6_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "7lao_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "7lp1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "7mf4_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "7n0j_E",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "7ned_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "7nmq_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "7onn_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "7p41_D",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "7p46_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "7qsu_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "7rm7_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "7s86_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 1,
+      "protein": "7wab_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "5znj_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6d7y_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6d7y_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6e7e_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6gus_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6h49_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6h86_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6iah_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6in7_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6j56_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6jpt_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6jv8_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6jwh_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6kty_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6l34_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6l3r_E",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6l4l_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6l4p_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6l8s_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6lrd_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6lus_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6ndw_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6nl2_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6o2v_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6o6y_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6odd_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6okd_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6ono_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6ovk_R",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6oz1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6p5h_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6p5x_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6pce_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6pnv_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6pxz_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6q10_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6q9c_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6q9c_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6qj0_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6ro6_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6rrv_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6rwt_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6sms_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6tgk_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6tly_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6uof_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6vjg_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6xb3_H",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6xds_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6xrx_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6y2x_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6yhu_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6ypi_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "6zsl_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "7a66_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "7aex_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "7aqx_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "7asg_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "7buy_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "7bwf_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "7c45_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "7dmn_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "7e2s_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "7ead_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "7ec1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "7jfl_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "7jrq_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "7k7p_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "7la6_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "7lao_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "7lp1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "7mf4_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "7n0j_E",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "7ned_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "7nmq_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "7onn_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "7p41_D",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.75,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "7p46_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.8,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "7qsu_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "7rm7_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "7s86_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 2,
+      "protein": "7wab_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "5znj_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6d7y_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6d7y_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6e7e_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6gus_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6h49_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6h86_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6iah_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6in7_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6j56_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6jpt_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6jv8_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6jwh_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6kty_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6l34_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6l3r_E",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6l4l_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6l4p_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6l8s_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6lrd_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6lus_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6ndw_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6nl2_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6o2v_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6o6y_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6odd_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6okd_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6ono_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6ovk_R",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.75,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6oz1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6p5h_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6p5x_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6pce_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6pnv_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6pxz_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6q10_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6q9c_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6q9c_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6qj0_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6ro6_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6rrv_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6rwt_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6sms_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6tgk_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6tly_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6uof_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6vjg_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.8,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6xb3_H",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6xds_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 6
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6xrx_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.75,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6y2x_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6yhu_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6ypi_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.8,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "6zsl_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "7a66_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "7aex_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "7aqx_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "7asg_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "7buy_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "7bwf_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "7c45_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "7dmn_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "7e2s_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "7ead_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "7ec1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.65,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "7jfl_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "7jrq_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "7k7p_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "7la6_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "7lao_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "7lp1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.8,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "7mf4_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "7n0j_E",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "7ned_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.75,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "7nmq_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "7onn_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "7p41_D",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "7p46_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "7qsu_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "7rm7_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "7s86_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 4,
+      "protein": "7wab_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "5znj_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6d7y_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6d7y_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6e7e_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6gus_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6h49_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6h86_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6iah_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6in7_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6j56_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6jpt_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.75,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6jv8_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6jwh_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6kty_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6l34_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6l3r_E",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6l4l_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6l4p_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6l8s_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6lrd_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6lus_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.8,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6ndw_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6nl2_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6o2v_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6o6y_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6odd_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6okd_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6ono_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6ovk_R",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6oz1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6p5h_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6p5x_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6pce_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6pnv_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6pxz_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6q10_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6q9c_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6q9c_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6qj0_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6ro6_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6rrv_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6rwt_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6sms_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6tgk_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6tly_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6uof_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6vjg_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6xb3_H",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6xds_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.8,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6xrx_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6y2x_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6yhu_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6ypi_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "6zsl_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "7a66_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.8,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "7aex_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "7aqx_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "7asg_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "7buy_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "7bwf_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "7c45_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "7dmn_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "7e2s_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "7ead_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "7ec1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "7jfl_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "7jrq_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "7k7p_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "7la6_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "7lao_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "7lp1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "7mf4_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "7n0j_E",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "7ned_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "7nmq_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "7onn_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "7p41_D",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "7p46_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "7qsu_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "7rm7_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "7s86_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 5,
+      "protein": "7wab_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "5znj_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.75,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6d7y_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6d7y_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6e7e_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6gus_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6h49_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6h86_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6iah_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6in7_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6j56_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6jpt_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6jv8_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6jwh_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6kty_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6l34_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6l3r_E",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6l4l_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6l4p_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.8,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6l8s_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6lrd_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6lus_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6ndw_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.8,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6nl2_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6o2v_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6o6y_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6odd_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6okd_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6ono_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6ovk_R",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6oz1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6p5h_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6p5x_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6pce_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6pnv_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6pxz_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6q10_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6q9c_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6q9c_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6qj0_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6ro6_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6rrv_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6rwt_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6sms_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6tgk_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.8,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6tly_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6uof_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6vjg_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6xb3_H",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6xds_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6xrx_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6y2x_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6yhu_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6ypi_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "6zsl_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "7a66_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "7aex_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "7aqx_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "7asg_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "7buy_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "7bwf_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "7c45_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "7dmn_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.45,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "7e2s_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "7ead_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "7ec1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "7jfl_C",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "7jrq_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "7k7p_B",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "7la6_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "7lao_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "7lp1_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "7mf4_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "7n0j_E",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.85,
+      "informative_metrics": 4
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "7ned_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "7nmq_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "7onn_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "7p41_D",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "7p46_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.75,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "7qsu_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 1.0,
+      "informative_metrics": 3
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "7rm7_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 2
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "7s86_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.9,
+      "informative_metrics": 5
+    },
+    {
+      "arm": "fixed_frames",
+      "interval_ns": 10,
+      "protein": "7wab_A",
+      "oracle_pass": 1,
+      "floor_pass_mean": 0.95,
+      "informative_metrics": 3
+    }
+  ]
+}

@@ -22,6 +22,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from make_v4_figures import (  # noqa: E402  reuse the exact v4 style + helpers
     C, ROLE, save, dump, per_protein, plabel, OUT, ROOT, W1, W2, MM, TEMPORAL,
 )
+sys.path.insert(0, str(ROOT))
+from dynbench.metrics import METRIC_CLASS  # noqa: E402
 import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
 from matplotlib.patches import FancyArrowPatch, FancyBboxPatch, Circle  # noqa: E402
@@ -52,10 +54,25 @@ GROUPS = [
 ]
 
 
-def model_verdicts(m):
+LAYER_METRICS = {
+    "L1 frame": {k for k, v in METRIC_CLASS.items() if v == "L1"},
+    # The public schema retains the historical class-B tag for anm_disp_w1,
+    # but the metric is order-invariant and belongs on the ensemble axis in
+    # the manuscript. Keep every non-L1, non-temporal metric in Layer 2.
+    "L2 ensemble": {
+        k for k, v in METRIC_CLASS.items()
+        if v != "L1" and k not in TEMPORAL
+    },
+    "L3 temporal": set(TEMPORAL),
+}
+
+
+def model_verdicts(m, metrics=None):
     c = Counter()
     for p in per_protein(m):
-        for mv in p["metrics"].values():
+        for metric, mv in p["metrics"].items():
+            if metrics is not None and metric not in metrics:
+                continue
             v = mv.get("verdict")
             if v in VC:
                 c[v] += 1
@@ -64,98 +81,93 @@ def model_verdicts(m):
 
 # ═══ E1 — verdict census ═════════════════════════════════════════════════════
 def fig_verdict_census():
-    """Composition over DISCRIMINATING cells only.
-
-    Saturated and data-limited cells together are ~35% of every model's grid and vary
-    by <3 points across the whole board: they are a property of the metric x protein
-    grid, not of the model. Stacking them made a third of every bar a constant that
-    carried no signal and squeezed the real variation into the left two thirds. They
-    are reported as numbers in the right margin instead, so nothing is hidden and the
-    discriminating composition gets the full axis (19% to 89% model-ok)."""
-    stats = {}
-    for _, ms in GROUPS:
-        for m in ms:
-            c = model_verdicts(m)
-            tot = sum(c.values())
-            disc = sum(c.get(v, 0) for v in ("MODEL-OK", "MODEL-LIMITED", "MODEL-FAILS"))
-            stats[m] = (c, tot, disc)
-
-    order, boundaries = [], []
-    y = 0
-    for gname, ms in GROUPS:                       # rank within group by model-ok share
-        ranked = sorted(ms, key=lambda m: -stats[m][0].get("MODEL-OK", 0) / stats[m][2])
-        order += ranked
-        y += len(ms)
-        boundaries.append((gname, y - len(ms), y))
-    labels = [ROLE[m][0] for m in order]
+    """Layer-resolved census over every classified cell in each displayed layer."""
+    order = [m for _, models in GROUPS for m in models]
+    boundaries = []
+    offset = 0
+    for group, models in GROUPS:
+        boundaries.append((group, offset, offset + len(models)))
+        offset += len(models)
 
     n = len(order)
-    fig = plt.figure(figsize=(150 * MM, 88 * MM))
-    ax = fig.add_axes([0.235, 0.135, 0.495, 0.75])
+    ypos = np.arange(n)[::-1]
+    fig = plt.figure(figsize=(180 * MM, 112 * MM))
+    axes = [fig.add_axes(box) for box in (
+        [0.205, 0.145, 0.225, 0.690],
+        [0.485, 0.145, 0.225, 0.690],
+        [0.765, 0.145, 0.225, 0.690],
+    )]
 
     rows = []
-    ypos = np.arange(n)[::-1]                      # first model at top
-    for i, m in enumerate(order):
-        c, tot, disc = stats[m]
-        left = 0.0
-        rec = {"model": ROLE[m][0]}
-        for v in ("MODEL-OK", "MODEL-LIMITED", "MODEL-FAILS"):
-            frac = 100.0 * c.get(v, 0) / disc if disc else 0.0
-            if frac > 0:
-                ax.barh(ypos[i], frac, left=left, height=0.68,
-                        color=VC[v], edgecolor="white", linewidth=0.4, zorder=2)
-                if frac >= 9:                      # direct value, no legend lookup
-                    ax.text(left + frac / 2, ypos[i], f"{frac:.0f}", ha="center",
-                            va="center", fontsize=5.9, color=VINK,
-                            fontweight="bold", zorder=3)
-            left += frac
-            rec[VLABEL[v] + "_pct_of_discriminating"] = round(frac, 1)
-            rec[VLABEL[v] + "_n"] = c.get(v, 0)
-        for v in ("SATURATED", "DATA-LIMITED"):    # kept as numbers, not ink
-            rec[VLABEL[v] + "_pct_of_all"] = round(100.0 * c.get(v, 0) / tot, 1)
-            rec[VLABEL[v] + "_n"] = c.get(v, 0)
-        rec["discriminating_cells"] = disc
-        rec["total_metric_cells"] = tot
-        rows.append(rec)
-        # right margin: the near-constant non-discriminating share
-        nd = 100.0 * (tot - disc) / tot
-        ax.text(1.03, ypos[i], f"{disc:,}", ha="left", va="center", fontsize=5.8,
-                color=C["muted"], transform=ax.get_yaxis_transform(), clip_on=False)
-        ax.text(1.21, ypos[i], f"{nd:.0f}%", ha="left", va="center", fontsize=5.8,
-                color=C["muted"], transform=ax.get_yaxis_transform(), clip_on=False)
-    ax.text(1.03, n - 0.35, "cells\nscored", ha="left", va="bottom", fontsize=5.8,
-            color=C["muted"], transform=ax.get_yaxis_transform(), clip_on=False,
-            linespacing=1.4)
-    ax.text(1.21, n - 0.35, "non-\ndiscriminating", ha="left", va="bottom", fontsize=5.8,
-            color=C["muted"], transform=ax.get_yaxis_transform(), clip_on=False,
-            linespacing=1.4)
+    verdict_order = ("MODEL-OK", "MODEL-LIMITED", "MODEL-FAILS",
+                     "DATA-LIMITED", "SATURATED")
+    for ax, (layer, metrics) in zip(axes, LAYER_METRICS.items()):
+        for i, model in enumerate(order):
+            counts = model_verdicts(model, metrics)
+            total = sum(counts.values())
+            if total == 0:
+                ax.text(50, ypos[i], "NA", ha="center", va="center",
+                        fontsize=5.8, color=C["muted"], fontstyle="italic")
+                rows.append({"model": ROLE[model][0], "layer": layer,
+                             "verdict": "NA_BY_TASK", "n_cells": 0,
+                             "pct_of_classified": "", "classified_cells": 0})
+                continue
 
-    ax.set_yticks(ypos)
-    ax.set_yticklabels(labels, fontsize=6.4)
-    ax.set_xlim(0, 100)
-    ax.set_xticks([0, 25, 50, 75, 100])
-    ax.set_xlabel("share of discriminating metric cells (%)", fontsize=7.0)
-    ax.tick_params(axis="y", length=0)
-    ax.set_ylim(-0.6, n - 0.4)
-    ax.spines["left"].set_visible(False)
+            left = 0.0
+            for verdict in verdict_order:
+                count = counts.get(verdict, 0)
+                frac = 100.0 * count / total
+                if frac > 0:
+                    ax.barh(ypos[i], frac, left=left, height=0.67,
+                            color=VC[verdict], edgecolor="white", linewidth=0.35,
+                            zorder=2)
+                    if frac >= 18:
+                        ax.text(left + frac / 2, ypos[i], f"{frac:.0f}",
+                                ha="center", va="center", fontsize=5.4,
+                                color=VINK, fontweight="bold", zorder=3)
+                rows.append({"model": ROLE[model][0], "layer": layer,
+                             "verdict": VLABEL[verdict], "n_cells": count,
+                             "pct_of_classified": round(frac, 1),
+                             "classified_cells": total})
+                left += frac
 
-    for gname, lo, hi in boundaries:               # group brackets on the far left
+        ax.set_xlim(0, 100)
+        ax.set_ylim(-0.6, n - 0.4)
+        ax.set_xticks([0, 50, 100])
+        ax.set_xlabel("classified cells (%)", fontsize=6.2)
+        ax.tick_params(axis="y", length=0)
+        ax.spines["left"].set_visible(False)
+        ax.set_title(layer, fontsize=7.0, fontweight="bold", pad=8)
+
+    axes[0].set_yticks(ypos)
+    axes[0].set_yticklabels([ROLE[m][0] for m in order], fontsize=6.1)
+    for ax in axes[1:]:
+        ax.set_yticks(ypos)
+        ax.set_yticklabels([])
+
+    # Thin group separators preserve the benchmark taxonomy without ranking models
+    # independently inside each panel.
+    for _, lo, hi in boundaries[:-1]:
+        y = (ypos[hi - 1] + ypos[hi]) / 2
+        for ax in axes:
+            ax.axhline(y, color=C["guide"], lw=0.55, zorder=1)
+    for group, lo, hi in boundaries:
         yc = (ypos[lo] + ypos[hi - 1]) / 2
-        fig.text(0.028, ax.transData.transform((0, yc))[1] / fig.bbox.height,
-                 gname, rotation=90, va="center", ha="center",
-                 fontsize=6.3, color=C["muted"])
+        fig.text(0.030, axes[0].transData.transform((0, yc))[1] / fig.bbox.height,
+                 group, rotation=90, va="center", ha="center",
+                 fontsize=6.0, color=C["muted"])
 
-    handles = [plt.Rectangle((0, 0), 1, 1, color=VC[v])
-               for v in ("MODEL-OK", "MODEL-LIMITED", "MODEL-FAILS")]
-    ax.legend(handles, [VLABEL[v] for v in ("MODEL-OK", "MODEL-LIMITED", "MODEL-FAILS")],
-              ncol=3, loc="lower left", bbox_to_anchor=(-0.02, 1.02), fontsize=6.2,
-              handlelength=1.0, handleheight=1.0, columnspacing=1.1, borderpad=0.2)
+    handles = [plt.Rectangle((0, 0), 1, 1, color=VC[v]) for v in verdict_order]
+    fig.legend(handles, [VLABEL[v] for v in verdict_order], ncol=5,
+               loc="upper center", bbox_to_anchor=(0.59, 0.955), fontsize=6.0,
+               handlelength=1.0, handleheight=1.0, columnspacing=1.0,
+               borderpad=0.2, frameon=False)
 
     save(fig, "extra1_verdict_census")
     dump("extra1_verdict_census", rows)
 
 
-# ═══ E2 — per-protein spread behind each headline realdyn ════════════════════
+# ═══ E2 — per-protein temporal spread and Layer-4 gate ═══════════════════════
 def per_protein_L3(m):
     out = []
     for p in per_protein(m):
@@ -177,6 +189,11 @@ def fig_per_protein_spread():
     ax = fig.add_axes([0.09, 0.20, 0.88, 0.70])
     rng = np.random.default_rng(0)
     rows = []
+    unresolved = {
+        "biokinema": "range-limited",
+        "protdyn_dynamics": "range-limited",
+        "marsfm": "support-limited",
+    }
     for xi, m in enumerate(models):
         data = per_protein_L3(m)
         rd = None
@@ -197,12 +214,17 @@ def fig_per_protein_spread():
                 ax.plot(jx, jy, "o", ms=2.7, mfc="none", mec=col,
                         mew=0.6, alpha=0.55, zorder=2)
             rows.append({"model": ROLE[m][0], "protein": name,
+                         "contract_status": unresolved.get(m, "resolved"),
                          "L3_pass_fraction": round(frac, 3),
                          "L4_valid": int(valid)})
-        # headline realdyn annotation
+        # Coarse-contract rows retain their raw post-gate value for provenance but must
+        # not look like reportable realdyn estimates in the figure.
         if rd is not None:
-            ax.text(xi, -0.135, f"realdyn\n{rd:.2f}", ha="center", va="top",
-                    fontsize=5.9, color=col, fontweight="bold")
+            label = (f"NR\n(raw {rd:.2f})" if m in unresolved
+                     else f"kinetic pass\n{rd:.2f}")
+            ax.text(xi, -0.135, label, ha="center", va="top",
+                    fontsize=5.9, color=C["muted"] if m in unresolved else col,
+                    fontweight="bold")
     ax.axhline(0.5, color=C["ink"], lw=0.7, ls=(0, (4, 3)), zorder=1)
     ax.text(len(models) - 0.5, 0.52, "majority cut (0.5)", ha="right", va="bottom",
             fontsize=5.8, color=C["muted"])
@@ -215,7 +237,7 @@ def fig_per_protein_spread():
     ax.tick_params(axis="x", length=0)
     # markers carry the model's colour now, so the legend must encode fill only
     leg = [Line2D([0], [0], marker="o", ls="none", mfc=C["ink"], mec="white",
-                  ms=3.2, label="Layer-4 valid (counts toward realdyn)"),
+              ms=3.2, label="Layer-4 valid (passes the geometric gate)"),
            Line2D([0], [0], marker="o", ls="none", mfc="none", mec=C["ink"],
                   mew=0.6, ms=3.2, label="Layer-4 invalid (gated out)")]
     ax.legend(handles=leg, loc="lower left", bbox_to_anchor=(-0.01, 1.0),
@@ -541,7 +563,7 @@ def fig_structural_failure_onset():
     fig.text(0.070, 0.552, "frame 0, magnified", ha="center", fontsize=5.8, color=C["muted"])
     fig.text(0.133 + 3 * 0.247, 0.500, "blow-up threshold crossed", ha="center",
              fontsize=5.8, color=C["floor"])
-    fig.text(0.5, 0.455,
+    fig.text(0.5, 0.480,
              "Blue, virtual Cα–Cα bond within the reference band; red, stretched beyond 5 Å.\n"
              f"All four frames share one scale; the bar is {BAR:.0f} Å.",
              ha="center", va="top", fontsize=6.0, color=C["muted"], linespacing=1.5)
@@ -1067,12 +1089,19 @@ def fig_ed2_merged():
     # panel letters + headings
     for x, y, l, t in [(0.035, 0.945, "a", "Layer-4 status (all scored proteins)"),
                        (0.67, 0.945, "b", "Global size stability"),
-                       (0.035, 0.715, "c", "Representative rollout with Layer-4 geometry failure (MarS-FM, 6kty_A)"),
+                       # 0.715 put this heading's top edge through the bottom of panel a's
+                       # "fraction of scored proteins" x label. Dropping it 0.007 clears
+                       # that and still leaves ~0.013 above panel c's frame sub-labels.
+                       (0.035, 0.708, "c", "Representative rollout with Layer-4 geometry failure (MarS-FM, 6kty_A)"),
                        (0.035, 0.290, "d", "Global expansion over rollout"),
                        (0.545, 0.290, "e", "Local chain geometry over rollout")]:
         fig.text(x, y, l, fontsize=8, fontweight="bold")
         fig.text(x + 0.022, y, t, fontsize=6.6, fontweight="bold", color=C["ink"], va="bottom")
-    save(fig, "ed_fig2_ordered_qc", ed=True)
+    # NOT "ed_fig2_ordered_qc": that stem belongs to make_v4_figures.ed2(), the four-panel
+    # a-d plate the Extended Data Fig. 1 caption actually describes. Both scripts were
+    # writing the same stem, so whichever ran last silently became the delivered figure --
+    # running them in alphabetical order replaced ED Fig. 1 with this five-panel merge.
+    save(fig, "ed_ordered_qc_merged", ed=True)
 
 
 if __name__ == "__main__":

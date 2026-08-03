@@ -1,0 +1,34 @@
+{
+  "schema_version": "replicate-reference-sensitivity-v1",
+  "models_verified": [
+    "confrover",
+    "mdgen"
+  ],
+  "controls_verified": [
+    "classical_md",
+    "iid_equilibrium"
+  ],
+  "frozen_board_mutated": false,
+  "files": {
+    "confrover_replicate_reference_raw.json": {
+      "bytes": 674269,
+      "sha256": "1242771eb11e305a4ae60dbad0ddd55eb98c71e6e6b5488945716cb2ef20d6c1"
+    },
+    "confrover_replicate_reference.json": {
+      "bytes": 675069,
+      "sha256": "fd772a2ef9d838144547ea0fb11cfc67a684cbd7fa9c7fc052aece9463456b65"
+    },
+    "mdgen_replicate_reference_raw.json": {
+      "bytes": 759312,
+      "sha256": "0791a8bff90803ffadfac20b1aae810aaa929baa8d9cc2677dde0109bbda1879"
+    },
+    "mdgen_replicate_reference.json": {
+      "bytes": 760120,
+      "sha256": "bd819a25aa68166e10f6dae557c7351f39caa858eb2656294617a40fc0c83284"
+    },
+    "controls_replicate_reference.json": {
+      "bytes": 1555819,
+      "sha256": "acab81bb04f85b6606fbc015c6a39736e6d0f2a525367397dd24e67bef35e739"
+    }
+  }
+}
