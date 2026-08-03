@@ -87,7 +87,7 @@ def draw_population_panel() -> None:
     styles = {
         "L2_pass_fraction": ("Layer 2 ensemble", L2, "o"),
         "L3_temporal_pass_fraction": ("Layer 3 temporal", L3, "s"),
-        "realdyn": ("realdyn", REALDYN, "D"),
+        "realdyn": ("kinetic pass", REALDYN, "D"),
     }
     for metric, (label, color, marker) in styles.items():
         sub = data[data.metric == metric].sort_values("temporal_order_corruption")

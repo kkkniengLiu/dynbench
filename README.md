@@ -1,32 +1,31 @@
 # dynbench
 
-**A metric-calibrated benchmark for protein conformational dynamics.** dynbench is a *measurement
-protocol*, not a new model or metric: it reads every score against a **trivial floor** and a
-**class-specific operational reference** (an i.i.d. equilibrium resample for the
-equilibrium metrics; an Ornstein–Uhlenbeck operational reference for most kinetic metrics; a held-out real MD
-replicate for the transition and mean-first-passage metrics). This reference is not a theoretical
-maximum and a richer model may exceed it. dynbench also gates the kinetic verdict on
-**physical validity**, and handles ensemble vs. trajectory models under an
-**applicability-by-task** contract — so a low score is *classified* (saturated / no signal resolved by the class reference /
-model-limited / model-fails) rather than merely reported.
+**A metric-calibrated benchmark for protein conformational dynamics.** Dynbench is a
+measurement protocol, not a new generator or a single new metric. It reads every score against a
+target-removed floor and a metric-specific operational reference. Most temporal relaxation
+metrics use an Ornstein-Uhlenbeck operational reference; transition and mean-first-passage
+metrics use a held-out MD replicate. These references are empirical rulers rather than
+theoretical maxima. Dynbench also applies geometric and fluctuation guardrails defined separately
+from the temporal metrics, and enforces applicability by task so that unordered ensemble models
+are not assigned a temporal failure.
 
-Core result: a trivial i.i.d. resample of equilibrium frames attains near-perfect ensemble fidelity
-(informative-pass 0.99) yet reproduces *none* of the temporal kinetics (realdyn 0.00), while a
-held-out MD replicate (the oracle) reaches realdyn 0.95 — **ensemble fidelity is not dynamical
-fidelity.**
+The central controlled result is that an i.i.d. resample of equilibrium frames attains an
+ensemble informative-pass fraction of 0.99 but a post-gate kinetic pass rate of 0.00. A held-out
+MD replicate reaches 0.95 under the same fixed-resolution test. Ensemble agreement therefore
+does not, by itself, establish learned temporal dynamics.
 
 ## Install
 
 ```bash
-pip install -r dynbench/requirements.txt   # scoring and publication-figure dependencies
+pip install -r dynbench/requirements.txt
 ```
 
-## Score a model (one command)
+## Score a submission
 
-A submission is a per-protein NumPy archive with CA coordinates `(T, L, 3)`, the reference
-replicates, and an `ordered` flag (true = time-ordered trajectory, false = i.i.d. ensemble). Build
-the reference side with `dynbench.adapters.atlas_reference` + `write_submission` (see
-`dynbench/adapters.py` for the ~10-line model adapter template).
+A submission is a per-protein NumPy archive containing C-alpha coordinates `(T, L, 3)`, the
+reference replicates and an `ordered` flag. The flag is `true` for a time-ordered trajectory and
+`false` for an unordered ensemble. The adapter also records the physical frame interval when a
+temporal claim is made.
 
 ```bash
 python -m dynbench.run --input_dir submissions/<model> --out <model>_report.json --n_modes 10
@@ -34,73 +33,86 @@ python -m dynbench.qc_model --report <model>_report.json --subs submissions/<mod
     --name <model> --official frozen_board_v8/official_split.json --out qc/<model>_qc.json
 ```
 
-To score on a machine that lacks the 7.8 GB ATLAS H5, build the ~40 MB CA reference bundle once
-(on the machine that has `data.h5`) and use the bundle adapters:
+To score on a machine without the full ATLAS H5 file, first build a compact reference bundle on
+a machine that has the source trajectories:
 
 ```bash
 python -m dynbench.scripts.make_ref_bundle --h5 data.h5 \
     --split frozen_board_v8/official_split.json --out ref_bundle_eval.npz
-python dynbench/scripts/bioemu_to_submissions_bundle.py --bundle ref_bundle_eval.npz ...
 ```
 
-## The layers and `realdyn`
+Model-specific adapter examples are provided in `dynbench/scripts/`.
+
+## Measurement layers
 
 | Layer | Question |
 |---|---|
-| L1 frame | is a single frame realistic? (saturated on short MD; a foil) |
-| L2 ensemble | does the sample set match the equilibrium ensemble? |
-| L3 kinetics | *(ordered only)* is the temporal process reproduced? |
-| L4 validity | are the samples physically valid? (two-sided geometric guardrails) |
+| L1 frame | Is an individual frame distinguishable from a frame-level foil? |
+| L2 ensemble | Does the sample set reproduce the reference conformational ensemble? |
+| L3 temporal | For an ordered and supported contract, are temporal statistics reproduced? |
+| L4 admissibility | Does the rollout pass C-alpha geometric and fluctuation guardrails? |
 
-**realdyn** = fraction of proteins passing the majority of informative L3 metrics **and** L4-valid — a
-Layer-4-gated kinetic pass rate. Ensemble (`ordered=false`) submissions are not-applicable on L3 by
-contract (not scored zero).
+The headline kinetic pass rate is the fraction of proteins that pass the majority of informative
+temporal metrics and the Layer-4 guardrails. It is not the fraction of physical dynamics learned.
+The public JSON schema retains the historical field name `realdyn` for backward compatibility.
+Unordered submissions receive `NA` on temporal metrics rather than zero.
 
-## Frozen board (v8, prepared for deposition)
+## Frozen board v8
 
-Thirteen model rows on one frozen 82-protein ATLAS split: four anchors
-(`classical_md` replicate oracle, `tica_ou`, `msm_generative`, `iid_equilibrium` trivial floor),
-four ensemble generators (`alphaflow`, `bioemu`, `p2dflow`, `str2str`), and four ordered-trajectory
-generators plus BioKinema (`confrover`, `mdgen`, `marsfm`, `protdyn_dynamics`, `biokinema`).
+The board contains thirteen rows on one frozen 82-protein ATLAS split: four calibration anchors
+and comparators, four unordered ensemble generators, and five ordered generators.
 
-- Split: `frozen_board_v8/official_split.json` (content-hash `c42f261e`, 82 ATLAS chains).
-- Board + CIs: `frozen_board_v8/leaderboard_ci.json` (1000× protein bootstrap, seed 0).
-- Matched-coverage recompute: `frozen_board_v8/matched_subset.json`
-  (the five ordered deep models and four kinetic anchors on their shared 72 proteins).
-  The active ATLAS overlap control is the post hoc MMseqs2 alignment audit; the earlier k-mer
-  result is retained as version history.
-- Content manifest: `frozen_board_v8/manifest.json` (per-file SHA-256, roster, coverage, scoring
-  command, split id).
-- Guardrail sweep: `frozen_board_v8/l4_guardrail_sweep.json` (Layer-4 status replayed across the
-  guardrail constants; the frozen defaults reproduce all twelve Layer-4 rows exactly).
-- Figures: `figures/` holds all five main and three Extended Data figures as PNG and SVG; the
-  print formats (EPS, TIFF, PDF) ship in the Zenodo archive. `make_v4_figures.py` and
-  `make_extra_figures.py` regenerate the data figures from the frozen board, and
-  `make_fig1_hero_with_population.py` composes the complete four-panel Fig. 1 from the
-  protein-level mechanism plate and the frozen 82-protein temporal-corruption audit.
+- Split: `frozen_board_v8/official_split.json`, SHA-256-derived split identifier
+  `c42f261eb93b57fb` (the first 16 hexadecimal characters of the canonical split-content
+  digest; the manuscript table displays `c42f261e`). The serialized file digest is recorded in
+  the content manifest.
+- Board and confidence intervals: `frozen_board_v8/leaderboard.json` and
+  `frozen_board_v8/leaderboard_ci.json` (1,000 protein-cluster bootstrap draws, seed 0).
+- AlphaFlow provenance: `audits/alphaflow_v7_ci_provenance.json` records the v7 Layer-2
+  confidence interval carried into Table 1. No v8 temporal or Layer-4 value is inferred for
+  AlphaFlow.
+- Matched coverage: `frozen_board_v8/matched_subset.json`.
+- Sequence-overlap sensitivity: the post hoc MMseqs2 audit is active; the earlier k-mer screen is
+  retained only as version history.
+- Content manifest: `frozen_board_v8/manifest.json` records the SHA-256 digest and byte count of
+  every frozen-board file.
+- Guardrail sweep: `frozen_board_v8/l4_guardrail_sweep.json` replays the Layer-4 constants and
+  exactly reproduces the frozen defaults.
+- Reportability audit: `audits/native_contract_interpretability_v8.json` and
+  `audits/contract_reportability_grid_v8.json` record the reference-to-floor separation and
+  temporal support checks.
+- Figures: `figures/` contains five main and five Extended Data figures. Vector PDF/SVG and
+  submission EPS/TIFF/PNG formats are included in the deposition archive together with source
+  data and rendering scripts.
 
-`protdyn_dynamics` is retained as a formal QC-failing / Layer-4-gated row (n=74, 3/74 valid,
-realdyn 0.014). The separate `protdyn_thermo` partial run remains supplementary only.
-BioKinema is evaluated in verified intended-MSA mode (n=81, 81/81 Layer-4 valid, realdyn 0.062);
-its preprint status and training-corpus overlap are recorded in the board manifest and audit files.
+Only the 1-ns ConfRover and MDGen contracts satisfy the operational reportability criteria.
+BioKinema and ProTDyn retain insufficient reference-to-floor range at their 10-ns contracts, and
+MarS-FM retains only three reference frames and a median of one informative temporal metric at
+approximately 50 ns. Their raw values remain diagnostic records and are not placed in a temporal
+ranking. BioKinema is evaluated in verified intended-MSA mode; its model-specific overlap audit
+is included with the release.
 
-## Reproduce the robustness audits
+## Reproduce selected audits
 
 ```bash
-python audits/realdyn_threshold_sweep.py    # majority-threshold {0.3..0.7} stability (invariant)
-python audits/l4_guardrail_sweep.py         # Layer-4 guardrail-constant sweep (replays all 12 rows)
-python audits/oracle_robustness.py          # leave-one-protein-out jackknife (max swing 0.014)
-python dynbench/oracle_replicate_jackknife.py   # leave-one-replicate-out re-score (oracle moves 0.024)
-python dynbench/oracle_decoupled_control.py     # decoupled-control check
-python audits/failure_stratification.py     # failure stratification by protein property
+python audits/realdyn_threshold_sweep.py
+python audits/l4_guardrail_sweep.py
+python audits/oracle_robustness.py
+python audits/contract_reportability_grid.py
+python audits/recompute_peptide_temporal_only.py
+python audits/build_figure5_temporal_summary.py
 ```
 
-## Citation
+The release archive contains the exact inputs and additional scripts needed for the reported
+operational-reference, external mdCATH, temporal-resolution and reference-assisted diagnostic
+audits.
 
-See `CITATION.cff`. The frozen board, CA reference bundle, external-dataset manifests and audit
-records will be archived on Zenodo at publication (reserved DOI in the paper's Data availability
-statement).
+## Citation and archive
+
+See `CITATION.cff`. The manuscript release is prepared for deposition under the reserved DOI
+`10.5281/zenodo.21376741`. The final repository tag, commit SHA and archive manifest are recorded
+at release time.
 
 ## License
 
-MIT — see `LICENSE`.
+MIT. See `LICENSE`.

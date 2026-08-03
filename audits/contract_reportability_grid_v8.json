@@ -1,0 +1,305 @@
+{
+  "schema_version": "dynbench-contract-reportability-grid-v1",
+  "source": "submission_NMI\\audits\\native_contract_interpretability_v8.json",
+  "grid": {
+    "minimum_oracle_floor_gap": [
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4
+    ],
+    "minimum_median_informative_metrics": [
+      2,
+      3,
+      4
+    ],
+    "cells": 15
+  },
+  "cells": [
+    {
+      "minimum_oracle_floor_gap": 0.2,
+      "minimum_median_informative_metrics": 2,
+      "confidence_interval_must_exclude_zero": true,
+      "verdicts": {
+        "ConfRover": "resolved",
+        "MDGen": "resolved",
+        "BioKinema": "range-limited",
+        "ProTDyn": "range-limited",
+        "MarS-FM": "support-limited"
+      },
+      "resolved_models": [
+        "ConfRover",
+        "MDGen"
+      ]
+    },
+    {
+      "minimum_oracle_floor_gap": 0.2,
+      "minimum_median_informative_metrics": 3,
+      "confidence_interval_must_exclude_zero": true,
+      "verdicts": {
+        "ConfRover": "resolved",
+        "MDGen": "resolved",
+        "BioKinema": "range-limited",
+        "ProTDyn": "range-limited",
+        "MarS-FM": "support-limited"
+      },
+      "resolved_models": [
+        "ConfRover",
+        "MDGen"
+      ]
+    },
+    {
+      "minimum_oracle_floor_gap": 0.2,
+      "minimum_median_informative_metrics": 4,
+      "confidence_interval_must_exclude_zero": true,
+      "verdicts": {
+        "ConfRover": "resolved",
+        "MDGen": "resolved",
+        "BioKinema": "support-limited",
+        "ProTDyn": "support-limited",
+        "MarS-FM": "support-limited"
+      },
+      "resolved_models": [
+        "ConfRover",
+        "MDGen"
+      ]
+    },
+    {
+      "minimum_oracle_floor_gap": 0.25,
+      "minimum_median_informative_metrics": 2,
+      "confidence_interval_must_exclude_zero": true,
+      "verdicts": {
+        "ConfRover": "resolved",
+        "MDGen": "resolved",
+        "BioKinema": "range-limited",
+        "ProTDyn": "range-limited",
+        "MarS-FM": "support-limited"
+      },
+      "resolved_models": [
+        "ConfRover",
+        "MDGen"
+      ]
+    },
+    {
+      "minimum_oracle_floor_gap": 0.25,
+      "minimum_median_informative_metrics": 3,
+      "confidence_interval_must_exclude_zero": true,
+      "verdicts": {
+        "ConfRover": "resolved",
+        "MDGen": "resolved",
+        "BioKinema": "range-limited",
+        "ProTDyn": "range-limited",
+        "MarS-FM": "support-limited"
+      },
+      "resolved_models": [
+        "ConfRover",
+        "MDGen"
+      ]
+    },
+    {
+      "minimum_oracle_floor_gap": 0.25,
+      "minimum_median_informative_metrics": 4,
+      "confidence_interval_must_exclude_zero": true,
+      "verdicts": {
+        "ConfRover": "resolved",
+        "MDGen": "resolved",
+        "BioKinema": "support-limited",
+        "ProTDyn": "support-limited",
+        "MarS-FM": "support-limited"
+      },
+      "resolved_models": [
+        "ConfRover",
+        "MDGen"
+      ]
+    },
+    {
+      "minimum_oracle_floor_gap": 0.3,
+      "minimum_median_informative_metrics": 2,
+      "confidence_interval_must_exclude_zero": true,
+      "verdicts": {
+        "ConfRover": "resolved",
+        "MDGen": "resolved",
+        "BioKinema": "range-limited",
+        "ProTDyn": "range-limited",
+        "MarS-FM": "support-limited"
+      },
+      "resolved_models": [
+        "ConfRover",
+        "MDGen"
+      ]
+    },
+    {
+      "minimum_oracle_floor_gap": 0.3,
+      "minimum_median_informative_metrics": 3,
+      "confidence_interval_must_exclude_zero": true,
+      "verdicts": {
+        "ConfRover": "resolved",
+        "MDGen": "resolved",
+        "BioKinema": "range-limited",
+        "ProTDyn": "range-limited",
+        "MarS-FM": "support-limited"
+      },
+      "resolved_models": [
+        "ConfRover",
+        "MDGen"
+      ]
+    },
+    {
+      "minimum_oracle_floor_gap": 0.3,
+      "minimum_median_informative_metrics": 4,
+      "confidence_interval_must_exclude_zero": true,
+      "verdicts": {
+        "ConfRover": "resolved",
+        "MDGen": "resolved",
+        "BioKinema": "support-limited",
+        "ProTDyn": "support-limited",
+        "MarS-FM": "support-limited"
+      },
+      "resolved_models": [
+        "ConfRover",
+        "MDGen"
+      ]
+    },
+    {
+      "minimum_oracle_floor_gap": 0.35,
+      "minimum_median_informative_metrics": 2,
+      "confidence_interval_must_exclude_zero": true,
+      "verdicts": {
+        "ConfRover": "resolved",
+        "MDGen": "resolved",
+        "BioKinema": "range-limited",
+        "ProTDyn": "range-limited",
+        "MarS-FM": "support-limited"
+      },
+      "resolved_models": [
+        "ConfRover",
+        "MDGen"
+      ]
+    },
+    {
+      "minimum_oracle_floor_gap": 0.35,
+      "minimum_median_informative_metrics": 3,
+      "confidence_interval_must_exclude_zero": true,
+      "verdicts": {
+        "ConfRover": "resolved",
+        "MDGen": "resolved",
+        "BioKinema": "range-limited",
+        "ProTDyn": "range-limited",
+        "MarS-FM": "support-limited"
+      },
+      "resolved_models": [
+        "ConfRover",
+        "MDGen"
+      ]
+    },
+    {
+      "minimum_oracle_floor_gap": 0.35,
+      "minimum_median_informative_metrics": 4,
+      "confidence_interval_must_exclude_zero": true,
+      "verdicts": {
+        "ConfRover": "resolved",
+        "MDGen": "resolved",
+        "BioKinema": "support-limited",
+        "ProTDyn": "support-limited",
+        "MarS-FM": "support-limited"
+      },
+      "resolved_models": [
+        "ConfRover",
+        "MDGen"
+      ]
+    },
+    {
+      "minimum_oracle_floor_gap": 0.4,
+      "minimum_median_informative_metrics": 2,
+      "confidence_interval_must_exclude_zero": true,
+      "verdicts": {
+        "ConfRover": "resolved",
+        "MDGen": "resolved",
+        "BioKinema": "range-limited",
+        "ProTDyn": "range-limited",
+        "MarS-FM": "support-limited"
+      },
+      "resolved_models": [
+        "ConfRover",
+        "MDGen"
+      ]
+    },
+    {
+      "minimum_oracle_floor_gap": 0.4,
+      "minimum_median_informative_metrics": 3,
+      "confidence_interval_must_exclude_zero": true,
+      "verdicts": {
+        "ConfRover": "resolved",
+        "MDGen": "resolved",
+        "BioKinema": "range-limited",
+        "ProTDyn": "range-limited",
+        "MarS-FM": "support-limited"
+      },
+      "resolved_models": [
+        "ConfRover",
+        "MDGen"
+      ]
+    },
+    {
+      "minimum_oracle_floor_gap": 0.4,
+      "minimum_median_informative_metrics": 4,
+      "confidence_interval_must_exclude_zero": true,
+      "verdicts": {
+        "ConfRover": "resolved",
+        "MDGen": "resolved",
+        "BioKinema": "support-limited",
+        "ProTDyn": "support-limited",
+        "MarS-FM": "support-limited"
+      },
+      "resolved_models": [
+        "ConfRover",
+        "MDGen"
+      ]
+    }
+  ],
+  "model_stability": {
+    "ConfRover": {
+      "status_set": [
+        "resolved"
+      ],
+      "resolved_cells": 15,
+      "cells_total": 15
+    },
+    "MDGen": {
+      "status_set": [
+        "resolved"
+      ],
+      "resolved_cells": 15,
+      "cells_total": 15
+    },
+    "BioKinema": {
+      "status_set": [
+        "range-limited",
+        "support-limited"
+      ],
+      "resolved_cells": 0,
+      "cells_total": 15
+    },
+    "ProTDyn": {
+      "status_set": [
+        "range-limited",
+        "support-limited"
+      ],
+      "resolved_cells": 0,
+      "cells_total": 15
+    },
+    "MarS-FM": {
+      "status_set": [
+        "support-limited"
+      ],
+      "resolved_cells": 0,
+      "cells_total": 15
+    }
+  },
+  "claim_boundary": [
+    "This is a post hoc operational robustness grid, not a preregistered rule search.",
+    "It changes reportability labels only and never recomputes model trajectories or metric verdicts.",
+    "A label change between range-limited and support-limited does not make a contract reportable."
+  ]
+}

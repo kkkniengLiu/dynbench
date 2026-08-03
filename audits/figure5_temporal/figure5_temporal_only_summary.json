@@ -1,0 +1,207 @@
+{
+  "schema_version": "dynbench-figure5-temporal-only-v1",
+  "metric": "seven-metric temporal Layer-3 informative-pass fraction",
+  "peptide_rows": [
+    {
+      "dataset": "Timewarp alanine dipeptide",
+      "model": "classical_md",
+      "temporal_only_pass": 0.6666666666666666,
+      "temporal_metrics_total": 7,
+      "temporal_metrics_informative": 6,
+      "post_gate_kinetic_pass": 1.0
+    },
+    {
+      "dataset": "Timewarp alanine dipeptide",
+      "model": "msm_generative",
+      "temporal_only_pass": 0.0,
+      "temporal_metrics_total": 7,
+      "temporal_metrics_informative": 6,
+      "post_gate_kinetic_pass": 0.0
+    },
+    {
+      "dataset": "Timewarp alanine dipeptide",
+      "model": "tica_ou",
+      "temporal_only_pass": 0.0,
+      "temporal_metrics_total": 7,
+      "temporal_metrics_informative": 6,
+      "post_gate_kinetic_pass": 0.0
+    },
+    {
+      "dataset": "Timewarp alanine dipeptide",
+      "model": "iid_equilibrium",
+      "temporal_only_pass": 0.0,
+      "temporal_metrics_total": 7,
+      "temporal_metrics_informative": 6,
+      "post_gate_kinetic_pass": 0.0
+    },
+    {
+      "dataset": "MDshare alanine dipeptide",
+      "model": "classical_md",
+      "temporal_only_pass": 1.0,
+      "temporal_metrics_total": 7,
+      "temporal_metrics_informative": 5,
+      "post_gate_kinetic_pass": 1.0
+    },
+    {
+      "dataset": "MDshare alanine dipeptide",
+      "model": "msm_generative",
+      "temporal_only_pass": 1.0,
+      "temporal_metrics_total": 7,
+      "temporal_metrics_informative": 5,
+      "post_gate_kinetic_pass": 1.0
+    },
+    {
+      "dataset": "MDshare alanine dipeptide",
+      "model": "tica_ou",
+      "temporal_only_pass": 0.8,
+      "temporal_metrics_total": 7,
+      "temporal_metrics_informative": 5,
+      "post_gate_kinetic_pass": 1.0
+    },
+    {
+      "dataset": "MDshare alanine dipeptide",
+      "model": "iid_equilibrium",
+      "temporal_only_pass": 0.0,
+      "temporal_metrics_total": 7,
+      "temporal_metrics_informative": 5,
+      "post_gate_kinetic_pass": 0.0
+    },
+    {
+      "dataset": "MDshare WLALL pentapeptide",
+      "model": "classical_md",
+      "temporal_only_pass": 1.0,
+      "temporal_metrics_total": 7,
+      "temporal_metrics_informative": 1,
+      "post_gate_kinetic_pass": 1.0
+    },
+    {
+      "dataset": "MDshare WLALL pentapeptide",
+      "model": "msm_generative",
+      "temporal_only_pass": 1.0,
+      "temporal_metrics_total": 7,
+      "temporal_metrics_informative": 1,
+      "post_gate_kinetic_pass": 1.0
+    },
+    {
+      "dataset": "MDshare WLALL pentapeptide",
+      "model": "tica_ou",
+      "temporal_only_pass": 1.0,
+      "temporal_metrics_total": 7,
+      "temporal_metrics_informative": 1,
+      "post_gate_kinetic_pass": 1.0
+    },
+    {
+      "dataset": "MDshare WLALL pentapeptide",
+      "model": "iid_equilibrium",
+      "temporal_only_pass": 0.0,
+      "temporal_metrics_total": 7,
+      "temporal_metrics_informative": 1,
+      "post_gate_kinetic_pass": 0.0
+    }
+  ],
+  "protein_rows": [
+    {
+      "dataset": "ATLAS-82",
+      "model": "classical_md",
+      "temporal_only_pass": 0.825,
+      "l4_valid": 1.0,
+      "l2_ensemble": 0.881
+    },
+    {
+      "dataset": "ATLAS-82",
+      "model": "tica_ou",
+      "temporal_only_pass": 0.846,
+      "l4_valid": 0.378,
+      "l2_ensemble": 0.845
+    },
+    {
+      "dataset": "ATLAS-82",
+      "model": "msm_generative",
+      "temporal_only_pass": 0.295,
+      "l4_valid": 1.0,
+      "l2_ensemble": 0.81
+    },
+    {
+      "dataset": "ATLAS-82",
+      "model": "iid_equilibrium",
+      "temporal_only_pass": 0.0,
+      "l4_valid": 1.0,
+      "l2_ensemble": 0.993
+    },
+    {
+      "dataset": "mdCATH-82",
+      "model": "classical_md",
+      "temporal_only_pass": 0.8850267379679144,
+      "l4_valid": 1.0,
+      "l2_ensemble": 0.954
+    },
+    {
+      "dataset": "mdCATH-82",
+      "model": "tica_ou",
+      "temporal_only_pass": 0.7527173913043478,
+      "l4_valid": 0.0,
+      "l2_ensemble": 0.654
+    },
+    {
+      "dataset": "mdCATH-82",
+      "model": "msm_generative",
+      "temporal_only_pass": 0.34139784946236557,
+      "l4_valid": 0.9878048780487805,
+      "l2_ensemble": 0.962
+    },
+    {
+      "dataset": "mdCATH-82",
+      "model": "iid_equilibrium",
+      "temporal_only_pass": 0.0,
+      "l4_valid": 1.0,
+      "l2_ensemble": 0.994
+    },
+    {
+      "dataset": "PTM-85",
+      "model": "classical_md",
+      "temporal_only_pass": 0.8459530026109661,
+      "l4_valid": 1.0,
+      "l2_ensemble": 0.9324324324324325
+    },
+    {
+      "dataset": "PTM-85",
+      "model": "tica_ou",
+      "temporal_only_pass": 0.8522427440633246,
+      "l4_valid": 0.5176470588235295,
+      "l2_ensemble": 0.8063063063063063
+    },
+    {
+      "dataset": "PTM-85",
+      "model": "msm_generative",
+      "temporal_only_pass": 0.22606382978723405,
+      "l4_valid": 0.9882352941176471,
+      "l2_ensemble": 0.7454954954954955
+    },
+    {
+      "dataset": "PTM-85",
+      "model": "iid_equilibrium",
+      "temporal_only_pass": 0.0,
+      "l4_valid": 1.0,
+      "l2_ensemble": 1.0
+    }
+  ],
+  "sources": {
+    "peptide_temporal_audit": {
+      "path": "submission_NMI/audits/peptide_temporal_reanalysis/peptide_temporal_only_summary.json",
+      "sha256": "17417ab209e2035c4e14c689d9be55af043e6f85f3074178bc39ac3fde6bc293"
+    },
+    "atlas_ci": {
+      "path": "audits/leaderboard_ci_v8_native_final.json",
+      "sha256": "3cfdb00e8e90c3d4b972f1a7d54a90c75bfe04de7bad8b7a3e76f37d6fd810ae"
+    },
+    "mdcath_recovered_board": {
+      "path": "submission_NMI/audits/peptide_temporal_reanalysis/mdcath_recovered/mdcath_board_with_temporal.json",
+      "sha256": "771ce4f6168ed225fa9d1759bb334341d41fb107723384b07fcb6f1a15ff8306"
+    },
+    "ptm_reports": {
+      "path": "bench_out_ptm/reports.json",
+      "sha256": "5d48075d482b05dac5194cc11a99399a2b6938b6196043e1c6219bc8fd17566f"
+    }
+  },
+  "claim_boundary": "Peptide and protein panels use different structural observables and are not a continuous complexity scale. Values are diagnostic pass fractions, not percentages of physical dynamics learned."
+}

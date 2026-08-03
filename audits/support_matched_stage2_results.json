@@ -1,0 +1,131 @@
+{
+ "schema_version": "support-matched-stage2-analysis-v2",
+ "matrix_contract_sha256": "cc8ee2ff5aba6ee4639c28f255a5de804dc7610f6db992fe1f6b57e3eb6aa344",
+ "analysis_script_sha256": "963f6d547b9ae67fde67fa7f9be0b015622cd6e13a425666b22b8cb4b66d9c8a",
+ "matrix_report_manifest_sha256": "f73c74765f3ee520f7f81014a9d313ebaafeea4a8f9d7c16853613c75859a948",
+ "bootstrap_seed": 0,
+ "models": {
+  "confrover": {
+   "support_matched_attainment": {
+    "n_proteins": 73,
+    "n_floor_seeds": 20,
+    "raw": 0.3698630136986301,
+    "oracle": 0.958904109589041,
+    "floor": 0.0027397260273972603,
+    "numerator_raw_minus_floor": 0.36712328767123287,
+    "numerator_ci95": [
+     0.2664212328767123,
+     0.4787842465753423
+    ],
+    "denominator_oracle_minus_floor": 0.9561643835616438,
+    "denominator_ci95": [
+     0.9041095890410958,
+     0.9979452054794521
+    ],
+    "attainment": 0.3839541547277937,
+    "attainment_ci95": [
+     0.2776117838363516,
+     0.5
+    ],
+    "bootstrap_draws": 2000,
+    "bootstrap_nonpositive_denominators": 0
+   },
+   "native_contract_model_vs_floor": {
+    "n_proteins": 73,
+    "n_floor_seeds": 20,
+    "frozen_model_realdyn": 0.2465753424657534,
+    "frozen_scorecard_realdyn": 0.2465753424657534,
+    "model_support_floor": 0.0061643835616438354,
+    "model_minus_floor": 0.24041095890410957,
+    "model_minus_floor_ci95": [
+     0.14863013698630137,
+     0.3458904109589041
+    ]
+   },
+   "fitset_sensitivity": {
+    "n_proteins": 73,
+    "delta": -0.1095890410958904,
+    "ci95": [
+     -0.2191780821917808,
+     0.0
+    ],
+    "bootstrap_draws": 2000,
+    "definition": "RAW_fitset minus RAW_symA on common informative proteins"
+   }
+  },
+  "mdgen": {
+   "support_matched_attainment": {
+    "n_proteins": 82,
+    "n_floor_seeds": 20,
+    "raw": 0.13414634146341464,
+    "oracle": 0.9634146341463414,
+    "floor": 0.0024390243902439024,
+    "numerator_raw_minus_floor": 0.13170731707317074,
+    "numerator_ci95": [
+     0.060365853658536583,
+     0.2073170731707317
+    ],
+    "denominator_oracle_minus_floor": 0.9609756097560975,
+    "denominator_ci95": [
+     0.9140243902439025,
+     0.9975609756097561
+    ],
+    "attainment": 0.1370558375634518,
+    "attainment_ci95": [
+     0.06229929351316635,
+     0.21841004841853712
+    ],
+    "bootstrap_draws": 2000,
+    "bootstrap_nonpositive_denominators": 0
+   },
+   "native_contract_model_vs_floor": {
+    "n_proteins": 82,
+    "n_floor_seeds": 20,
+    "frozen_model_realdyn": 0.13414634146341464,
+    "frozen_scorecard_realdyn": 0.13414634146341464,
+    "model_support_floor": 0.00548780487804878,
+    "model_minus_floor": 0.12865853658536586,
+    "model_minus_floor_ci95": [
+     0.0573170731707317,
+     0.2073170731707317
+    ]
+   },
+   "fitset_sensitivity": {
+    "n_proteins": 82,
+    "delta": 0.0,
+    "ci95": [
+     -0.036585365853658534,
+     0.036585365853658534
+    ],
+    "bootstrap_draws": 2000,
+    "definition": "RAW_fitset minus RAW_symA on common informative proteins"
+   }
+  }
+ },
+ "cross_model_common_subset": {
+  "model_a": "confrover",
+  "model_b": "mdgen",
+  "n_common_proteins": 73,
+  "n_proteins_a_full": 73,
+  "n_proteins_b_full": 82,
+  "attainment_a_on_common": 0.3839541547277937,
+  "attainment_b_on_common": 0.06876790830945559,
+  "difference_a_minus_b": 0.31518624641833815,
+  "difference_ci95": [
+   0.20195472863495736,
+   0.428219059194894
+  ],
+  "bootstrap_draws": 2000,
+  "bootstrap_undefined_draws": 0,
+  "note": "Paired on the common protein subset; marginal CIs from the per-model sections are computed on different protein sets and must NOT be compared directly."
+ },
+ "claim_boundary": [
+  "Only support_matched_attainment uses a normalized ratio.",
+  "Attainment is the fraction of the empirical N1-N2 anchor gap that is closed, NOT a fraction of real dynamics learned.",
+  "Cross-model comparison must use cross_model_common_subset; the per-model marginal CIs are computed on different protein sets.",
+  "The fit-set sensitivity is a point-estimate decomposition only; no significance or model-specific interaction is claimed.",
+  "RAW_symA and RAW_fitset are not frozen leaderboard rows.",
+  "The fit-set sensitivity is a direct paired difference, not an attainment.",
+  "No S1c arm was scored or analyzed."
+ ]
+}

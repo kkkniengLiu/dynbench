@@ -1,0 +1,24 @@
+{
+  "status": "complete",
+  "dataset": "mdCATH-82",
+  "model": "ConfRover",
+  "reports_verified": 3,
+  "records": [
+    {
+      "path": "audits/mdcath_external_validation/primary/confrover_mdcath.json",
+      "sha256": "04c0e23c878e706a859a2d0a241920091ad1fba94e2cde1dcb8406de67c60577",
+      "bytes": 771851
+    },
+    {
+      "path": "audits/mdcath_external_validation/confrover_mdcath_replicate_reference.json",
+      "sha256": "3248f183f22b2905b04b55ebca32521f839732c8b53e3c0ca7416c44d2f84be1",
+      "bytes": 768098
+    },
+    {
+      "path": "audits/mdcath_external_validation/mdcath_replicate_reference_controls.json",
+      "sha256": "f7c130e0e32c823053dcfa4f4a7d62f563cf2cea879e1be3a2807dfed410731a",
+      "bytes": 1576750
+    }
+  ],
+  "frozen_board_mutated": false
+}

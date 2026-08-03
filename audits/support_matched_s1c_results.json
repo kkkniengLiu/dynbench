@@ -1,0 +1,437 @@
+{
+ "schema_version": "support-matched-s1c-analysis-v2",
+ "analysis_script_sha256": "19d80f0f2a7faac1c0823f64a61cd3fb849df0cbdc848c6018c65106b9e74a10",
+ "s1c_contract_sha256": "8ab6def879690e462acb568a87396bbd4e6d806780bc4de455ac73658f7b88a6",
+ "s1c_report_manifest_sha256": "ccf187bad694dc0c4c0e5e9a022386edfcce44d80b7fc39651093671237eeeae",
+ "stage2_result_sha256": "8ffdf64ef799cf79004bbf4ef0ae67f38c96a3f6507adacaabfa5f999038cb45",
+ "bootstrap_seed": 0,
+ "models": {
+  "confrover": {
+   "n_proteins": 73,
+   "n_floor_seeds": 20,
+   "raw": {
+    "model": 0.3698630136986301,
+    "oracle": 0.958904109589041,
+    "floor": 0.0027397260273972603,
+    "denominator": 0.9561643835616438,
+    "denominator_ci95": [
+     0.9041095890410958,
+     0.9979452054794521
+    ],
+    "attainment": 0.3839541547277937,
+    "attainment_ci95": [
+     0.2776117838363516,
+     0.5
+    ]
+   },
+   "s1c": {
+    "model": 0.4383561643835616,
+    "oracle": 0.9178082191780822,
+    "floor": 0.0013698630136986301,
+    "denominator": 0.9164383561643835,
+    "denominator_ci95": [
+     0.8493150684931506,
+     0.9726027397260274
+    ],
+    "attainment": 0.476831091180867,
+    "attainment_ci95": [
+     0.36228864734299515,
+     0.6056877927540388
+    ]
+   },
+   "operation_cost": {
+    "delta_model_pass": 0.0684931506849315,
+    "delta_model_pass_ci95": [
+     0.0136986301369863,
+     0.136986301369863
+    ],
+    "delta_oracle_pass": -0.041095890410958846,
+    "delta_oracle_pass_ci95": [
+     -0.09589041095890405,
+     0.0
+    ],
+    "delta_floor_pass": -0.0013698630136986301,
+    "delta_floor_pass_ci95": [
+     -0.00821917808219178,
+     0.005479452054794521
+    ]
+   },
+   "delta_attainment": 0.09287693645307327,
+   "delta_attainment_ci95": [
+    0.031039574316362502,
+    0.16619264129946967
+   ],
+   "bootstrap_draws": 2000,
+   "raw_nonpositive_denominators": 0,
+   "s1c_nonpositive_denominators": 0,
+   "continuous_diagnostics": {
+    "model": {
+     "mean_scale": 1.5701476197483053,
+     "median_scale": 1.5290812029057468,
+     "mean_delta_rmsf": 0.438733841531224,
+     "mean_delta_bad_bond": -0.0006121517201688483,
+     "l4_valid_fraction": 0.863013698630137
+    },
+    "N1": {
+     "mean_scale": 1.0529103536576891,
+     "median_scale": 0.9878284585701532,
+     "mean_delta_rmsf": 0.028703565519561,
+     "mean_delta_bad_bond": -0.00037577408693617587,
+     "l4_valid_fraction": 1.0
+    },
+    "N2_across_seed_protein_cells": {
+     "mean_scale": 0.8853309895128046,
+     "median_scale": 0.886616482961855,
+     "mean_delta_rmsf": -0.25653080235162506,
+     "mean_delta_bad_bond": -0.00036611108849105467,
+     "l4_valid_fraction": 0.9863013698630136
+    }
+   }
+  },
+  "mdgen": {
+   "n_proteins": 82,
+   "n_floor_seeds": 20,
+   "raw": {
+    "model": 0.13414634146341464,
+    "oracle": 0.9634146341463414,
+    "floor": 0.0024390243902439024,
+    "denominator": 0.9609756097560975,
+    "denominator_ci95": [
+     0.9140091463414635,
+     0.9969512195121951
+    ],
+    "attainment": 0.1370558375634518,
+    "attainment_ci95": [
+     0.061500186239578127,
+     0.21996960839671828
+    ]
+   },
+   "s1c": {
+    "model": 0.35365853658536583,
+    "oracle": 0.926829268292683,
+    "floor": 0.0012195121951219512,
+    "denominator": 0.925609756097561,
+    "denominator_ci95": [
+     0.8634146341463415,
+     0.975609756097561
+    ],
+    "attainment": 0.380764163372859,
+    "attainment_ci95": [
+     0.2763157894736842,
+     0.4919001032632376
+    ]
+   },
+   "operation_cost": {
+    "delta_model_pass": 0.2195121951219512,
+    "delta_model_pass_ci95": [
+     0.13414634146341461,
+     0.3170731707317073
+    ],
+    "delta_oracle_pass": -0.03658536585365846,
+    "delta_oracle_pass_ci95": [
+     -0.08536585365853655,
+     0.0
+    ],
+    "delta_floor_pass": -0.0012195121951219512,
+    "delta_floor_pass_ci95": [
+     -0.0067073170731707325,
+     0.004878048780487805
+    ]
+   },
+   "delta_attainment": 0.2437083258094072,
+   "delta_attainment_ci95": [
+    0.14792861131830617,
+    0.34726615386858617
+   ],
+   "bootstrap_draws": 2000,
+   "raw_nonpositive_denominators": 0,
+   "s1c_nonpositive_denominators": 0,
+   "continuous_diagnostics": {
+    "model": {
+     "mean_scale": 0.3747709866403819,
+     "median_scale": 0.3216325021317827,
+     "mean_delta_rmsf": -3.2326639118569536,
+     "mean_delta_bad_bond": -0.020142147425188744,
+     "l4_valid_fraction": 0.4268292682926829
+    },
+    "N1": {
+     "mean_scale": 1.055679202930588,
+     "median_scale": 1.0021641963787444,
+     "mean_delta_rmsf": 0.03784644017295254,
+     "mean_delta_bad_bond": -0.00037555415686232657,
+     "l4_valid_fraction": 1.0
+    },
+    "N2_across_seed_protein_cells": {
+     "mean_scale": 0.8899659350845776,
+     "median_scale": 0.8966626416503998,
+     "mean_delta_rmsf": -0.24165849398339528,
+     "mean_delta_bad_bond": -0.00036780817045620504,
+     "l4_valid_fraction": 0.9878048780487805
+    }
+   }
+  }
+ },
+ "rescue_taxonomy": {
+  "confrover": {
+   "n_proteins": 73,
+   "categories": {
+    "L4-only": 4,
+    "L3-only": 1,
+    "both": 0,
+    "rescued-other": 0,
+    "lost": 0,
+    "unrescued": 41,
+    "already-passing": 27,
+    "uninformative": 0
+   },
+   "n_gained": 5,
+   "n_lost": 0,
+   "net_change": 0.0684931506849315,
+   "gain_is_predominantly_gate_release": true,
+   "per_protein": [
+    {
+     "name": "6d7y_A",
+     "category": "L4-only",
+     "temporal_raw": true,
+     "temporal_s1c": true,
+     "l4_raw": false,
+     "l4_s1c": true
+    },
+    {
+     "name": "6pce_B",
+     "category": "L3-only",
+     "temporal_raw": false,
+     "temporal_s1c": true,
+     "l4_raw": true,
+     "l4_s1c": true
+    },
+    {
+     "name": "7mf4_A",
+     "category": "L4-only",
+     "temporal_raw": true,
+     "temporal_s1c": true,
+     "l4_raw": false,
+     "l4_s1c": true
+    },
+    {
+     "name": "7ned_A",
+     "category": "L4-only",
+     "temporal_raw": true,
+     "temporal_s1c": true,
+     "l4_raw": false,
+     "l4_s1c": true
+    },
+    {
+     "name": "7rm7_A",
+     "category": "L4-only",
+     "temporal_raw": true,
+     "temporal_s1c": true,
+     "l4_raw": false,
+     "l4_s1c": true
+    }
+   ]
+  },
+  "mdgen": {
+   "n_proteins": 82,
+   "categories": {
+    "L4-only": 17,
+    "L3-only": 1,
+    "both": 1,
+    "rescued-other": 0,
+    "lost": 1,
+    "unrescued": 52,
+    "already-passing": 10,
+    "uninformative": 0
+   },
+   "n_gained": 19,
+   "n_lost": 1,
+   "net_change": 0.21951219512195122,
+   "gain_is_predominantly_gate_release": true,
+   "per_protein": [
+    {
+     "name": "6h49_A",
+     "category": "L4-only",
+     "temporal_raw": true,
+     "temporal_s1c": true,
+     "l4_raw": false,
+     "l4_s1c": true
+    },
+    {
+     "name": "6jwh_A",
+     "category": "L4-only",
+     "temporal_raw": true,
+     "temporal_s1c": true,
+     "l4_raw": false,
+     "l4_s1c": true
+    },
+    {
+     "name": "6lus_A",
+     "category": "L3-only",
+     "temporal_raw": false,
+     "temporal_s1c": true,
+     "l4_raw": true,
+     "l4_s1c": true
+    },
+    {
+     "name": "6nl2_A",
+     "category": "both",
+     "temporal_raw": false,
+     "temporal_s1c": true,
+     "l4_raw": false,
+     "l4_s1c": true
+    },
+    {
+     "name": "6o6y_A",
+     "category": "L4-only",
+     "temporal_raw": true,
+     "temporal_s1c": true,
+     "l4_raw": false,
+     "l4_s1c": true
+    },
+    {
+     "name": "6pnv_A",
+     "category": "L4-only",
+     "temporal_raw": true,
+     "temporal_s1c": true,
+     "l4_raw": false,
+     "l4_s1c": true
+    },
+    {
+     "name": "6q9c_B",
+     "category": "L4-only",
+     "temporal_raw": true,
+     "temporal_s1c": true,
+     "l4_raw": false,
+     "l4_s1c": true
+    },
+    {
+     "name": "7aex_A",
+     "category": "L4-only",
+     "temporal_raw": true,
+     "temporal_s1c": true,
+     "l4_raw": false,
+     "l4_s1c": true
+    },
+    {
+     "name": "7aqx_A",
+     "category": "L4-only",
+     "temporal_raw": true,
+     "temporal_s1c": true,
+     "l4_raw": false,
+     "l4_s1c": true
+    },
+    {
+     "name": "7asg_A",
+     "category": "lost",
+     "temporal_raw": true,
+     "temporal_s1c": false,
+     "l4_raw": true,
+     "l4_s1c": true
+    },
+    {
+     "name": "7buy_A",
+     "category": "L4-only",
+     "temporal_raw": true,
+     "temporal_s1c": true,
+     "l4_raw": false,
+     "l4_s1c": true
+    },
+    {
+     "name": "7ec1_A",
+     "category": "L4-only",
+     "temporal_raw": true,
+     "temporal_s1c": true,
+     "l4_raw": false,
+     "l4_s1c": true
+    },
+    {
+     "name": "7lao_A",
+     "category": "L4-only",
+     "temporal_raw": true,
+     "temporal_s1c": true,
+     "l4_raw": false,
+     "l4_s1c": true
+    },
+    {
+     "name": "7mf4_A",
+     "category": "L4-only",
+     "temporal_raw": true,
+     "temporal_s1c": true,
+     "l4_raw": false,
+     "l4_s1c": true
+    },
+    {
+     "name": "7ned_A",
+     "category": "L4-only",
+     "temporal_raw": true,
+     "temporal_s1c": true,
+     "l4_raw": false,
+     "l4_s1c": true
+    },
+    {
+     "name": "7nmq_A",
+     "category": "L4-only",
+     "temporal_raw": true,
+     "temporal_s1c": true,
+     "l4_raw": false,
+     "l4_s1c": true
+    },
+    {
+     "name": "7onn_A",
+     "category": "L4-only",
+     "temporal_raw": true,
+     "temporal_s1c": true,
+     "l4_raw": false,
+     "l4_s1c": true
+    },
+    {
+     "name": "7p41_D",
+     "category": "L4-only",
+     "temporal_raw": true,
+     "temporal_s1c": true,
+     "l4_raw": false,
+     "l4_s1c": true
+    },
+    {
+     "name": "7qsu_A",
+     "category": "L4-only",
+     "temporal_raw": true,
+     "temporal_s1c": true,
+     "l4_raw": false,
+     "l4_s1c": true
+    },
+    {
+     "name": "7wab_A",
+     "category": "L4-only",
+     "temporal_raw": true,
+     "temporal_s1c": true,
+     "l4_raw": false,
+     "l4_s1c": true
+    }
+   ]
+  }
+ },
+ "interaction_common_subset": {
+  "n_common_proteins": 73,
+  "delta_confrover": 0.09287693645307327,
+  "delta_mdgen": 0.2735340348893486,
+  "interaction_mdgen_minus_confrover": 0.1806570984362753,
+  "interaction_ci95": [
+   0.06162263060485608,
+   0.30287209111353336
+  ],
+  "bootstrap_draws": 2000,
+  "undefined_draws": 0,
+  "definition": "paired difference of correction-induced attainment changes on the common protein subset; post hoc, not a model property"
+ },
+ "claim_boundary": [
+  "S1c gains predominantly reflect Layer-4 gate release, not improved temporal fidelity: most rescued proteins already passed the temporal criterion before correction but were excluded by the physical-validity guardrails.",
+  "The MDGen-ConfRover interaction is a paired post hoc comparison on their common 73-protein subset; it describes a correction-induced attainment change, not an intrinsic repairability of either model.",
+  "S1c uses same-protein reference MD and is not deployable to unseen proteins.",
+  "Corrected values do not replace frozen leaderboard rows.",
+  "One MDGen protein lost post-gate validity, so the operation is not uniformly beneficial.",
+  "No claim is made about BioKinema, ProTDyn, MarS-FM, or ordered generators in general.",
+  "RAW and S1c attainments are paired on identical proteins, N2 seeds and indices.",
+  "Layer 4 is recomputed on each corrected complete native rollout."
+ ]
+}

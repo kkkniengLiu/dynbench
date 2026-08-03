@@ -1,0 +1,150 @@
+{
+  "schema_version": "dynbench-peptide-temporal-only-audit-v1",
+  "purpose": "Recover the seven genuinely time-ordered Layer-3 pass fraction from original peptide per-protein reports without rerunning trajectories.",
+  "temporal_metric_count": 7,
+  "legacy_class_b_metric_count": 8,
+  "order_invariant_metric_excluded": "anm_disp_w1",
+  "sources": {
+    "Timewarp alanine dipeptide": {
+      "report": "submission_NMI/audits/peptide_temporal_reanalysis/source_reports/timewarp_ad_reports.json",
+      "report_sha256": "f7732140454ab03b91eb3195c71149230da2d2a9d3d56aa1fd9beb9c41283975",
+      "archived_leaderboard": "bench_out_timewarp_ad/leaderboard.json",
+      "archived_leaderboard_sha256": "48603339f2f9183bccd645222f77faec5eb91e4aac0789c98d7f275e36f3c1e3"
+    },
+    "MDshare alanine dipeptide": {
+      "report": "submission_NMI/audits/peptide_temporal_reanalysis/source_reports/mdshare_ad_reports.json",
+      "report_sha256": "c3642af98093591994e6a7175b3ba39323c38d0323fd7cba5f46e257c6fb7146",
+      "archived_leaderboard": "bench_out_ito_ad/leaderboard.json",
+      "archived_leaderboard_sha256": "5ef0d66941287a27620fa9e2f6bdfbf520dbfbb891e13e866ec8de1668afc989"
+    },
+    "MDshare WLALL pentapeptide": {
+      "report": "submission_NMI/audits/peptide_temporal_reanalysis/source_reports/mdshare_wlall_reports.json",
+      "report_sha256": "b5e940d47b5d4801b3f794578bff28814bd2b1bf88cd7ecb6332cc495219c80e",
+      "archived_leaderboard": "bench_out_pentapeptide/leaderboard.json",
+      "archived_leaderboard_sha256": "8c2f09d85c8993885aafccd7887ec9a23a9ba62893a6b7249ff7c1572ad55e92"
+    }
+  },
+  "rows": [
+    {
+      "dataset": "Timewarp alanine dipeptide",
+      "model": "classical_md",
+      "legacy_class_b_pass": 0.7142857142857143,
+      "temporal_only_pass": 0.6666666666666666,
+      "temporal_metrics_total": 7,
+      "temporal_metrics_informative": 6,
+      "post_gate_kinetic_pass": 1.0,
+      "proteins": 1
+    },
+    {
+      "dataset": "Timewarp alanine dipeptide",
+      "model": "msm_generative",
+      "legacy_class_b_pass": 0.0,
+      "temporal_only_pass": 0.0,
+      "temporal_metrics_total": 7,
+      "temporal_metrics_informative": 6,
+      "post_gate_kinetic_pass": 0.0,
+      "proteins": 1
+    },
+    {
+      "dataset": "Timewarp alanine dipeptide",
+      "model": "tica_ou",
+      "legacy_class_b_pass": 0.14285714285714285,
+      "temporal_only_pass": 0.0,
+      "temporal_metrics_total": 7,
+      "temporal_metrics_informative": 6,
+      "post_gate_kinetic_pass": 0.0,
+      "proteins": 1
+    },
+    {
+      "dataset": "Timewarp alanine dipeptide",
+      "model": "iid_equilibrium",
+      "legacy_class_b_pass": 0.0,
+      "temporal_only_pass": 0.0,
+      "temporal_metrics_total": 7,
+      "temporal_metrics_informative": 6,
+      "post_gate_kinetic_pass": 0.0,
+      "proteins": 1
+    },
+    {
+      "dataset": "MDshare alanine dipeptide",
+      "model": "classical_md",
+      "legacy_class_b_pass": 1.0,
+      "temporal_only_pass": 1.0,
+      "temporal_metrics_total": 7,
+      "temporal_metrics_informative": 5,
+      "post_gate_kinetic_pass": 1.0,
+      "proteins": 1
+    },
+    {
+      "dataset": "MDshare alanine dipeptide",
+      "model": "msm_generative",
+      "legacy_class_b_pass": 1.0,
+      "temporal_only_pass": 1.0,
+      "temporal_metrics_total": 7,
+      "temporal_metrics_informative": 5,
+      "post_gate_kinetic_pass": 1.0,
+      "proteins": 1
+    },
+    {
+      "dataset": "MDshare alanine dipeptide",
+      "model": "tica_ou",
+      "legacy_class_b_pass": 0.8333333333333334,
+      "temporal_only_pass": 0.8,
+      "temporal_metrics_total": 7,
+      "temporal_metrics_informative": 5,
+      "post_gate_kinetic_pass": 1.0,
+      "proteins": 1
+    },
+    {
+      "dataset": "MDshare alanine dipeptide",
+      "model": "iid_equilibrium",
+      "legacy_class_b_pass": 0.0,
+      "temporal_only_pass": 0.0,
+      "temporal_metrics_total": 7,
+      "temporal_metrics_informative": 5,
+      "post_gate_kinetic_pass": 0.0,
+      "proteins": 1
+    },
+    {
+      "dataset": "MDshare WLALL pentapeptide",
+      "model": "classical_md",
+      "legacy_class_b_pass": 1.0,
+      "temporal_only_pass": 1.0,
+      "temporal_metrics_total": 7,
+      "temporal_metrics_informative": 1,
+      "post_gate_kinetic_pass": 1.0,
+      "proteins": 1
+    },
+    {
+      "dataset": "MDshare WLALL pentapeptide",
+      "model": "msm_generative",
+      "legacy_class_b_pass": 1.0,
+      "temporal_only_pass": 1.0,
+      "temporal_metrics_total": 7,
+      "temporal_metrics_informative": 1,
+      "post_gate_kinetic_pass": 1.0,
+      "proteins": 1
+    },
+    {
+      "dataset": "MDshare WLALL pentapeptide",
+      "model": "tica_ou",
+      "legacy_class_b_pass": 1.0,
+      "temporal_only_pass": 1.0,
+      "temporal_metrics_total": 7,
+      "temporal_metrics_informative": 1,
+      "post_gate_kinetic_pass": 1.0,
+      "proteins": 1
+    },
+    {
+      "dataset": "MDshare WLALL pentapeptide",
+      "model": "iid_equilibrium",
+      "legacy_class_b_pass": 0.0,
+      "temporal_only_pass": 0.0,
+      "temporal_metrics_total": 7,
+      "temporal_metrics_informative": 1,
+      "post_gate_kinetic_pass": 0.0,
+      "proteins": 1
+    }
+  ],
+  "claim_boundary": "These positive controls establish detection on three small-peptide datasets. They do not define a continuous complexity axis or a protein-model ranking."
+}
