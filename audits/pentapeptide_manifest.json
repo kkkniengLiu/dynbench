@@ -1,6 +1,6 @@
 {
  "dataset": "MDshare pentapeptide (WLALL, 25x500ns implicit solvent)",
- "role": "intermediate-complexity positive control (5 residues) \u2014 fills the learnability complexity axis between alanine dipeptide (2 res) and full proteins (50-700 res)",
+ "role": "five-residue positive control for replicate-resolvable temporal detection; peptide heavy-atom observables are analysed separately from protein C-alpha observables and do not define a continuous complexity axis",
  "source": {
   "base_url": "http://ftp.imp.fu-berlin.de/pub/cmb-data/",
   "files": [
