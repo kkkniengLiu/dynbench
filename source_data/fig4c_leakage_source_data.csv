@@ -1,0 +1,10 @@
+model,paired_diff,ci95_lo,ci95_hi,crosses_zero
+classical_md,-0.0045,-0.0134,0.0,True
+tica_ou,-0.0289,-0.0806,0.0167,True
+msm_generative,0.0101,-0.0336,0.0528,True
+confrover,0.0076,-0.0326,0.0444,True
+mdgen,-0.0358,-0.0838,0.0041,True
+biokinema,-0.0212,-0.065,0.009,True
+marsfm,0.0,0.0,0.0,True
+protdyn_dynamics,0.0023,0.0,0.0086,True
+iid_equilibrium,0.0,0.0,0.0,True

@@ -1,0 +1,1144 @@
+{
+  "schema_version": "lockbox36-broad-analysis-pbc-v2",
+  "status": "PASS",
+  "analysis_frozen_before_scores": true,
+  "bootstrap": {
+    "unit": "protein",
+    "draws": 2000,
+    "seed": 0,
+    "floor_seed_dimension": "crossed_resampling_to_20"
+  },
+  "source_completion_sha256": "6693655ffe4540429cfd8344e32046bd43809e23241e6218ff32956cee737715",
+  "scoring_freeze_sha256": "9e9d999e2281f1e5620122ba7af578105e754327fa43fa6caafc42d9b6620c02",
+  "analysis_script_sha256": "1339a91b98a0b79326662ad78a9aead57b3007d3dde002d05ca4ac35b8dc94cf",
+  "source_core_hashes": {
+    "experiments/lockbox36/analysis/score_lockbox_broad.py": "1b7b4b867ef81b86163e22d1d10086906ef2adc04a2a27a337f276df4221d9d6",
+    "dynbench/protocol.py": "de55ca78776920e0f312e1c37d0b0a4a4b8fdd25c250ae31a7d7582f59769af6",
+    "dynbench/baselines.py": "5ceb7b5075916d7a608a0ec0149ab0186361d0f51dc7ec57a01300d2409f9cb0",
+    "dynbench/metrics.py": "a71e5ffb2968403e7c58afa9fd8c37b87600eb767e8368a33cf376011939af4f",
+    "dynbench/anchors.py": "6f8b05245e371d48389de497a4ed2147fcdd1b7842dfe03b21a2f77b77ce0eb1",
+    "dynbench/validity.py": "f3b7217d48ea27827cfbed2399d53cebcce090738772c9b324d19185b3d98eaf",
+    "dynbench/leaderboard.py": "5883ff7fd410b1e1d7f24b95ffdc3719d1320699ed3739df64ccc307e84ee43d"
+  },
+  "reportability": {
+    "1ns_primary": {
+      "reference_minus_floor": {
+        "point": 1.0,
+        "lo": 1.0,
+        "hi": 1.0
+      },
+      "median_informative_temporal_metrics": 6.0,
+      "p10_informative_temporal_metrics": 5.0,
+      "ci_excludes_zero": true,
+      "primary_thresholds": {
+        "gap": 0.3,
+        "median_support": 3
+      },
+      "primary_resolved": true,
+      "sensitivity_grid": [
+        {
+          "minimum_reference_floor_gap": 0.2,
+          "minimum_median_informative_metrics": 2,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.2,
+          "minimum_median_informative_metrics": 3,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.2,
+          "minimum_median_informative_metrics": 4,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.25,
+          "minimum_median_informative_metrics": 2,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.25,
+          "minimum_median_informative_metrics": 3,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.25,
+          "minimum_median_informative_metrics": 4,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.3,
+          "minimum_median_informative_metrics": 2,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.3,
+          "minimum_median_informative_metrics": 3,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.3,
+          "minimum_median_informative_metrics": 4,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.35,
+          "minimum_median_informative_metrics": 2,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.35,
+          "minimum_median_informative_metrics": 3,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.35,
+          "minimum_median_informative_metrics": 4,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.4,
+          "minimum_median_informative_metrics": 2,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.4,
+          "minimum_median_informative_metrics": 3,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.4,
+          "minimum_median_informative_metrics": 4,
+          "resolved": true
+        }
+      ],
+      "resolved_cells": 15,
+      "grid_cells": 15
+    },
+    "10ns_biokinema_secondary": {
+      "reference_minus_floor": {
+        "point": 0.9130434782608695,
+        "lo": 0.782608695652174,
+        "hi": 1.0
+      },
+      "median_informative_temporal_metrics": 2.0,
+      "p10_informative_temporal_metrics": 1.0,
+      "ci_excludes_zero": true,
+      "primary_thresholds": {
+        "gap": 0.3,
+        "median_support": 3
+      },
+      "primary_resolved": false,
+      "sensitivity_grid": [
+        {
+          "minimum_reference_floor_gap": 0.2,
+          "minimum_median_informative_metrics": 2,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.2,
+          "minimum_median_informative_metrics": 3,
+          "resolved": false
+        },
+        {
+          "minimum_reference_floor_gap": 0.2,
+          "minimum_median_informative_metrics": 4,
+          "resolved": false
+        },
+        {
+          "minimum_reference_floor_gap": 0.25,
+          "minimum_median_informative_metrics": 2,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.25,
+          "minimum_median_informative_metrics": 3,
+          "resolved": false
+        },
+        {
+          "minimum_reference_floor_gap": 0.25,
+          "minimum_median_informative_metrics": 4,
+          "resolved": false
+        },
+        {
+          "minimum_reference_floor_gap": 0.3,
+          "minimum_median_informative_metrics": 2,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.3,
+          "minimum_median_informative_metrics": 3,
+          "resolved": false
+        },
+        {
+          "minimum_reference_floor_gap": 0.3,
+          "minimum_median_informative_metrics": 4,
+          "resolved": false
+        },
+        {
+          "minimum_reference_floor_gap": 0.35,
+          "minimum_median_informative_metrics": 2,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.35,
+          "minimum_median_informative_metrics": 3,
+          "resolved": false
+        },
+        {
+          "minimum_reference_floor_gap": 0.35,
+          "minimum_median_informative_metrics": 4,
+          "resolved": false
+        },
+        {
+          "minimum_reference_floor_gap": 0.4,
+          "minimum_median_informative_metrics": 2,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.4,
+          "minimum_median_informative_metrics": 3,
+          "resolved": false
+        },
+        {
+          "minimum_reference_floor_gap": 0.4,
+          "minimum_median_informative_metrics": 4,
+          "resolved": false
+        }
+      ],
+      "resolved_cells": 5,
+      "grid_cells": 15
+    }
+  },
+  "primary_1ns": {
+    "confrover": {
+      "n_proteins": 36,
+      "candidate_ids": [
+        "11GZ_1",
+        "11WX_1",
+        "12TD_1",
+        "21NH_1",
+        "22GU_1",
+        "22OC_1",
+        "26BH_1",
+        "26JK_1",
+        "27AH_1",
+        "28VP_1",
+        "29MW_1",
+        "32QT_1",
+        "9DGX_1",
+        "9EC1_1",
+        "9HQW_1",
+        "9KVU_1",
+        "9L8B_1",
+        "9LOK_1",
+        "9N2X_1",
+        "9N2Y_1",
+        "9N30_1",
+        "9NDL_1",
+        "9PIR_1",
+        "9RAA_1",
+        "9RHP_1",
+        "9RWW_1",
+        "9UM6_1",
+        "9UVL_1",
+        "9V62_1",
+        "9V77_1",
+        "9VAI_1",
+        "9VKD_1",
+        "9VKM_1",
+        "9W18_1",
+        "9WGQ_1",
+        "9XHN_1"
+      ],
+      "n_floor_seeds": 20,
+      "reference_pass": 1.0,
+      "model_pass": 0.1111111111111111,
+      "floor_pass": 0.0,
+      "reference_minus_floor": {
+        "point": 1.0,
+        "lo": 1.0,
+        "hi": 1.0
+      },
+      "model_minus_floor": {
+        "point": 0.1111111111111111,
+        "lo": 0.027777777777777776,
+        "hi": 0.2222222222222222
+      },
+      "reference_minus_model": {
+        "point": 0.8888888888888888,
+        "lo": 0.7777777777777778,
+        "hi": 0.9722222222222222
+      },
+      "anchor_gap_attainment": {
+        "point": 0.1111111111111111,
+        "lo": 0.027777777777777776,
+        "hi": 0.2222222222222222
+      },
+      "nonpositive_denominator_draws": 0
+    },
+    "mdgen": {
+      "n_proteins": 36,
+      "candidate_ids": [
+        "11GZ_1",
+        "11WX_1",
+        "12TD_1",
+        "21NH_1",
+        "22GU_1",
+        "22OC_1",
+        "26BH_1",
+        "26JK_1",
+        "27AH_1",
+        "28VP_1",
+        "29MW_1",
+        "32QT_1",
+        "9DGX_1",
+        "9EC1_1",
+        "9HQW_1",
+        "9KVU_1",
+        "9L8B_1",
+        "9LOK_1",
+        "9N2X_1",
+        "9N2Y_1",
+        "9N30_1",
+        "9NDL_1",
+        "9PIR_1",
+        "9RAA_1",
+        "9RHP_1",
+        "9RWW_1",
+        "9UM6_1",
+        "9UVL_1",
+        "9V62_1",
+        "9V77_1",
+        "9VAI_1",
+        "9VKD_1",
+        "9VKM_1",
+        "9W18_1",
+        "9WGQ_1",
+        "9XHN_1"
+      ],
+      "n_floor_seeds": 20,
+      "reference_pass": 1.0,
+      "model_pass": 0.5833333333333334,
+      "floor_pass": 0.0,
+      "reference_minus_floor": {
+        "point": 1.0,
+        "lo": 1.0,
+        "hi": 1.0
+      },
+      "model_minus_floor": {
+        "point": 0.5833333333333334,
+        "lo": 0.4166666666666667,
+        "hi": 0.75
+      },
+      "reference_minus_model": {
+        "point": 0.41666666666666663,
+        "lo": 0.25,
+        "hi": 0.5833333333333333
+      },
+      "anchor_gap_attainment": {
+        "point": 0.5833333333333334,
+        "lo": 0.4166666666666667,
+        "hi": 0.75
+      },
+      "nonpositive_denominator_draws": 0
+    },
+    "paired_confrover_minus_mdgen": {
+      "n_proteins": 36,
+      "candidate_ids": [
+        "11GZ_1",
+        "11WX_1",
+        "12TD_1",
+        "21NH_1",
+        "22GU_1",
+        "22OC_1",
+        "26BH_1",
+        "26JK_1",
+        "27AH_1",
+        "28VP_1",
+        "29MW_1",
+        "32QT_1",
+        "9DGX_1",
+        "9EC1_1",
+        "9HQW_1",
+        "9KVU_1",
+        "9L8B_1",
+        "9LOK_1",
+        "9N2X_1",
+        "9N2Y_1",
+        "9N30_1",
+        "9NDL_1",
+        "9PIR_1",
+        "9RAA_1",
+        "9RHP_1",
+        "9RWW_1",
+        "9UM6_1",
+        "9UVL_1",
+        "9V62_1",
+        "9V77_1",
+        "9VAI_1",
+        "9VKD_1",
+        "9VKM_1",
+        "9W18_1",
+        "9WGQ_1",
+        "9XHN_1"
+      ],
+      "point": -0.4722222222222222,
+      "lo": -0.6666666666666666,
+      "hi": -0.25
+    }
+  },
+  "biokinema_10ns_secondary": {
+    "coverage": 32,
+    "technical_failure_ids": [
+      "27AH_1",
+      "9N2Y_1",
+      "9RAA_1",
+      "9VKD_1"
+    ],
+    "primary_sample_index": 0,
+    "sample_estimands": [
+      {
+        "n_proteins": 21,
+        "candidate_ids": [
+          "11WX_1",
+          "21NH_1",
+          "26BH_1",
+          "26JK_1",
+          "29MW_1",
+          "32QT_1",
+          "9EC1_1",
+          "9L8B_1",
+          "9LOK_1",
+          "9N2X_1",
+          "9N30_1",
+          "9NDL_1",
+          "9RHP_1",
+          "9RWW_1",
+          "9UM6_1",
+          "9UVL_1",
+          "9V62_1",
+          "9V77_1",
+          "9VAI_1",
+          "9VKM_1",
+          "9WGQ_1"
+        ],
+        "n_floor_seeds": 20,
+        "reference_pass": 0.9047619047619048,
+        "model_pass": 0.42857142857142855,
+        "floor_pass": 0.0,
+        "reference_minus_floor": {
+          "point": 0.9047619047619048,
+          "lo": 0.7619047619047619,
+          "hi": 1.0
+        },
+        "model_minus_floor": {
+          "point": 0.42857142857142855,
+          "lo": 0.23809523809523808,
+          "hi": 0.6666666666666666
+        },
+        "reference_minus_model": {
+          "point": 0.4761904761904762,
+          "lo": 0.19047619047619047,
+          "hi": 0.7142857142857143
+        },
+        "anchor_gap_attainment": {
+          "point": 0.47368421052631576,
+          "lo": 0.23809523809523808,
+          "hi": 0.75
+        },
+        "nonpositive_denominator_draws": 0
+      },
+      {
+        "n_proteins": 21,
+        "candidate_ids": [
+          "11WX_1",
+          "21NH_1",
+          "26BH_1",
+          "26JK_1",
+          "29MW_1",
+          "32QT_1",
+          "9EC1_1",
+          "9L8B_1",
+          "9LOK_1",
+          "9N2X_1",
+          "9N30_1",
+          "9NDL_1",
+          "9RHP_1",
+          "9RWW_1",
+          "9UM6_1",
+          "9UVL_1",
+          "9V62_1",
+          "9V77_1",
+          "9VAI_1",
+          "9VKM_1",
+          "9WGQ_1"
+        ],
+        "n_floor_seeds": 20,
+        "reference_pass": 0.9047619047619048,
+        "model_pass": 0.5714285714285714,
+        "floor_pass": 0.0,
+        "reference_minus_floor": {
+          "point": 0.9047619047619048,
+          "lo": 0.7619047619047619,
+          "hi": 1.0
+        },
+        "model_minus_floor": {
+          "point": 0.5714285714285714,
+          "lo": 0.3333333333333333,
+          "hi": 0.7619047619047619
+        },
+        "reference_minus_model": {
+          "point": 0.33333333333333337,
+          "lo": 0.09523809523809523,
+          "hi": 0.5714285714285714
+        },
+        "anchor_gap_attainment": {
+          "point": 0.631578947368421,
+          "lo": 0.3888888888888889,
+          "hi": 0.8888888888888888
+        },
+        "nonpositive_denominator_draws": 0
+      },
+      {
+        "n_proteins": 21,
+        "candidate_ids": [
+          "11WX_1",
+          "21NH_1",
+          "26BH_1",
+          "26JK_1",
+          "29MW_1",
+          "32QT_1",
+          "9EC1_1",
+          "9L8B_1",
+          "9LOK_1",
+          "9N2X_1",
+          "9N30_1",
+          "9NDL_1",
+          "9RHP_1",
+          "9RWW_1",
+          "9UM6_1",
+          "9UVL_1",
+          "9V62_1",
+          "9V77_1",
+          "9VAI_1",
+          "9VKM_1",
+          "9WGQ_1"
+        ],
+        "n_floor_seeds": 20,
+        "reference_pass": 0.9047619047619048,
+        "model_pass": 0.38095238095238093,
+        "floor_pass": 0.0,
+        "reference_minus_floor": {
+          "point": 0.9047619047619048,
+          "lo": 0.7619047619047619,
+          "hi": 1.0
+        },
+        "model_minus_floor": {
+          "point": 0.38095238095238093,
+          "lo": 0.19047619047619047,
+          "hi": 0.5714285714285714
+        },
+        "reference_minus_model": {
+          "point": 0.5238095238095238,
+          "lo": 0.33333333333333326,
+          "hi": 0.7142857142857143
+        },
+        "anchor_gap_attainment": {
+          "point": 0.42105263157894735,
+          "lo": 0.21026315789473685,
+          "hi": 0.6471323529411761
+        },
+        "nonpositive_denominator_draws": 0
+      },
+      {
+        "n_proteins": 21,
+        "candidate_ids": [
+          "11WX_1",
+          "21NH_1",
+          "26BH_1",
+          "26JK_1",
+          "29MW_1",
+          "32QT_1",
+          "9EC1_1",
+          "9L8B_1",
+          "9LOK_1",
+          "9N2X_1",
+          "9N30_1",
+          "9NDL_1",
+          "9RHP_1",
+          "9RWW_1",
+          "9UM6_1",
+          "9UVL_1",
+          "9V62_1",
+          "9V77_1",
+          "9VAI_1",
+          "9VKM_1",
+          "9WGQ_1"
+        ],
+        "n_floor_seeds": 20,
+        "reference_pass": 0.9047619047619048,
+        "model_pass": 0.3333333333333333,
+        "floor_pass": 0.0,
+        "reference_minus_floor": {
+          "point": 0.9047619047619048,
+          "lo": 0.7619047619047619,
+          "hi": 1.0
+        },
+        "model_minus_floor": {
+          "point": 0.3333333333333333,
+          "lo": 0.14285714285714285,
+          "hi": 0.5238095238095238
+        },
+        "reference_minus_model": {
+          "point": 0.5714285714285714,
+          "lo": 0.33333333333333337,
+          "hi": 0.7619047619047619
+        },
+        "anchor_gap_attainment": {
+          "point": 0.3684210526315789,
+          "lo": 0.15789473684210525,
+          "hi": 0.6
+        },
+        "nonpositive_denominator_draws": 0
+      },
+      {
+        "n_proteins": 20,
+        "candidate_ids": [
+          "11WX_1",
+          "21NH_1",
+          "26BH_1",
+          "26JK_1",
+          "29MW_1",
+          "9EC1_1",
+          "9L8B_1",
+          "9LOK_1",
+          "9N2X_1",
+          "9N30_1",
+          "9NDL_1",
+          "9RHP_1",
+          "9RWW_1",
+          "9UM6_1",
+          "9UVL_1",
+          "9V62_1",
+          "9V77_1",
+          "9VAI_1",
+          "9VKM_1",
+          "9WGQ_1"
+        ],
+        "n_floor_seeds": 20,
+        "reference_pass": 0.9,
+        "model_pass": 0.25,
+        "floor_pass": 0.0,
+        "reference_minus_floor": {
+          "point": 0.9,
+          "lo": 0.75,
+          "hi": 1.0
+        },
+        "model_minus_floor": {
+          "point": 0.25,
+          "lo": 0.09875000000000007,
+          "hi": 0.45
+        },
+        "reference_minus_model": {
+          "point": 0.65,
+          "lo": 0.39999999999999997,
+          "hi": 0.8999999999999999
+        },
+        "anchor_gap_attainment": {
+          "point": 0.2777777777777778,
+          "lo": 0.09916666666666672,
+          "hi": 0.5295098039215681
+        },
+        "nonpositive_denominator_draws": 0
+      }
+    ],
+    "interpretation_allowed": false
+  },
+  "bioemu_applicability": {
+    "coverage": 36,
+    "temporal_endpoint": "NA_by_task"
+  },
+  "scorecards": {
+    "reference_1ns": {
+      "scorecard": {
+        "L1": {
+          "pass_informative": 1.0,
+          "partial_informative": 0.0,
+          "saturated": 0.0,
+          "n": 36,
+          "n_informative": 36
+        },
+        "L2": {
+          "pass_informative": 0.9878048780487805,
+          "partial_informative": 0.012195121951219513,
+          "saturated": 0.023809523809523808,
+          "n": 252,
+          "n_informative": 246
+        },
+        "L3": {
+          "pass_informative": 0.8151260504201681,
+          "partial_informative": 0.09243697478991597,
+          "saturated": 0.16783216783216784,
+          "n": 286,
+          "n_informative": 238
+        },
+        "L3_temporal": {
+          "pass_informative": 0.8980582524271845,
+          "partial_informative": 0.10194174757281553,
+          "saturated": 0.176,
+          "n": 250,
+          "n_informative": 206
+        },
+        "L4": {
+          "valid": 1.0,
+          "invalid_geometry": 0.0,
+          "n": 36
+        },
+        "like_vs_is_gap": 0.17267882762861242,
+        "real_dynamics_pass": 1.0,
+        "real_dynamics_n": 36,
+        "real_dynamics_pass_excl_data_limited": 1.0,
+        "real_dynamics_n_excl_data_limited": 36
+      },
+      "protein_bootstrap_95ci": {
+        "L2": {
+          "point": 0.988,
+          "lo": 0.972,
+          "hi": 1.0
+        },
+        "L3": {
+          "point": 0.815,
+          "lo": 0.778,
+          "hi": 0.851
+        },
+        "L3_temporal": {
+          "point": 0.898,
+          "lo": 0.856,
+          "hi": 0.938
+        },
+        "L4_valid": {
+          "point": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        },
+        "gap": {
+          "point": 0.173,
+          "lo": 0.137,
+          "hi": 0.21
+        },
+        "realdyn": {
+          "point": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        },
+        "realdyn_excl_data_limited": {
+          "point": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        }
+      }
+    },
+    "confrover": {
+      "scorecard": {
+        "L1": {
+          "pass_informative": 0.9722222222222222,
+          "partial_informative": 0.027777777777777776,
+          "saturated": 0.0,
+          "n": 36,
+          "n_informative": 36
+        },
+        "L2": {
+          "pass_informative": 0.6747967479674797,
+          "partial_informative": 0.2073170731707317,
+          "saturated": 0.023809523809523808,
+          "n": 252,
+          "n_informative": 246
+        },
+        "L3": {
+          "pass_informative": 0.31390134529147984,
+          "partial_informative": 0.40358744394618834,
+          "saturated": 0.1647940074906367,
+          "n": 267,
+          "n_informative": 223
+        },
+        "L3_temporal": {
+          "pass_informative": 0.3298429319371728,
+          "partial_informative": 0.45549738219895286,
+          "saturated": 0.17316017316017315,
+          "n": 231,
+          "n_informative": 191
+        },
+        "L4": {
+          "valid": 0.3611111111111111,
+          "invalid_geometry": 0.1388888888888889,
+          "n": 36
+        },
+        "like_vs_is_gap": 0.36089540267599984,
+        "real_dynamics_pass": 0.1111111111111111,
+        "real_dynamics_n": 36,
+        "real_dynamics_pass_excl_data_limited": 0.1111111111111111,
+        "real_dynamics_n_excl_data_limited": 36
+      },
+      "protein_bootstrap_95ci": {
+        "L2": {
+          "point": 0.675,
+          "lo": 0.635,
+          "hi": 0.714
+        },
+        "L3": {
+          "point": 0.314,
+          "lo": 0.257,
+          "hi": 0.371
+        },
+        "L3_temporal": {
+          "point": 0.33,
+          "lo": 0.26,
+          "hi": 0.397
+        },
+        "L4_valid": {
+          "point": 0.361,
+          "lo": 0.222,
+          "hi": 0.528
+        },
+        "gap": {
+          "point": 0.361,
+          "lo": 0.284,
+          "hi": 0.433
+        },
+        "realdyn": {
+          "point": 0.111,
+          "lo": 0.028,
+          "hi": 0.222
+        },
+        "realdyn_excl_data_limited": {
+          "point": 0.111,
+          "lo": 0.028,
+          "hi": 0.222
+        }
+      }
+    },
+    "mdgen": {
+      "scorecard": {
+        "L1": {
+          "pass_informative": 1.0,
+          "partial_informative": 0.0,
+          "saturated": 0.0,
+          "n": 36,
+          "n_informative": 36
+        },
+        "L2": {
+          "pass_informative": 0.6626016260162602,
+          "partial_informative": 0.22764227642276422,
+          "saturated": 0.023809523809523808,
+          "n": 252,
+          "n_informative": 246
+        },
+        "L3": {
+          "pass_informative": 0.5283842794759825,
+          "partial_informative": 0.1572052401746725,
+          "saturated": 0.16423357664233576,
+          "n": 274,
+          "n_informative": 229
+        },
+        "L3_temporal": {
+          "pass_informative": 0.5685279187817259,
+          "partial_informative": 0.17766497461928935,
+          "saturated": 0.1722689075630252,
+          "n": 238,
+          "n_informative": 197
+        },
+        "L4": {
+          "valid": 0.6944444444444444,
+          "invalid_geometry": 0.1388888888888889,
+          "n": 36
+        },
+        "like_vs_is_gap": 0.13421734654027762,
+        "real_dynamics_pass": 0.5833333333333334,
+        "real_dynamics_n": 36,
+        "real_dynamics_pass_excl_data_limited": 0.5833333333333334,
+        "real_dynamics_n_excl_data_limited": 36
+      },
+      "protein_bootstrap_95ci": {
+        "L2": {
+          "point": 0.663,
+          "lo": 0.623,
+          "hi": 0.702
+        },
+        "L3": {
+          "point": 0.528,
+          "lo": 0.483,
+          "hi": 0.574
+        },
+        "L3_temporal": {
+          "point": 0.569,
+          "lo": 0.522,
+          "hi": 0.613
+        },
+        "L4_valid": {
+          "point": 0.694,
+          "lo": 0.528,
+          "hi": 0.833
+        },
+        "gap": {
+          "point": 0.134,
+          "lo": 0.087,
+          "hi": 0.184
+        },
+        "realdyn": {
+          "point": 0.583,
+          "lo": 0.417,
+          "hi": 0.75
+        },
+        "realdyn_excl_data_limited": {
+          "point": 0.583,
+          "lo": 0.417,
+          "hi": 0.75
+        }
+      }
+    },
+    "bioemu": {
+      "scorecard": {
+        "L1": {
+          "pass_informative": 0.9166666666666666,
+          "partial_informative": 0.08333333333333333,
+          "saturated": 0.0,
+          "n": 36,
+          "n_informative": 36
+        },
+        "L2": {
+          "pass_informative": 0.8130081300813008,
+          "partial_informative": 0.08536585365853659,
+          "saturated": 0.023809523809523808,
+          "n": 252,
+          "n_informative": 246
+        },
+        "L3": {
+          "pass_informative": 0.03125,
+          "partial_informative": 0.0625,
+          "saturated": 0.1111111111111111,
+          "n": 36,
+          "n_informative": 32
+        },
+        "L3_temporal": {
+          "pass_informative": null,
+          "partial_informative": null,
+          "saturated": null,
+          "n": 0,
+          "n_informative": 0
+        },
+        "L4": {
+          "valid": 0.6666666666666666,
+          "invalid_geometry": 0.1111111111111111,
+          "n": 36
+        },
+        "like_vs_is_gap": 0.7817581300813008,
+        "real_dynamics_pass": null,
+        "real_dynamics_n": 0,
+        "real_dynamics_pass_excl_data_limited": null,
+        "real_dynamics_n_excl_data_limited": 0
+      },
+      "protein_bootstrap_95ci": {
+        "L2": {
+          "point": 0.813,
+          "lo": 0.776,
+          "hi": 0.851
+        },
+        "L3": {
+          "point": 0.031,
+          "lo": 0.0,
+          "hi": 0.103
+        },
+        "L3_temporal": {
+          "point": null,
+          "lo": null,
+          "hi": null
+        },
+        "L4_valid": {
+          "point": 0.667,
+          "lo": 0.5,
+          "hi": 0.833
+        },
+        "gap": {
+          "point": 0.782,
+          "lo": 0.714,
+          "hi": 0.836
+        },
+        "realdyn": {
+          "point": null,
+          "lo": null,
+          "hi": null
+        },
+        "realdyn_excl_data_limited": {
+          "point": null,
+          "lo": null,
+          "hi": null
+        }
+      }
+    },
+    "reference_10ns": {
+      "scorecard": {
+        "L1": {
+          "pass_informative": 1.0,
+          "partial_informative": 0.0,
+          "saturated": 0.0,
+          "n": 36,
+          "n_informative": 36
+        },
+        "L2": {
+          "pass_informative": 0.972972972972973,
+          "partial_informative": 0.02702702702702703,
+          "saturated": 0.11904761904761904,
+          "n": 252,
+          "n_informative": 222
+        },
+        "L3": {
+          "pass_informative": 0.8023255813953488,
+          "partial_informative": 0.13953488372093023,
+          "saturated": 0.6993006993006993,
+          "n": 286,
+          "n_informative": 86
+        },
+        "L3_temporal": {
+          "pass_informative": 0.8461538461538461,
+          "partial_informative": 0.15384615384615385,
+          "saturated": 0.688,
+          "n": 250,
+          "n_informative": 78
+        },
+        "L4": {
+          "valid": 1.0,
+          "invalid_geometry": 0.0,
+          "n": 36
+        },
+        "like_vs_is_gap": 0.1706473915776242,
+        "real_dynamics_pass": 0.9411764705882353,
+        "real_dynamics_n": 34,
+        "real_dynamics_pass_excl_data_limited": 0.9411764705882353,
+        "real_dynamics_n_excl_data_limited": 34
+      },
+      "protein_bootstrap_95ci": {
+        "L2": {
+          "point": 0.973,
+          "lo": 0.95,
+          "hi": 0.991
+        },
+        "L3": {
+          "point": 0.802,
+          "lo": 0.711,
+          "hi": 0.887
+        },
+        "L3_temporal": {
+          "point": 0.846,
+          "lo": 0.738,
+          "hi": 0.938
+        },
+        "L4_valid": {
+          "point": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        },
+        "gap": {
+          "point": 0.171,
+          "lo": 0.076,
+          "hi": 0.269
+        },
+        "realdyn": {
+          "point": 0.941,
+          "lo": 0.853,
+          "hi": 1.0
+        },
+        "realdyn_excl_data_limited": {
+          "point": 0.941,
+          "lo": 0.853,
+          "hi": 1.0
+        }
+      }
+    },
+    "biokinema_sample0": {
+      "scorecard": {
+        "L1": {
+          "pass_informative": 1.0,
+          "partial_informative": 0.0,
+          "saturated": 0.0,
+          "n": 32,
+          "n_informative": 32
+        },
+        "L2": {
+          "pass_informative": 0.9292929292929293,
+          "partial_informative": 0.04040404040404041,
+          "saturated": 0.11607142857142858,
+          "n": 224,
+          "n_informative": 198
+        },
+        "L3": {
+          "pass_informative": 0.375,
+          "partial_informative": 0.175,
+          "saturated": 0.673469387755102,
+          "n": 245,
+          "n_informative": 80
+        },
+        "L3_temporal": {
+          "pass_informative": 0.3835616438356164,
+          "partial_informative": 0.1917808219178082,
+          "saturated": 0.6572769953051644,
+          "n": 213,
+          "n_informative": 73
+        },
+        "L4": {
+          "valid": 0.96875,
+          "invalid_geometry": 0.0,
+          "n": 32
+        },
+        "like_vs_is_gap": 0.5542929292929293,
+        "real_dynamics_pass": 0.5161290322580645,
+        "real_dynamics_n": 31,
+        "real_dynamics_pass_excl_data_limited": 0.5161290322580645,
+        "real_dynamics_n_excl_data_limited": 31
+      },
+      "protein_bootstrap_95ci": {
+        "L2": {
+          "point": 0.929,
+          "lo": 0.882,
+          "hi": 0.974
+        },
+        "L3": {
+          "point": 0.375,
+          "lo": 0.284,
+          "hi": 0.471
+        },
+        "L3_temporal": {
+          "point": 0.384,
+          "lo": 0.284,
+          "hi": 0.479
+        },
+        "L4_valid": {
+          "point": 0.969,
+          "lo": 0.906,
+          "hi": 1.0
+        },
+        "gap": {
+          "point": 0.554,
+          "lo": 0.445,
+          "hi": 0.657
+        },
+        "realdyn": {
+          "point": 0.516,
+          "lo": 0.344,
+          "hi": 0.7
+        },
+        "realdyn_excl_data_limited": {
+          "point": 0.516,
+          "lo": 0.344,
+          "hi": 0.7
+        }
+      }
+    }
+  },
+  "claim_boundary": [
+    "Post-gate pass rates are operational benchmark outcomes, not fractions of physical dynamics learned.",
+    "BioKinema is interpreted only if the independently computed 10-ns reportability gate passes.",
+    "BioKinema technical failures are missing cells, never zero scores.",
+    "BioEmu is unordered and remains NA by task for temporal endpoints."
+  ]
+}

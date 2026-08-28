@@ -1,0 +1,6 @@
+control,condition,realdyn
+replicate,R1,0.9756
+replicate,R2,0.9756
+replicate,R3,0.9512
+selection,coupled,0.9512
+selection,decoupled,0.9634

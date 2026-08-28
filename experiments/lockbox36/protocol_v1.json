@@ -1,0 +1,126 @@
+{
+  "status": "SUPERSEDED_DO_NOT_USE",
+  "superseded_by": "LOCKBOX36_PROTOCOL_v1.md and config/lockbox36_v1.json",
+  "schema": "dynbench-lockbox36-protocol-v1",
+  "legacy_status": "draft_pending_candidate_lock",
+  "created_utc": "2026-08-03T00:00:00Z",
+  "selection": {
+    "source": "RCSB PDB experimental structures",
+    "initial_release_date": {
+      "from": "2026-05-01",
+      "to": "2026-07-31",
+      "inclusive": true
+    },
+    "experimental_method": "X-RAY DIFFRACTION",
+    "maximum_resolution_angstrom": 2.5,
+    "sequence_length": {
+      "minimum": 80,
+      "maximum": 220
+    },
+    "assembly": "one protein polymer instance, no nucleic acid, no non-polymer entity",
+    "coordinate_requirements": [
+      "one model",
+      "one selected protein chain",
+      "all canonical residues have N, CA, C and O",
+      "coordinate sequence is complete or a contiguous entity-sequence segment with at least 95% coverage",
+      "no unresolved internal backbone residue",
+      "no non-canonical polymer residue",
+      "alternate conformers are resolved deterministically by retaining altloc A"
+    ],
+    "sequence_overlap": {
+      "within_lockbox_identity_maximum": 0.30,
+      "within_lockbox_query_coverage_minimum": 0.70,
+      "screened_training_corpora": [
+        "ATLAS training FASTA distributed with this workspace",
+        "mdCATH training FASTA distributed with this workspace",
+        "model-specific public training lists when available"
+      ],
+      "training_identity_flag": 0.30,
+      "training_query_coverage_minimum": 0.50,
+      "interpretation": "A flag is reported rather than silently excluded unless the post-checkpoint release criterion is violated."
+    },
+    "deterministic_selection": {
+      "seed_string": "dynbench-lockbox36-v1",
+      "length_bins": [
+        [80, 119, 12],
+        [120, 169, 12],
+        [170, 220, 12]
+      ],
+      "ordering": "ascending SHA-256 of seed_string + polymer_entity_id"
+    }
+  },
+  "simulation": {
+    "engine": "GROMACS 2025.2",
+    "force_field": "CHARMM36m",
+    "water": "CHARMM-modified TIP3P",
+    "salt_molar": 0.15,
+    "temperature_kelvin": 300,
+    "pressure_bar": 1.0,
+    "time_step_fs": 2,
+    "coordinate_interval_ps": 100,
+    "broad_arm": {
+      "proteins": 36,
+      "replicates": 3,
+      "production_ns": 200
+    },
+    "deep_arm": {
+      "proteins": 8,
+      "extended_replicates": 3,
+      "additional_replicates": 1,
+      "production_ns_per_replicate": 1000
+    },
+    "replicate_seeds": "SHA-256-derived positive 31-bit integer from candidate ID and replicate index",
+    "reference_roles_broad": {
+      "replicate_A": "calibration and floor pool",
+      "replicate_B": "calibration and floor pool; standard replicate stand-in",
+      "replicate_C": "held-out evaluation"
+    },
+    "reference_roles_deep_sensitivity": {
+      "replicate_A_B": "calibration and floor pool",
+      "replicate_C": "fully fit-decoupled replicate stand-in",
+      "replicate_D": "held-out evaluation"
+    }
+  },
+  "models": {
+    "primary_ordered": ["ConfRover", "MDGen"],
+    "secondary_contract_audit": ["BioKinema"],
+    "ensemble_only_control": ["BioEmu"],
+    "optional": ["ProTDyn"],
+    "excluded_from_primary": ["MarS-FM"]
+  },
+  "primary_endpoints": [
+    "replicate-anchor minus iid-floor temporal pass difference with protein bootstrap confidence interval",
+    "model minus iid-floor difference under the same reportable temporal contract",
+    "paired common-protein difference between ConfRover and MDGen",
+    "failure taxonomy separating ensemble, temporal, geometric, and contract-unresolved outcomes"
+  ],
+  "secondary_endpoints": [
+    "fraction of the empirical iid-to-replicate anchor gap closed",
+    "metric-family leave-one-out sensitivity",
+    "fully fit-decoupled deep-eight reference sensitivity",
+    "geometric and fluctuation guardrail sensitivity"
+  ],
+  "success_criteria": {
+    "technical": [
+      "at least 30 of 36 proteins complete all three broad-arm replicates",
+      "all retained trajectories pass finite-coordinate, checkpoint, time-axis, and topology checks",
+      "no result-dependent replacement of a candidate"
+    ],
+    "measurement": [
+      "replicate-minus-iid anchor separation has a bootstrap interval excluding zero",
+      "median informative temporal support is at least three metrics for the primary 1-ns audit view",
+      "reportability decisions are made before model comparisons"
+    ],
+    "model_validation": [
+      "at least one ordered model differs from the iid floor on the prospective set",
+      "qualitative conclusions are stated even if model ordering changes",
+      "ensemble-only outputs are marked not-applicable rather than failed"
+    ]
+  },
+  "claim_boundaries": [
+    "The experiment concerns short-timescale kinetics accessible in the simulated windows, not microsecond-to-millisecond biology in general.",
+    "Post-gate pass rates are operational benchmark outcomes, not fractions of physical dynamics learned.",
+    "C-alpha guardrails assess geometric and fluctuation admissibility, not energetic or thermodynamic validity.",
+    "A prospective result may falsify or narrow the current manuscript claim; thresholds will not be tuned to preserve the original ordering."
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": "lockbox36-pbc-v2-independent-result-verification",
+  "status": "PASS",
+  "analysis_modules_imported": false,
+  "hashes": {
+    "broad_completion": "6693655ffe4540429cfd8344e32046bd43809e23241e6218ff32956cee737715",
+    "deep_completion": "71e916f608c20d2d9c11f4b95b72d80565f7a28e19adcad840116b2d4d2cd3d4",
+    "broad_analysis": "9d582f822e78f1e0a1ed3d9e07d1f51e8199ad2cbd41b3e8cd2930db8fc3eb63",
+    "deep_analysis": "4a51f39b700c113b83b64473f5efa5050ad861243346071e275263856c67a7da",
+    "scoring_inputs": "1a25565f5064b9a90af0b0080afda04433b8cbeeb9d83894da2ffd335a0ea7c5",
+    "scoring_freeze": "9e9d999e2281f1e5620122ba7af578105e754327fa43fa6caafc42d9b6620c02"
+  },
+  "broad": {
+    "confrover": {
+      "n": 36,
+      "reference": 1.0,
+      "model": 0.1111111111111111,
+      "floor": 0.0,
+      "attainment": 0.1111111111111111
+    },
+    "mdgen": {
+      "n": 36,
+      "reference": 1.0,
+      "model": 0.5833333333333334,
+      "floor": 0.0,
+      "attainment": 0.5833333333333334
+    },
+    "paired_confrover_minus_mdgen": -0.47222222222222227
+  },
+  "deep": {
+    "confrover": {
+      "n": 8,
+      "reference": 0.9624999999999999,
+      "model": 0.075,
+      "floor": 0.0,
+      "attainment": 0.07792207792207792
+    },
+    "mdgen": {
+      "n": 8,
+      "reference": 0.9624999999999999,
+      "model": 0.46249999999999997,
+      "floor": 0.0,
+      "attainment": 0.4805194805194805
+    },
+    "paired_confrover_minus_mdgen": -0.38749999999999996
+  },
+  "coverage": {
+    "broad": 36,
+    "deep": 8,
+    "broad_biokinema_verified": 32,
+    "deep_biokinema_verified": 7
+  }
+}

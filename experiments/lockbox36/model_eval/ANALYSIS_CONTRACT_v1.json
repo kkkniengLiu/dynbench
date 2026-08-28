@@ -1,0 +1,75 @@
+{
+  "schema_version": "lockbox36-analysis-contract-v1",
+  "status": "frozen",
+  "experiment_id": "lockbox36_v1",
+  "frozen_before_model_inference": true,
+  "lockbox_scientific_results_consulted": false,
+  "reference_roles": {
+    "fit_and_floor_pool": ["rep1", "rep2"],
+    "held_out_evaluation": "rep3",
+    "reference_anchor_prediction": "rep2",
+    "note": "The held-out evaluation replicate never enters fitting, calibration or the i.i.d. floor. The reference stand-in remains coupled to the fit-defined floor and is not described as fully decoupled."
+  },
+  "broad_primary": {
+    "proteins": 36,
+    "reference_duration_ns": 200,
+    "reference_grid_ns": 1.0,
+    "support_frames": 100,
+    "window_start_ns": 0,
+    "ordered_models": ["confrover", "mdgen"],
+    "endpoints": [
+      "held_out_reference_minus_iid_floor",
+      "replicate_referenced_temporal_L3",
+      "geometric_and_fluctuation_admissibility",
+      "post_gate_kinetic_pass",
+      "paired_model_minus_floor",
+      "paired_reference_minus_model"
+    ]
+  },
+  "deep_sensitivity": {
+    "proteins": 8,
+    "reference_duration_ns": 1000,
+    "reference_grid_ns": 1.0,
+    "window_frames": 100,
+    "window_start_ns": [0, 100, 200, 300, 400, 500, 600, 700, 800, 900],
+    "aggregation": "average_within_protein_before_across_protein_bootstrap",
+    "ordered_models": ["confrover", "mdgen"],
+    "purpose": "trajectory-length and reference-support sensitivity; not a second ranking"
+  },
+  "biokinema_contract_audit": {
+    "broad": "all 36 proteins at the native 10-ns contract using the available 21 reference frames; reportability is audited before any kinetic estimate is interpreted",
+    "deep": "the preselected 8-protein Deep subset at the native 10-ns contract using 101 reference frames",
+    "role": "secondary contract audit; no cross-contract ranking"
+  },
+  "bioemu_applicability_control": {
+    "proteins": 36,
+    "task": "unordered ensemble",
+    "reported_layers": ["L2_ensemble", "L4_geometric_and_fluctuation_admissibility"],
+    "temporal_endpoints": "NA_by_task"
+  },
+  "metric_policy": {
+    "implementation": "frozen dynbench v8 metric and verdict implementation",
+    "operational_reference_primary": "held_out_replicate_sensitivity_ruler",
+    "order_invariant_metrics": "L2_only",
+    "temporal_metrics": "L3_only",
+    "layer4": "C-alpha geometric and fluctuation admissibility, calibrated from fit references and recomputed on each complete native model rollout",
+    "energetic_or_thermodynamic_certification": false
+  },
+  "reportability_gate": {
+    "oracle_minus_floor_minimum": 0.3,
+    "oracle_minus_floor_ci_must_exclude_zero": true,
+    "median_informative_temporal_metrics_minimum": 3,
+    "sensitivity_gap_thresholds": [0.2, 0.25, 0.3, 0.35, 0.4],
+    "sensitivity_support_thresholds": [2, 3, 4],
+    "unresolved_value": "NR"
+  },
+  "statistics": {
+    "unit": "protein",
+    "bootstrap_draws": 2000,
+    "bootstrap_seed": 0,
+    "model_comparison": "paired on the common protein set",
+    "deep_windows": "resampled within protein and never treated as independent proteins",
+    "missing_model_outputs": "retained as technical failures and excluded only under an explicitly reported coverage rule"
+  },
+  "claim_boundary": "Success is prospective reproduction of anchor separation, reportability decisions and diagnostic failure modes without outcome-dependent tuning. Preservation of the v8 model ranking is not required."
+}

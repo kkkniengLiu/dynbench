@@ -1,0 +1,15 @@
+dataset,contract,audit_arm,sampling_interval_ns,observation_horizon_ns,reference_frames,n_proteins,median_informative_temporal_metrics,p10_informative_temporal_metrics,reference_floor_gap,gap_ci95_lo,gap_ci95_hi,resolved_grid_cells,grid_cells,resolved,technical_coverage,technical_na,source
+ATLAS-82,reference-support audit,fixed_horizon,1.0,100.0,101,82,4.0,3.0,0.9609756097560975,0.9121951219512195,0.998780487804878,,,True,82,0,ed5_temporal_resolution_source_data.csv
+ATLAS-82,reference-support audit,fixed_horizon,2.0,100.0,51,82,3.0,2.0,0.7670501049122755,0.6822651936784774,0.8469141986062718,,,True,82,0,ed5_temporal_resolution_source_data.csv
+ATLAS-82,reference-support audit,fixed_horizon,4.0,100.0,26,82,2.0,1.0,0.5350146307593115,0.4443097784568373,0.6164400515796591,,,False,82,0,ed5_temporal_resolution_source_data.csv
+ATLAS-82,reference-support audit,fixed_horizon,5.0,100.0,21,82,2.0,1.0,0.47172452407614784,0.38567119866480654,0.5498766228693576,,,False,82,0,ed5_temporal_resolution_source_data.csv
+ATLAS-82,reference-support audit,fixed_horizon,10.0,100.0,11,82,3.0,2.0,0.05853658536585371,0.03963414634146345,0.07865853658536581,,,False,82,0,ed5_temporal_resolution_source_data.csv
+ATLAS-82,reference-support audit,fixed_horizon,20.0,100.0,6,82,3.0,2.0,0.06341463414634141,0.042073170731707354,0.08841463414634143,,,False,82,0,ed5_temporal_resolution_source_data.csv
+ATLAS-82,reference-support audit,fixed_horizon,50.0,100.0,3,82,1.0,1.0,0.022560975609756118,0.008521341463414642,0.0384146341463415,,,False,82,0,ed5_temporal_resolution_source_data.csv
+ATLAS-82,reference-support audit,fixed_frames,1.0,10.0,11,82,3.0,2.0,0.060975609756097615,0.0384146341463415,0.08780487804878045,,,False,82,0,ed5_temporal_resolution_source_data.csv
+ATLAS-82,reference-support audit,fixed_frames,2.0,20.0,11,82,3.0,2.0,0.039024390243902474,0.023170731707317094,0.05670731707317078,,,False,82,0,ed5_temporal_resolution_source_data.csv
+ATLAS-82,reference-support audit,fixed_frames,4.0,40.0,11,82,3.0,2.0,0.05975609756097566,0.040243902439024426,0.08109756097560972,,,False,82,0,ed5_temporal_resolution_source_data.csv
+ATLAS-82,reference-support audit,fixed_frames,5.0,50.0,11,82,3.0,2.0,0.05060975609756102,0.03353658536585369,0.07073170731707312,,,False,82,0,ed5_temporal_resolution_source_data.csv
+ATLAS-82,reference-support audit,fixed_frames,10.0,100.0,11,82,3.0,2.0,0.060975609756097615,0.039024390243902474,0.08599085365853647,,,False,82,0,ed5_temporal_resolution_source_data.csv
+Lockbox-36,BioKinema 10-ns contract audit,broad,10.0,200.0,21,36,2.0,1.0,,,,5,15,False,32,4,ed6_lockbox36_d_source_data.csv
+Lockbox-36,BioKinema 10-ns contract audit,deep,10.0,1000.0,101,8,5.5,4.0,,,,15,15,True,7,1,ed6_lockbox36_d_source_data.csv

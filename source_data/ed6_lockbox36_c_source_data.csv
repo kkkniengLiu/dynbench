@@ -1,0 +1,3 @@
+model,n_proteins,windows_per_protein,attainment,ci95_lo,ci95_hi,reference_anchor,iid_floor,bootstrap_draws
+ConfRover,8,10,0.07792207792207792,0.0,0.21333333333333335,1.0,0.0,2000
+MDGen,8,10,0.4805194805194805,0.192246835443038,0.7272727272727273,1.0,0.0,2000

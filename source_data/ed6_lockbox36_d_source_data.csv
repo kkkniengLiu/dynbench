@@ -1,0 +1,3 @@
+reference_horizon,reference_frames_at_10ns,median_informative_temporal_metrics,p10_informative_temporal_metrics,resolved_grid_cells,grid_cells,primary_resolved,technical_coverage,technical_na
+"Broad, 200 ns",21,2.0,1.0,5,15,False,32,4
+"Deep, 1 us",101,5.5,4.0,15,15,True,7,1

@@ -1,0 +1,283 @@
+{
+  "schema_version": "lockbox36-model-contract-v1",
+  "status": "frozen",
+  "experiment_id": "lockbox36_v1",
+  "frozen_at": "2026-08-23T19:18:00+08:00",
+  "scientific_results_consulted": false,
+  "technical_preflight_candidate": "27AH_1",
+  "technical_preflight_candidates": {
+    "confrover": "27AH_1",
+    "mdgen": "27AH_1",
+    "biokinema": "11GZ_1",
+    "bioemu": "27AH_1"
+  },
+  "execution_entrypoint": "run_model_inference.py",
+  "preflight_amendments": [
+    {
+      "scope": "provenance_semantics_only",
+      "reason": "Renamed legacy production-runner hashes as historical runners; the frozen Lockbox entrypoint is run_model_inference.py."
+    },
+    {
+      "scope": "BioKinema_runtime_dependency_only",
+      "reason": "Added the upstream CCD chemistry cache identities after the technical preflight exposed the missing offline dependency."
+    },
+    {
+      "scope": "BioKinema_technical_routing_only",
+      "reason": "Removed an incorrect MMseqs service override and propagated the scheduler-selected GPU; model parameters, checkpoint, seed, and scientific endpoints are unchanged."
+    },
+    {
+      "scope": "BioKinema_fail_closed_MSA_validation_only",
+      "reason": "Require both distinct sequences in the final non-pairing A3M and N_msa greater than one in the inference log; duplicate query records cannot satisfy the intended-MSA gate."
+    },
+    {
+      "scope": "BioKinema_technical_preflight_selection_only",
+      "reason": "The shared preflight candidate returned only a single-sequence MSA. Select the first lexicographic frozen candidate with query-matched unique A3M depth at least two before inference; no structural or scientific metric is inspected."
+    },
+    {
+      "scope": "BioKinema_technical_preflight_candidate_record",
+      "reason": "The frozen selection rule chose 11GZ_1 with unique A3M depth 3965; this is a technical MSA result and no model trajectory or scientific endpoint was consulted."
+    },
+    {
+      "scope": "BioKinema_cell_input_isolation_only",
+      "reason": "Place each candidate below a private init-PDB root so the upstream directory scanner cannot include inputs from another Lockbox cell; model parameters and input coordinates are unchanged."
+    },
+    {
+      "scope": "BioKinema_log_selection_validation_only",
+      "reason": "Read the candidate-named inference log rather than requiring the output log directory to contain no GPU worker log; the intended-MSA depth check is unchanged."
+    },
+    {
+      "scope": "execution_orchestration_only",
+      "reason": "Freeze the four-cell technical-preflight finalizer and the no-reference full-panel dispatcher before launching the remaining model cells."
+    },
+    {
+      "scope": "ConfRover_concurrency_isolation_only",
+      "reason": "Use a candidate-specific MSA and folding-representation cache after the three-GPU technical launch exposed a shared temporary-directory race; checkpoint, seed, input and generation parameters are unchanged."
+    },
+    {
+      "scope": "ConfRover_input_adapter_only",
+      "reason": "Renumber residues to contiguous 1-based resSeq values in the ConfRover-only PDB copy because its parser uses residue identifiers as array indices; the adapter verifies unchanged sequence, atom order, and coordinates."
+    }
+  ],
+  "blockers": [],
+  "frozen_files": {
+    "selection": {
+      "path": "frozen_inputs/lockbox36.csv",
+      "sha256": "3811d52dafcc21888a12fe2f351055b384f93490263e2095db7647018c67d7ee"
+    },
+    "selection_fasta": {
+      "path": "frozen_inputs/lockbox36.fasta",
+      "sha256": "eb733e6041c57491545ef3ddafeac3249db1baf1386113864a8515879679f58f"
+    },
+    "selection_freeze": {
+      "path": "frozen_inputs/lockbox36.freeze.json",
+      "sha256": "179778137033325bd602169d86ab42cdfcbc97f6f6511be2d875bd7bc7e4695f"
+    },
+    "broad_queue": {
+      "path": "frozen_inputs/broad_queue.tsv",
+      "sha256": "4716e67a413765c91a6ee82f789afabffdc6b1cbaa10cf4c43dd86bbc5654f15"
+    },
+    "deep_queue": {
+      "path": "frozen_inputs/deep_queue.tsv",
+      "sha256": "a4734f898eb23fd05b76168fa98dd2233666b36e79d01c12a8a63029713fd7e6"
+    },
+    "queue_manifest": {
+      "path": "frozen_inputs/queue_manifest.json",
+      "sha256": "4a111ad89be58b38afff6dec284ea50bd3c38e7c2ded128a017315caa524801f"
+    },
+    "input_manifest": {
+      "path": "frozen_inputs/input_manifest.json",
+      "sha256": "2f61c6acf7a0ce49406ed8267edcbb043075c6afdec7798e07ffc2b6a654e692"
+    },
+    "analysis_contract": {
+      "path": "ANALYSIS_CONTRACT_v1.json",
+      "sha256": "f0517945ded070b2fbadf7465787abd54ca4f6d84bd79b96e81136f82f57e7d3"
+    },
+    "build_input_manifest": {
+      "path": "build_input_manifest.py",
+      "sha256": "6d475f76838979f2250a71b83551d800bd36af3739d804dc3e9c0ff1a63b70fc"
+    },
+    "prepare_model_inputs": {
+      "path": "prepare_model_inputs.py",
+      "sha256": "0fde5450de0be6e56c1950046fff3f54dcb726d11379f5d11882fb334510f633"
+    },
+    "mdgen_seeded_inference": {
+      "path": "mdgen_seeded_inference.py",
+      "sha256": "df442241b49d6ae3e72a22e43674d7cfb5e03ed8410f957a33b3171d9230fb75"
+    },
+    "run_model_inference": {
+      "path": "run_model_inference.py",
+      "sha256": "f5e3d41a386f1892fe0e67328e71fab0a2c0ef2b38e861d149fa7516a883eed6"
+    },
+    "verify_technical_output": {
+      "path": "verify_technical_output.py",
+      "sha256": "0913cb82f4c6ce397e106b502f39809a3c16f66c9bcd5163f24483888f04ac72"
+    },
+    "select_biokinema_preflight": {
+      "path": "select_biokinema_preflight.py",
+      "sha256": "117b8cc3e2a2f2b2a1874fc3ae2c8a1249eac90808d84f274bc1763dfa8d6708"
+    },
+    "biokinema_preflight_selection": {
+      "path": "BIOKINEMA_PREFLIGHT_SELECTION_v1.json",
+      "sha256": "c7d318957a8b3762bf28318c4be82a5459b031001f527d2e21eafaac4da08d24"
+    },
+    "finalize_technical_preflight": {
+      "path": "finalize_technical_preflight.py",
+      "sha256": "7af73d22d8735bd655f31f4c7b09cf230dc27f24505abd27aad3e05001a2e442"
+    },
+    "run_full_panel": {
+      "path": "run_full_panel_4gpu.py",
+      "sha256": "2725c3a61c6a296ef6f706cb22e94c2a18b30949e5f2f4f09ce8e362ddc5f0ed"
+    },
+    "verify_contract": {
+      "path": "verify_contract.py",
+      "sha256": "adeddcb8600564a4bb00b192bc6483a76d27325a953a5a8ce47671fe3951d656"
+    }
+  },
+  "models": {
+    "confrover": {
+      "role": "primary_ordered_generator",
+      "task": "ordered_trajectory",
+      "coverage_policy": "all_36_technical_failures_retained",
+      "repository_commit": "30af5c3bfaee8497f8dfdf7f1c16097e843a0246",
+      "environment": {
+        "conda_name": "confrover2",
+        "conda_explicit_sha256": "6d9d504a5e829ab3a5365100eecbb064e40eff20d74062bf7c6dd49141ec2da8",
+        "pip_freeze_sha256": "6743ca126bb328aa88fa4e63e00a5714524905bfa9a856c5473a0b5506bec62a"
+      },
+      "assets": {
+        "checkpoint_sha256": "4ba22c4a83c21fc139b689cfb63ff48bbf451346ff3995d658cf158907f4c4c6",
+        "historical_runner_sha256": "85dbd16a7ef2a0809bf9d82870327a7115bb4368734bce4d6f913296c941ee97"
+      },
+      "seed": 101,
+      "n_replicates": 1,
+      "native_frames": 100,
+      "native_frame_dt_ns": 1.0,
+      "effective_frame_dt_ns": 1.0,
+      "score_stride": 1,
+      "diffusion_steps": 200,
+      "conditioning": "frozen resolved-chain PDB",
+      "model_sequence": "resolved coordinate sequence"
+    },
+    "mdgen": {
+      "role": "primary_ordered_generator",
+      "task": "ordered_trajectory",
+      "coverage_policy": "all_36_technical_failures_retained",
+      "repository_commit": "81482a403b91c5a8437046da1d8d321ba97089cc",
+      "environment": {
+        "conda_name": "mdgen",
+        "conda_explicit_sha256": "e037f51f40354f8a528b285f878ab6323dee1321411d1dcea4a59fb6e4ea9c64",
+        "pip_freeze_sha256": "2d950dcce1b4375d49dd381383916382586eb5b489edcd634a694549ee71a810"
+      },
+      "assets": {
+        "checkpoint_sha256": "bc90c66e7539f52c9d0514aeddd96c552061150a1eef3b10c120bc3aaff08015",
+        "repository_patch_sha256": "ce82728a41bf3584ad6682d7b5874ee8fc92e75c4640918c73fb705a0684ec1b",
+        "historical_runner_sha256": "d35ba0aecf5fcc5ea4dfa1d61571a22d8af7be9bafb98bcf9098c8f300f68933"
+      },
+      "seed": 101,
+      "rollout_block_frames": 250,
+      "rollout_blocks": 8,
+      "native_frames": 2000,
+      "native_frame_dt_ns": 0.05,
+      "effective_frame_dt_ns": 1.0,
+      "score_stride": 20,
+      "conditioning": "first resolved-chain PDB frame converted to MDGen atom14 coordinates",
+      "model_sequence": "resolved coordinate sequence"
+    },
+    "biokinema": {
+      "role": "secondary_ordered_contract_audit",
+      "task": "ordered_trajectory",
+      "coverage_policy": "all_36_technical_failures_retained",
+      "repository_commit": "62109dd49b325a7d9a22357303220c5f2b302b48",
+      "environment": {
+        "conda_name": "biokinema",
+        "conda_explicit_sha256": "0a3e145723ecfd61b073fea01c0c8ce360990bbc7f3770f427f089e6513bfc32",
+        "pip_freeze_sha256": "7e5127c09a5bf139250445ce4db90be29d148a8a7c8823d9edc99a477d3d1801"
+      },
+      "assets": {
+        "checkpoint_sha256": "0027239b1b744897c1cd58964b892e90b406b391261a5fb373ae6dff83df1063",
+        "ccd_components_sha256": "7240b17369ccfbbcc86e2d02dc8c9db59f46c32e0420f58889c6c121c60bfef0",
+        "ccd_rdkit_sha256": "2d6caced2d26c62015115a1d0a50f4106755a300e0c2a2d2b5c101c9038dcbcd",
+        "seq_to_pdb_index_sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "repository_patch_sha256": "6f64f2c0b530bf8269da13ea0a83fc041994200b1fac2e471141d1fbfe2e6718",
+        "historical_runner_sha256": "90c09ce5ce700f1e8de68b21a3fe75214eae5b85cf60c53eafc4e800201b985f"
+      },
+      "seed": 101,
+      "intended_msa": true,
+      "minimum_msa_depth": 2,
+      "n_samples": 5,
+      "native_frames": 101,
+      "native_frame_dt_ns": 10.0,
+      "effective_frame_dt_ns": 10.0,
+      "score_stride": 1,
+      "beta": 0.25,
+      "diffusion_steps": 20,
+      "cycles": 10,
+      "lambda": 1.75,
+      "eta": 1.5,
+      "history_noise": 0.0,
+      "history_t": 0.0,
+      "joint_generation_window_retry_sequence": [100, 50, 25, 12, 6],
+      "conditioning": "frozen resolved-chain PDB",
+      "model_sequence": "resolved coordinate sequence"
+    },
+    "bioemu": {
+      "role": "ensemble_only_applicability_control",
+      "task": "unordered_ensemble",
+      "temporal_endpoint": "NA_by_task",
+      "coverage_policy": "all_36_technical_failures_retained",
+      "package_version": "1.3.1",
+      "huggingface_repository_commit": "1fec9d4473a9da04f5e60026a70d7a93fb893e9e",
+      "environment": {
+        "conda_name": "bioemu",
+        "conda_explicit_sha256": "e037f51f40354f8a528b285f878ab6323dee1321411d1dcea4a59fb6e4ea9c64",
+        "pip_freeze_sha256": "b731c5e29a73bf48d24a74e7b48dca7d79b60a70f494c1c5e67cef8c61fec6e7"
+      },
+      "assets": {
+        "checkpoint_sha256": "c2fa4e3094d5db1b465024b95d87b976272a2d9b63b7bbb8e97e98a192350fa2",
+        "model_config_sha256": "5273805bb70dd7b21e17a996dd486ae30bcf4c3f070f7159fb4ef204ce282482",
+        "historical_runner_sha256": "c79bd02f17a4f6066ff73c1dd21720369e62f9a3479e49a7d46b3fdcd55842d8"
+      },
+      "model_name": "bioemu-v1.1",
+      "base_seed": 101,
+      "num_samples": 250,
+      "batch_size_100": 10,
+      "denoiser": "dpm",
+      "filter_samples": true,
+      "conditioning": "resolved coordinate sequence only",
+      "time_semantics": "unordered"
+    }
+  },
+  "failure_policy": {
+    "technical_preflight": "run only 27AH_1 before the full panel and inspect only technical invariants",
+    "BioKinema_preflight_selection": "if 27AH_1 has unique MSA depth below 2, use the first lexicographic frozen candidate with query-matched unique A3M depth at least 2; inspect no structural or scientific metric",
+    "allowed_technical_checks": [
+      "exit_code",
+      "required_files",
+      "finite_coordinates",
+      "residue_count",
+      "frame_or_sample_count",
+      "time_contract_metadata",
+      "asset_and_output_sha256",
+      "BioKinema_MSA_depth"
+    ],
+    "forbidden_pre_scoring_checks": [
+      "L2",
+      "L3",
+      "Layer4_status",
+      "kinetic_pass",
+      "model_ordering",
+      "reference_comparison"
+    ],
+    "network_retry_limit": 2,
+    "same_parameter_retry_only": true,
+    "outcome_dependent_parameter_changes": "forbidden",
+    "oom_policy": "only BioKinema may use its frozen chunking-only window sequence; all other OOMs remain technical failures",
+    "missing_or_failed_output": "retain candidate in denominator metadata and report model coverage; never substitute another seed or checkpoint"
+  },
+  "output_policy": {
+    "root_template": "/mnt/sdb1/liukaining/lockbox36_model_eval_v1",
+    "model_outputs_separate_from_reference_md": true,
+    "sealed_manifest_required_before_scoring": true,
+    "overwrite_existing_output": false
+  }
+}

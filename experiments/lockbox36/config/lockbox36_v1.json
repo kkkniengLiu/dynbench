@@ -1,0 +1,47 @@
+{
+  "experiment_id": "lockbox36_v1",
+  "status": "pre_freeze",
+  "remote_root": "/data/hdd/liukaining/lockbox36_v1",
+  "candidate": {
+    "release_from": "2026-03-01",
+    "release_to": "2026-07-31",
+    "methods": ["X-RAY DIFFRACTION"],
+    "resolution_max_angstrom": 2.5,
+    "length_min": 60,
+    "length_max": 300,
+    "resolved_fraction_min": 0.95,
+    "max_ca_gap_angstrom": 4.5,
+    "target_count": 36,
+    "length_bins": [[60, 119], [120, 179], [180, 239], [240, 300]],
+    "min_per_bin": 6,
+    "deep_per_bin": 2,
+    "sequence_identity_max": 0.30,
+    "query_coverage_min": 0.50,
+    "excluded_keywords": [
+      "membrane", "transmembrane", "channel", "receptor", "transporter",
+      "ribosome", "dna-binding complex", "rna-binding complex"
+    ]
+  },
+  "reference_md": {
+    "engine": "GROMACS 2025.2",
+    "force_field": "charmm36-jul2020",
+    "water": "tip3p",
+    "temperature_k": 300.0,
+    "pressure_bar": 1.0,
+    "salt_molar": 0.15,
+    "box_padding_nm": 1.0,
+    "timestep_fs": 2.0,
+    "save_interval_ps": 10.0,
+    "broad_replicas": 3,
+    "broad_ns": 200,
+    "deep_count": 8,
+    "deep_total_ns": 1000,
+    "preflight_ns": 1
+  },
+  "runtime": {
+    "gmx": "/usr/local/gromacs/bin/gmx",
+    "threads_per_gpu": 12,
+    "checkpoint_minutes": 60,
+    "gpu_ids_have_no_default": true
+  }
+}

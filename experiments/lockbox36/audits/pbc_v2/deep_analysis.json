@@ -1,0 +1,584 @@
+{
+  "schema_version": "lockbox36-deep-analysis-pbc-v2",
+  "status": "PASS",
+  "analysis_frozen_before_scores": true,
+  "bootstrap": {
+    "unit": "protein",
+    "draws": 2000,
+    "seed": 0,
+    "window_aggregation": "mean within protein before bootstrap",
+    "floor_seed_dimension": "crossed_resampling_to_20"
+  },
+  "source_completion_sha256": "71e916f608c20d2d9c11f4b95b72d80565f7a28e19adcad840116b2d4d2cd3d4",
+  "source_broad_completion_sha256": "6693655ffe4540429cfd8344e32046bd43809e23241e6218ff32956cee737715",
+  "scoring_freeze_sha256": "9e9d999e2281f1e5620122ba7af578105e754327fa43fa6caafc42d9b6620c02",
+  "analysis_script_sha256": "e1b3f9e6400bbe2a20090a56242c62c59fa85e06eda401ce8f05eac6347f040d",
+  "reference_design": "standard floor-coupled three-replicate sensitivity; no fully fit-decoupled fourth replicate was generated",
+  "reportability": {
+    "1ns_deep_windows": {
+      "reference_minus_floor": {
+        "point": 0.9624999999999999,
+        "lo": 0.925,
+        "hi": 0.9875
+      },
+      "median_informative_temporal_metrics": 5.0,
+      "p10_informative_temporal_metrics": 5.0,
+      "ci_excludes_zero": true,
+      "primary_thresholds": {
+        "gap": 0.3,
+        "median_support": 3
+      },
+      "primary_resolved": true,
+      "sensitivity_grid": [
+        {
+          "minimum_reference_floor_gap": 0.2,
+          "minimum_median_informative_metrics": 2,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.2,
+          "minimum_median_informative_metrics": 3,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.2,
+          "minimum_median_informative_metrics": 4,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.25,
+          "minimum_median_informative_metrics": 2,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.25,
+          "minimum_median_informative_metrics": 3,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.25,
+          "minimum_median_informative_metrics": 4,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.3,
+          "minimum_median_informative_metrics": 2,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.3,
+          "minimum_median_informative_metrics": 3,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.3,
+          "minimum_median_informative_metrics": 4,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.35,
+          "minimum_median_informative_metrics": 2,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.35,
+          "minimum_median_informative_metrics": 3,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.35,
+          "minimum_median_informative_metrics": 4,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.4,
+          "minimum_median_informative_metrics": 2,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.4,
+          "minimum_median_informative_metrics": 3,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.4,
+          "minimum_median_informative_metrics": 4,
+          "resolved": true
+        }
+      ],
+      "resolved_cells": 15,
+      "grid_cells": 15
+    },
+    "10ns_biokinema_secondary": {
+      "reference_minus_floor": {
+        "point": 0.875,
+        "lo": 0.625,
+        "hi": 1.0
+      },
+      "median_informative_temporal_metrics": 5.5,
+      "p10_informative_temporal_metrics": 4.0,
+      "ci_excludes_zero": true,
+      "primary_thresholds": {
+        "gap": 0.3,
+        "median_support": 3
+      },
+      "primary_resolved": true,
+      "sensitivity_grid": [
+        {
+          "minimum_reference_floor_gap": 0.2,
+          "minimum_median_informative_metrics": 2,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.2,
+          "minimum_median_informative_metrics": 3,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.2,
+          "minimum_median_informative_metrics": 4,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.25,
+          "minimum_median_informative_metrics": 2,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.25,
+          "minimum_median_informative_metrics": 3,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.25,
+          "minimum_median_informative_metrics": 4,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.3,
+          "minimum_median_informative_metrics": 2,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.3,
+          "minimum_median_informative_metrics": 3,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.3,
+          "minimum_median_informative_metrics": 4,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.35,
+          "minimum_median_informative_metrics": 2,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.35,
+          "minimum_median_informative_metrics": 3,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.35,
+          "minimum_median_informative_metrics": 4,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.4,
+          "minimum_median_informative_metrics": 2,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.4,
+          "minimum_median_informative_metrics": 3,
+          "resolved": true
+        },
+        {
+          "minimum_reference_floor_gap": 0.4,
+          "minimum_median_informative_metrics": 4,
+          "resolved": true
+        }
+      ],
+      "resolved_cells": 15,
+      "grid_cells": 15
+    }
+  },
+  "deep_1ns": {
+    "confrover": {
+      "n_proteins": 8,
+      "candidate_ids": [
+        "11WX_1",
+        "26BH_1",
+        "9HQW_1",
+        "9KVU_1",
+        "9LOK_1",
+        "9RWW_1",
+        "9V62_1",
+        "9VKD_1"
+      ],
+      "n_floor_seeds": 20,
+      "reference_pass": 0.9624999999999999,
+      "model_pass": 0.075,
+      "floor_pass": 0.0,
+      "reference_minus_floor": {
+        "point": 0.9624999999999999,
+        "lo": 0.925,
+        "hi": 0.9875
+      },
+      "model_minus_floor": {
+        "point": 0.075,
+        "lo": 0.0,
+        "hi": 0.2
+      },
+      "reference_minus_model": {
+        "point": 0.8875,
+        "lo": 0.7375,
+        "hi": 0.9875
+      },
+      "anchor_gap_attainment": {
+        "point": 0.07792207792207792,
+        "lo": 0.0,
+        "hi": 0.21333333333333335
+      },
+      "nonpositive_denominator_draws": 0
+    },
+    "mdgen": {
+      "n_proteins": 8,
+      "candidate_ids": [
+        "11WX_1",
+        "26BH_1",
+        "9HQW_1",
+        "9KVU_1",
+        "9LOK_1",
+        "9RWW_1",
+        "9V62_1",
+        "9VKD_1"
+      ],
+      "n_floor_seeds": 20,
+      "reference_pass": 0.9624999999999999,
+      "model_pass": 0.46249999999999997,
+      "floor_pass": 0.0,
+      "reference_minus_floor": {
+        "point": 0.9624999999999999,
+        "lo": 0.925,
+        "hi": 0.9875
+      },
+      "model_minus_floor": {
+        "point": 0.46249999999999997,
+        "lo": 0.1875,
+        "hi": 0.7
+      },
+      "reference_minus_model": {
+        "point": 0.49999999999999994,
+        "lo": 0.26249999999999996,
+        "hi": 0.7875
+      },
+      "anchor_gap_attainment": {
+        "point": 0.4805194805194805,
+        "lo": 0.192246835443038,
+        "hi": 0.7272727272727273
+      },
+      "nonpositive_denominator_draws": 0
+    },
+    "paired_confrover_minus_mdgen": {
+      "n_proteins": 8,
+      "candidate_ids": [
+        "11WX_1",
+        "26BH_1",
+        "9HQW_1",
+        "9KVU_1",
+        "9LOK_1",
+        "9RWW_1",
+        "9V62_1",
+        "9VKD_1"
+      ],
+      "point": -0.38749999999999996,
+      "lo": -0.65,
+      "hi": -0.15
+    },
+    "native_rollout_scorecards": {
+      "confrover": {
+        "n_proteins": 8,
+        "L2": {
+          "pass_informative": 0.6851851851851852,
+          "partial_informative": 0.18518518518518517,
+          "saturated": 0.03571428571428571,
+          "n": 56,
+          "n_informative": 54
+        },
+        "L4": {
+          "valid": 0.25,
+          "invalid_geometry": 0.0,
+          "n": 8
+        },
+        "note": "Temporal fields are omitted here because Deep temporal outcomes are aggregated within protein across ten windows."
+      },
+      "mdgen": {
+        "n_proteins": 8,
+        "L2": {
+          "pass_informative": 0.6666666666666666,
+          "partial_informative": 0.2037037037037037,
+          "saturated": 0.03571428571428571,
+          "n": 56,
+          "n_informative": 54
+        },
+        "L4": {
+          "valid": 0.625,
+          "invalid_geometry": 0.25,
+          "n": 8
+        },
+        "note": "Temporal fields are omitted here because Deep temporal outcomes are aggregated within protein across ten windows."
+      }
+    }
+  },
+  "broad_to_deep_paired_sensitivity": {
+    "reference_deep_minus_broad": {
+      "n_proteins": 8,
+      "candidate_ids": [
+        "11WX_1",
+        "26BH_1",
+        "9HQW_1",
+        "9KVU_1",
+        "9LOK_1",
+        "9RWW_1",
+        "9V62_1",
+        "9VKD_1"
+      ],
+      "point": -0.03749999999999999,
+      "lo": -0.062499999999999986,
+      "hi": -0.012499999999999997
+    },
+    "confrover_deep_minus_broad": {
+      "n_proteins": 8,
+      "candidate_ids": [
+        "11WX_1",
+        "26BH_1",
+        "9HQW_1",
+        "9KVU_1",
+        "9LOK_1",
+        "9RWW_1",
+        "9V62_1",
+        "9VKD_1"
+      ],
+      "point": -0.05,
+      "lo": -0.3625,
+      "hi": 0.1878124999999983
+    },
+    "mdgen_deep_minus_broad": {
+      "n_proteins": 8,
+      "candidate_ids": [
+        "11WX_1",
+        "26BH_1",
+        "9HQW_1",
+        "9KVU_1",
+        "9LOK_1",
+        "9RWW_1",
+        "9V62_1",
+        "9VKD_1"
+      ],
+      "point": -0.16250000000000003,
+      "lo": -0.2625,
+      "hi": -0.0625
+    }
+  },
+  "biokinema_10ns_secondary": {
+    "coverage": 7,
+    "technical_failure_ids": [
+      "9VKD_1"
+    ],
+    "sample_estimands": [
+      {
+        "n_proteins": 7,
+        "candidate_ids": [
+          "11WX_1",
+          "26BH_1",
+          "9HQW_1",
+          "9KVU_1",
+          "9LOK_1",
+          "9RWW_1",
+          "9V62_1"
+        ],
+        "n_floor_seeds": 20,
+        "reference_pass": 0.8571428571428571,
+        "model_pass": 0.14285714285714285,
+        "floor_pass": 0.0,
+        "reference_minus_floor": {
+          "point": 0.8571428571428571,
+          "lo": 0.5714285714285714,
+          "hi": 1.0
+        },
+        "model_minus_floor": {
+          "point": 0.14285714285714285,
+          "lo": 0.0,
+          "hi": 0.42857142857142855
+        },
+        "reference_minus_model": {
+          "point": 0.7142857142857142,
+          "lo": 0.14285714285714285,
+          "hi": 1.0
+        },
+        "anchor_gap_attainment": {
+          "point": 0.16666666666666666,
+          "lo": 0.0,
+          "hi": 0.75
+        },
+        "nonpositive_denominator_draws": 0
+      },
+      {
+        "n_proteins": 7,
+        "candidate_ids": [
+          "11WX_1",
+          "26BH_1",
+          "9HQW_1",
+          "9KVU_1",
+          "9LOK_1",
+          "9RWW_1",
+          "9V62_1"
+        ],
+        "n_floor_seeds": 20,
+        "reference_pass": 0.8571428571428571,
+        "model_pass": 0.0,
+        "floor_pass": 0.0,
+        "reference_minus_floor": {
+          "point": 0.8571428571428571,
+          "lo": 0.5714285714285714,
+          "hi": 1.0
+        },
+        "model_minus_floor": {
+          "point": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "reference_minus_model": {
+          "point": 0.8571428571428571,
+          "lo": 0.5714285714285714,
+          "hi": 1.0
+        },
+        "anchor_gap_attainment": {
+          "point": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "nonpositive_denominator_draws": 0
+      },
+      {
+        "n_proteins": 7,
+        "candidate_ids": [
+          "11WX_1",
+          "26BH_1",
+          "9HQW_1",
+          "9KVU_1",
+          "9LOK_1",
+          "9RWW_1",
+          "9V62_1"
+        ],
+        "n_floor_seeds": 20,
+        "reference_pass": 0.8571428571428571,
+        "model_pass": 0.0,
+        "floor_pass": 0.0,
+        "reference_minus_floor": {
+          "point": 0.8571428571428571,
+          "lo": 0.5714285714285714,
+          "hi": 1.0
+        },
+        "model_minus_floor": {
+          "point": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "reference_minus_model": {
+          "point": 0.8571428571428571,
+          "lo": 0.5714285714285714,
+          "hi": 1.0
+        },
+        "anchor_gap_attainment": {
+          "point": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "nonpositive_denominator_draws": 0
+      },
+      {
+        "n_proteins": 7,
+        "candidate_ids": [
+          "11WX_1",
+          "26BH_1",
+          "9HQW_1",
+          "9KVU_1",
+          "9LOK_1",
+          "9RWW_1",
+          "9V62_1"
+        ],
+        "n_floor_seeds": 20,
+        "reference_pass": 0.8571428571428571,
+        "model_pass": 0.0,
+        "floor_pass": 0.0,
+        "reference_minus_floor": {
+          "point": 0.8571428571428571,
+          "lo": 0.5714285714285714,
+          "hi": 1.0
+        },
+        "model_minus_floor": {
+          "point": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "reference_minus_model": {
+          "point": 0.8571428571428571,
+          "lo": 0.5714285714285714,
+          "hi": 1.0
+        },
+        "anchor_gap_attainment": {
+          "point": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "nonpositive_denominator_draws": 0
+      },
+      {
+        "n_proteins": 7,
+        "candidate_ids": [
+          "11WX_1",
+          "26BH_1",
+          "9HQW_1",
+          "9KVU_1",
+          "9LOK_1",
+          "9RWW_1",
+          "9V62_1"
+        ],
+        "n_floor_seeds": 20,
+        "reference_pass": 0.8571428571428571,
+        "model_pass": 0.0,
+        "floor_pass": 0.0,
+        "reference_minus_floor": {
+          "point": 0.8571428571428571,
+          "lo": 0.5714285714285714,
+          "hi": 1.0
+        },
+        "model_minus_floor": {
+          "point": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "reference_minus_model": {
+          "point": 0.8571428571428571,
+          "lo": 0.5714285714285714,
+          "hi": 1.0
+        },
+        "anchor_gap_attainment": {
+          "point": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "nonpositive_denominator_draws": 0
+      }
+    ],
+    "interpretation_allowed": true
+  },
+  "claim_boundary": [
+    "Deep is a trajectory-length and reference-support sensitivity, not a second leaderboard.",
+    "The same model rollout is evaluated against ten reference windows; windows are never treated as independent proteins.",
+    "The frozen three-replicate Deep data do not support the older optional fully fit-decoupled four-replicate analysis."
+  ]
+}

@@ -1,0 +1,11 @@
+model,contract_status,L2,L2_lo,L2_hi,realdyn,realdyn_lo,realdyn_hi
+classical_md,resolved,0.881,0.85,0.909,0.951,0.89,0.988
+tica_ou,resolved,0.845,0.809,0.88,0.378,0.28,0.488
+msm_generative,resolved,0.81,0.764,0.858,0.317,0.22,0.427
+confrover,resolved,0.493,0.45,0.538,0.247,0.151,0.356
+mdgen,resolved,0.206,0.173,0.242,0.134,0.061,0.207
+iid_equilibrium,resolved,0.993,0.984,1.0,0.0,0.0,0.0
+str2str,NA by task,0.22,0.192,0.25,,,
+bioemu,NA by task,0.48,0.424,0.539,,,
+alphaflow,NA by task,0.635,0.575,0.693,,,
+p2dflow,NA by task,0.68,0.613,0.746,,,

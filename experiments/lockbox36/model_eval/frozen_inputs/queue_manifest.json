@@ -1,0 +1,10 @@
+{
+  "experiment_id": "lockbox36_v1",
+  "broad_jobs": 108,
+  "deep_extension_jobs": 24,
+  "preflight_candidate": "27AH_1",
+  "preflight_queue_sha256": "fe3a58a5f8a2365efd1d3490b30a234b2640bba8ddee2b207178661ce123f821",
+  "broad_queue_sha256": "4716e67a413765c91a6ee82f789afabffdc6b1cbaa10cf4c43dd86bbc5654f15",
+  "deep_queue_sha256": "a4734f898eb23fd05b76168fa98dd2233666b36e79d01c12a8a63029713fd7e6",
+  "seeds_frozen": true
+}

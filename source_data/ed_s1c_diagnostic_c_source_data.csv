@@ -1,0 +1,13 @@
+panel,model,category,n_proteins,total_scored,net_change
+c,confrover,L4-only,4,73,0.0685
+c,confrover,L3-only,1,73,0.0685
+c,confrover,both,0,73,0.0685
+c,confrover,lost,0,73,0.0685
+c,confrover,unrescued,41,73,0.0685
+c,confrover,already-passing,27,73,0.0685
+c,mdgen,L4-only,17,82,0.2195
+c,mdgen,L3-only,1,82,0.2195
+c,mdgen,both,1,82,0.2195
+c,mdgen,lost,1,82,0.2195
+c,mdgen,unrescued,52,82,0.2195
+c,mdgen,already-passing,10,82,0.2195

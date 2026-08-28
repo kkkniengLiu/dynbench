@@ -14,6 +14,10 @@ ensemble informative-pass fraction of 0.99 but a post-gate kinetic pass rate of 
 MD replicate reaches 0.95 under the same fixed-resolution test. Ensemble agreement therefore
 does not, by itself, establish learned temporal dynamics.
 
+A prospective 36-protein Lockbox preserves the reference-to-floor separation while reversing
+the ATLAS ordering of the two reportable ordered-model contracts. This establishes the stable
+measurement result without promoting a universal model rank.
+
 ## Install
 
 ```bash
@@ -57,7 +61,7 @@ temporal metrics and the Layer-4 guardrails. It is not the fraction of physical 
 The public JSON schema retains the historical field name `realdyn` for backward compatibility.
 Unordered submissions receive `NA` on temporal metrics rather than zero.
 
-## Frozen board v8
+## Frozen board v8 and v9 evidence release
 
 The board contains thirteen rows on one frozen 82-protein ATLAS split: four calibration anchors
 and comparators, four unordered ensemble generators, and five ordered generators.
@@ -81,7 +85,7 @@ and comparators, four unordered ensemble generators, and five ordered generators
 - Reportability audit: `audits/native_contract_interpretability_v8.json` and
   `audits/contract_reportability_grid_v8.json` record the reference-to-floor separation and
   temporal support checks.
-- Figures: `figures/` contains five main and five Extended Data figures. Vector PDF/SVG and
+- Figures: `figures/` contains five main and six Extended Data figures. Vector PDF/SVG and
   submission EPS/TIFF/PNG formats are included in the deposition archive together with source
   data and rendering scripts.
 
@@ -92,6 +96,19 @@ approximately 50 ns. Their raw values remain diagnostic records and are not plac
 ranking. BioKinema is evaluated in verified intended-MSA mode; its model-specific overlap audit
 is included with the release.
 
+## Prospective Lockbox-36
+
+`experiments/lockbox36/` contains the protocol, frozen model contracts, portable scoring inputs,
+PBC-v1 invalidation, PBC-v2 Broad 36 and Deep 8 reports, technical-NA records, overlap analysis,
+metric-family sensitivity and analysis code. Broad held-out MD and the i.i.d. floor remain
+separated at 1.00 and 0.00. ConfRover and MDGen reverse their ATLAS order, and the direction is
+retained after removing nine proteins flagged against disclosed training corpora. Leaving out
+each temporal metric family in turn preserves both anchor separation and the paired model
+direction. BioKinema missing outputs remain technical NA rather than zero.
+
+The release also includes `source_data/`, with the tables behind all main and Extended Data
+panels and the discrete reportability-support map.
+
 ## Reproduce selected audits
 
 ```bash
@@ -101,6 +118,7 @@ python audits/oracle_robustness.py
 python audits/contract_reportability_grid.py
 python audits/recompute_peptide_temporal_only.py
 python audits/build_figure5_temporal_summary.py
+python verify_public_v9.py
 ```
 
 The release archive contains the exact inputs and additional scripts needed for the reported
@@ -109,9 +127,8 @@ audits.
 
 ## Citation and archive
 
-See `CITATION.cff`. The manuscript release is prepared for deposition under the reserved DOI
-`10.5281/zenodo.21376741`. The final repository tag, commit SHA and archive manifest are recorded
-at release time.
+See `CITATION.cff`. The v9 data archive is prepared for deposition under DOI
+`10.5281/zenodo.21376741`; its content manifest and SHA-256 sidecar identify the exact release.
 
 ## License
 

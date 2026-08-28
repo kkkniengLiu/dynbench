@@ -1,0 +1,180 @@
+model,layer,verdict,n_cells,pct_of_classified,classified_cells
+replicate oracle,L1 frame,model-ok,0,0.0,82
+replicate oracle,L1 frame,model-limited,0,0.0,82
+replicate oracle,L1 frame,model-fails,0,0.0,82
+replicate oracle,L1 frame,data-limited,0,0.0,82
+replicate oracle,L1 frame,saturated,82,100.0,82
+OU surrogate,L1 frame,model-ok,0,0.0,82
+OU surrogate,L1 frame,model-limited,0,0.0,82
+OU surrogate,L1 frame,model-fails,0,0.0,82
+OU surrogate,L1 frame,data-limited,0,0.0,82
+OU surrogate,L1 frame,saturated,82,100.0,82
+MSM surrogate,L1 frame,model-ok,0,0.0,82
+MSM surrogate,L1 frame,model-limited,0,0.0,82
+MSM surrogate,L1 frame,model-fails,0,0.0,82
+MSM surrogate,L1 frame,data-limited,0,0.0,82
+MSM surrogate,L1 frame,saturated,82,100.0,82
+i.i.d. floor,L1 frame,model-ok,0,0.0,82
+i.i.d. floor,L1 frame,model-limited,0,0.0,82
+i.i.d. floor,L1 frame,model-fails,0,0.0,82
+i.i.d. floor,L1 frame,data-limited,0,0.0,82
+i.i.d. floor,L1 frame,saturated,82,100.0,82
+ConfRover,L1 frame,model-ok,0,0.0,73
+ConfRover,L1 frame,model-limited,0,0.0,73
+ConfRover,L1 frame,model-fails,0,0.0,73
+ConfRover,L1 frame,data-limited,0,0.0,73
+ConfRover,L1 frame,saturated,73,100.0,73
+BioKinema,L1 frame,model-ok,0,0.0,81
+BioKinema,L1 frame,model-limited,0,0.0,81
+BioKinema,L1 frame,model-fails,0,0.0,81
+BioKinema,L1 frame,data-limited,0,0.0,81
+BioKinema,L1 frame,saturated,81,100.0,81
+MDGen,L1 frame,model-ok,0,0.0,82
+MDGen,L1 frame,model-limited,0,0.0,82
+MDGen,L1 frame,model-fails,0,0.0,82
+MDGen,L1 frame,data-limited,0,0.0,82
+MDGen,L1 frame,saturated,82,100.0,82
+MarS-FM,L1 frame,model-ok,0,0.0,82
+MarS-FM,L1 frame,model-limited,0,0.0,82
+MarS-FM,L1 frame,model-fails,0,0.0,82
+MarS-FM,L1 frame,data-limited,0,0.0,82
+MarS-FM,L1 frame,saturated,82,100.0,82
+ProTDyn,L1 frame,model-ok,0,0.0,74
+ProTDyn,L1 frame,model-limited,0,0.0,74
+ProTDyn,L1 frame,model-fails,0,0.0,74
+ProTDyn,L1 frame,data-limited,0,0.0,74
+ProTDyn,L1 frame,saturated,74,100.0,74
+AlphaFlow,L1 frame,model-ok,0,0.0,82
+AlphaFlow,L1 frame,model-limited,0,0.0,82
+AlphaFlow,L1 frame,model-fails,0,0.0,82
+AlphaFlow,L1 frame,data-limited,0,0.0,82
+AlphaFlow,L1 frame,saturated,82,100.0,82
+P2DFlow,L1 frame,model-ok,0,0.0,65
+P2DFlow,L1 frame,model-limited,0,0.0,65
+P2DFlow,L1 frame,model-fails,0,0.0,65
+P2DFlow,L1 frame,data-limited,0,0.0,65
+P2DFlow,L1 frame,saturated,65,100.0,65
+BioEmu,L1 frame,model-ok,0,0.0,82
+BioEmu,L1 frame,model-limited,0,0.0,82
+BioEmu,L1 frame,model-fails,0,0.0,82
+BioEmu,L1 frame,data-limited,0,0.0,82
+BioEmu,L1 frame,saturated,82,100.0,82
+Str2Str,L1 frame,model-ok,0,0.0,82
+Str2Str,L1 frame,model-limited,0,0.0,82
+Str2Str,L1 frame,model-fails,0,0.0,82
+Str2Str,L1 frame,data-limited,0,0.0,82
+Str2Str,L1 frame,saturated,82,100.0,82
+replicate oracle,L2 ensemble,model-ok,447,68.1,656
+replicate oracle,L2 ensemble,model-limited,49,7.5,656
+replicate oracle,L2 ensemble,model-fails,0,0.0,656
+replicate oracle,L2 ensemble,data-limited,8,1.2,656
+replicate oracle,L2 ensemble,saturated,152,23.2,656
+OU surrogate,L2 ensemble,model-ok,432,65.9,656
+OU surrogate,L2 ensemble,model-limited,58,8.8,656
+OU surrogate,L2 ensemble,model-fails,6,0.9,656
+OU surrogate,L2 ensemble,data-limited,8,1.2,656
+OU surrogate,L2 ensemble,saturated,152,23.2,656
+MSM surrogate,L2 ensemble,model-ok,406,61.9,656
+MSM surrogate,L2 ensemble,model-limited,78,11.9,656
+MSM surrogate,L2 ensemble,model-fails,12,1.8,656
+MSM surrogate,L2 ensemble,data-limited,8,1.2,656
+MSM surrogate,L2 ensemble,saturated,152,23.2,656
+i.i.d. floor,L2 ensemble,model-ok,424,64.6,656
+i.i.d. floor,L2 ensemble,model-limited,0,0.0,656
+i.i.d. floor,L2 ensemble,model-fails,72,11.0,656
+i.i.d. floor,L2 ensemble,data-limited,8,1.2,656
+i.i.d. floor,L2 ensemble,saturated,152,23.2,656
+ConfRover,L2 ensemble,model-ok,240,41.1,584
+ConfRover,L2 ensemble,model-limited,73,12.5,584
+ConfRover,L2 ensemble,model-fails,127,21.7,584
+ConfRover,L2 ensemble,data-limited,7,1.2,584
+ConfRover,L2 ensemble,saturated,137,23.5,584
+BioKinema,L2 ensemble,model-ok,294,45.4,648
+BioKinema,L2 ensemble,model-limited,103,15.9,648
+BioKinema,L2 ensemble,model-fails,92,14.2,648
+BioKinema,L2 ensemble,data-limited,8,1.2,648
+BioKinema,L2 ensemble,saturated,151,23.3,648
+MDGen,L2 ensemble,model-ok,121,18.4,656
+MDGen,L2 ensemble,model-limited,77,11.7,656
+MDGen,L2 ensemble,model-fails,298,45.4,656
+MDGen,L2 ensemble,data-limited,8,1.2,656
+MDGen,L2 ensemble,saturated,152,23.2,656
+MarS-FM,L2 ensemble,model-ok,52,7.9,656
+MarS-FM,L2 ensemble,model-limited,12,1.8,656
+MarS-FM,L2 ensemble,model-fails,432,65.9,656
+MarS-FM,L2 ensemble,data-limited,8,1.2,656
+MarS-FM,L2 ensemble,saturated,152,23.2,656
+ProTDyn,L2 ensemble,model-ok,58,9.8,592
+ProTDyn,L2 ensemble,model-limited,21,3.5,592
+ProTDyn,L2 ensemble,model-fails,366,61.8,592
+ProTDyn,L2 ensemble,data-limited,7,1.2,592
+ProTDyn,L2 ensemble,saturated,140,23.6,592
+AlphaFlow,L2 ensemble,model-ok,291,44.4,656
+AlphaFlow,L2 ensemble,model-limited,90,13.7,656
+AlphaFlow,L2 ensemble,model-fails,115,17.5,656
+AlphaFlow,L2 ensemble,data-limited,8,1.2,656
+AlphaFlow,L2 ensemble,saturated,152,23.2,656
+P2DFlow,L2 ensemble,model-ok,239,46.0,520
+P2DFlow,L2 ensemble,model-limited,55,10.6,520
+P2DFlow,L2 ensemble,model-fails,100,19.2,520
+P2DFlow,L2 ensemble,data-limited,7,1.3,520
+P2DFlow,L2 ensemble,saturated,119,22.9,520
+BioEmu,L2 ensemble,model-ok,214,32.6,656
+BioEmu,L2 ensemble,model-limited,65,9.9,656
+BioEmu,L2 ensemble,model-fails,217,33.1,656
+BioEmu,L2 ensemble,data-limited,8,1.2,656
+BioEmu,L2 ensemble,saturated,152,23.2,656
+Str2Str,L2 ensemble,model-ok,95,14.5,656
+Str2Str,L2 ensemble,model-limited,69,10.5,656
+Str2Str,L2 ensemble,model-fails,332,50.6,656
+Str2Str,L2 ensemble,data-limited,8,1.2,656
+Str2Str,L2 ensemble,saturated,152,23.2,656
+replicate oracle,L3 temporal,model-ok,296,52.5,564
+replicate oracle,L3 temporal,model-limited,40,7.1,564
+replicate oracle,L3 temporal,model-fails,0,0.0,564
+replicate oracle,L3 temporal,data-limited,23,4.1,564
+replicate oracle,L3 temporal,saturated,205,36.3,564
+OU surrogate,L3 temporal,model-ok,303,54.5,556
+OU surrogate,L3 temporal,model-limited,20,3.6,556
+OU surrogate,L3 temporal,model-fails,12,2.2,556
+OU surrogate,L3 temporal,data-limited,23,4.1,556
+OU surrogate,L3 temporal,saturated,198,35.6,556
+MSM surrogate,L3 temporal,model-ok,105,18.9,556
+MSM surrogate,L3 temporal,model-limited,165,29.7,556
+MSM surrogate,L3 temporal,model-fails,63,11.3,556
+MSM surrogate,L3 temporal,data-limited,23,4.1,556
+MSM surrogate,L3 temporal,saturated,200,36.0,556
+i.i.d. floor,L3 temporal,model-ok,0,0.0,564
+i.i.d. floor,L3 temporal,model-limited,0,0.0,564
+i.i.d. floor,L3 temporal,model-fails,336,59.6,564
+i.i.d. floor,L3 temporal,data-limited,23,4.1,564
+i.i.d. floor,L3 temporal,saturated,205,36.3,564
+ConfRover,L3 temporal,model-ok,90,19.6,460
+ConfRover,L3 temporal,model-limited,154,33.5,460
+ConfRover,L3 temporal,model-fails,36,7.8,460
+ConfRover,L3 temporal,data-limited,19,4.1,460
+ConfRover,L3 temporal,saturated,161,35.0,460
+BioKinema,L3 temporal,model-ok,30,6.5,463
+BioKinema,L3 temporal,model-limited,12,2.6,463
+BioKinema,L3 temporal,model-fails,180,38.9,463
+BioKinema,L3 temporal,data-limited,11,2.4,463
+BioKinema,L3 temporal,saturated,230,49.7,463
+MDGen,L3 temporal,model-ok,229,41.2,556
+MDGen,L3 temporal,model-limited,21,3.8,556
+MDGen,L3 temporal,model-fails,83,14.9,556
+MDGen,L3 temporal,data-limited,23,4.1,556
+MDGen,L3 temporal,saturated,200,36.0,556
+MarS-FM,L3 temporal,model-ok,36,10.5,342
+MarS-FM,L3 temporal,model-limited,53,15.5,342
+MarS-FM,L3 temporal,model-fails,24,7.0,342
+MarS-FM,L3 temporal,data-limited,9,2.6,342
+MarS-FM,L3 temporal,saturated,220,64.3,342
+ProTDyn,L3 temporal,model-ok,53,11.8,451
+ProTDyn,L3 temporal,model-limited,12,2.7,451
+ProTDyn,L3 temporal,model-fails,146,32.4,451
+ProTDyn,L3 temporal,data-limited,12,2.7,451
+ProTDyn,L3 temporal,saturated,228,50.6,451
+AlphaFlow,L3 temporal,NA_BY_TASK,0,,0
+P2DFlow,L3 temporal,NA_BY_TASK,0,,0
+BioEmu,L3 temporal,NA_BY_TASK,0,,0
+Str2Str,L3 temporal,NA_BY_TASK,0,,0

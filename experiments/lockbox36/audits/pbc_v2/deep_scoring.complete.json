@@ -1,0 +1,117 @@
+{
+  "schema_version": "lockbox36-deep-scoring-completion-pbc-v2",
+  "status": "PASS",
+  "candidates_expected": 8,
+  "candidates_verified": 8,
+  "biokinema_valid_coverage": 7,
+  "biokinema_technical_failures": 1,
+  "window_frames": 100,
+  "window_starts": [
+    0,
+    100,
+    200,
+    300,
+    400,
+    500,
+    600,
+    700,
+    800,
+    900
+  ],
+  "floor_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "scoring_inputs_sha256": "1a25565f5064b9a90af0b0080afda04433b8cbeeb9d83894da2ffd335a0ea7c5",
+  "scoring_implementation_sha256": "8e44b8c80a81ba1bf5a1ff9867b0b67a0a4385f2b2d2c9441da264d44d0512e7",
+  "analysis_contract_sha256": "f0517945ded070b2fbadf7465787abd54ca4f6d84bd79b96e81136f82f57e7d3",
+  "model_contract_sha256": "bd8238b3a01ef616ccf317b1d4e5a9e3cef504759018640d07269cf559f0c8cc",
+  "scoring_freeze_sha256": "9e9d999e2281f1e5620122ba7af578105e754327fa43fa6caafc42d9b6620c02",
+  "orchestration_source_sha256": "7926d3b7154f56ac40c8e606b8d028fa1c8258c4651a91f65c0ce9e45541daad",
+  "core_source_sha256": {
+    "experiments/lockbox36/analysis/score_lockbox_broad.py": "1b7b4b867ef81b86163e22d1d10086906ef2adc04a2a27a337f276df4221d9d6",
+    "dynbench/protocol.py": "de55ca78776920e0f312e1c37d0b0a4a4b8fdd25c250ae31a7d7582f59769af6",
+    "dynbench/baselines.py": "5ceb7b5075916d7a608a0ec0149ab0186361d0f51dc7ec57a01300d2409f9cb0",
+    "dynbench/metrics.py": "a71e5ffb2968403e7c58afa9fd8c37b87600eb767e8368a33cf376011939af4f",
+    "dynbench/anchors.py": "6f8b05245e371d48389de497a4ed2147fcdd1b7842dfe03b21a2f77b77ce0eb1",
+    "dynbench/validity.py": "f3b7217d48ea27827cfbed2399d53cebcce090738772c9b324d19185b3d98eaf",
+    "dynbench/leaderboard.py": "5883ff7fd410b1e1d7f24b95ffdc3719d1320699ed3739df64ccc307e84ee43d",
+    "experiments/lockbox36/analysis/score_lockbox_deep_pbc_v2.py": "7926d3b7154f56ac40c8e606b8d028fa1c8258c4651a91f65c0ce9e45541daad"
+  },
+  "reports": [
+    {
+      "candidate_id": "11WX_1",
+      "path": "/data/hdd/liukaining/lockbox36_scoring_v1/scoring_pbc_v2/deep_full/11WX_1.json",
+      "bytes": 2406727,
+      "sha256": "a26bcfbd36273c573d21412a0cb081a895342129bd0a41c9e0e0a5f64d0ea40d",
+      "biokinema_status": "verified"
+    },
+    {
+      "candidate_id": "26BH_1",
+      "path": "/data/hdd/liukaining/lockbox36_scoring_v1/scoring_pbc_v2/deep_full/26BH_1.json",
+      "bytes": 2409055,
+      "sha256": "babf8c3fe65f6e6a87377a079df993f0818a3fbd6561c8e461a82c598e2c73cd",
+      "biokinema_status": "verified"
+    },
+    {
+      "candidate_id": "9HQW_1",
+      "path": "/data/hdd/liukaining/lockbox36_scoring_v1/scoring_pbc_v2/deep_full/9HQW_1.json",
+      "bytes": 2404586,
+      "sha256": "121651bc9be783dd7dd6e676cc4d7161d56164fe9169a0fd752e6fcb69da9d04",
+      "biokinema_status": "verified"
+    },
+    {
+      "candidate_id": "9KVU_1",
+      "path": "/data/hdd/liukaining/lockbox36_scoring_v1/scoring_pbc_v2/deep_full/9KVU_1.json",
+      "bytes": 2429599,
+      "sha256": "ec68a1eeea4c676ea9551c9c62bc5a24358524bf2217438a483f37d220d974f4",
+      "biokinema_status": "verified"
+    },
+    {
+      "candidate_id": "9LOK_1",
+      "path": "/data/hdd/liukaining/lockbox36_scoring_v1/scoring_pbc_v2/deep_full/9LOK_1.json",
+      "bytes": 2411877,
+      "sha256": "07d7a3ca14a1936e92a29b468cdc28d999f1d57cd809e5bcdf5d1609f9ab3eb0",
+      "biokinema_status": "verified"
+    },
+    {
+      "candidate_id": "9RWW_1",
+      "path": "/data/hdd/liukaining/lockbox36_scoring_v1/scoring_pbc_v2/deep_full/9RWW_1.json",
+      "bytes": 2403863,
+      "sha256": "f8cc105de3f2bc212198989433730b16ccd5f6ded9e566d94204acda7360ddc8",
+      "biokinema_status": "verified"
+    },
+    {
+      "candidate_id": "9V62_1",
+      "path": "/data/hdd/liukaining/lockbox36_scoring_v1/scoring_pbc_v2/deep_full/9V62_1.json",
+      "bytes": 2411322,
+      "sha256": "83439eaa5e119d6c4dec0438cd9e8797e0a732d441a824387c0d1513a54527e3",
+      "biokinema_status": "verified"
+    },
+    {
+      "candidate_id": "9VKD_1",
+      "path": "/data/hdd/liukaining/lockbox36_scoring_v1/scoring_pbc_v2/deep_full/9VKD_1.json",
+      "bytes": 2365441,
+      "sha256": "e4ca0406565d4114e1ad2c38635f25291231ea5cc55f42f7f223872d6e1ac5d2",
+      "biokinema_status": "technical_failure"
+    }
+  ]
+}
