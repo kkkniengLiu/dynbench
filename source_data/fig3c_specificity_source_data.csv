@@ -1,0 +1,10 @@
+dataset,series,value
+ATLAS-82,iid_L2,0.993
+ATLAS-82,iid_L3_temporal,0.0
+ATLAS-82,oracle_L3_temporal,0.825
+mdCATH-82,iid_L2,0.994
+mdCATH-82,iid_L3_temporal,0.0
+mdCATH-82,oracle_L3_temporal,0.8850267379679144
+PTM-85,iid_L2,1.0
+PTM-85,iid_L3_temporal,0.0
+PTM-85,oracle_L3_temporal,0.8459530026109661

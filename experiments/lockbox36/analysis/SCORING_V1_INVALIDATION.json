@@ -1,0 +1,18 @@
+{
+  "schema_version": "lockbox36-scoring-invalidation-v1",
+  "status": "INVALIDATED_BEFORE_MANUSCRIPT_USE",
+  "invalidated_artifacts": {
+    "broad_completion_sha256": "86335f08329933955c2f36ac30307f7d278a18c30e3ae10c61b4280e0497b188",
+    "broad_analysis_sha256": "3780e986b2f2ebe0e0de41c249391f6f88788cdf5a774b7630573eaf0755406b",
+    "deep_completion_sha256": "2013aaa886628b3b47ad0d3463add9fff4ce1aec48fd335f63f62bb7704484d3",
+    "deep_analysis_sha256": "3619e2c33839408456b334feecd1e0f770c422adc8af4ff93a7dc768c0147537"
+  },
+  "reason": "The v1 reference extractor read wrapped XTC coordinates without rebuilding each protein across periodic boundaries. Later frames therefore contained artificial C-alpha chain breaks, inflating reference RMSF envelopes and forcing model rollouts to fail Layer 4 as TOO_COLD.",
+  "evidence": {
+    "example_candidate": "21NH_1",
+    "v1_mean_bad_ca_bond_fraction": 0.09899366802351875,
+    "pbc_corrected_mean_bad_ca_bond_fraction": 0.0,
+    "scientific_interpretation_allowed": false
+  },
+  "remediation": "Preserve v1 artifacts, re-extract all reference arrays with per-frame triclinic minimum-image chain reconstruction, freeze a v2 input manifest, and rerun Broad and Deep scoring without changing scientific thresholds."
+}

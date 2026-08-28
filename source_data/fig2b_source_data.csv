@@ -1,0 +1,16 @@
+model,contract_interval,contract_status,stage,point_raw,lo_raw,hi_raw,formally_reported
+confrover,1 ns,resolved,L3_temporal,0.301,0.255,0.353,True
+confrover,1 ns,resolved,L4_valid,0.781,0.671,0.877,True
+confrover,1 ns,resolved,realdyn,0.247,0.151,0.356,True
+mdgen,1 ns,resolved,L3_temporal,0.643,0.603,0.685,True
+mdgen,1 ns,resolved,L4_valid,0.146,0.073,0.22,True
+mdgen,1 ns,resolved,realdyn,0.134,0.061,0.207,True
+biokinema,10 ns,range-limited,L3_temporal,0.129,0.083,0.177,True
+biokinema,10 ns,range-limited,L4_valid,1.0,1.0,1.0,True
+biokinema,10 ns,range-limited,realdyn,0.062,0.012,0.123,False
+protdyn_dynamics,10 ns,range-limited,L3_temporal,0.238,0.17,0.311,True
+protdyn_dynamics,10 ns,range-limited,L4_valid,0.041,0.0,0.095,True
+protdyn_dynamics,10 ns,range-limited,realdyn,0.014,0.0,0.041,False
+marsfm,~50 ns,support-limited,L3_temporal,0.295,0.222,0.371,True
+marsfm,~50 ns,support-limited,L4_valid,0.0,0.0,0.0,True
+marsfm,~50 ns,support-limited,realdyn,0.0,0.0,0.0,False

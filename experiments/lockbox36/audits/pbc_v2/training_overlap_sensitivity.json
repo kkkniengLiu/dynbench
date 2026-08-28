@@ -1,0 +1,163 @@
+{
+  "schema_version": "lockbox36-pbc-v2-training-overlap-sensitivity",
+  "status": "PASS",
+  "screen_definition": {
+    "identity_minimum": 0.3,
+    "query_coverage_minimum": 0.5,
+    "training_corpora": {
+      "atlas": {
+        "path": "/data/hdd/liukaining/dynbench_lockbox36/preselection/atlas_train1266.fasta",
+        "sha256": "6b362bbddd20bb448c74d3921972bcb64232336a625ccc5f7b8b5a8ef11374b3",
+        "sequences": 1266,
+        "nonstandard_letters_mapped_to_X": 0
+      },
+      "mdcath": {
+        "path": "/data/hdd/liukaining/dynbench_lockbox36/preselection/mdcath_train.fasta",
+        "sha256": "d84c686cb7ee2c469dce0ba3dab9bfca7795c6278ae11db7e1252e8ccba08101",
+        "sequences": 4938,
+        "nonstandard_letters_mapped_to_X": 1
+      }
+    },
+    "flagged": [
+      "26JK_1",
+      "27AH_1",
+      "9KVU_1",
+      "9N2X_1",
+      "9N2Y_1",
+      "9PIR_1",
+      "9VAI_1",
+      "9VKD_1",
+      "9W18_1"
+    ]
+  },
+  "source_hashes": {
+    "failure_mode_audit": "aa70ee6b199796dab09848d69ae41a0d3a5aec3d83cd5761b8268de7b623b55d",
+    "overlap_screen": "4eee1403f7507d7687168870a568aff7138942e422a14bb90a02b52ba0b594f1"
+  },
+  "results": {
+    "broad": {
+      "flagged_in_scope": [
+        "26JK_1",
+        "27AH_1",
+        "9KVU_1",
+        "9N2X_1",
+        "9N2Y_1",
+        "9PIR_1",
+        "9VAI_1",
+        "9VKD_1",
+        "9W18_1"
+      ],
+      "full": {
+        "confrover": {
+          "n": 36,
+          "point": 0.1111111111111111,
+          "ci95": [
+            0.027777777777777776,
+            0.2222222222222222
+          ]
+        },
+        "mdgen": {
+          "n": 36,
+          "point": 0.5833333333333334,
+          "ci95": [
+            0.4166666666666667,
+            0.75
+          ]
+        },
+        "confrover_minus_mdgen": {
+          "n": 36,
+          "point": -0.4722222222222222,
+          "ci95": [
+            -0.6666666666666666,
+            -0.2777777777777778
+          ]
+        }
+      },
+      "unflagged": {
+        "confrover": {
+          "n": 27,
+          "point": 0.14814814814814814,
+          "ci95": [
+            0.037037037037037035,
+            0.2962962962962963
+          ]
+        },
+        "mdgen": {
+          "n": 27,
+          "point": 0.5925925925925926,
+          "ci95": [
+            0.4074074074074074,
+            0.7777777777777778
+          ]
+        },
+        "confrover_minus_mdgen": {
+          "n": 27,
+          "point": -0.4444444444444444,
+          "ci95": [
+            -0.6666666666666666,
+            -0.18518518518518517
+          ]
+        }
+      }
+    },
+    "deep": {
+      "flagged_in_scope": [
+        "9KVU_1",
+        "9VKD_1"
+      ],
+      "full": {
+        "confrover": {
+          "n": 8,
+          "point": 0.075,
+          "ci95": [
+            0.0,
+            0.2
+          ]
+        },
+        "mdgen": {
+          "n": 8,
+          "point": 0.46249999999999997,
+          "ci95": [
+            0.175,
+            0.7
+          ]
+        },
+        "confrover_minus_mdgen": {
+          "n": 8,
+          "point": -0.38749999999999996,
+          "ci95": [
+            -0.6499999999999999,
+            -0.125
+          ]
+        }
+      },
+      "unflagged": {
+        "confrover": {
+          "n": 6,
+          "point": 0.016666666666666666,
+          "ci95": [
+            0.0,
+            0.05000000000000001
+          ]
+        },
+        "mdgen": {
+          "n": 6,
+          "point": 0.5000000000000001,
+          "ci95": [
+            0.21666666666666665,
+            0.7666666666666667
+          ]
+        },
+        "confrover_minus_mdgen": {
+          "n": 6,
+          "point": -0.48333333333333334,
+          "ci95": [
+            -0.7666666666666667,
+            -0.16666666666666666
+          ]
+        }
+      }
+    }
+  },
+  "claim_boundary": "This post-result sensitivity removes candidates flagged against the disclosed ATLAS or mdCATH sequence corpora. It does not prove absence of overlap with undisclosed or unavailable training data."
+}

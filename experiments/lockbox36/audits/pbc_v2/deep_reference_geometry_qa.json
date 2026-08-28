@@ -1,0 +1,282 @@
+{
+  "schema_version": "lockbox36-pbc-v2-reference-geometry-qa",
+  "status": "PASS",
+  "scientific_temporal_endpoints_computed": false,
+  "references_verified": 8,
+  "expected_references": 8,
+  "failure_ids": [],
+  "rows": [
+    {
+      "candidate_id": "11WX_1",
+      "status": "VALID",
+      "match_verdict": "MODEL-OK",
+      "rmsf_spread": {
+        "model_raw": 2.8911203319721452,
+        "ref_min": 2.042768854174133,
+        "ref_max": 3.1047303109788835,
+        "dev": 0.21158049959709135,
+        "match_verdict": "MODEL-OK",
+        "guardrail": "PASS"
+      },
+      "clash_pair_rate": {
+        "model_raw": 4.7406408852191984e-05,
+        "ref_min": 4.7406408852191984e-05,
+        "ref_max": 6.0469650831096617e-05,
+        "dev": 0.0,
+        "guardrail": "PASS"
+      },
+      "ca_bad_bond": {
+        "model_raw": 0.0,
+        "ref_min": 0.0,
+        "ref_max": 0.0,
+        "dev": 0.0,
+        "guardrail": "PASS"
+      },
+      "drift_ratio": {
+        "model_raw": 1.0889642203281789,
+        "ref_min": 1.0064149448418307,
+        "ref_max": 1.4855235992128393,
+        "dev": 0.10467003446610401,
+        "guardrail": "PASS"
+      }
+    },
+    {
+      "candidate_id": "26BH_1",
+      "status": "VALID",
+      "match_verdict": "MODEL-OK",
+      "rmsf_spread": {
+        "model_raw": 1.4594971171110964,
+        "ref_min": 1.4594971171110964,
+        "ref_max": 2.2323217768515993,
+        "dev": 0.3669292362615626,
+        "match_verdict": "MODEL-OK",
+        "guardrail": "PASS"
+      },
+      "clash_pair_rate": {
+        "model_raw": 1.2036156614469868e-05,
+        "ref_min": 7.567643380355306e-06,
+        "ref_max": 1.210822940856849e-05,
+        "dev": 0.0,
+        "guardrail": "PASS"
+      },
+      "ca_bad_bond": {
+        "model_raw": 0.0,
+        "ref_min": 0.0,
+        "ref_max": 0.0,
+        "dev": 0.0,
+        "guardrail": "PASS"
+      },
+      "drift_ratio": {
+        "model_raw": 1.0690711015450358,
+        "ref_min": 1.0690711015450358,
+        "ref_max": 1.4528255045838987,
+        "dev": 0.1320592216931673,
+        "guardrail": "PASS"
+      }
+    },
+    {
+      "candidate_id": "9HQW_1",
+      "status": "VALID",
+      "match_verdict": "MODEL-OK",
+      "rmsf_spread": {
+        "model_raw": 0.8694491604167315,
+        "ref_min": 0.740010471379145,
+        "ref_max": 0.8694491604167315,
+        "dev": 0.05511013957922872,
+        "match_verdict": "MODEL-OK",
+        "guardrail": "PASS"
+      },
+      "clash_pair_rate": {
+        "model_raw": 9.97053628632576e-05,
+        "ref_min": 8.935648033392394e-05,
+        "ref_max": 0.00010721664857003203,
+        "dev": 0.0,
+        "guardrail": "PASS"
+      },
+      "ca_bad_bond": {
+        "model_raw": 0.0,
+        "ref_min": 0.0,
+        "ref_max": 0.0,
+        "dev": 0.0,
+        "guardrail": "PASS"
+      },
+      "drift_ratio": {
+        "model_raw": 1.069213785781429,
+        "ref_min": 0.8274740953474046,
+        "ref_max": 1.069213785781429,
+        "dev": 0.08423550863951379,
+        "guardrail": "PASS"
+      }
+    },
+    {
+      "candidate_id": "9KVU_1",
+      "status": "VALID",
+      "match_verdict": "MODEL-OK",
+      "rmsf_spread": {
+        "model_raw": 1.6680099533683888,
+        "ref_min": 1.6407732958693317,
+        "ref_max": 1.6680099533683888,
+        "dev": 0.016159102177419893,
+        "match_verdict": "MODEL-OK",
+        "guardrail": "PASS"
+      },
+      "clash_pair_rate": {
+        "model_raw": 0.00021096915506853395,
+        "ref_min": 0.00018304676689769858,
+        "ref_max": 0.00021096915506853395,
+        "dev": 0.0,
+        "guardrail": "PASS"
+      },
+      "ca_bad_bond": {
+        "model_raw": 0.00271771239513175,
+        "ref_min": 0.0024706476319379545,
+        "ref_max": 0.0028143899111641047,
+        "dev": 0.0,
+        "guardrail": "PASS"
+      },
+      "drift_ratio": {
+        "model_raw": 1.383635312193127,
+        "ref_min": 1.256914342812903,
+        "ref_max": 1.383635312193127,
+        "dev": 0.050872369928035344,
+        "guardrail": "PASS"
+      }
+    },
+    {
+      "candidate_id": "9LOK_1",
+      "status": "VALID",
+      "match_verdict": "MODEL-OK",
+      "rmsf_spread": {
+        "model_raw": 1.3696228313018566,
+        "ref_min": 1.3696228313018566,
+        "ref_max": 1.8929428997400177,
+        "dev": 0.2456058326241095,
+        "match_verdict": "MODEL-OK",
+        "guardrail": "PASS"
+      },
+      "clash_pair_rate": {
+        "model_raw": 1.25013006867994e-05,
+        "ref_min": 1.25013006867994e-05,
+        "ref_max": 1.9438296950258673e-05,
+        "dev": 0.0,
+        "guardrail": "PASS"
+      },
+      "ca_bad_bond": {
+        "model_raw": 0.0,
+        "ref_min": 0.0,
+        "ref_max": 0.0,
+        "dev": 0.0,
+        "guardrail": "PASS"
+      },
+      "drift_ratio": {
+        "model_raw": 0.970200128857946,
+        "ref_min": 0.8598790922365953,
+        "ref_max": 1.1973719171512305,
+        "dev": 0.03895025055731138,
+        "guardrail": "PASS"
+      }
+    },
+    {
+      "candidate_id": "9RWW_1",
+      "status": "VALID",
+      "match_verdict": "MODEL-OK",
+      "rmsf_spread": {
+        "model_raw": 1.379692833001866,
+        "ref_min": 1.3550789341058882,
+        "ref_max": 1.4890834717839643,
+        "dev": 0.028258913295373445,
+        "match_verdict": "MODEL-OK",
+        "guardrail": "PASS"
+      },
+      "clash_pair_rate": {
+        "model_raw": 0.00010708497895050664,
+        "ref_min": 0.0001031759642947298,
+        "ref_max": 0.000113691764284214,
+        "dev": 0.0,
+        "guardrail": "PASS"
+      },
+      "ca_bad_bond": {
+        "model_raw": 0.0,
+        "ref_min": 0.0,
+        "ref_max": 0.0,
+        "dev": 0.0,
+        "guardrail": "PASS"
+      },
+      "drift_ratio": {
+        "model_raw": 0.8746828299529171,
+        "ref_min": 0.7405807753721527,
+        "ref_max": 0.9068118773701236,
+        "dev": 0.03399100238785269,
+        "guardrail": "PASS"
+      }
+    },
+    {
+      "candidate_id": "9V62_1",
+      "status": "VALID",
+      "match_verdict": "MODEL-OK",
+      "rmsf_spread": {
+        "model_raw": 0.7747230652049026,
+        "ref_min": 0.7747230652049026,
+        "ref_max": 0.8974991666622968,
+        "dev": 0.05455458171368688,
+        "match_verdict": "MODEL-OK",
+        "guardrail": "PASS"
+      },
+      "clash_pair_rate": {
+        "model_raw": 3.693095552692267e-05,
+        "ref_min": 2.7231916701670248e-05,
+        "ref_max": 4.7562594239218585e-05,
+        "dev": 0.0,
+        "guardrail": "PASS"
+      },
+      "ca_bad_bond": {
+        "model_raw": 0.0,
+        "ref_min": 0.0,
+        "ref_max": 0.0,
+        "dev": 0.0,
+        "guardrail": "PASS"
+      },
+      "drift_ratio": {
+        "model_raw": 0.8284935122613823,
+        "ref_min": 0.8284935122613823,
+        "ref_max": 0.9882662851233265,
+        "dev": 0.06029913485699345,
+        "guardrail": "PASS"
+      }
+    },
+    {
+      "candidate_id": "9VKD_1",
+      "status": "VALID",
+      "match_verdict": "MODEL-OK",
+      "rmsf_spread": {
+        "model_raw": 1.0653534132911404,
+        "ref_min": 0.9230224038604811,
+        "ref_max": 1.0653534132911404,
+        "dev": 0.06960641837156345,
+        "match_verdict": "MODEL-OK",
+        "guardrail": "PASS"
+      },
+      "clash_pair_rate": {
+        "model_raw": 5.036979826895793e-06,
+        "ref_min": 5.036979826895793e-06,
+        "ref_max": 5.3168120395011155e-06,
+        "dev": 0.0,
+        "guardrail": "PASS"
+      },
+      "ca_bad_bond": {
+        "model_raw": 0.0,
+        "ref_min": 0.0,
+        "ref_max": 0.0,
+        "dev": 0.0,
+        "guardrail": "PASS"
+      },
+      "drift_ratio": {
+        "model_raw": 0.9083697184501598,
+        "ref_min": 0.7988772773956836,
+        "ref_max": 0.9083697184501598,
+        "dev": 0.06300731668978454,
+        "guardrail": "PASS"
+      }
+    }
+  ]
+}

@@ -1,0 +1,718 @@
+{
+  "schema_version": "lockbox36-pbc-v2-failure-mode-audit",
+  "status": "PASS",
+  "purpose": "post-result mechanism decomposition; no score or threshold was changed",
+  "source_hashes": {
+    "broad_completion": "6693655ffe4540429cfd8344e32046bd43809e23241e6218ff32956cee737715",
+    "deep_completion": "71e916f608c20d2d9c11f4b95b72d80565f7a28e19adcad840116b2d4d2cd3d4",
+    "broad_scoring_freeze": "9e9d999e2281f1e5620122ba7af578105e754327fa43fa6caafc42d9b6620c02",
+    "deep_scoring_freeze": "9e9d999e2281f1e5620122ba7af578105e754327fa43fa6caafc42d9b6620c02"
+  },
+  "broad": {
+    "confrover": {
+      "n_proteins": 36,
+      "category_counts": {
+        "l4_valid_temporal_fail": 9,
+        "post_gate_pass": 4,
+        "temporal_and_l4_fail": 16,
+        "temporal_pass_l4_blocked": 7
+      },
+      "temporal_majority_pass_fraction": 0.3055555555555556,
+      "l4_valid_fraction": 0.3611111111111111,
+      "post_gate_pass_fraction": 0.1111111111111111,
+      "per_protein": {
+        "11GZ_1": {
+          "category": "post_gate_pass",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.5,
+          "n_informative_temporal_metrics": 6,
+          "l4_valid": true
+        },
+        "11WX_1": {
+          "category": "temporal_and_l4_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.4,
+          "n_informative_temporal_metrics": 5,
+          "l4_valid": false
+        },
+        "12TD_1": {
+          "category": "post_gate_pass",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.5,
+          "n_informative_temporal_metrics": 6,
+          "l4_valid": true
+        },
+        "21NH_1": {
+          "category": "temporal_pass_l4_blocked",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.8333333333333334,
+          "n_informative_temporal_metrics": 6,
+          "l4_valid": false
+        },
+        "22GU_1": {
+          "category": "temporal_pass_l4_blocked",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.5714285714285714,
+          "n_informative_temporal_metrics": 7,
+          "l4_valid": false
+        },
+        "22OC_1": {
+          "category": "temporal_pass_l4_blocked",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.5,
+          "n_informative_temporal_metrics": 4,
+          "l4_valid": false
+        },
+        "26BH_1": {
+          "category": "temporal_and_l4_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.16666666666666666,
+          "n_informative_temporal_metrics": 6,
+          "l4_valid": false
+        },
+        "26JK_1": {
+          "category": "temporal_and_l4_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.16666666666666666,
+          "n_informative_temporal_metrics": 6,
+          "l4_valid": false
+        },
+        "27AH_1": {
+          "category": "temporal_pass_l4_blocked",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.6,
+          "n_informative_temporal_metrics": 5,
+          "l4_valid": false
+        },
+        "28VP_1": {
+          "category": "temporal_and_l4_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.16666666666666666,
+          "n_informative_temporal_metrics": 6,
+          "l4_valid": false
+        },
+        "29MW_1": {
+          "category": "temporal_pass_l4_blocked",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.5,
+          "n_informative_temporal_metrics": 4,
+          "l4_valid": false
+        },
+        "32QT_1": {
+          "category": "post_gate_pass",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.5,
+          "n_informative_temporal_metrics": 6,
+          "l4_valid": true
+        },
+        "9DGX_1": {
+          "category": "l4_valid_temporal_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.16666666666666666,
+          "n_informative_temporal_metrics": 6,
+          "l4_valid": true
+        },
+        "9EC1_1": {
+          "category": "l4_valid_temporal_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.2,
+          "n_informative_temporal_metrics": 5,
+          "l4_valid": true
+        },
+        "9HQW_1": {
+          "category": "l4_valid_temporal_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.2,
+          "n_informative_temporal_metrics": 5,
+          "l4_valid": true
+        },
+        "9KVU_1": {
+          "category": "temporal_and_l4_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.0,
+          "n_informative_temporal_metrics": 5,
+          "l4_valid": false
+        },
+        "9L8B_1": {
+          "category": "temporal_and_l4_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.0,
+          "n_informative_temporal_metrics": 3,
+          "l4_valid": false
+        },
+        "9LOK_1": {
+          "category": "temporal_and_l4_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.2,
+          "n_informative_temporal_metrics": 5,
+          "l4_valid": false
+        },
+        "9N2X_1": {
+          "category": "temporal_and_l4_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.4,
+          "n_informative_temporal_metrics": 5,
+          "l4_valid": false
+        },
+        "9N2Y_1": {
+          "category": "l4_valid_temporal_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.4,
+          "n_informative_temporal_metrics": 5,
+          "l4_valid": true
+        },
+        "9N30_1": {
+          "category": "temporal_pass_l4_blocked",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.6666666666666666,
+          "n_informative_temporal_metrics": 6,
+          "l4_valid": false
+        },
+        "9NDL_1": {
+          "category": "temporal_and_l4_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.2,
+          "n_informative_temporal_metrics": 5,
+          "l4_valid": false
+        },
+        "9PIR_1": {
+          "category": "temporal_and_l4_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.0,
+          "n_informative_temporal_metrics": 4,
+          "l4_valid": false
+        },
+        "9RAA_1": {
+          "category": "l4_valid_temporal_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.2857142857142857,
+          "n_informative_temporal_metrics": 7,
+          "l4_valid": true
+        },
+        "9RHP_1": {
+          "category": "temporal_and_l4_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.4,
+          "n_informative_temporal_metrics": 5,
+          "l4_valid": false
+        },
+        "9RWW_1": {
+          "category": "l4_valid_temporal_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.2,
+          "n_informative_temporal_metrics": 5,
+          "l4_valid": true
+        },
+        "9UM6_1": {
+          "category": "temporal_and_l4_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.0,
+          "n_informative_temporal_metrics": 5,
+          "l4_valid": false
+        },
+        "9UVL_1": {
+          "category": "temporal_pass_l4_blocked",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.5,
+          "n_informative_temporal_metrics": 6,
+          "l4_valid": false
+        },
+        "9V62_1": {
+          "category": "post_gate_pass",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.6666666666666666,
+          "n_informative_temporal_metrics": 6,
+          "l4_valid": true
+        },
+        "9V77_1": {
+          "category": "temporal_and_l4_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.2,
+          "n_informative_temporal_metrics": 5,
+          "l4_valid": false
+        },
+        "9VAI_1": {
+          "category": "l4_valid_temporal_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.2,
+          "n_informative_temporal_metrics": 5,
+          "l4_valid": true
+        },
+        "9VKD_1": {
+          "category": "l4_valid_temporal_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.3333333333333333,
+          "n_informative_temporal_metrics": 6,
+          "l4_valid": true
+        },
+        "9VKM_1": {
+          "category": "temporal_and_l4_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.16666666666666666,
+          "n_informative_temporal_metrics": 6,
+          "l4_valid": false
+        },
+        "9W18_1": {
+          "category": "l4_valid_temporal_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.3333333333333333,
+          "n_informative_temporal_metrics": 6,
+          "l4_valid": true
+        },
+        "9WGQ_1": {
+          "category": "temporal_and_l4_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.0,
+          "n_informative_temporal_metrics": 4,
+          "l4_valid": false
+        },
+        "9XHN_1": {
+          "category": "temporal_and_l4_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.25,
+          "n_informative_temporal_metrics": 4,
+          "l4_valid": false
+        }
+      }
+    },
+    "mdgen": {
+      "n_proteins": 36,
+      "category_counts": {
+        "l4_valid_temporal_fail": 4,
+        "post_gate_pass": 21,
+        "temporal_and_l4_fail": 4,
+        "temporal_pass_l4_blocked": 7
+      },
+      "temporal_majority_pass_fraction": 0.7777777777777778,
+      "l4_valid_fraction": 0.6944444444444444,
+      "post_gate_pass_fraction": 0.5833333333333334,
+      "per_protein": {
+        "11GZ_1": {
+          "category": "post_gate_pass",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.5,
+          "n_informative_temporal_metrics": 6,
+          "l4_valid": true
+        },
+        "11WX_1": {
+          "category": "temporal_pass_l4_blocked",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.6,
+          "n_informative_temporal_metrics": 5,
+          "l4_valid": false
+        },
+        "12TD_1": {
+          "category": "l4_valid_temporal_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.3333333333333333,
+          "n_informative_temporal_metrics": 6,
+          "l4_valid": true
+        },
+        "21NH_1": {
+          "category": "temporal_pass_l4_blocked",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.5714285714285714,
+          "n_informative_temporal_metrics": 7,
+          "l4_valid": false
+        },
+        "22GU_1": {
+          "category": "temporal_and_l4_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.42857142857142855,
+          "n_informative_temporal_metrics": 7,
+          "l4_valid": false
+        },
+        "22OC_1": {
+          "category": "post_gate_pass",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.8,
+          "n_informative_temporal_metrics": 5,
+          "l4_valid": true
+        },
+        "26BH_1": {
+          "category": "post_gate_pass",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.6666666666666666,
+          "n_informative_temporal_metrics": 6,
+          "l4_valid": true
+        },
+        "26JK_1": {
+          "category": "post_gate_pass",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.5,
+          "n_informative_temporal_metrics": 6,
+          "l4_valid": true
+        },
+        "27AH_1": {
+          "category": "l4_valid_temporal_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.4,
+          "n_informative_temporal_metrics": 5,
+          "l4_valid": true
+        },
+        "28VP_1": {
+          "category": "temporal_pass_l4_blocked",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.5,
+          "n_informative_temporal_metrics": 6,
+          "l4_valid": false
+        },
+        "29MW_1": {
+          "category": "temporal_pass_l4_blocked",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.6,
+          "n_informative_temporal_metrics": 5,
+          "l4_valid": false
+        },
+        "32QT_1": {
+          "category": "temporal_and_l4_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.3333333333333333,
+          "n_informative_temporal_metrics": 6,
+          "l4_valid": false
+        },
+        "9DGX_1": {
+          "category": "temporal_and_l4_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.3333333333333333,
+          "n_informative_temporal_metrics": 6,
+          "l4_valid": false
+        },
+        "9EC1_1": {
+          "category": "post_gate_pass",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.8,
+          "n_informative_temporal_metrics": 5,
+          "l4_valid": true
+        },
+        "9HQW_1": {
+          "category": "temporal_pass_l4_blocked",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.6,
+          "n_informative_temporal_metrics": 5,
+          "l4_valid": false
+        },
+        "9KVU_1": {
+          "category": "temporal_and_l4_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.4,
+          "n_informative_temporal_metrics": 5,
+          "l4_valid": false
+        },
+        "9L8B_1": {
+          "category": "post_gate_pass",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.6666666666666666,
+          "n_informative_temporal_metrics": 3,
+          "l4_valid": true
+        },
+        "9LOK_1": {
+          "category": "post_gate_pass",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.8,
+          "n_informative_temporal_metrics": 5,
+          "l4_valid": true
+        },
+        "9N2X_1": {
+          "category": "temporal_pass_l4_blocked",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.8,
+          "n_informative_temporal_metrics": 5,
+          "l4_valid": false
+        },
+        "9N2Y_1": {
+          "category": "post_gate_pass",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.6666666666666666,
+          "n_informative_temporal_metrics": 6,
+          "l4_valid": true
+        },
+        "9N30_1": {
+          "category": "post_gate_pass",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.6666666666666666,
+          "n_informative_temporal_metrics": 6,
+          "l4_valid": true
+        },
+        "9NDL_1": {
+          "category": "post_gate_pass",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.6,
+          "n_informative_temporal_metrics": 5,
+          "l4_valid": true
+        },
+        "9PIR_1": {
+          "category": "post_gate_pass",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.6,
+          "n_informative_temporal_metrics": 5,
+          "l4_valid": true
+        },
+        "9RAA_1": {
+          "category": "l4_valid_temporal_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.42857142857142855,
+          "n_informative_temporal_metrics": 7,
+          "l4_valid": true
+        },
+        "9RHP_1": {
+          "category": "post_gate_pass",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.6,
+          "n_informative_temporal_metrics": 5,
+          "l4_valid": true
+        },
+        "9RWW_1": {
+          "category": "post_gate_pass",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.8,
+          "n_informative_temporal_metrics": 5,
+          "l4_valid": true
+        },
+        "9UM6_1": {
+          "category": "post_gate_pass",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.8,
+          "n_informative_temporal_metrics": 5,
+          "l4_valid": true
+        },
+        "9UVL_1": {
+          "category": "post_gate_pass",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.6666666666666666,
+          "n_informative_temporal_metrics": 6,
+          "l4_valid": true
+        },
+        "9V62_1": {
+          "category": "post_gate_pass",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.5,
+          "n_informative_temporal_metrics": 6,
+          "l4_valid": true
+        },
+        "9V77_1": {
+          "category": "post_gate_pass",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.6,
+          "n_informative_temporal_metrics": 5,
+          "l4_valid": true
+        },
+        "9VAI_1": {
+          "category": "post_gate_pass",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.6,
+          "n_informative_temporal_metrics": 5,
+          "l4_valid": true
+        },
+        "9VKD_1": {
+          "category": "post_gate_pass",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.5,
+          "n_informative_temporal_metrics": 6,
+          "l4_valid": true
+        },
+        "9VKM_1": {
+          "category": "post_gate_pass",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.5,
+          "n_informative_temporal_metrics": 6,
+          "l4_valid": true
+        },
+        "9W18_1": {
+          "category": "l4_valid_temporal_fail",
+          "temporal_pass": false,
+          "temporal_pass_fraction": 0.3333333333333333,
+          "n_informative_temporal_metrics": 6,
+          "l4_valid": true
+        },
+        "9WGQ_1": {
+          "category": "temporal_pass_l4_blocked",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.6,
+          "n_informative_temporal_metrics": 5,
+          "l4_valid": false
+        },
+        "9XHN_1": {
+          "category": "post_gate_pass",
+          "temporal_pass": true,
+          "temporal_pass_fraction": 0.75,
+          "n_informative_temporal_metrics": 4,
+          "l4_valid": true
+        }
+      }
+    }
+  },
+  "deep": {
+    "confrover": {
+      "n_proteins": 8,
+      "n_windows": 80,
+      "window_category_counts": {
+        "l4_valid_temporal_fail": 14,
+        "post_gate_pass": 6,
+        "temporal_and_l4_fail": 52,
+        "temporal_pass_l4_blocked": 8
+      },
+      "mean_temporal_majority_pass": 0.175,
+      "native_rollout_l4_valid_fraction": 0.25,
+      "mean_post_gate_pass": 0.075,
+      "per_protein": {
+        "11WX_1": {
+          "window_category_counts": {
+            "temporal_and_l4_fail": 8,
+            "temporal_pass_l4_blocked": 2
+          },
+          "mean_temporal_majority_pass": 0.2,
+          "mean_post_gate_pass": 0.0,
+          "native_rollout_l4_valid": false
+        },
+        "26BH_1": {
+          "window_category_counts": {
+            "temporal_and_l4_fail": 10
+          },
+          "mean_temporal_majority_pass": 0.0,
+          "mean_post_gate_pass": 0.0,
+          "native_rollout_l4_valid": false
+        },
+        "9HQW_1": {
+          "window_category_counts": {
+            "l4_valid_temporal_fail": 9,
+            "post_gate_pass": 1
+          },
+          "mean_temporal_majority_pass": 0.1,
+          "mean_post_gate_pass": 0.1,
+          "native_rollout_l4_valid": true
+        },
+        "9KVU_1": {
+          "window_category_counts": {
+            "temporal_and_l4_fail": 10
+          },
+          "mean_temporal_majority_pass": 0.0,
+          "mean_post_gate_pass": 0.0,
+          "native_rollout_l4_valid": false
+        },
+        "9LOK_1": {
+          "window_category_counts": {
+            "temporal_and_l4_fail": 9,
+            "temporal_pass_l4_blocked": 1
+          },
+          "mean_temporal_majority_pass": 0.1,
+          "mean_post_gate_pass": 0.0,
+          "native_rollout_l4_valid": false
+        },
+        "9RWW_1": {
+          "window_category_counts": {
+            "temporal_and_l4_fail": 10
+          },
+          "mean_temporal_majority_pass": 0.0,
+          "mean_post_gate_pass": 0.0,
+          "native_rollout_l4_valid": false
+        },
+        "9V62_1": {
+          "window_category_counts": {
+            "temporal_and_l4_fail": 5,
+            "temporal_pass_l4_blocked": 5
+          },
+          "mean_temporal_majority_pass": 0.5,
+          "mean_post_gate_pass": 0.0,
+          "native_rollout_l4_valid": false
+        },
+        "9VKD_1": {
+          "window_category_counts": {
+            "l4_valid_temporal_fail": 5,
+            "post_gate_pass": 5
+          },
+          "mean_temporal_majority_pass": 0.5,
+          "mean_post_gate_pass": 0.5,
+          "native_rollout_l4_valid": true
+        }
+      }
+    },
+    "mdgen": {
+      "n_proteins": 8,
+      "n_windows": 80,
+      "window_category_counts": {
+        "l4_valid_temporal_fail": 13,
+        "post_gate_pass": 37,
+        "temporal_and_l4_fail": 8,
+        "temporal_pass_l4_blocked": 22
+      },
+      "mean_temporal_majority_pass": 0.7375,
+      "native_rollout_l4_valid_fraction": 0.625,
+      "mean_post_gate_pass": 0.4625,
+      "per_protein": {
+        "11WX_1": {
+          "window_category_counts": {
+            "temporal_pass_l4_blocked": 10
+          },
+          "mean_temporal_majority_pass": 1.0,
+          "mean_post_gate_pass": 0.0,
+          "native_rollout_l4_valid": false
+        },
+        "26BH_1": {
+          "window_category_counts": {
+            "l4_valid_temporal_fail": 1,
+            "post_gate_pass": 9
+          },
+          "mean_temporal_majority_pass": 0.9,
+          "mean_post_gate_pass": 0.9,
+          "native_rollout_l4_valid": true
+        },
+        "9HQW_1": {
+          "window_category_counts": {
+            "temporal_and_l4_fail": 3,
+            "temporal_pass_l4_blocked": 7
+          },
+          "mean_temporal_majority_pass": 0.7,
+          "mean_post_gate_pass": 0.0,
+          "native_rollout_l4_valid": false
+        },
+        "9KVU_1": {
+          "window_category_counts": {
+            "temporal_and_l4_fail": 5,
+            "temporal_pass_l4_blocked": 5
+          },
+          "mean_temporal_majority_pass": 0.5,
+          "mean_post_gate_pass": 0.0,
+          "native_rollout_l4_valid": false
+        },
+        "9LOK_1": {
+          "window_category_counts": {
+            "l4_valid_temporal_fail": 3,
+            "post_gate_pass": 7
+          },
+          "mean_temporal_majority_pass": 0.7,
+          "mean_post_gate_pass": 0.7,
+          "native_rollout_l4_valid": true
+        },
+        "9RWW_1": {
+          "window_category_counts": {
+            "l4_valid_temporal_fail": 2,
+            "post_gate_pass": 8
+          },
+          "mean_temporal_majority_pass": 0.8,
+          "mean_post_gate_pass": 0.8,
+          "native_rollout_l4_valid": true
+        },
+        "9V62_1": {
+          "window_category_counts": {
+            "l4_valid_temporal_fail": 4,
+            "post_gate_pass": 6
+          },
+          "mean_temporal_majority_pass": 0.6,
+          "mean_post_gate_pass": 0.6,
+          "native_rollout_l4_valid": true
+        },
+        "9VKD_1": {
+          "window_category_counts": {
+            "l4_valid_temporal_fail": 3,
+            "post_gate_pass": 7
+          },
+          "mean_temporal_majority_pass": 0.7,
+          "mean_post_gate_pass": 0.7,
+          "native_rollout_l4_valid": true
+        }
+      }
+    }
+  },
+  "claim_boundary": "This audit attributes observed pass/fail outcomes to temporal-majority and native-rollout L4 components. It does not establish causal model mechanisms or general superiority outside Lockbox-36."
+}

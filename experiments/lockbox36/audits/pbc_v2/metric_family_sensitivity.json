@@ -1,0 +1,615 @@
+{
+  "schema_version": "lockbox36-pbc-v2-metric-family-sensitivity-v1",
+  "status": "PASS",
+  "analysis_type": "post hoc family definition for a pre-freeze sensitivity question",
+  "frozen_scoring_protocol_changed": false,
+  "family_definitions": {
+    "timescale": [
+      "timescale_logcorr",
+      "timescale_logw1"
+    ],
+    "autocorrelation": [
+      "tacf_w1"
+    ],
+    "transition_mfpt": [
+      "transition_matrix_l1",
+      "mfpt_logw1"
+    ],
+    "directional_vamp": [
+      "dir_predict_r2_absdiff",
+      "vamp2_reldiff"
+    ]
+  },
+  "rules": [
+    "remove complete prespecified families only",
+    "do not search metric combinations",
+    "recompute temporal majority and reportability after removal",
+    "retain native-rollout Layer-4 status"
+  ],
+  "results": {
+    "all_temporal_metrics": {
+      "included_metrics": [
+        "timescale_logcorr",
+        "timescale_logw1",
+        "tacf_w1",
+        "transition_matrix_l1",
+        "mfpt_logw1",
+        "dir_predict_r2_absdiff",
+        "vamp2_reldiff"
+      ],
+      "broad": {
+        "n_common_proteins": 36,
+        "candidate_ids": [
+          "11GZ_1",
+          "11WX_1",
+          "12TD_1",
+          "21NH_1",
+          "22GU_1",
+          "22OC_1",
+          "26BH_1",
+          "26JK_1",
+          "27AH_1",
+          "28VP_1",
+          "29MW_1",
+          "32QT_1",
+          "9DGX_1",
+          "9EC1_1",
+          "9HQW_1",
+          "9KVU_1",
+          "9L8B_1",
+          "9LOK_1",
+          "9N2X_1",
+          "9N2Y_1",
+          "9N30_1",
+          "9NDL_1",
+          "9PIR_1",
+          "9RAA_1",
+          "9RHP_1",
+          "9RWW_1",
+          "9UM6_1",
+          "9UVL_1",
+          "9V62_1",
+          "9V77_1",
+          "9VAI_1",
+          "9VKD_1",
+          "9VKM_1",
+          "9W18_1",
+          "9WGQ_1",
+          "9XHN_1"
+        ],
+        "reference_pass": 1.0,
+        "iid_floor_mean": 0.0,
+        "reference_minus_floor": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "median_reference_informative_metrics": 6.0,
+        "primary_contract_resolved": true,
+        "confrover_pass": 0.1111111111111111,
+        "mdgen_pass": 0.5833333333333334,
+        "confrover_minus_mdgen": {
+          "point": -0.47222222222222227,
+          "ci95": [
+            -0.6666666666666666,
+            -0.2777777777777778
+          ]
+        },
+        "bootstrap": {
+          "draws": 2000,
+          "seed": 0,
+          "protein_resampling": "paired",
+          "floor_seed_resampling": "crossed independently within each draw"
+        }
+      },
+      "deep": {
+        "n_common_proteins": 8,
+        "candidate_ids": [
+          "11WX_1",
+          "26BH_1",
+          "9HQW_1",
+          "9KVU_1",
+          "9LOK_1",
+          "9RWW_1",
+          "9V62_1",
+          "9VKD_1"
+        ],
+        "reference_pass": 0.9624999999999999,
+        "iid_floor_mean": 0.0,
+        "reference_minus_floor": {
+          "point": 0.9624999999999999,
+          "ci95": [
+            0.925,
+            0.9875
+          ]
+        },
+        "median_reference_informative_metrics": 5.0,
+        "primary_contract_resolved": true,
+        "confrover_pass": 0.075,
+        "mdgen_pass": 0.46249999999999997,
+        "confrover_minus_mdgen": {
+          "point": -0.38749999999999996,
+          "ci95": [
+            -0.6499999999999999,
+            -0.12499999999999999
+          ]
+        },
+        "bootstrap": {
+          "draws": 2000,
+          "seed": 0,
+          "protein_resampling": "paired",
+          "floor_seed_resampling": "crossed independently within each draw"
+        }
+      }
+    },
+    "leave_out_timescale": {
+      "included_metrics": [
+        "tacf_w1",
+        "transition_matrix_l1",
+        "mfpt_logw1",
+        "dir_predict_r2_absdiff",
+        "vamp2_reldiff"
+      ],
+      "broad": {
+        "n_common_proteins": 36,
+        "candidate_ids": [
+          "11GZ_1",
+          "11WX_1",
+          "12TD_1",
+          "21NH_1",
+          "22GU_1",
+          "22OC_1",
+          "26BH_1",
+          "26JK_1",
+          "27AH_1",
+          "28VP_1",
+          "29MW_1",
+          "32QT_1",
+          "9DGX_1",
+          "9EC1_1",
+          "9HQW_1",
+          "9KVU_1",
+          "9L8B_1",
+          "9LOK_1",
+          "9N2X_1",
+          "9N2Y_1",
+          "9N30_1",
+          "9NDL_1",
+          "9PIR_1",
+          "9RAA_1",
+          "9RHP_1",
+          "9RWW_1",
+          "9UM6_1",
+          "9UVL_1",
+          "9V62_1",
+          "9V77_1",
+          "9VAI_1",
+          "9VKD_1",
+          "9VKM_1",
+          "9W18_1",
+          "9WGQ_1",
+          "9XHN_1"
+        ],
+        "reference_pass": 0.9722222222222222,
+        "iid_floor_mean": 0.0,
+        "reference_minus_floor": {
+          "point": 0.9722222222222222,
+          "ci95": [
+            0.9166666666666666,
+            1.0
+          ]
+        },
+        "median_reference_informative_metrics": 4.0,
+        "primary_contract_resolved": true,
+        "confrover_pass": 0.05555555555555555,
+        "mdgen_pass": 0.4722222222222222,
+        "confrover_minus_mdgen": {
+          "point": -0.41666666666666663,
+          "ci95": [
+            -0.6111111111111112,
+            -0.2222222222222222
+          ]
+        },
+        "bootstrap": {
+          "draws": 2000,
+          "seed": 0,
+          "protein_resampling": "paired",
+          "floor_seed_resampling": "crossed independently within each draw"
+        }
+      },
+      "deep": {
+        "n_common_proteins": 8,
+        "candidate_ids": [
+          "11WX_1",
+          "26BH_1",
+          "9HQW_1",
+          "9KVU_1",
+          "9LOK_1",
+          "9RWW_1",
+          "9V62_1",
+          "9VKD_1"
+        ],
+        "reference_pass": 0.9624999999999999,
+        "iid_floor_mean": 0.0,
+        "reference_minus_floor": {
+          "point": 0.9624999999999999,
+          "ci95": [
+            0.925,
+            1.0
+          ]
+        },
+        "median_reference_informative_metrics": 4.0,
+        "primary_contract_resolved": true,
+        "confrover_pass": 0.0625,
+        "mdgen_pass": 0.35,
+        "confrover_minus_mdgen": {
+          "point": -0.2875,
+          "ci95": [
+            -0.5125,
+            -0.07499999999999998
+          ]
+        },
+        "bootstrap": {
+          "draws": 2000,
+          "seed": 0,
+          "protein_resampling": "paired",
+          "floor_seed_resampling": "crossed independently within each draw"
+        }
+      }
+    },
+    "leave_out_autocorrelation": {
+      "included_metrics": [
+        "timescale_logcorr",
+        "timescale_logw1",
+        "transition_matrix_l1",
+        "mfpt_logw1",
+        "dir_predict_r2_absdiff",
+        "vamp2_reldiff"
+      ],
+      "broad": {
+        "n_common_proteins": 36,
+        "candidate_ids": [
+          "11GZ_1",
+          "11WX_1",
+          "12TD_1",
+          "21NH_1",
+          "22GU_1",
+          "22OC_1",
+          "26BH_1",
+          "26JK_1",
+          "27AH_1",
+          "28VP_1",
+          "29MW_1",
+          "32QT_1",
+          "9DGX_1",
+          "9EC1_1",
+          "9HQW_1",
+          "9KVU_1",
+          "9L8B_1",
+          "9LOK_1",
+          "9N2X_1",
+          "9N2Y_1",
+          "9N30_1",
+          "9NDL_1",
+          "9PIR_1",
+          "9RAA_1",
+          "9RHP_1",
+          "9RWW_1",
+          "9UM6_1",
+          "9UVL_1",
+          "9V62_1",
+          "9V77_1",
+          "9VAI_1",
+          "9VKD_1",
+          "9VKM_1",
+          "9W18_1",
+          "9WGQ_1",
+          "9XHN_1"
+        ],
+        "reference_pass": 1.0,
+        "iid_floor_mean": 0.005555555555555556,
+        "reference_minus_floor": {
+          "point": 0.9944444444444445,
+          "ci95": [
+            0.9805555555555555,
+            1.0
+          ]
+        },
+        "median_reference_informative_metrics": 5.0,
+        "primary_contract_resolved": true,
+        "confrover_pass": 0.1111111111111111,
+        "mdgen_pass": 0.6111111111111112,
+        "confrover_minus_mdgen": {
+          "point": -0.5,
+          "ci95": [
+            -0.6944444444444444,
+            -0.3055555555555556
+          ]
+        },
+        "bootstrap": {
+          "draws": 2000,
+          "seed": 0,
+          "protein_resampling": "paired",
+          "floor_seed_resampling": "crossed independently within each draw"
+        }
+      },
+      "deep": {
+        "n_common_proteins": 8,
+        "candidate_ids": [
+          "11WX_1",
+          "26BH_1",
+          "9HQW_1",
+          "9KVU_1",
+          "9LOK_1",
+          "9RWW_1",
+          "9V62_1",
+          "9VKD_1"
+        ],
+        "reference_pass": 0.95,
+        "iid_floor_mean": 0.0,
+        "reference_minus_floor": {
+          "point": 0.95,
+          "ci95": [
+            0.9,
+            0.9875
+          ]
+        },
+        "median_reference_informative_metrics": 4.75,
+        "primary_contract_resolved": true,
+        "confrover_pass": 0.1,
+        "mdgen_pass": 0.525,
+        "confrover_minus_mdgen": {
+          "point": -0.42500000000000004,
+          "ci95": [
+            -0.7250000000000001,
+            -0.0996875000000017
+          ]
+        },
+        "bootstrap": {
+          "draws": 2000,
+          "seed": 0,
+          "protein_resampling": "paired",
+          "floor_seed_resampling": "crossed independently within each draw"
+        }
+      }
+    },
+    "leave_out_transition_mfpt": {
+      "included_metrics": [
+        "timescale_logcorr",
+        "timescale_logw1",
+        "tacf_w1",
+        "dir_predict_r2_absdiff",
+        "vamp2_reldiff"
+      ],
+      "broad": {
+        "n_common_proteins": 36,
+        "candidate_ids": [
+          "11GZ_1",
+          "11WX_1",
+          "12TD_1",
+          "21NH_1",
+          "22GU_1",
+          "22OC_1",
+          "26BH_1",
+          "26JK_1",
+          "27AH_1",
+          "28VP_1",
+          "29MW_1",
+          "32QT_1",
+          "9DGX_1",
+          "9EC1_1",
+          "9HQW_1",
+          "9KVU_1",
+          "9L8B_1",
+          "9LOK_1",
+          "9N2X_1",
+          "9N2Y_1",
+          "9N30_1",
+          "9NDL_1",
+          "9PIR_1",
+          "9RAA_1",
+          "9RHP_1",
+          "9RWW_1",
+          "9UM6_1",
+          "9UVL_1",
+          "9V62_1",
+          "9V77_1",
+          "9VAI_1",
+          "9VKD_1",
+          "9VKM_1",
+          "9W18_1",
+          "9WGQ_1",
+          "9XHN_1"
+        ],
+        "reference_pass": 0.9722222222222222,
+        "iid_floor_mean": 0.022222222222222223,
+        "reference_minus_floor": {
+          "point": 0.95,
+          "ci95": [
+            0.8819444444444444,
+            0.9916666666666667
+          ]
+        },
+        "median_reference_informative_metrics": 4.0,
+        "primary_contract_resolved": true,
+        "confrover_pass": 0.19444444444444445,
+        "mdgen_pass": 0.6944444444444444,
+        "confrover_minus_mdgen": {
+          "point": -0.5,
+          "ci95": [
+            -0.6666666666666666,
+            -0.3055555555555556
+          ]
+        },
+        "bootstrap": {
+          "draws": 2000,
+          "seed": 0,
+          "protein_resampling": "paired",
+          "floor_seed_resampling": "crossed independently within each draw"
+        }
+      },
+      "deep": {
+        "n_common_proteins": 8,
+        "candidate_ids": [
+          "11WX_1",
+          "26BH_1",
+          "9HQW_1",
+          "9KVU_1",
+          "9LOK_1",
+          "9RWW_1",
+          "9V62_1",
+          "9VKD_1"
+        ],
+        "reference_pass": 0.9375,
+        "iid_floor_mean": 0.0,
+        "reference_minus_floor": {
+          "point": 0.9375,
+          "ci95": [
+            0.8875,
+            0.9875
+          ]
+        },
+        "median_reference_informative_metrics": 3.25,
+        "primary_contract_resolved": true,
+        "confrover_pass": 0.1,
+        "mdgen_pass": 0.6,
+        "confrover_minus_mdgen": {
+          "point": -0.5,
+          "ci95": [
+            -0.8374999999999999,
+            -0.15000000000000002
+          ]
+        },
+        "bootstrap": {
+          "draws": 2000,
+          "seed": 0,
+          "protein_resampling": "paired",
+          "floor_seed_resampling": "crossed independently within each draw"
+        }
+      }
+    },
+    "leave_out_directional_vamp": {
+      "included_metrics": [
+        "timescale_logcorr",
+        "timescale_logw1",
+        "tacf_w1",
+        "transition_matrix_l1",
+        "mfpt_logw1"
+      ],
+      "broad": {
+        "n_common_proteins": 36,
+        "candidate_ids": [
+          "11GZ_1",
+          "11WX_1",
+          "12TD_1",
+          "21NH_1",
+          "22GU_1",
+          "22OC_1",
+          "26BH_1",
+          "26JK_1",
+          "27AH_1",
+          "28VP_1",
+          "29MW_1",
+          "32QT_1",
+          "9DGX_1",
+          "9EC1_1",
+          "9HQW_1",
+          "9KVU_1",
+          "9L8B_1",
+          "9LOK_1",
+          "9N2X_1",
+          "9N2Y_1",
+          "9N30_1",
+          "9NDL_1",
+          "9PIR_1",
+          "9RAA_1",
+          "9RHP_1",
+          "9RWW_1",
+          "9UM6_1",
+          "9UVL_1",
+          "9V62_1",
+          "9V77_1",
+          "9VAI_1",
+          "9VKD_1",
+          "9VKM_1",
+          "9W18_1",
+          "9WGQ_1",
+          "9XHN_1"
+        ],
+        "reference_pass": 1.0,
+        "iid_floor_mean": 0.008333333333333333,
+        "reference_minus_floor": {
+          "point": 0.9916666666666667,
+          "ci95": [
+            0.9763888888888889,
+            1.0
+          ]
+        },
+        "median_reference_informative_metrics": 4.0,
+        "primary_contract_resolved": true,
+        "confrover_pass": 0.05555555555555555,
+        "mdgen_pass": 0.3611111111111111,
+        "confrover_minus_mdgen": {
+          "point": -0.3055555555555556,
+          "ci95": [
+            -0.5,
+            -0.1111111111111111
+          ]
+        },
+        "bootstrap": {
+          "draws": 2000,
+          "seed": 0,
+          "protein_resampling": "paired",
+          "floor_seed_resampling": "crossed independently within each draw"
+        }
+      },
+      "deep": {
+        "n_common_proteins": 8,
+        "candidate_ids": [
+          "11WX_1",
+          "26BH_1",
+          "9HQW_1",
+          "9KVU_1",
+          "9LOK_1",
+          "9RWW_1",
+          "9V62_1",
+          "9VKD_1"
+        ],
+        "reference_pass": 0.9624999999999999,
+        "iid_floor_mean": 0.0,
+        "reference_minus_floor": {
+          "point": 0.9624999999999999,
+          "ci95": [
+            0.9,
+            1.0
+          ]
+        },
+        "median_reference_informative_metrics": 3.75,
+        "primary_contract_resolved": true,
+        "confrover_pass": 0.0625,
+        "mdgen_pass": 0.3375,
+        "confrover_minus_mdgen": {
+          "point": -0.275,
+          "ci95": [
+            -0.5,
+            -0.05
+          ]
+        },
+        "bootstrap": {
+          "draws": 2000,
+          "seed": 0,
+          "protein_resampling": "paired",
+          "floor_seed_resampling": "crossed independently within each draw"
+        }
+      }
+    }
+  },
+  "summary": {
+    "broad_reference_floor_resolved_in_all_panels": true,
+    "deep_reference_floor_resolved_in_all_panels": true,
+    "broad_model_difference_direction_preserved": true,
+    "deep_model_difference_direction_preserved": true
+  }
+}

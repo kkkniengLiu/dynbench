@@ -1,0 +1,25 @@
+panel,model,L3_temporal,L4_valid
+Timewarp AD,classical_md,0.6666666666666666,
+Timewarp AD,tica_ou,0.0,
+Timewarp AD,msm_generative,0.0,
+Timewarp AD,iid_equilibrium,0.0,
+MDshare AD,classical_md,1.0,
+MDshare AD,tica_ou,0.8,
+MDshare AD,msm_generative,1.0,
+MDshare AD,iid_equilibrium,0.0,
+WLALL pentapeptide,classical_md,1.0,
+WLALL pentapeptide,tica_ou,1.0,
+WLALL pentapeptide,msm_generative,1.0,
+WLALL pentapeptide,iid_equilibrium,0.0,
+ATLAS-82,classical_md,0.825,1.0
+ATLAS-82,tica_ou,0.846,0.378
+ATLAS-82,msm_generative,0.295,1.0
+ATLAS-82,iid_equilibrium,0.0,1.0
+mdCATH-82,classical_md,0.8850267379679144,1.0
+mdCATH-82,tica_ou,0.7527173913043478,0.0
+mdCATH-82,msm_generative,0.34139784946236557,0.9878048780487805
+mdCATH-82,iid_equilibrium,0.0,1.0
+PTM-85,classical_md,0.8459530026109661,1.0
+PTM-85,tica_ou,0.8522427440633246,0.5176470588235295
+PTM-85,msm_generative,0.22606382978723405,0.9882352941176471
+PTM-85,iid_equilibrium,0.0,1.0

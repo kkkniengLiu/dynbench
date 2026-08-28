@@ -1,0 +1,16 @@
+{
+  "experiment_id": "lockbox36_v1",
+  "status": "candidate_frozen",
+  "selection_count": 36,
+  "deep_count": 8,
+  "selection_sha256": "3811d52dafcc21888a12fe2f351055b384f93490263e2095db7647018c67d7ee",
+  "config_sha256": "ac7114bea755b059855c61d6734fd337fdb59342a0f28d35dbae625af056a41f",
+  "protocol_sha256": "0486f7953b390535bb2ccf662b77144af9c0d37d2963577abc2db08e4d11a67c",
+  "candidate_table_sha256": "0e0d3b473f8f85c1183e00db4db3b269bda7b9f5668728557c962bde67a2e97d",
+  "fetch_provenance_sha256": "357dd7da9f557a56f42cdf8c8d25a871841f4c078e1dc4b8f55580889ecfd7df",
+  "coordinate_audit_sha256": "47c030af4ff5cc0240d53e8d04fa23f36e99087fc3b740998f748fd4cac727eb",
+  "external_hits_sha256": "12a633cc1523c6ec130023a9001835da62bdcde36ff97bf902f88cfc886094bb",
+  "self_hits_sha256": "9e5d7b6ef90e694a2ad0afa2dbeb2986a7505fb78d485c7dce514e2991d336df",
+  "model_outputs_consulted": false,
+  "deep_subset_selected_before_md": true
+}

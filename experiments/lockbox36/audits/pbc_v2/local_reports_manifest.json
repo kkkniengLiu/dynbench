@@ -1,0 +1,327 @@
+{
+  "schema_version": "lockbox36-pbc-v2-local-reports-manifest-v1",
+  "status": "PASS",
+  "portable_relative_paths": true,
+  "arms": {
+    "broad": {
+      "completion_marker": "broad_scoring.complete.json",
+      "completion_marker_sha256": "6693655ffe4540429cfd8344e32046bd43809e23241e6218ff32956cee737715",
+      "files": {
+        "11GZ_1.json": {
+          "candidate_id": "11GZ_1",
+          "path": "reports/broad/11GZ_1.json",
+          "bytes": 444846,
+          "sha256": "e2db967c1b02966d9390050a276f005307c43bdb4bd6c860018a185c4974c422",
+          "biokinema_status": "verified"
+        },
+        "11WX_1.json": {
+          "candidate_id": "11WX_1",
+          "path": "reports/broad/11WX_1.json",
+          "bytes": 445071,
+          "sha256": "99a19b7521612e1eaeb9046b2cd14dc298421a72f3b9211821f52c4c60435952",
+          "biokinema_status": "verified"
+        },
+        "12TD_1.json": {
+          "candidate_id": "12TD_1",
+          "path": "reports/broad/12TD_1.json",
+          "bytes": 442982,
+          "sha256": "4efc8a49b877885ff12bba561bc723d17d414f41f4402aea1e999e3c66846b67",
+          "biokinema_status": "verified"
+        },
+        "21NH_1.json": {
+          "candidate_id": "21NH_1",
+          "path": "reports/broad/21NH_1.json",
+          "bytes": 445924,
+          "sha256": "96dfe989227d0e2515d556992b2a7a33331f39a6c3b3b37cf7b4d0df18e44749",
+          "biokinema_status": "verified"
+        },
+        "22GU_1.json": {
+          "candidate_id": "22GU_1",
+          "path": "reports/broad/22GU_1.json",
+          "bytes": 444951,
+          "sha256": "75a03fe4ff2230d91d1934dd40c8fadde9715a3aed80cb0eea97a4503e6cce19",
+          "biokinema_status": "verified"
+        },
+        "22OC_1.json": {
+          "candidate_id": "22OC_1",
+          "path": "reports/broad/22OC_1.json",
+          "bytes": 446275,
+          "sha256": "3a1833e8afb40ce3f547108c20e2f6a2ccaacb1227544a5a45dce59572e96af4",
+          "biokinema_status": "verified"
+        },
+        "26BH_1.json": {
+          "candidate_id": "26BH_1",
+          "path": "reports/broad/26BH_1.json",
+          "bytes": 445289,
+          "sha256": "6b0bac4c1e402393106ae7583a957ea4bb9d93428fa52c5f767c4f41546b1b5e",
+          "biokinema_status": "verified"
+        },
+        "26JK_1.json": {
+          "candidate_id": "26JK_1",
+          "path": "reports/broad/26JK_1.json",
+          "bytes": 445296,
+          "sha256": "f0e9046537f8fc7c3a5779c11b31bca5e3dbe7f7b4d270d77c890540bfbc2713",
+          "biokinema_status": "verified"
+        },
+        "27AH_1.json": {
+          "candidate_id": "27AH_1",
+          "path": "reports/broad/27AH_1.json",
+          "bytes": 399853,
+          "sha256": "7b2b51e4107370ebfdbb6cc560c25434524468c7a88821ed4efbdf469afcdb5f",
+          "biokinema_status": "technical_failure"
+        },
+        "28VP_1.json": {
+          "candidate_id": "28VP_1",
+          "path": "reports/broad/28VP_1.json",
+          "bytes": 446495,
+          "sha256": "94ec86ba6c4eff52a05781cfd899c7144930afb26b6e3ff3c8bf95532d8793a5",
+          "biokinema_status": "verified"
+        },
+        "29MW_1.json": {
+          "candidate_id": "29MW_1",
+          "path": "reports/broad/29MW_1.json",
+          "bytes": 445235,
+          "sha256": "506dd8fa85931bf5928127c1c6500ed57e25e9e6d6763df10289dcaf058207b1",
+          "biokinema_status": "verified"
+        },
+        "32QT_1.json": {
+          "candidate_id": "32QT_1",
+          "path": "reports/broad/32QT_1.json",
+          "bytes": 446782,
+          "sha256": "41516927a7c455ff4f492884694d004ea681c052c4ff78302b8c74bc9f06d0c8",
+          "biokinema_status": "verified"
+        },
+        "9DGX_1.json": {
+          "candidate_id": "9DGX_1",
+          "path": "reports/broad/9DGX_1.json",
+          "bytes": 447783,
+          "sha256": "dfdbca1eca66372a44786fff6276c5e0c6318872cf5e896e3ee12c88c50080e7",
+          "biokinema_status": "verified"
+        },
+        "9EC1_1.json": {
+          "candidate_id": "9EC1_1",
+          "path": "reports/broad/9EC1_1.json",
+          "bytes": 442306,
+          "sha256": "c32918eb7b0763c99a5ba7d96636ce186740a6682cff2b4b30d12f7d24546d06",
+          "biokinema_status": "verified"
+        },
+        "9HQW_1.json": {
+          "candidate_id": "9HQW_1",
+          "path": "reports/broad/9HQW_1.json",
+          "bytes": 445339,
+          "sha256": "4d13aa1d0f64f690c06a1140628109bddfc550c2360281b5665dfd62b2dff20a",
+          "biokinema_status": "verified"
+        },
+        "9KVU_1.json": {
+          "candidate_id": "9KVU_1",
+          "path": "reports/broad/9KVU_1.json",
+          "bytes": 448558,
+          "sha256": "a2e2f68c65efb56d85a24b551d3f2fc9c6c50d6d271c4cbefe1a9923eb908ec9",
+          "biokinema_status": "verified"
+        },
+        "9L8B_1.json": {
+          "candidate_id": "9L8B_1",
+          "path": "reports/broad/9L8B_1.json",
+          "bytes": 444277,
+          "sha256": "fac2223009ee2c016c976452fc9f1b3a9f3b5ff62458171237b4bf8f98cdf82e",
+          "biokinema_status": "verified"
+        },
+        "9LOK_1.json": {
+          "candidate_id": "9LOK_1",
+          "path": "reports/broad/9LOK_1.json",
+          "bytes": 446046,
+          "sha256": "485df9a8d7c071ca9b3a0a80f963652ddc6da8ea3e3ea66705862198d719b468",
+          "biokinema_status": "verified"
+        },
+        "9N2X_1.json": {
+          "candidate_id": "9N2X_1",
+          "path": "reports/broad/9N2X_1.json",
+          "bytes": 443935,
+          "sha256": "65635601edd2de4895875f9ba43e73b4daa934358b4820fbe3808ef1119b88f8",
+          "biokinema_status": "verified"
+        },
+        "9N2Y_1.json": {
+          "candidate_id": "9N2Y_1",
+          "path": "reports/broad/9N2Y_1.json",
+          "bytes": 399815,
+          "sha256": "d79960f423dfb9fedbcee9d89979b433071c0c95d0cdf62092d45d7510d0b995",
+          "biokinema_status": "technical_failure"
+        },
+        "9N30_1.json": {
+          "candidate_id": "9N30_1",
+          "path": "reports/broad/9N30_1.json",
+          "bytes": 445134,
+          "sha256": "317e24d98bf694bef2b31c8df6b70b51b26cbe7b40c84ef974e837e3f53eb408",
+          "biokinema_status": "verified"
+        },
+        "9NDL_1.json": {
+          "candidate_id": "9NDL_1",
+          "path": "reports/broad/9NDL_1.json",
+          "bytes": 446529,
+          "sha256": "0b6d8e319a9fd16dee02da79bac5b95af6af460109c4692ecda127882bfaf8ec",
+          "biokinema_status": "verified"
+        },
+        "9PIR_1.json": {
+          "candidate_id": "9PIR_1",
+          "path": "reports/broad/9PIR_1.json",
+          "bytes": 445858,
+          "sha256": "559ba5d3a09b45e7e200cfdbd8cbdd63966f166c2461d68cf1b7cb28d461a0dc",
+          "biokinema_status": "verified"
+        },
+        "9RAA_1.json": {
+          "candidate_id": "9RAA_1",
+          "path": "reports/broad/9RAA_1.json",
+          "bytes": 399686,
+          "sha256": "04cbd3846b9144a49abb94e904955efdb19b0c4774cbb13e1a37192322f89237",
+          "biokinema_status": "technical_failure"
+        },
+        "9RHP_1.json": {
+          "candidate_id": "9RHP_1",
+          "path": "reports/broad/9RHP_1.json",
+          "bytes": 446133,
+          "sha256": "5a6e6aee3688fa11aeefbc1a54b2a581301ff9da88b6daf3e28b2436f09cc65d",
+          "biokinema_status": "verified"
+        },
+        "9RWW_1.json": {
+          "candidate_id": "9RWW_1",
+          "path": "reports/broad/9RWW_1.json",
+          "bytes": 445492,
+          "sha256": "6ca6aeff10943490130c82ed44079cf4d30be4ad503a1b581d58d50a5296f251",
+          "biokinema_status": "verified"
+        },
+        "9UM6_1.json": {
+          "candidate_id": "9UM6_1",
+          "path": "reports/broad/9UM6_1.json",
+          "bytes": 447759,
+          "sha256": "0e78d9b90d3acadf79c9be2b771121e389c508be73a007cabeae0c9afdec384a",
+          "biokinema_status": "verified"
+        },
+        "9UVL_1.json": {
+          "candidate_id": "9UVL_1",
+          "path": "reports/broad/9UVL_1.json",
+          "bytes": 445887,
+          "sha256": "939fbae6deedd1e3bc3982a4a4ba5a4c88004264d969ed0945245bdd1a9d5580",
+          "biokinema_status": "verified"
+        },
+        "9V62_1.json": {
+          "candidate_id": "9V62_1",
+          "path": "reports/broad/9V62_1.json",
+          "bytes": 444934,
+          "sha256": "2228ce8e348a2eafcfe94a97c27f1f6620ea373ae9ab104fdf7344f32ec5e18e",
+          "biokinema_status": "verified"
+        },
+        "9V77_1.json": {
+          "candidate_id": "9V77_1",
+          "path": "reports/broad/9V77_1.json",
+          "bytes": 444122,
+          "sha256": "aca1d50498ad2301fdfcfba5c33e587592c77c00913b47940e86b747694de7ad",
+          "biokinema_status": "verified"
+        },
+        "9VAI_1.json": {
+          "candidate_id": "9VAI_1",
+          "path": "reports/broad/9VAI_1.json",
+          "bytes": 443786,
+          "sha256": "8371029a954eda0b0f3ccc723b47f231027b620e0b9a7ba221242590768987ae",
+          "biokinema_status": "verified"
+        },
+        "9VKD_1.json": {
+          "candidate_id": "9VKD_1",
+          "path": "reports/broad/9VKD_1.json",
+          "bytes": 400423,
+          "sha256": "e115d156ea2cea3c53c69ebcd036c915ff74751231b633385865f920c20e2d68",
+          "biokinema_status": "technical_failure"
+        },
+        "9VKM_1.json": {
+          "candidate_id": "9VKM_1",
+          "path": "reports/broad/9VKM_1.json",
+          "bytes": 448550,
+          "sha256": "e8e9572b0c3f7aa292f276410d8b809760be312b66c850ab01e6a9e62d4d67ba",
+          "biokinema_status": "verified"
+        },
+        "9W18_1.json": {
+          "candidate_id": "9W18_1",
+          "path": "reports/broad/9W18_1.json",
+          "bytes": 444634,
+          "sha256": "f74877ffce883e6d7b547a1cbab2a9c78db3d156f9ada7df0fde91eb4f34258e",
+          "biokinema_status": "verified"
+        },
+        "9WGQ_1.json": {
+          "candidate_id": "9WGQ_1",
+          "path": "reports/broad/9WGQ_1.json",
+          "bytes": 445627,
+          "sha256": "b94d4413a64739062990cd856455d3179f627a44e6106d2a01c5cc362e0a51c5",
+          "biokinema_status": "verified"
+        },
+        "9XHN_1.json": {
+          "candidate_id": "9XHN_1",
+          "path": "reports/broad/9XHN_1.json",
+          "bytes": 444664,
+          "sha256": "0f6200d9c429fce053055cbf36703a6299cec1a0dc793ffa49e73a0186a8e23d",
+          "biokinema_status": "verified"
+        }
+      }
+    },
+    "deep": {
+      "completion_marker": "deep_scoring.complete.json",
+      "completion_marker_sha256": "71e916f608c20d2d9c11f4b95b72d80565f7a28e19adcad840116b2d4d2cd3d4",
+      "files": {
+        "11WX_1.json": {
+          "candidate_id": "11WX_1",
+          "path": "reports/deep/11WX_1.json",
+          "bytes": 2406727,
+          "sha256": "a26bcfbd36273c573d21412a0cb081a895342129bd0a41c9e0e0a5f64d0ea40d",
+          "biokinema_status": "verified"
+        },
+        "26BH_1.json": {
+          "candidate_id": "26BH_1",
+          "path": "reports/deep/26BH_1.json",
+          "bytes": 2409055,
+          "sha256": "babf8c3fe65f6e6a87377a079df993f0818a3fbd6561c8e461a82c598e2c73cd",
+          "biokinema_status": "verified"
+        },
+        "9HQW_1.json": {
+          "candidate_id": "9HQW_1",
+          "path": "reports/deep/9HQW_1.json",
+          "bytes": 2404586,
+          "sha256": "121651bc9be783dd7dd6e676cc4d7161d56164fe9169a0fd752e6fcb69da9d04",
+          "biokinema_status": "verified"
+        },
+        "9KVU_1.json": {
+          "candidate_id": "9KVU_1",
+          "path": "reports/deep/9KVU_1.json",
+          "bytes": 2429599,
+          "sha256": "ec68a1eeea4c676ea9551c9c62bc5a24358524bf2217438a483f37d220d974f4",
+          "biokinema_status": "verified"
+        },
+        "9LOK_1.json": {
+          "candidate_id": "9LOK_1",
+          "path": "reports/deep/9LOK_1.json",
+          "bytes": 2411877,
+          "sha256": "07d7a3ca14a1936e92a29b468cdc28d999f1d57cd809e5bcdf5d1609f9ab3eb0",
+          "biokinema_status": "verified"
+        },
+        "9RWW_1.json": {
+          "candidate_id": "9RWW_1",
+          "path": "reports/deep/9RWW_1.json",
+          "bytes": 2403863,
+          "sha256": "f8cc105de3f2bc212198989433730b16ccd5f6ded9e566d94204acda7360ddc8",
+          "biokinema_status": "verified"
+        },
+        "9V62_1.json": {
+          "candidate_id": "9V62_1",
+          "path": "reports/deep/9V62_1.json",
+          "bytes": 2411322,
+          "sha256": "83439eaa5e119d6c4dec0438cd9e8797e0a732d441a824387c0d1513a54527e3",
+          "biokinema_status": "verified"
+        },
+        "9VKD_1.json": {
+          "candidate_id": "9VKD_1",
+          "path": "reports/deep/9VKD_1.json",
+          "bytes": 2365441,
+          "sha256": "e4ca0406565d4114e1ad2c38635f25291231ea5cc55f42f7f223872d6e1ac5d2",
+          "biokinema_status": "technical_failure"
+        }
+      }
+    }
+  }
+}

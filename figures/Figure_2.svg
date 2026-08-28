@@ -135,7 +135,7 @@
 <text x="329" y="356" font-family="'Arial Narrow', Arial, Helvetica, sans-serif" font-size="20.455" font-weight="700" fill="#111111" text-anchor="middle" letter-spacing="0">…</text>
 <text x="188" y="406" font-family="'Arial Narrow', Arial, Helvetica, sans-serif" font-size="17.514" font-weight="400" fill="#1A1A1A" text-anchor="middle" letter-spacing="0">unordered samples; no time axis</text>
 <rect x="377" y="60" width="350" height="313" rx="10" fill="white" stroke="#2C7A5A" stroke-width="1.8"/>
-<text x="552" y="87" font-family="'Arial Narrow', Arial, Helvetica, sans-serif" font-size="18.308" font-weight="700" fill="#2C7A5A" text-anchor="middle" letter-spacing="0">Reference MD — 3 independent replicates</text>
+<text x="552" y="87" font-family="'Arial Narrow', Arial, Helvetica, sans-serif" font-size="18.308" font-weight="700" fill="#2C7A5A" text-anchor="middle" letter-spacing="0">Reference MD (3 independent replicates)</text>
 <text x="390" y="133" font-family="'Arial Narrow', Arial, Helvetica, sans-serif" font-size="16.985" font-weight="700" fill="#2C7A5A" text-anchor="start" letter-spacing="0">replicate 1</text>
 <rect x="466" y="104" width="47" height="53" rx="7" fill="#FDFDFD" stroke="#CDD0D3" stroke-width="1.1"/>
 <line x1="486.0" y1="114.65384615384616" x2="477.16" y2="124.8" stroke="#30353A" stroke-width="1.15" stroke-linecap="round" opacity="1"/>
@@ -684,7 +684,7 @@
 <path d="M1244,496 C1244,500.418278 1240.418278,504 1236,504" fill="none" stroke="#555555" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
 <path d="M1007,504 C1002.581722,504 999,500.418278 999,496" fill="none" stroke="#555555" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
 <text x="1121.5" y="459" font-family="'Arial Narrow', Arial, Helvetica, sans-serif" font-size="18.308" font-weight="700" fill="#1A1A1A" text-anchor="middle" letter-spacing="0">Radius of gyration, Rg</text>
-<text x="1121.5" y="486" font-family="'Arial Narrow', Arial, Helvetica, sans-serif" font-size="17.250" font-weight="400" fill="#1A1A1A" text-anchor="middle" letter-spacing="0">QC diagnostic — not a verdict</text>
+<text x="1121.5" y="486" font-family="'Arial Narrow', Arial, Helvetica, sans-serif" font-size="17.250" font-weight="400" fill="#1A1A1A" text-anchor="middle" letter-spacing="0">QC diagnostic, not a verdict</text>
 </g>
 <g id="panel_c_metric_calibration">
 <text x="16" y="565" font-family="'Arial Narrow', Arial, Helvetica, sans-serif" font-size="23.377" font-weight="700" fill="#111111" text-anchor="start" letter-spacing="0">c</text>

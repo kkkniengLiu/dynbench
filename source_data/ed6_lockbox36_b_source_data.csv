@@ -1,0 +1,7 @@
+model,metric,fraction,n_proteins
+ConfRover,Temporal majority,0.3055555555555556,36
+ConfRover,Layer-4 valid,0.3611111111111111,36
+ConfRover,Post-gate pass,0.1111111111111111,36
+MDGen,Temporal majority,0.7777777777777778,36
+MDGen,Layer-4 valid,0.6944444444444444,36
+MDGen,Post-gate pass,0.5833333333333334,36

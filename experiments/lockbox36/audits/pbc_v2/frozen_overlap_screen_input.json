@@ -1,0 +1,404 @@
+{
+  "schema_version": "lockbox36-frozen-overlap-screen-input-v1",
+  "input_manifest_sha256": "2f61c6acf7a0ce49406ed8267edcbb043075c6afdec7798e07ffc2b6a654e692",
+  "sequence_field": "model_sequence",
+  "candidate_count": 36,
+  "candidates": [
+    {
+      "polymer_entity_id": "11GZ_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "SGWRSIRLFISSTFRDMHGERDLLLRSVLPALQARAAPHRISLHGIDLRWGVTEEETRRNRQLEVCLGEVENAQLFVGILGSRYGYIPPSYNLPDHPHFHWAQQYPSGRSVTEMEVMQFLNRNQRLQPSAQALIYFRDSSFLSSVPDAWKSDFVSESEEAARRISELKSYLSRQKGITCRRYPCEWGGVAAGRPYVGGLEEFGQLVLQDVWNMIQKLYLQ"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "11WX_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "AHHHHHHLAFVPEPMDLDIVYEDDTVIVVNKPAGLVVHPAAGNWTGTLLNGLLAHCPELSQIPRAGIVHRLDKETSGLMVVAKTLPAQNSLVRQLQERTVKRIYRAVANGIVPFDGKIETQIGRDPHNRLKMAAVKFGGKPAVTHVKVLERYLAHSYIECSLGTGRTHQIRVHMREANHPLAGDPVYGNPRHPCGDTVKEAVKSLGARQALHAYRLSFTHPESGETVSFEAPIPDDIYHLLSVLRLEAGLDS"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "12TD_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "GELAAIIAKIKETGAKILELFTRALDTLVDGDEAEFRKILEELTKLVKEHFALVSEAIAAGAPVTPGYFRGVELVALFEAFVKAYEDGDEGAFLRLGAQLAVLALAGGLPREVARRFLEWALERLRRLGDEEGAAEVQRYLDTL"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "21NH_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "VEVSKMKINVTEIPDTLREDQMRDKLELSFSKSRNGGGEVDRVDYDRQSGSAVITFVEIGVADKILKKKEYPLYINQTCHRVTVSPYTE"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "22GU_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "ELKYQEFDGFKSPESIFVDKNYVYVSNVGEKLEPLAKDNDGFISKLDKNGKVLEYKFLTHLNAPKGMMEIGKTLYVVDIDVLRGFDLKTKKEIFNLPIKGAIFLNDIEKLDDNTLLVSDTGTGLILKVDLKTKQYDELLKLDLAKFGGPNGLYLDRKKHKLFITGYHPDGVSGGVVMAYDLNTKELSIIKNEKESYDGIVPYKDGLLVSSWGNNLNGYIYNLDNVKSVKLELPLMKGPADIFIEGNILWIPKMVEGKIFKVELN"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "22OC_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "DPYLSKPHLTTTTTGLGQDTPYNCAPNSLQQALYKLLRVKISEKTLASWAGTTTQGTDHQGILTAIAQASRKYNKKLTAEWKYFSDLGDTTDERFKKLGQLICQPNIAVITHIGYANIGERAISTGDTVFGHYEVIDRINTKTRYVRALNSLGSKKANGSYYGHLQDRPYSVEVSYLRNTPFNQKAILIIKRQ"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "26BH_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "NRKDRIDEIVKYSSRFVGEVEAYNKLGKYDINLHAEHFLLPVLNTLFDLELENLNSSKKNNFPAIDLADFKNRVAFQITSTPSSQKITDTLIKFTKYKLNEHFDILYFFILTKRQDKYPDDKLKELIPTSLIFNSTEHIIDNTILLKKINSLSLQKLNHIAKIYKHEFS"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "26JK_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "METIYDFVVETNKGVTYKLDAYKGDVMLIVNTASESGFTSQFEGLQSLYEKYKDQGFVILGFPCNQFGGQEPGSGEEAAQNCKLNYGVTFPMHQKIDVKGEHQLPLFRYLTAAQHGFFNEKIKWNFTKFLVDREGNVVKRFAPQKKPVQIEREIEKLL"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "27AH_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "GSSEKAKEAIKLAKEAAKLAKDAAKTETTAEALAAAYRKAGALYGEARKLRDKYKDEFTPEELEEFDKALAEAVKAMQALVA"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "28VP_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "PLIVPYNLPLPGGVVPRMLITILGTVKPNANRIALDFQRGNDVAFHFNPRFNENNRRVIVCNTKLDNNWGREERQSVFPFESGKPFKIQVLVEPDHFKVAVNDAHLLQYNHRVKKLNEISKLGISGDIDLTSASYTMI"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "29MW_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "ITTLGKFGQQSGAIYVGNFRVVNRHLATHNDWANLVWEDSSRDLLVSSTTAQGCDTIARCNCQTGVYYCNSMRKHYPVSFSKPSLIFVEASEYYPARYQSHLMLAVGHSEPGDAGGILRCQHGVVGIVSTGGNGLVGFADVRDLLWLDDE"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "32QT_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "GMHPAGIILTKVGYYTIPSMDDLAKITNEKGECIVSDFTIGRKGYGSIYFEGDVNLTNLNLDDIVHIRRKEVVVYLDDNQKPPVGEGLNRKAEVTLDGVWPTDKTSRCLIKSPDRLADINYEGRLEAVSRKQGAQFKEYRPETGSWVFKVSHF"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "9DGX_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "SSLPKYTPKVNSSINNYIRKKNMKAPRIEEDYTSYFPKYGYRNGVGRPEGIVVHDTANDNSTIDGEIAFMKRNYTNAFVHAFVDGNRIIETAPTDYLSWGAGPYGNQRFINVEIVHTHDYDSFARSMNNYADYAATQLQYYNLKPDSAENDGRGTVWTHAAISNFLGGTDHADPHQYLRSHNYSYAELYDLIYEKYLIKTKQVAPWG"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "9EC1_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "STGLERLQELQEATDELDLKLRQAEVIKGSWQPVGDLLIDSLQDHLEKVKALRGEIAPLKENVSHVNDLARQLTTLGIQLSPYNLSTLEDLNTRWKLLQVAVEDRVRQLHEAHRDFG"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "9HQW_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "VDAAEILARATGLAYNRAVALLPAVRDGLIQADCTNPNRIAMWLAQIGHESDDFKATAEYASGDAYDTRTDLGNTPEVDGDGRLYKGRSWIMITGKDNYRDFSRWAHGRGLVPTPDYFVVHPLELSELRWAGIGAAWYWTVERPDINALSDRRDLETVTRRINGGLTNLDDRRRRYNLALAVGDQLLTLIGD"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "9KVU_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "GNQDPTVSIISPSNGANFDIGTSIQIKANANDPDGSVTKVEFFKGSTRLGQDTSAPYSYTINNASEGTYALTARATDNDGAITTSSIINVTVSG"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "9L8B_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "GDEMIVFFDLETTGLDTKVCDIIQLSAIHENKDFNVYILPSCPIHERASEVNGFTVGDGRLLLNGTPVDTVPLVDALTSFIDFLRSFHRPVLLAAHNAKGFDAPLLQRVLRQFSLYTEFQQVVSGFVDTLPLSRNLHPDLPSYSQVNLVQHFLGKTYNAHDALEDASILQELFNSWSPSNESIKLST"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "9LOK_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "MEMEKEFEQIDRSGSWAAIYQDIRHEASDFPCRVAKLPKNKNRNRYRDVSPFDHSRIKLHQEDNDYINASLIKMEEAQRSYILTQGPLPNTCGHFWEMVWEQKSRGVVMLNRVMEKGSLKCAQYWPQKEEKEMIFEDTNLKLTLISEDIKSYYTVRQLELENLTTQETREILHFHYTTWPDFGVPESPASFLNFLFKVRESGSLSPEHGPVVVHCSAGIGRSGTFCLADTCLLLMDKRKDPSSVDIKKVLLEMRKFRMGLIQTADQLRFSYLAVIEGAKFIMGDSSVQ"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "9N2X_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "KKITVNKTWAETLTFKSYSVSKFRNGKEVPLKPEDYSVSATANTDVTSFTVTAVLEDNETFVFKATFEKDGKTYELTITVTKTPDGVTVIERVSGYAPEFTSATLDGQPYTVTQTTWSSNGYNYASITLPAAENITVTIKNNK"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "9N2Y_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "GQITIEKSFDGKFVGSKTITLQDRDFASYLEVTVDGKPVRVYFLFINNGNTLTLVETATASGYEANSMTDKTTGKKSEKIPEEKKQEIIDKYKEIAKEQGLPELDPETEHWTENLYSLTIDLDKNHTIKIDNKK"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "9N30_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "TKITVEKVLKVGDKTYTKTETFELKKGESKTFKFTFTVDGKTYTFTVEIKPTPDGFEVKEKPSQDKNFKLTSVSYTNNTTGEKETLELKYDEKENYNYATVKLKYNEDYTVTFKNEK"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "9NDL_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "PTLRVEIEGPAADVAALLRGVAELAAERAPKLAPVVAVIADFVASRPGPVRVRVEMGDGVLRVVLEGLHIKQQRQLYRDVRETSKKQGVETEIEVEGDTVTIVVRE"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "9PIR_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "LNAMEELLWIPSRGKRMAAVLHLPEGRGRAPAVLMCHGFTGHKAAAHRLFVHTARRLMQEGLVVLRFDFLGSGDSEGLFEEMTIRGEVEDALNALAFLRGHGRVDAARVAMLGFSLGGCVVALSLPRAGAVKTLVLWAPVSNPMRWMPPTGIPDKPQNRGGYMVGVNFFRELPDLKPLESVRDYKGTVLVLHGSADEAVRPDEGRAYERAFTNAQRFEFHLIEGADHTFTQPDAERRLIERTTEWLRAQV"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "9RAA_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "VSLEQALLILSVAALLGTTVEEAVKRALWLKTKLGVSLEQAAFILSVAAYLGTTVEEAVKRALKLKTKLGVSLEQALLILFAAAALGTTVEEAVKRALKLKTKLGVSLEQALLILFTAAELGTTVEEAVKRALKLKTKLGVSLEQAQAILVVAAELGTTVEEAVYRALKLKTKLGVSLEQALLILEVAAKLGTTVEEAVKRALKLKTK"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "9RHP_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "HHGSLDVDIKANEATDVTTSSQYIDVSLSLTSTDSDQGNEQLSITIEKAYPGAEVNVTFTLENVGTIPALATIKLNTDTIPSDVAACVNVKLYNAQGNPINTPYTIQLAPGEFEKFKLGIEIPSSCDLEENKKDAIQLNNIVEVDVEQNVGGGGQWSETLSLSATIST"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "9RWW_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "LNCYFGSSGGSVEKSEAIQPFAVPGNAKLGDKIWESDDIKIPVYCDNNTNGNFESEHVYAWVNPYPGVQDRYYQLGVTYNGVDYDANQGKSRIDTNQCIDSKNIDIYTPEQIIAMGWQNKICSGDPANIHMSRTFLARMRLYVKIREMPPHDYQSTLSDYIVVQFDGAGSVNEDPTAQNLKYHITGLENIRVL"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "9UM6_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "DNPYQRGPDPTNASIEAATGPFAVGTQPIVGASGFGGGQIYYPTDTSQTYGAVVIVPGFISVWAQLAWLGPRLASQGFVVIGIETSTITDLPDPRGDQALAALDWATTRSPVRSRIDRTRLAAAGWSMGGGGLRRAACQRPSLKAIVGMAPWNTEKNWSCVTVPTLFFGGSSDAVASPNDHAKPFYNSITRAEKDYIELCNADHFFPTSANTTMAKYFISWLKRWVDNDTRYTQFLCPGPRDGLFGPVCASMNTCPFLEH"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "9UVL_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "LEPELKVGIVGNLASGKSALVHRYLTGTYVQEESPEGGRFKKEIVVDGQSYLLLIRDEGGPPEAQFAMWVDAVIFVFSLEDEISFQTVYHYYSRMANYRNTSEIPLVLVGTQDAISSANPRVIDDARARKLSNDLKRCTYYETCATYGLNVERVFQDVAQKIVATR"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "9V62_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "MNDSEFHRLADQLWLTIEERLDDWDGDSDIDCEINGGVLTITFENGSKIIINRQEPLHQVWLATKQGGYHFDLKGDEWICDRSGETFWDLLEQAATQQAGETVSFR"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "9V77_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "GSQAVLLLHAYSGSSNDVRMLSRSLEKAGYTVYSPNFSGHGTLRPEDILEQTPEQWWQDTVAAVNFLREKGYEKVAVFGLSMGGIFAMRTLTEQIPGVIGGGFFCSPILPTKNHVPENFVRYAQQVLTTAGISAEEQAKRLPQITEQVKDQLSEIEQGTQLTAAKLPKVTLPVFAAQAGQDEMIDAKVVLQTVAQLTQTYITFNWYPNSGHVITVGPDHKQLEQDVASFLASLSW"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "9VAI_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "GIREVILCKDQDGKIGLRLKSIDNGIFVQLVQANSPASLVGLRFGDQVLQINGENCAGWSSDKAHKVLKQAFGEKITMTIRDRPFERTITMHKDSTGHVGFIFKNGKITSIVKDSSAARNGLLTEHNICEINGQNVIGLKDSQIADILSTSGTVVTITIMPAFI"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "9VKD_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "GPMEEEIAKKALELHKEAHESSKNDEEIEKKMKEKAEEYKKKGEPELAEMIEKITENAIKLHNAKTEEEKAVRKAVQEGFELYEKAKDEEAKLKIARLIVEIITTYDAKKAEELLKEAKKIA"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "9VKM_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "HHHSSGLVPRGSHMITEGVKLFLNNSSDIADRLYLSSGLQHMQDSSTDGYAYYKYAVIPKSPWSLAAGSTKKYLVTHQKPPIEEFSKNIIILTLPDELIDFVQKAGISDFKNKEEVLAFNQTPTFIEASEKLKAFACQYLFSPSRFSCYHFFVEKPDLSVVTIGERKERMGMHIDNRGGVNIKDAELAPNIFLMNLGREDRYFIYINQPLETVKKMIETKNGAALDEFSNESLQYKFYQAFPDYPVVKIRIKPFECYIAPAENIIHDGSTEGNTNPSVKFLLEGYFWS"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "9W18_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "GSSKTPSNLRVVSSTDTSATIAWDAPPYPVRYYRISYRPAGSGGPAQSFTVPGSVTTATIDGLTPGTDYEISVKAVYGRGDNPEESEPVSIVWDRGTH"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "9WGQ_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "SMSSIVGARHNVRVLGSGPTTVVLAHGFGTDQSVWRHLVPRLVDQYRVVLYDNMGAGTTNPDSYDFDRYAILDGHANDLLAILEEFSVEKCIHVGHSLSAMVGAMASILRPDLFHKLVMISATPRVVNTEDYYGGLNQEDLDQILEAMETNYNSMVHGMATLAIGGDMDSEVVQEYSRTLFNMQPDIALSVARMICAYDMRPLLGSVVVPCHIIHSCKDPVVPVTAAEYIHQNVGGKSVMEVMSVEGHLPHFSAPEGTIPVLLRHINHDI"
+        }
+      ]
+    },
+    {
+      "polymer_entity_id": "9XHN_1",
+      "accepted": true,
+      "selected_auth_chain": "frozen_model_sequence",
+      "chain_attempts": [
+        {
+          "chain": "frozen_model_sequence",
+          "coordinate_sequence": "GLPITVLEAKPVMDTMAVIYSGDGGWRDLDEEVGSALQKQGVPVIGVDALRYFWKEKDPKEVAGDLARIIDTYRKEWEVKNVVLIGYSFGADIIPATYNLLPDRVKSSVAQLSLLGLSNEVDFEISVQGWLGVAGEGKGGKTVDDIAKIDPKLVQCVYGTEEEDEDPCPGLKAKGVETIGIEGGHHFDEDYEALAKRIVTSLKTRLAK"
+        }
+      ]
+    }
+  ]
+}

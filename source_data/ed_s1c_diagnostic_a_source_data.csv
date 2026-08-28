@@ -1,0 +1,8 @@
+panel,model,quantity,value,ci_lo,ci_hi,n_proteins,n_floor_seeds,bootstrap_draws
+a,confrover,attainment_uncorrected,0.384,0.2776,0.5,73,20,2000
+a,confrover,attainment_S1c,0.4768,0.3623,0.6057,73,20,2000
+a,confrover,delta_attainment,0.0929,0.031,0.1662,73,20,2000
+a,mdgen,attainment_uncorrected,0.1371,0.0615,0.22,82,20,2000
+a,mdgen,attainment_S1c,0.3808,0.2763,0.4919,82,20,2000
+a,mdgen,delta_attainment,0.2437,0.1479,0.3473,82,20,2000
+a,MDGen_minus_ConfRover,interaction_delta_attainment,0.1807,0.0616,0.3029,73,20,2000

@@ -1,0 +1,7 @@
+panel,model,arm,delta_pass,ci_lo,ci_hi
+b,confrover,model,0.0685,0.0137,0.137
+b,mdgen,model,0.2195,0.1341,0.3171
+b,confrover,N1 oracle,-0.0411,-0.0959,0.0
+b,mdgen,N1 oracle,-0.0366,-0.0854,0.0
+b,confrover,N2 floor,-0.0014,-0.0082,0.0055
+b,mdgen,N2 floor,-0.0012,-0.0067,0.0049

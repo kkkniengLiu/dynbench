@@ -1,0 +1,1009 @@
+{
+  "schema": "dynbench-lockbox36-training-overlap-v1",
+  "coordinate_audit_sha256": "ee62e2b2d630aa1af699267d9b1e41ee8f17b2fbd14afecf3ae6eaaed927e4f7",
+  "threshold_identity": 0.3,
+  "minimum_query_coverage": 0.5,
+  "training_corpora": {
+    "atlas": {
+      "path": "/data/hdd/liukaining/dynbench_lockbox36/preselection/atlas_train1266.fasta",
+      "sha256": "6b362bbddd20bb448c74d3921972bcb64232336a625ccc5f7b8b5a8ef11374b3",
+      "sequences": 1266,
+      "nonstandard_letters_mapped_to_X": 0
+    },
+    "mdcath": {
+      "path": "/data/hdd/liukaining/dynbench_lockbox36/preselection/mdcath_train.fasta",
+      "sha256": "d84c686cb7ee2c469dce0ba3dab9bfca7795c6278ae11db7e1252e8ccba08101",
+      "sequences": 4938,
+      "nonstandard_letters_mapped_to_X": 1
+    }
+  },
+  "n_candidates": 36,
+  "n_flagged": 9,
+  "flagged": [
+    "26JK_1",
+    "27AH_1",
+    "9KVU_1",
+    "9N2X_1",
+    "9N2Y_1",
+    "9PIR_1",
+    "9VAI_1",
+    "9VKD_1",
+    "9W18_1"
+  ],
+  "elapsed_seconds": 8.160545587539673,
+  "per_candidate": [
+    {
+      "polymer_entity_id": "11GZ_1",
+      "query_length": 220,
+      "candidate_count_after_score_prefilter": 0,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0,
+        "flagged": false
+      },
+      "best_unconstrained_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0
+      }
+    },
+    {
+      "polymer_entity_id": "11WX_1",
+      "query_length": 252,
+      "candidate_count_after_score_prefilter": 0,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0,
+        "flagged": false
+      },
+      "best_unconstrained_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0
+      }
+    },
+    {
+      "polymer_entity_id": "12TD_1",
+      "query_length": 144,
+      "candidate_count_after_score_prefilter": 0,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0,
+        "flagged": false
+      },
+      "best_unconstrained_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0
+      }
+    },
+    {
+      "polymer_entity_id": "21NH_1",
+      "query_length": 89,
+      "candidate_count_after_score_prefilter": 1,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": "mdcath",
+        "target_id": "3njtA02",
+        "target_length": 566,
+        "score": 62.0,
+        "aligned_identity": 0.48,
+        "query_coverage": 0.2808988764044944,
+        "aligned_residues": 25,
+        "identical_residues": 12,
+        "flagged": false
+      },
+      "best_unconstrained_hit": {
+        "corpus": "mdcath",
+        "target_id": "3njtA02",
+        "target_length": 566,
+        "score": 62.0,
+        "aligned_identity": 0.48,
+        "query_coverage": 0.2808988764044944,
+        "aligned_residues": 25,
+        "identical_residues": 12
+      }
+    },
+    {
+      "polymer_entity_id": "22GU_1",
+      "query_length": 264,
+      "candidate_count_after_score_prefilter": 0,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0,
+        "flagged": false
+      },
+      "best_unconstrained_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0
+      }
+    },
+    {
+      "polymer_entity_id": "22OC_1",
+      "query_length": 193,
+      "candidate_count_after_score_prefilter": 0,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0,
+        "flagged": false
+      },
+      "best_unconstrained_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0
+      }
+    },
+    {
+      "polymer_entity_id": "26BH_1",
+      "query_length": 169,
+      "candidate_count_after_score_prefilter": 0,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0,
+        "flagged": false
+      },
+      "best_unconstrained_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0
+      }
+    },
+    {
+      "polymer_entity_id": "26JK_1",
+      "query_length": 158,
+      "candidate_count_after_score_prefilter": 1,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": "mdcath",
+        "target_id": "2f8aB00",
+        "target_length": 208,
+        "score": 193.0,
+        "aligned_identity": 0.34810126582278483,
+        "query_coverage": 1.0,
+        "aligned_residues": 158,
+        "identical_residues": 55,
+        "flagged": true
+      },
+      "best_unconstrained_hit": {
+        "corpus": "mdcath",
+        "target_id": "2f8aB00",
+        "target_length": 208,
+        "score": 193.0,
+        "aligned_identity": 0.34810126582278483,
+        "query_coverage": 1.0,
+        "aligned_residues": 158,
+        "identical_residues": 55
+      }
+    },
+    {
+      "polymer_entity_id": "27AH_1",
+      "query_length": 82,
+      "candidate_count_after_score_prefilter": 43,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": "mdcath",
+        "target_id": "3d2fA02",
+        "target_length": 675,
+        "score": 49.0,
+        "aligned_identity": 0.4473684210526316,
+        "query_coverage": 0.5609756097560976,
+        "aligned_residues": 38,
+        "identical_residues": 17,
+        "flagged": true
+      },
+      "best_unconstrained_hit": {
+        "corpus": "mdcath",
+        "target_id": "3slpA00",
+        "target_length": 229,
+        "score": 52.0,
+        "aligned_identity": 0.5882352941176471,
+        "query_coverage": 0.2073170731707317,
+        "aligned_residues": 17,
+        "identical_residues": 10
+      }
+    },
+    {
+      "polymer_entity_id": "28VP_1",
+      "query_length": 138,
+      "candidate_count_after_score_prefilter": 2,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": "mdcath",
+        "target_id": "3ajyA00",
+        "target_length": 135,
+        "score": 152.0,
+        "aligned_identity": 0.2972972972972973,
+        "query_coverage": 0.8115942028985508,
+        "aligned_residues": 111,
+        "identical_residues": 33,
+        "flagged": false
+      },
+      "best_unconstrained_hit": {
+        "corpus": "mdcath",
+        "target_id": "3ajyA00",
+        "target_length": 135,
+        "score": 152.0,
+        "aligned_identity": 0.2972972972972973,
+        "query_coverage": 0.8115942028985508,
+        "aligned_residues": 111,
+        "identical_residues": 33
+      }
+    },
+    {
+      "polymer_entity_id": "29MW_1",
+      "query_length": 150,
+      "candidate_count_after_score_prefilter": 0,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0,
+        "flagged": false
+      },
+      "best_unconstrained_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0
+      }
+    },
+    {
+      "polymer_entity_id": "32QT_1",
+      "query_length": 153,
+      "candidate_count_after_score_prefilter": 0,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0,
+        "flagged": false
+      },
+      "best_unconstrained_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0
+      }
+    },
+    {
+      "polymer_entity_id": "9DGX_1",
+      "query_length": 207,
+      "candidate_count_after_score_prefilter": 0,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0,
+        "flagged": false
+      },
+      "best_unconstrained_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0
+      }
+    },
+    {
+      "polymer_entity_id": "9EC1_1",
+      "query_length": 117,
+      "candidate_count_after_score_prefilter": 2,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": "mdcath",
+        "target_id": "4d1eA04",
+        "target_length": 876,
+        "score": 89.0,
+        "aligned_identity": 0.2777777777777778,
+        "query_coverage": 0.9230769230769231,
+        "aligned_residues": 108,
+        "identical_residues": 30,
+        "flagged": false
+      },
+      "best_unconstrained_hit": {
+        "corpus": "mdcath",
+        "target_id": "4d1eA04",
+        "target_length": 876,
+        "score": 89.0,
+        "aligned_identity": 0.2777777777777778,
+        "query_coverage": 0.9230769230769231,
+        "aligned_residues": 108,
+        "identical_residues": 30
+      }
+    },
+    {
+      "polymer_entity_id": "9HQW_1",
+      "query_length": 192,
+      "candidate_count_after_score_prefilter": 0,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0,
+        "flagged": false
+      },
+      "best_unconstrained_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0
+      }
+    },
+    {
+      "polymer_entity_id": "9KVU_1",
+      "query_length": 94,
+      "candidate_count_after_score_prefilter": 2,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": "mdcath",
+        "target_id": "1nyaA00",
+        "target_length": 176,
+        "score": 64.0,
+        "aligned_identity": 0.3,
+        "query_coverage": 0.6382978723404256,
+        "aligned_residues": 60,
+        "identical_residues": 18,
+        "flagged": true
+      },
+      "best_unconstrained_hit": {
+        "corpus": "mdcath",
+        "target_id": "2wlgB00",
+        "target_length": 215,
+        "score": 58.0,
+        "aligned_identity": 0.358974358974359,
+        "query_coverage": 0.43617021276595747,
+        "aligned_residues": 39,
+        "identical_residues": 14
+      }
+    },
+    {
+      "polymer_entity_id": "9L8B_1",
+      "query_length": 187,
+      "candidate_count_after_score_prefilter": 0,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0,
+        "flagged": false
+      },
+      "best_unconstrained_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0
+      }
+    },
+    {
+      "polymer_entity_id": "9LOK_1",
+      "query_length": 288,
+      "candidate_count_after_score_prefilter": 0,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0,
+        "flagged": false
+      },
+      "best_unconstrained_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0
+      }
+    },
+    {
+      "polymer_entity_id": "9N2X_1",
+      "query_length": 143,
+      "candidate_count_after_score_prefilter": 1,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": "mdcath",
+        "target_id": "2xtlA02",
+        "target_length": 452,
+        "score": 92.0,
+        "aligned_identity": 0.5571428571428572,
+        "query_coverage": 0.7132867132867133,
+        "aligned_residues": 70,
+        "identical_residues": 39,
+        "flagged": true
+      },
+      "best_unconstrained_hit": {
+        "corpus": "mdcath",
+        "target_id": "2xtlA02",
+        "target_length": 452,
+        "score": 92.0,
+        "aligned_identity": 0.5571428571428572,
+        "query_coverage": 0.7132867132867133,
+        "aligned_residues": 70,
+        "identical_residues": 39
+      }
+    },
+    {
+      "polymer_entity_id": "9N2Y_1",
+      "query_length": 134,
+      "candidate_count_after_score_prefilter": 1,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": "mdcath",
+        "target_id": "3hr6A03",
+        "target_length": 436,
+        "score": 85.0,
+        "aligned_identity": 0.41935483870967744,
+        "query_coverage": 0.6940298507462687,
+        "aligned_residues": 93,
+        "identical_residues": 39,
+        "flagged": true
+      },
+      "best_unconstrained_hit": {
+        "corpus": "mdcath",
+        "target_id": "3hr6A03",
+        "target_length": 436,
+        "score": 85.0,
+        "aligned_identity": 0.41935483870967744,
+        "query_coverage": 0.6940298507462687,
+        "aligned_residues": 93,
+        "identical_residues": 39
+      }
+    },
+    {
+      "polymer_entity_id": "9N30_1",
+      "query_length": 117,
+      "candidate_count_after_score_prefilter": 1,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": "mdcath",
+        "target_id": "1mmnA06",
+        "target_length": 762,
+        "score": 77.0,
+        "aligned_identity": 0.27450980392156865,
+        "query_coverage": 0.8803418803418803,
+        "aligned_residues": 102,
+        "identical_residues": 28,
+        "flagged": false
+      },
+      "best_unconstrained_hit": {
+        "corpus": "mdcath",
+        "target_id": "1mmnA06",
+        "target_length": 762,
+        "score": 77.0,
+        "aligned_identity": 0.27450980392156865,
+        "query_coverage": 0.8803418803418803,
+        "aligned_residues": 102,
+        "identical_residues": 28
+      }
+    },
+    {
+      "polymer_entity_id": "9NDL_1",
+      "query_length": 106,
+      "candidate_count_after_score_prefilter": 1,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": "atlas",
+        "target_id": "1sx3_A",
+        "target_length": 525,
+        "score": 66.0,
+        "aligned_identity": 0.2604166666666667,
+        "query_coverage": 0.9245283018867925,
+        "aligned_residues": 96,
+        "identical_residues": 25,
+        "flagged": false
+      },
+      "best_unconstrained_hit": {
+        "corpus": "atlas",
+        "target_id": "1sx3_A",
+        "target_length": 525,
+        "score": 66.0,
+        "aligned_identity": 0.2604166666666667,
+        "query_coverage": 0.9245283018867925,
+        "aligned_residues": 96,
+        "identical_residues": 25
+      }
+    },
+    {
+      "polymer_entity_id": "9PIR_1",
+      "query_length": 250,
+      "candidate_count_after_score_prefilter": 1,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": "mdcath",
+        "target_id": "3pf8A00",
+        "target_length": 270,
+        "score": 224.0,
+        "aligned_identity": 0.3333333333333333,
+        "query_coverage": 0.856,
+        "aligned_residues": 201,
+        "identical_residues": 67,
+        "flagged": true
+      },
+      "best_unconstrained_hit": {
+        "corpus": "mdcath",
+        "target_id": "3pf8A00",
+        "target_length": 270,
+        "score": 224.0,
+        "aligned_identity": 0.3333333333333333,
+        "query_coverage": 0.856,
+        "aligned_residues": 201,
+        "identical_residues": 67
+      }
+    },
+    {
+      "polymer_entity_id": "9RAA_1",
+      "query_length": 208,
+      "candidate_count_after_score_prefilter": 0,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0,
+        "flagged": false
+      },
+      "best_unconstrained_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0
+      }
+    },
+    {
+      "polymer_entity_id": "9RHP_1",
+      "query_length": 168,
+      "candidate_count_after_score_prefilter": 0,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0,
+        "flagged": false
+      },
+      "best_unconstrained_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0
+      }
+    },
+    {
+      "polymer_entity_id": "9RWW_1",
+      "query_length": 193,
+      "candidate_count_after_score_prefilter": 0,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0,
+        "flagged": false
+      },
+      "best_unconstrained_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0
+      }
+    },
+    {
+      "polymer_entity_id": "9UM6_1",
+      "query_length": 260,
+      "candidate_count_after_score_prefilter": 0,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0,
+        "flagged": false
+      },
+      "best_unconstrained_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0
+      }
+    },
+    {
+      "polymer_entity_id": "9UVL_1",
+      "query_length": 166,
+      "candidate_count_after_score_prefilter": 0,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0,
+        "flagged": false
+      },
+      "best_unconstrained_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0
+      }
+    },
+    {
+      "polymer_entity_id": "9V62_1",
+      "query_length": 106,
+      "candidate_count_after_score_prefilter": 1,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": "mdcath",
+        "target_id": "3t3kA00",
+        "target_length": 129,
+        "score": 98.0,
+        "aligned_identity": 0.25773195876288657,
+        "query_coverage": 0.9150943396226415,
+        "aligned_residues": 97,
+        "identical_residues": 25,
+        "flagged": false
+      },
+      "best_unconstrained_hit": {
+        "corpus": "mdcath",
+        "target_id": "3t3kA00",
+        "target_length": 129,
+        "score": 98.0,
+        "aligned_identity": 0.25773195876288657,
+        "query_coverage": 0.9150943396226415,
+        "aligned_residues": 97,
+        "identical_residues": 25
+      }
+    },
+    {
+      "polymer_entity_id": "9V77_1",
+      "query_length": 235,
+      "candidate_count_after_score_prefilter": 0,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0,
+        "flagged": false
+      },
+      "best_unconstrained_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0
+      }
+    },
+    {
+      "polymer_entity_id": "9VAI_1",
+      "query_length": 164,
+      "candidate_count_after_score_prefilter": 2,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": "mdcath",
+        "target_id": "1u3bA01",
+        "target_length": 185,
+        "score": 150.0,
+        "aligned_identity": 0.3076923076923077,
+        "query_coverage": 0.9573170731707317,
+        "aligned_residues": 156,
+        "identical_residues": 48,
+        "flagged": true
+      },
+      "best_unconstrained_hit": {
+        "corpus": "mdcath",
+        "target_id": "1u3bA01",
+        "target_length": 185,
+        "score": 150.0,
+        "aligned_identity": 0.3076923076923077,
+        "query_coverage": 0.9573170731707317,
+        "aligned_residues": 156,
+        "identical_residues": 48
+      }
+    },
+    {
+      "polymer_entity_id": "9VKD_1",
+      "query_length": 122,
+      "candidate_count_after_score_prefilter": 7,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": "atlas",
+        "target_id": "5j2l_B",
+        "target_length": 81,
+        "score": 78.0,
+        "aligned_identity": 0.4098360655737705,
+        "query_coverage": 0.5327868852459017,
+        "aligned_residues": 61,
+        "identical_residues": 25,
+        "flagged": true
+      },
+      "best_unconstrained_hit": {
+        "corpus": "atlas",
+        "target_id": "5j2l_B",
+        "target_length": 81,
+        "score": 78.0,
+        "aligned_identity": 0.4098360655737705,
+        "query_coverage": 0.5327868852459017,
+        "aligned_residues": 61,
+        "identical_residues": 25
+      }
+    },
+    {
+      "polymer_entity_id": "9VKM_1",
+      "query_length": 288,
+      "candidate_count_after_score_prefilter": 0,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0,
+        "flagged": false
+      },
+      "best_unconstrained_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0
+      }
+    },
+    {
+      "polymer_entity_id": "9W18_1",
+      "query_length": 98,
+      "candidate_count_after_score_prefilter": 5,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": "mdcath",
+        "target_id": "1tdqA01",
+        "target_length": 283,
+        "score": 133.0,
+        "aligned_identity": 0.3625,
+        "query_coverage": 0.8367346938775511,
+        "aligned_residues": 80,
+        "identical_residues": 29,
+        "flagged": true
+      },
+      "best_unconstrained_hit": {
+        "corpus": "mdcath",
+        "target_id": "2uvfA01",
+        "target_length": 608,
+        "score": 65.0,
+        "aligned_identity": 0.40625,
+        "query_coverage": 0.32653061224489793,
+        "aligned_residues": 32,
+        "identical_residues": 13
+      }
+    },
+    {
+      "polymer_entity_id": "9WGQ_1",
+      "query_length": 270,
+      "candidate_count_after_score_prefilter": 0,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0,
+        "flagged": false
+      },
+      "best_unconstrained_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0
+      }
+    },
+    {
+      "polymer_entity_id": "9XHN_1",
+      "query_length": 208,
+      "candidate_count_after_score_prefilter": 0,
+      "best_hit_selection": "highest_identity_among_query_coverage_eligible_hits_else_best_any",
+      "best_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0,
+        "flagged": false
+      },
+      "best_unconstrained_hit": {
+        "corpus": null,
+        "target_id": null,
+        "target_length": null,
+        "score": 0.0,
+        "aligned_identity": 0.0,
+        "query_coverage": 0.0,
+        "aligned_residues": 0,
+        "identical_residues": 0
+      }
+    }
+  ],
+  "status": "screen_complete_not_locked"
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": "lockbox36-repository-archive-provenance-v1",
+  "generated_before_model_inference": true,
+  "repositories": {
+    "confrover": {
+      "commit": "30af5c3bfaee8497f8dfdf7f1c16097e843a0246",
+      "archive_path": "repos/confrover.git.tar.gz",
+      "archive_sha256": "7d8f65a069cf8f8d7fefd5581d5d629f705c460e0f4947f98b173c94764debea",
+      "uncompressed_tar_sha256": "471e53d295a7cdddca9fb579597e3c230b56d02764e9ca83c897b14247d18006"
+    },
+    "mdgen": {
+      "commit": "81482a403b91c5a8437046da1d8d321ba97089cc",
+      "archive_path": "repos/mdgen.git.tar.gz",
+      "archive_sha256": "9412b0bdeb3f55516228a95f8a077e5961590df11784d5576d5c52c05595b6bb",
+      "uncompressed_tar_sha256": "805bd4ad3ac197dd70201450adf77ba3f1603c786f50e0f2ec1ceed118314254"
+    },
+    "biokinema": {
+      "commit": "62109dd49b325a7d9a22357303220c5f2b302b48",
+      "archive_path": "repos/biokinema.git.tar.gz",
+      "archive_sha256": "31360e98597463df9c4a7525da802dd34dff9ef73551c116c89d2c1dd784faca",
+      "uncompressed_tar_sha256": "6e56242a1d1603c36d75bbc7bf16b484a5dfa331f70ffd2aa1899b63b33161b3"
+    }
+  }
+}

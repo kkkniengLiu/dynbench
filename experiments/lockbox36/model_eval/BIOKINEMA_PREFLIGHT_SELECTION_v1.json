@@ -1,0 +1,13 @@
+{
+  "schema_version": "lockbox36-biokinema-preflight-selection-v1",
+  "selection_rule": "first lexicographic candidate with query-matched unique A3M depth >= 2",
+  "scientific_metrics_computed": false,
+  "selected_candidate": "11GZ_1",
+  "attempts": [
+    {
+      "candidate_id": "11GZ_1",
+      "query_matched": true,
+      "unique_a3m_depth": 3965
+    }
+  ]
+}

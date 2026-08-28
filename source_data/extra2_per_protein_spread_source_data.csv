@@ -1,0 +1,721 @@
+model,protein,contract_status,L3_pass_fraction,L4_valid
+replicate oracle,5znj_A,resolved,0.333,1
+replicate oracle,6d7y_A,resolved,0.75,1
+replicate oracle,6d7y_B,resolved,0.8,1
+replicate oracle,6e7e_A,resolved,0.75,1
+replicate oracle,6gus_A,resolved,0.667,1
+replicate oracle,6h49_A,resolved,0.833,1
+replicate oracle,6h86_A,resolved,1.0,1
+replicate oracle,6iah_A,resolved,0.75,1
+replicate oracle,6in7_A,resolved,0.8,1
+replicate oracle,6j56_A,resolved,0.8,1
+replicate oracle,6jpt_A,resolved,1.0,1
+replicate oracle,6jv8_A,resolved,0.75,1
+replicate oracle,6jwh_A,resolved,0.5,1
+replicate oracle,6kty_A,resolved,1.0,1
+replicate oracle,6l34_A,resolved,1.0,1
+replicate oracle,6l3r_E,resolved,0.8,1
+replicate oracle,6l4l_A,resolved,0.833,1
+replicate oracle,6l4p_B,resolved,1.0,1
+replicate oracle,6l8s_A,resolved,0.2,1
+replicate oracle,6lrd_A,resolved,0.833,1
+replicate oracle,6lus_A,resolved,1.0,1
+replicate oracle,6ndw_B,resolved,0.667,1
+replicate oracle,6nl2_A,resolved,0.6,1
+replicate oracle,6o2v_A,resolved,0.5,1
+replicate oracle,6o6y_A,resolved,1.0,1
+replicate oracle,6odd_B,resolved,0.75,1
+replicate oracle,6okd_C,resolved,1.0,1
+replicate oracle,6ono_C,resolved,1.0,1
+replicate oracle,6ovk_R,resolved,1.0,1
+replicate oracle,6oz1_A,resolved,1.0,1
+replicate oracle,6p5h_A,resolved,1.0,1
+replicate oracle,6p5x_B,resolved,1.0,1
+replicate oracle,6pce_B,resolved,1.0,1
+replicate oracle,6pnv_A,resolved,0.5,1
+replicate oracle,6pxz_B,resolved,0.833,1
+replicate oracle,6q10_A,resolved,0.75,1
+replicate oracle,6q9c_A,resolved,1.0,1
+replicate oracle,6q9c_B,resolved,0.333,1
+replicate oracle,6qj0_A,resolved,1.0,1
+replicate oracle,6ro6_A,resolved,0.833,1
+replicate oracle,6rrv_A,resolved,1.0,1
+replicate oracle,6rwt_A,resolved,0.667,1
+replicate oracle,6sms_A,resolved,1.0,1
+replicate oracle,6tgk_C,resolved,1.0,1
+replicate oracle,6tly_A,resolved,1.0,1
+replicate oracle,6uof_A,resolved,0.75,1
+replicate oracle,6vjg_A,resolved,0.75,1
+replicate oracle,6xb3_H,resolved,0.8,1
+replicate oracle,6xds_A,resolved,1.0,1
+replicate oracle,6xrx_A,resolved,1.0,1
+replicate oracle,6y2x_A,resolved,1.0,1
+replicate oracle,6yhu_B,resolved,0.833,1
+replicate oracle,6ypi_A,resolved,1.0,1
+replicate oracle,6zsl_B,resolved,0.5,1
+replicate oracle,7a66_B,resolved,0.8,1
+replicate oracle,7aex_A,resolved,1.0,1
+replicate oracle,7aqx_A,resolved,0.8,1
+replicate oracle,7asg_A,resolved,0.857,1
+replicate oracle,7buy_A,resolved,1.0,1
+replicate oracle,7bwf_B,resolved,1.0,1
+replicate oracle,7c45_A,resolved,1.0,1
+replicate oracle,7dmn_A,resolved,0.75,1
+replicate oracle,7e2s_A,resolved,1.0,1
+replicate oracle,7ead_A,resolved,0.5,1
+replicate oracle,7ec1_A,resolved,0.667,1
+replicate oracle,7jfl_C,resolved,0.833,1
+replicate oracle,7jrq_A,resolved,1.0,1
+replicate oracle,7k7p_B,resolved,0.8,1
+replicate oracle,7la6_A,resolved,0.667,1
+replicate oracle,7lao_A,resolved,0.4,1
+replicate oracle,7lp1_A,resolved,0.8,1
+replicate oracle,7mf4_A,resolved,1.0,1
+replicate oracle,7n0j_E,resolved,0.8,1
+replicate oracle,7ned_A,resolved,0.5,1
+replicate oracle,7nmq_A,resolved,0.8,1
+replicate oracle,7onn_A,resolved,0.75,1
+replicate oracle,7p41_D,resolved,1.0,1
+replicate oracle,7p46_A,resolved,1.0,1
+replicate oracle,7qsu_A,resolved,0.833,1
+replicate oracle,7rm7_A,resolved,0.833,1
+replicate oracle,7s86_A,resolved,1.0,1
+replicate oracle,7wab_A,resolved,0.5,1
+OU surrogate,5znj_A,resolved,0.667,1
+OU surrogate,6d7y_A,resolved,0.75,0
+OU surrogate,6d7y_B,resolved,0.8,1
+OU surrogate,6e7e_A,resolved,0.75,0
+OU surrogate,6gus_A,resolved,1.0,0
+OU surrogate,6h49_A,resolved,0.667,0
+OU surrogate,6h86_A,resolved,1.0,0
+OU surrogate,6iah_A,resolved,0.5,1
+OU surrogate,6in7_A,resolved,0.6,0
+OU surrogate,6j56_A,resolved,1.0,0
+OU surrogate,6jpt_A,resolved,1.0,0
+OU surrogate,6jv8_A,resolved,1.0,0
+OU surrogate,6jwh_A,resolved,1.0,0
+OU surrogate,6kty_A,resolved,1.0,1
+OU surrogate,6l34_A,resolved,1.0,0
+OU surrogate,6l3r_E,resolved,0.8,1
+OU surrogate,6l4l_A,resolved,0.667,0
+OU surrogate,6l4p_B,resolved,1.0,0
+OU surrogate,6l8s_A,resolved,0.8,1
+OU surrogate,6lrd_A,resolved,0.833,1
+OU surrogate,6lus_A,resolved,1.0,0
+OU surrogate,6ndw_B,resolved,0.667,0
+OU surrogate,6nl2_A,resolved,0.8,1
+OU surrogate,6o2v_A,resolved,0.75,0
+OU surrogate,6o6y_A,resolved,1.0,0
+OU surrogate,6odd_B,resolved,0.5,0
+OU surrogate,6okd_C,resolved,1.0,0
+OU surrogate,6ono_C,resolved,0.8,0
+OU surrogate,6ovk_R,resolved,1.0,0
+OU surrogate,6oz1_A,resolved,1.0,0
+OU surrogate,6p5h_A,resolved,1.0,0
+OU surrogate,6p5x_B,resolved,1.0,0
+OU surrogate,6pce_B,resolved,0.75,0
+OU surrogate,6pnv_A,resolved,1.0,1
+OU surrogate,6pxz_B,resolved,0.833,1
+OU surrogate,6q10_A,resolved,1.0,0
+OU surrogate,6q9c_A,resolved,1.0,1
+OU surrogate,6q9c_B,resolved,0.667,1
+OU surrogate,6qj0_A,resolved,1.0,1
+OU surrogate,6ro6_A,resolved,1.0,0
+OU surrogate,6rrv_A,resolved,1.0,0
+OU surrogate,6rwt_A,resolved,0.667,1
+OU surrogate,6sms_A,resolved,0.833,1
+OU surrogate,6tgk_C,resolved,1.0,0
+OU surrogate,6tly_A,resolved,1.0,0
+OU surrogate,6uof_A,resolved,0.5,1
+OU surrogate,6vjg_A,resolved,0.75,0
+OU surrogate,6xb3_H,resolved,0.8,0
+OU surrogate,6xds_A,resolved,0.75,0
+OU surrogate,6xrx_A,resolved,1.0,1
+OU surrogate,6y2x_A,resolved,0.8,0
+OU surrogate,6yhu_B,resolved,0.667,0
+OU surrogate,6ypi_A,resolved,1.0,0
+OU surrogate,6zsl_B,resolved,0.5,1
+OU surrogate,7a66_B,resolved,1.0,1
+OU surrogate,7aex_A,resolved,0.75,0
+OU surrogate,7aqx_A,resolved,1.0,0
+OU surrogate,7asg_A,resolved,0.857,1
+OU surrogate,7buy_A,resolved,1.0,1
+OU surrogate,7bwf_B,resolved,1.0,0
+OU surrogate,7c45_A,resolved,1.0,0
+OU surrogate,7dmn_A,resolved,1.0,0
+OU surrogate,7e2s_A,resolved,1.0,1
+OU surrogate,7ead_A,resolved,1.0,1
+OU surrogate,7ec1_A,resolved,0.667,1
+OU surrogate,7jfl_C,resolved,0.333,0
+OU surrogate,7jrq_A,resolved,0.75,0
+OU surrogate,7k7p_B,resolved,0.8,0
+OU surrogate,7la6_A,resolved,0.833,0
+OU surrogate,7lao_A,resolved,0.8,1
+OU surrogate,7lp1_A,resolved,1.0,0
+OU surrogate,7mf4_A,resolved,1.0,1
+OU surrogate,7n0j_E,resolved,0.8,0
+OU surrogate,7ned_A,resolved,0.5,1
+OU surrogate,7nmq_A,resolved,1.0,1
+OU surrogate,7onn_A,resolved,1.0,0
+OU surrogate,7p41_D,resolved,0.75,1
+OU surrogate,7p46_A,resolved,1.0,0
+OU surrogate,7qsu_A,resolved,0.833,1
+OU surrogate,7rm7_A,resolved,0.833,0
+OU surrogate,7s86_A,resolved,1.0,0
+OU surrogate,7wab_A,resolved,0.5,1
+MSM surrogate,5znj_A,resolved,0.333,1
+MSM surrogate,6d7y_A,resolved,0.5,1
+MSM surrogate,6d7y_B,resolved,0.4,1
+MSM surrogate,6e7e_A,resolved,0.25,1
+MSM surrogate,6gus_A,resolved,0.333,1
+MSM surrogate,6h49_A,resolved,0.5,1
+MSM surrogate,6h86_A,resolved,0.75,1
+MSM surrogate,6iah_A,resolved,0.5,1
+MSM surrogate,6in7_A,resolved,0.0,1
+MSM surrogate,6j56_A,resolved,0.75,1
+MSM surrogate,6jpt_A,resolved,0.8,1
+MSM surrogate,6jv8_A,resolved,0.5,1
+MSM surrogate,6jwh_A,resolved,0.25,1
+MSM surrogate,6kty_A,resolved,0.5,1
+MSM surrogate,6l34_A,resolved,0.667,1
+MSM surrogate,6l3r_E,resolved,0.2,1
+MSM surrogate,6l4l_A,resolved,0.167,1
+MSM surrogate,6l4p_B,resolved,0.0,1
+MSM surrogate,6l8s_A,resolved,0.0,1
+MSM surrogate,6lrd_A,resolved,0.0,1
+MSM surrogate,6lus_A,resolved,0.4,1
+MSM surrogate,6ndw_B,resolved,0.0,1
+MSM surrogate,6nl2_A,resolved,0.0,1
+MSM surrogate,6o2v_A,resolved,0.25,1
+MSM surrogate,6o6y_A,resolved,0.5,1
+MSM surrogate,6odd_B,resolved,0.0,1
+MSM surrogate,6okd_C,resolved,0.5,1
+MSM surrogate,6ono_C,resolved,1.0,1
+MSM surrogate,6ovk_R,resolved,0.333,1
+MSM surrogate,6oz1_A,resolved,0.0,1
+MSM surrogate,6p5h_A,resolved,0.6,1
+MSM surrogate,6p5x_B,resolved,0.0,1
+MSM surrogate,6pce_B,resolved,0.5,1
+MSM surrogate,6pnv_A,resolved,0.0,1
+MSM surrogate,6pxz_B,resolved,0.5,1
+MSM surrogate,6q10_A,resolved,0.0,1
+MSM surrogate,6q9c_A,resolved,0.2,1
+MSM surrogate,6q9c_B,resolved,0.0,1
+MSM surrogate,6qj0_A,resolved,0.0,1
+MSM surrogate,6ro6_A,resolved,0.5,1
+MSM surrogate,6rrv_A,resolved,0.75,1
+MSM surrogate,6rwt_A,resolved,0.0,1
+MSM surrogate,6sms_A,resolved,0.167,1
+MSM surrogate,6tgk_C,resolved,0.333,1
+MSM surrogate,6tly_A,resolved,0.5,1
+MSM surrogate,6uof_A,resolved,0.75,1
+MSM surrogate,6vjg_A,resolved,0.25,1
+MSM surrogate,6xb3_H,resolved,0.0,1
+MSM surrogate,6xds_A,resolved,0.25,1
+MSM surrogate,6xrx_A,resolved,0.0,1
+MSM surrogate,6y2x_A,resolved,0.0,1
+MSM surrogate,6yhu_B,resolved,1.0,1
+MSM surrogate,6ypi_A,resolved,0.0,1
+MSM surrogate,6zsl_B,resolved,0.0,1
+MSM surrogate,7a66_B,resolved,0.6,1
+MSM surrogate,7aex_A,resolved,0.0,1
+MSM surrogate,7aqx_A,resolved,0.2,1
+MSM surrogate,7asg_A,resolved,0.0,1
+MSM surrogate,7buy_A,resolved,0.0,1
+MSM surrogate,7bwf_B,resolved,0.6,1
+MSM surrogate,7c45_A,resolved,0.0,1
+MSM surrogate,7dmn_A,resolved,0.25,1
+MSM surrogate,7e2s_A,resolved,0.0,1
+MSM surrogate,7ead_A,resolved,0.5,1
+MSM surrogate,7ec1_A,resolved,0.0,1
+MSM surrogate,7jfl_C,resolved,0.333,1
+MSM surrogate,7jrq_A,resolved,0.25,1
+MSM surrogate,7k7p_B,resolved,0.0,1
+MSM surrogate,7la6_A,resolved,0.2,1
+MSM surrogate,7lao_A,resolved,0.4,1
+MSM surrogate,7lp1_A,resolved,0.6,1
+MSM surrogate,7mf4_A,resolved,0.5,1
+MSM surrogate,7n0j_E,resolved,0.4,1
+MSM surrogate,7ned_A,resolved,0.0,1
+MSM surrogate,7nmq_A,resolved,0.4,1
+MSM surrogate,7onn_A,resolved,0.0,1
+MSM surrogate,7p41_D,resolved,0.25,1
+MSM surrogate,7p46_A,resolved,0.25,1
+MSM surrogate,7qsu_A,resolved,0.167,1
+MSM surrogate,7rm7_A,resolved,0.667,1
+MSM surrogate,7s86_A,resolved,0.0,1
+MSM surrogate,7wab_A,resolved,0.0,1
+ConfRover,6d7y_A,resolved,0.0,0
+ConfRover,6d7y_B,resolved,0.8,1
+ConfRover,6e7e_A,resolved,0.333,1
+ConfRover,6gus_A,resolved,0.0,1
+ConfRover,6h49_A,resolved,0.8,1
+ConfRover,6h86_A,resolved,0.5,1
+ConfRover,6iah_A,resolved,0.0,1
+ConfRover,6in7_A,resolved,0.2,0
+ConfRover,6j56_A,resolved,0.25,1
+ConfRover,6jpt_A,resolved,0.4,1
+ConfRover,6jv8_A,resolved,0.25,1
+ConfRover,6jwh_A,resolved,0.0,1
+ConfRover,6kty_A,resolved,0.333,1
+ConfRover,6l34_A,resolved,0.333,1
+ConfRover,6l4l_A,resolved,0.4,1
+ConfRover,6l4p_B,resolved,0.25,1
+ConfRover,6lus_A,resolved,0.2,0
+ConfRover,6ndw_B,resolved,0.0,1
+ConfRover,6o2v_A,resolved,0.25,1
+ConfRover,6o6y_A,resolved,0.0,1
+ConfRover,6odd_B,resolved,0.25,1
+ConfRover,6okd_C,resolved,0.5,1
+ConfRover,6ono_C,resolved,0.25,0
+ConfRover,6ovk_R,resolved,0.333,1
+ConfRover,6p5h_A,resolved,0.6,1
+ConfRover,6p5x_B,resolved,0.667,1
+ConfRover,6pce_B,resolved,0.0,1
+ConfRover,6pnv_A,resolved,0.5,1
+ConfRover,6pxz_B,resolved,0.5,0
+ConfRover,6q10_A,resolved,0.5,1
+ConfRover,6q9c_A,resolved,0.4,1
+ConfRover,6q9c_B,resolved,0.0,1
+ConfRover,6qj0_A,resolved,0.333,1
+ConfRover,6ro6_A,resolved,0.2,1
+ConfRover,6rrv_A,resolved,0.667,1
+ConfRover,6rwt_A,resolved,0.333,1
+ConfRover,6tgk_C,resolved,0.0,0
+ConfRover,6tly_A,resolved,0.25,0
+ConfRover,6uof_A,resolved,0.0,1
+ConfRover,6vjg_A,resolved,0.25,1
+ConfRover,6xb3_H,resolved,0.2,1
+ConfRover,6xds_A,resolved,0.5,1
+ConfRover,6xrx_A,resolved,0.5,1
+ConfRover,6y2x_A,resolved,0.25,0
+ConfRover,6yhu_B,resolved,0.5,1
+ConfRover,6ypi_A,resolved,0.4,0
+ConfRover,7a66_B,resolved,0.0,1
+ConfRover,7aex_A,resolved,0.0,1
+ConfRover,7aqx_A,resolved,0.2,1
+ConfRover,7buy_A,resolved,0.0,1
+ConfRover,7bwf_B,resolved,0.4,1
+ConfRover,7c45_A,resolved,0.667,1
+ConfRover,7dmn_A,resolved,0.5,1
+ConfRover,7e2s_A,resolved,0.0,1
+ConfRover,7ead_A,resolved,0.0,1
+ConfRover,7ec1_A,resolved,0.667,1
+ConfRover,7jfl_C,resolved,0.333,0
+ConfRover,7jrq_A,resolved,0.0,0
+ConfRover,7k7p_B,resolved,0.2,0
+ConfRover,7la6_A,resolved,0.0,1
+ConfRover,7lao_A,resolved,0.4,1
+ConfRover,7lp1_A,resolved,0.2,1
+ConfRover,7mf4_A,resolved,0.333,0
+ConfRover,7n0j_E,resolved,0.6,1
+ConfRover,7ned_A,resolved,0.25,0
+ConfRover,7nmq_A,resolved,0.25,1
+ConfRover,7onn_A,resolved,0.25,1
+ConfRover,7p41_D,resolved,0.5,1
+ConfRover,7p46_A,resolved,0.5,1
+ConfRover,7qsu_A,resolved,0.167,1
+ConfRover,7rm7_A,resolved,0.167,0
+ConfRover,7s86_A,resolved,0.5,0
+ConfRover,7wab_A,resolved,0.0,1
+BioKinema,5znj_A,range-limited,0.0,1
+BioKinema,6d7y_A,range-limited,0.0,1
+BioKinema,6d7y_B,range-limited,0.0,1
+BioKinema,6e7e_A,range-limited,0.0,1
+BioKinema,6gus_A,range-limited,0.333,1
+BioKinema,6h49_A,range-limited,0.0,1
+BioKinema,6h86_A,range-limited,0.333,1
+BioKinema,6iah_A,range-limited,0.0,1
+BioKinema,6in7_A,range-limited,0.0,1
+BioKinema,6j56_A,range-limited,0.0,1
+BioKinema,6jpt_A,range-limited,0.333,1
+BioKinema,6jv8_A,range-limited,0.0,1
+BioKinema,6jwh_A,range-limited,0.0,1
+BioKinema,6kty_A,range-limited,0.0,1
+BioKinema,6l34_A,range-limited,0.0,1
+BioKinema,6l3r_E,range-limited,0.0,1
+BioKinema,6l4l_A,range-limited,0.0,1
+BioKinema,6l4p_B,range-limited,0.0,1
+BioKinema,6l8s_A,range-limited,0.0,1
+BioKinema,6lrd_A,range-limited,0.0,1
+BioKinema,6lus_A,range-limited,0.333,1
+BioKinema,6ndw_B,range-limited,0.333,1
+BioKinema,6nl2_A,range-limited,0.0,1
+BioKinema,6o2v_A,range-limited,0.2,1
+BioKinema,6o6y_A,range-limited,0.0,1
+BioKinema,6odd_B,range-limited,0.0,1
+BioKinema,6okd_C,range-limited,0.0,1
+BioKinema,6ono_C,range-limited,0.0,1
+BioKinema,6ovk_R,range-limited,0.0,1
+BioKinema,6oz1_A,range-limited,0.0,1
+BioKinema,6p5h_A,range-limited,0.0,1
+BioKinema,6p5x_B,range-limited,0.0,1
+BioKinema,6pce_B,range-limited,0.0,1
+BioKinema,6pnv_A,range-limited,0.0,1
+BioKinema,6pxz_B,range-limited,0.0,1
+BioKinema,6q10_A,range-limited,0.25,1
+BioKinema,6q9c_A,range-limited,0.6,1
+BioKinema,6q9c_B,range-limited,0.333,1
+BioKinema,6qj0_A,range-limited,0.5,1
+BioKinema,6ro6_A,range-limited,0.0,1
+BioKinema,6rrv_A,range-limited,0.0,1
+BioKinema,6rwt_A,range-limited,0.5,1
+BioKinema,6sms_A,range-limited,0.0,1
+BioKinema,6tgk_C,range-limited,0.0,1
+BioKinema,6tly_A,range-limited,0.0,1
+BioKinema,6uof_A,range-limited,0.0,1
+BioKinema,6vjg_A,range-limited,0.0,1
+BioKinema,6xb3_H,range-limited,0.0,1
+BioKinema,6xds_A,range-limited,0.5,1
+BioKinema,6xrx_A,range-limited,0.0,1
+BioKinema,6y2x_A,range-limited,0.0,1
+BioKinema,6yhu_B,range-limited,0.0,1
+BioKinema,6ypi_A,range-limited,0.0,1
+BioKinema,6zsl_B,range-limited,0.0,1
+BioKinema,7a66_B,range-limited,0.0,1
+BioKinema,7aqx_A,range-limited,0.0,1
+BioKinema,7asg_A,range-limited,0.0,1
+BioKinema,7buy_A,range-limited,0.5,1
+BioKinema,7bwf_B,range-limited,0.333,1
+BioKinema,7c45_A,range-limited,0.0,1
+BioKinema,7dmn_A,range-limited,0.4,1
+BioKinema,7e2s_A,range-limited,0.0,1
+BioKinema,7ead_A,range-limited,0.0,1
+BioKinema,7ec1_A,range-limited,0.0,1
+BioKinema,7jfl_C,range-limited,0.0,1
+BioKinema,7jrq_A,range-limited,0.0,1
+BioKinema,7k7p_B,range-limited,0.333,1
+BioKinema,7la6_A,range-limited,0.333,1
+BioKinema,7lao_A,range-limited,0.0,1
+BioKinema,7lp1_A,range-limited,0.333,1
+BioKinema,7mf4_A,range-limited,0.0,1
+BioKinema,7n0j_E,range-limited,0.25,1
+BioKinema,7ned_A,range-limited,0.0,1
+BioKinema,7nmq_A,range-limited,0.4,1
+BioKinema,7onn_A,range-limited,0.333,1
+BioKinema,7p41_D,range-limited,0.0,1
+BioKinema,7p46_A,range-limited,0.0,1
+BioKinema,7qsu_A,range-limited,0.0,1
+BioKinema,7rm7_A,range-limited,0.0,1
+BioKinema,7s86_A,range-limited,0.0,1
+BioKinema,7wab_A,range-limited,0.333,1
+MDGen,5znj_A,resolved,0.667,1
+MDGen,6d7y_A,resolved,0.5,0
+MDGen,6d7y_B,resolved,0.6,0
+MDGen,6e7e_A,resolved,0.5,0
+MDGen,6gus_A,resolved,1.0,0
+MDGen,6h49_A,resolved,0.333,0
+MDGen,6h86_A,resolved,1.0,0
+MDGen,6iah_A,resolved,0.5,0
+MDGen,6in7_A,resolved,0.6,0
+MDGen,6j56_A,resolved,0.6,0
+MDGen,6jpt_A,resolved,0.6,0
+MDGen,6jv8_A,resolved,0.5,0
+MDGen,6jwh_A,resolved,0.75,0
+MDGen,6kty_A,resolved,0.5,0
+MDGen,6l34_A,resolved,1.0,0
+MDGen,6l3r_E,resolved,0.4,0
+MDGen,6l4l_A,resolved,0.5,0
+MDGen,6l4p_B,resolved,0.5,0
+MDGen,6l8s_A,resolved,0.6,0
+MDGen,6lrd_A,resolved,0.5,1
+MDGen,6lus_A,resolved,0.6,1
+MDGen,6ndw_B,resolved,0.667,0
+MDGen,6nl2_A,resolved,0.4,0
+MDGen,6o2v_A,resolved,0.5,0
+MDGen,6o6y_A,resolved,1.0,0
+MDGen,6odd_B,resolved,0.5,0
+MDGen,6okd_C,resolved,1.0,0
+MDGen,6ono_C,resolved,0.8,0
+MDGen,6ovk_R,resolved,0.667,0
+MDGen,6oz1_A,resolved,0.8,1
+MDGen,6p5h_A,resolved,0.6,0
+MDGen,6p5x_B,resolved,1.0,1
+MDGen,6pce_B,resolved,0.5,0
+MDGen,6pnv_A,resolved,0.5,0
+MDGen,6pxz_B,resolved,0.6,0
+MDGen,6q10_A,resolved,0.75,0
+MDGen,6q9c_A,resolved,0.6,0
+MDGen,6q9c_B,resolved,0.667,0
+MDGen,6qj0_A,resolved,0.667,1
+MDGen,6ro6_A,resolved,0.833,0
+MDGen,6rrv_A,resolved,0.5,0
+MDGen,6rwt_A,resolved,0.667,0
+MDGen,6sms_A,resolved,0.5,1
+MDGen,6tgk_C,resolved,1.0,0
+MDGen,6tly_A,resolved,1.0,0
+MDGen,6uof_A,resolved,0.5,0
+MDGen,6vjg_A,resolved,0.75,0
+MDGen,6xb3_H,resolved,0.6,0
+MDGen,6xds_A,resolved,1.0,1
+MDGen,6xrx_A,resolved,0.75,1
+MDGen,6y2x_A,resolved,0.6,0
+MDGen,6yhu_B,resolved,0.5,0
+MDGen,6ypi_A,resolved,0.8,0
+MDGen,6zsl_B,resolved,0.5,1
+MDGen,7a66_B,resolved,0.8,0
+MDGen,7aex_A,resolved,0.75,0
+MDGen,7aqx_A,resolved,0.4,0
+MDGen,7asg_A,resolved,0.286,1
+MDGen,7buy_A,resolved,1.0,0
+MDGen,7bwf_B,resolved,0.8,0
+MDGen,7c45_A,resolved,1.0,1
+MDGen,7dmn_A,resolved,0.75,0
+MDGen,7e2s_A,resolved,0.5,0
+MDGen,7ead_A,resolved,1.0,0
+MDGen,7ec1_A,resolved,0.667,0
+MDGen,7jfl_C,resolved,0.333,0
+MDGen,7jrq_A,resolved,1.0,0
+MDGen,7k7p_B,resolved,0.6,0
+MDGen,7la6_A,resolved,0.667,0
+MDGen,7lao_A,resolved,0.6,0
+MDGen,7lp1_A,resolved,0.6,0
+MDGen,7mf4_A,resolved,0.75,0
+MDGen,7n0j_E,resolved,0.6,0
+MDGen,7ned_A,resolved,0.5,0
+MDGen,7nmq_A,resolved,0.75,0
+MDGen,7onn_A,resolved,0.5,0
+MDGen,7p41_D,resolved,0.75,0
+MDGen,7p46_A,resolved,0.75,0
+MDGen,7qsu_A,resolved,0.667,0
+MDGen,7rm7_A,resolved,0.667,0
+MDGen,7s86_A,resolved,0.75,0
+MDGen,7wab_A,resolved,0.5,0
+MarS-FM,5znj_A,support-limited,1.0,0
+MarS-FM,6d7y_A,support-limited,0.0,0
+MarS-FM,6d7y_B,support-limited,0.0,0
+MarS-FM,6e7e_A,support-limited,0.0,0
+MarS-FM,6gus_A,support-limited,0.0,0
+MarS-FM,6h49_A,support-limited,0.5,0
+MarS-FM,6h86_A,support-limited,0.0,0
+MarS-FM,6iah_A,support-limited,0.5,0
+MarS-FM,6in7_A,support-limited,0.0,0
+MarS-FM,6j56_A,support-limited,0.0,0
+MarS-FM,6jpt_A,support-limited,1.0,0
+MarS-FM,6jv8_A,support-limited,0.0,0
+MarS-FM,6jwh_A,support-limited,1.0,0
+MarS-FM,6kty_A,support-limited,0.0,0
+MarS-FM,6l34_A,support-limited,0.0,0
+MarS-FM,6l3r_E,support-limited,1.0,0
+MarS-FM,6l4l_A,support-limited,0.0,0
+MarS-FM,6l4p_B,support-limited,0.0,0
+MarS-FM,6l8s_A,support-limited,1.0,0
+MarS-FM,6lrd_A,support-limited,1.0,0
+MarS-FM,6lus_A,support-limited,0.5,0
+MarS-FM,6ndw_B,support-limited,1.0,0
+MarS-FM,6nl2_A,support-limited,1.0,0
+MarS-FM,6o2v_A,support-limited,0.0,0
+MarS-FM,6o6y_A,support-limited,0.0,0
+MarS-FM,6odd_B,support-limited,0.0,0
+MarS-FM,6okd_C,support-limited,0.0,0
+MarS-FM,6ono_C,support-limited,0.0,0
+MarS-FM,6ovk_R,support-limited,0.0,0
+MarS-FM,6oz1_A,support-limited,0.5,0
+MarS-FM,6p5h_A,support-limited,0.0,0
+MarS-FM,6p5x_B,support-limited,1.0,0
+MarS-FM,6pce_B,support-limited,0.0,0
+MarS-FM,6pnv_A,support-limited,0.0,0
+MarS-FM,6pxz_B,support-limited,0.5,0
+MarS-FM,6q10_A,support-limited,0.5,0
+MarS-FM,6q9c_A,support-limited,0.0,0
+MarS-FM,6q9c_B,support-limited,0.5,0
+MarS-FM,6qj0_A,support-limited,0.5,0
+MarS-FM,6ro6_A,support-limited,0.0,0
+MarS-FM,6rrv_A,support-limited,0.5,0
+MarS-FM,6rwt_A,support-limited,0.333,0
+MarS-FM,6sms_A,support-limited,0.0,0
+MarS-FM,6tgk_C,support-limited,0.0,0
+MarS-FM,6tly_A,support-limited,0.0,0
+MarS-FM,6uof_A,support-limited,0.0,0
+MarS-FM,6vjg_A,support-limited,0.5,0
+MarS-FM,6xb3_H,support-limited,0.0,0
+MarS-FM,6xds_A,support-limited,1.0,0
+MarS-FM,6xrx_A,support-limited,1.0,0
+MarS-FM,6y2x_A,support-limited,0.0,0
+MarS-FM,6yhu_B,support-limited,0.0,0
+MarS-FM,6ypi_A,support-limited,0.0,0
+MarS-FM,6zsl_B,support-limited,0.5,0
+MarS-FM,7a66_B,support-limited,0.0,0
+MarS-FM,7aex_A,support-limited,1.0,0
+MarS-FM,7aqx_A,support-limited,0.0,0
+MarS-FM,7asg_A,support-limited,0.0,0
+MarS-FM,7buy_A,support-limited,0.0,0
+MarS-FM,7bwf_B,support-limited,0.0,0
+MarS-FM,7c45_A,support-limited,1.0,0
+MarS-FM,7dmn_A,support-limited,0.0,0
+MarS-FM,7e2s_A,support-limited,0.333,0
+MarS-FM,7ead_A,support-limited,0.0,0
+MarS-FM,7ec1_A,support-limited,0.5,0
+MarS-FM,7jfl_C,support-limited,0.0,0
+MarS-FM,7jrq_A,support-limited,0.0,0
+MarS-FM,7k7p_B,support-limited,0.0,0
+MarS-FM,7la6_A,support-limited,0.0,0
+MarS-FM,7lao_A,support-limited,1.0,0
+MarS-FM,7lp1_A,support-limited,0.0,0
+MarS-FM,7mf4_A,support-limited,1.0,0
+MarS-FM,7n0j_E,support-limited,0.0,0
+MarS-FM,7ned_A,support-limited,0.0,0
+MarS-FM,7nmq_A,support-limited,0.5,0
+MarS-FM,7onn_A,support-limited,0.5,0
+MarS-FM,7p41_D,support-limited,1.0,0
+MarS-FM,7p46_A,support-limited,0.0,0
+MarS-FM,7qsu_A,support-limited,1.0,0
+MarS-FM,7rm7_A,support-limited,0.0,0
+MarS-FM,7s86_A,support-limited,1.0,0
+MarS-FM,7wab_A,support-limited,0.667,0
+ProTDyn,5znj_A,range-limited,0.0,0
+ProTDyn,6d7y_A,range-limited,0.0,0
+ProTDyn,6d7y_B,range-limited,0.333,0
+ProTDyn,6e7e_A,range-limited,0.333,0
+ProTDyn,6gus_A,range-limited,0.333,0
+ProTDyn,6h49_A,range-limited,0.0,0
+ProTDyn,6h86_A,range-limited,0.333,0
+ProTDyn,6iah_A,range-limited,0.333,0
+ProTDyn,6in7_A,range-limited,0.0,1
+ProTDyn,6j56_A,range-limited,1.0,0
+ProTDyn,6jpt_A,range-limited,1.0,1
+ProTDyn,6jv8_A,range-limited,0.0,0
+ProTDyn,6jwh_A,range-limited,0.0,0
+ProTDyn,6kty_A,range-limited,0.0,0
+ProTDyn,6l34_A,range-limited,0.0,0
+ProTDyn,6l4l_A,range-limited,0.0,0
+ProTDyn,6l4p_B,range-limited,0.0,0
+ProTDyn,6lus_A,range-limited,1.0,0
+ProTDyn,6ndw_B,range-limited,0.333,0
+ProTDyn,6o2v_A,range-limited,0.8,0
+ProTDyn,6o6y_A,range-limited,0.0,0
+ProTDyn,6odd_B,range-limited,0.0,0
+ProTDyn,6okd_C,range-limited,0.0,0
+ProTDyn,6ono_C,range-limited,0.0,0
+ProTDyn,6ovk_R,range-limited,0.0,0
+ProTDyn,6p5h_A,range-limited,0.0,0
+ProTDyn,6p5x_B,range-limited,0.0,0
+ProTDyn,6pce_B,range-limited,0.0,0
+ProTDyn,6pnv_A,range-limited,0.0,0
+ProTDyn,6pxz_B,range-limited,0.25,0
+ProTDyn,6q10_A,range-limited,0.25,0
+ProTDyn,6q9c_A,range-limited,0.2,0
+ProTDyn,6q9c_B,range-limited,0.333,0
+ProTDyn,6qj0_A,range-limited,0.4,0
+ProTDyn,6ro6_A,range-limited,0.25,0
+ProTDyn,6rrv_A,range-limited,0.667,0
+ProTDyn,6rwt_A,range-limited,0.5,0
+ProTDyn,6tgk_C,range-limited,0.0,0
+ProTDyn,6tly_A,range-limited,0.0,0
+ProTDyn,6uof_A,range-limited,1.0,0
+ProTDyn,6vjg_A,range-limited,0.0,0
+ProTDyn,6xb3_H,range-limited,0.0,0
+ProTDyn,6xds_A,range-limited,0.5,0
+ProTDyn,6xrx_A,range-limited,0.0,0
+ProTDyn,6y2x_A,range-limited,0.0,0
+ProTDyn,6yhu_B,range-limited,0.0,0
+ProTDyn,6ypi_A,range-limited,0.0,0
+ProTDyn,7a66_B,range-limited,0.0,0
+ProTDyn,7aex_A,range-limited,0.0,0
+ProTDyn,7aqx_A,range-limited,0.25,0
+ProTDyn,7buy_A,range-limited,0.0,0
+ProTDyn,7bwf_B,range-limited,0.333,1
+ProTDyn,7c45_A,range-limited,0.0,0
+ProTDyn,7dmn_A,range-limited,0.2,0
+ProTDyn,7e2s_A,range-limited,0.0,0
+ProTDyn,7ead_A,range-limited,1.0,0
+ProTDyn,7ec1_A,range-limited,0.333,0
+ProTDyn,7jfl_C,range-limited,0.333,0
+ProTDyn,7jrq_A,range-limited,0.667,0
+ProTDyn,7k7p_B,range-limited,0.0,0
+ProTDyn,7la6_A,range-limited,0.0,0
+ProTDyn,7lao_A,range-limited,0.0,0
+ProTDyn,7lp1_A,range-limited,0.333,0
+ProTDyn,7mf4_A,range-limited,0.25,0
+ProTDyn,7n0j_E,range-limited,0.5,0
+ProTDyn,7ned_A,range-limited,0.0,0
+ProTDyn,7nmq_A,range-limited,0.4,0
+ProTDyn,7onn_A,range-limited,0.333,0
+ProTDyn,7p41_D,range-limited,0.0,0
+ProTDyn,7p46_A,range-limited,0.0,0
+ProTDyn,7qsu_A,range-limited,0.0,0
+ProTDyn,7rm7_A,range-limited,0.0,0
+ProTDyn,7s86_A,range-limited,0.2,0
+ProTDyn,7wab_A,range-limited,0.333,0
+i.i.d. floor,5znj_A,resolved,0.0,1
+i.i.d. floor,6d7y_A,resolved,0.0,1
+i.i.d. floor,6d7y_B,resolved,0.0,1
+i.i.d. floor,6e7e_A,resolved,0.0,1
+i.i.d. floor,6gus_A,resolved,0.0,1
+i.i.d. floor,6h49_A,resolved,0.0,1
+i.i.d. floor,6h86_A,resolved,0.0,1
+i.i.d. floor,6iah_A,resolved,0.0,1
+i.i.d. floor,6in7_A,resolved,0.0,1
+i.i.d. floor,6j56_A,resolved,0.0,1
+i.i.d. floor,6jpt_A,resolved,0.0,1
+i.i.d. floor,6jv8_A,resolved,0.0,1
+i.i.d. floor,6jwh_A,resolved,0.0,1
+i.i.d. floor,6kty_A,resolved,0.0,1
+i.i.d. floor,6l34_A,resolved,0.0,1
+i.i.d. floor,6l3r_E,resolved,0.0,1
+i.i.d. floor,6l4l_A,resolved,0.0,1
+i.i.d. floor,6l4p_B,resolved,0.0,1
+i.i.d. floor,6l8s_A,resolved,0.0,1
+i.i.d. floor,6lrd_A,resolved,0.0,1
+i.i.d. floor,6lus_A,resolved,0.0,1
+i.i.d. floor,6ndw_B,resolved,0.0,1
+i.i.d. floor,6nl2_A,resolved,0.0,1
+i.i.d. floor,6o2v_A,resolved,0.0,1
+i.i.d. floor,6o6y_A,resolved,0.0,1
+i.i.d. floor,6odd_B,resolved,0.0,1
+i.i.d. floor,6okd_C,resolved,0.0,1
+i.i.d. floor,6ono_C,resolved,0.0,1
+i.i.d. floor,6ovk_R,resolved,0.0,1
+i.i.d. floor,6oz1_A,resolved,0.0,1
+i.i.d. floor,6p5h_A,resolved,0.0,1
+i.i.d. floor,6p5x_B,resolved,0.0,1
+i.i.d. floor,6pce_B,resolved,0.0,1
+i.i.d. floor,6pnv_A,resolved,0.0,1
+i.i.d. floor,6pxz_B,resolved,0.0,1
+i.i.d. floor,6q10_A,resolved,0.0,1
+i.i.d. floor,6q9c_A,resolved,0.0,1
+i.i.d. floor,6q9c_B,resolved,0.0,1
+i.i.d. floor,6qj0_A,resolved,0.0,1
+i.i.d. floor,6ro6_A,resolved,0.0,1
+i.i.d. floor,6rrv_A,resolved,0.0,1
+i.i.d. floor,6rwt_A,resolved,0.0,1
+i.i.d. floor,6sms_A,resolved,0.0,1
+i.i.d. floor,6tgk_C,resolved,0.0,1
+i.i.d. floor,6tly_A,resolved,0.0,1
+i.i.d. floor,6uof_A,resolved,0.0,1
+i.i.d. floor,6vjg_A,resolved,0.0,1
+i.i.d. floor,6xb3_H,resolved,0.0,1
+i.i.d. floor,6xds_A,resolved,0.0,1
+i.i.d. floor,6xrx_A,resolved,0.0,1
+i.i.d. floor,6y2x_A,resolved,0.0,1
+i.i.d. floor,6yhu_B,resolved,0.0,1
+i.i.d. floor,6ypi_A,resolved,0.0,1
+i.i.d. floor,6zsl_B,resolved,0.0,1
+i.i.d. floor,7a66_B,resolved,0.0,1
+i.i.d. floor,7aex_A,resolved,0.0,1
+i.i.d. floor,7aqx_A,resolved,0.0,1
+i.i.d. floor,7asg_A,resolved,0.0,1
+i.i.d. floor,7buy_A,resolved,0.0,1
+i.i.d. floor,7bwf_B,resolved,0.0,1
+i.i.d. floor,7c45_A,resolved,0.0,1
+i.i.d. floor,7dmn_A,resolved,0.0,1
+i.i.d. floor,7e2s_A,resolved,0.0,1
+i.i.d. floor,7ead_A,resolved,0.0,1
+i.i.d. floor,7ec1_A,resolved,0.0,1
+i.i.d. floor,7jfl_C,resolved,0.0,1
+i.i.d. floor,7jrq_A,resolved,0.0,1
+i.i.d. floor,7k7p_B,resolved,0.0,1
+i.i.d. floor,7la6_A,resolved,0.0,1
+i.i.d. floor,7lao_A,resolved,0.0,1
+i.i.d. floor,7lp1_A,resolved,0.0,1
+i.i.d. floor,7mf4_A,resolved,0.0,1
+i.i.d. floor,7n0j_E,resolved,0.0,1
+i.i.d. floor,7ned_A,resolved,0.0,1
+i.i.d. floor,7nmq_A,resolved,0.0,1
+i.i.d. floor,7onn_A,resolved,0.0,1
+i.i.d. floor,7p41_D,resolved,0.0,1
+i.i.d. floor,7p46_A,resolved,0.0,1
+i.i.d. floor,7qsu_A,resolved,0.0,1
+i.i.d. floor,7rm7_A,resolved,0.0,1
+i.i.d. floor,7s86_A,resolved,0.0,1
+i.i.d. floor,7wab_A,resolved,0.0,1
