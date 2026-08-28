@@ -61,7 +61,7 @@ temporal metrics and the Layer-4 guardrails. It is not the fraction of physical 
 The public JSON schema retains the historical field name `realdyn` for backward compatibility.
 Unordered submissions receive `NA` on temporal metrics rather than zero.
 
-## Frozen board v8 and v9 evidence release
+## Dynbench 1.0.0 evidence release and frozen board v8
 
 The board contains thirteen rows on one frozen 82-protein ATLAS split: four calibration anchors
 and comparators, four unordered ensemble generators, and five ordered generators.
@@ -127,8 +127,9 @@ audits.
 
 ## Citation and archive
 
-See `CITATION.cff`. The v9 data archive is prepared for deposition under DOI
-`10.5281/zenodo.21376741`; its content manifest and SHA-256 sidecar identify the exact release.
+See `CITATION.cff`. Dynbench 1.0.0 is the first public data release and corresponds to internal
+evidence revision v9. It is prepared for deposition under reserved DOI
+`10.5281/zenodo.22146996`; its content manifest and SHA-256 sidecar identify the exact release.
 
 ## License
 

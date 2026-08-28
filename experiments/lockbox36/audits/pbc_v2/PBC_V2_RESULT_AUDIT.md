@@ -7,10 +7,11 @@ Date: 2026-08-28
 **PASS for local scientific interpretation and manuscript integration.** The
 Broad and Deep PBC-v2 score matrices are complete, hash-verified and
 independently reproduced at the primary point-estimate level. The results and
-Extended Data Fig. 6 are integrated locally in the manuscript. They have not
-replaced the public v8 archive and have not been pushed or made public. A local
-v9 release candidate passed manifest, ZIP round-trip and clean-room analysis
-verification and carries a separate SHA-256 checksum sidecar.
+Extended Data Fig. 6 are integrated in the manuscript and released publicly in
+Dynbench 1.0.0, which corresponds to internal evidence revision v9. The frozen
+v8 ATLAS board remains unchanged. The release passed manifest, ZIP round-trip
+and clean-room analysis verification and carries a separate SHA-256 checksum
+sidecar.
 
 The pre-PBC score matrix is permanently invalid. Wrapped trajectories produced
 discontinuous C-alpha chains and inflated reference RMSF envelopes. It must not
