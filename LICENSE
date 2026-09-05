@@ -1,3 +1,10 @@
+MIT License (Dynbench software only)
+
+This licence applies to source code and scripts authored for Dynbench. It does
+not relicense third-party reference data, PDB records, model checkpoints,
+model-generated scoring inputs or other externally sourced material. See
+LICENSES.md and THIRD_PARTY_NOTICES.md for component-specific terms.
+
 MIT License
 
 Copyright (c) 2026 the dynbench authors

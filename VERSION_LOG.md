@@ -1,8 +1,17 @@
 # Version log
 
+## 1.0.1
+
+Synchronises the public code and manuscript evidence after the first public
+release. This version adds the transition-rate control and its source data,
+updates the current scoring implementation and tests, records the completed
+Lockbox freeze state, and introduces component-specific licensing and
+third-party notices. No frozen ATLAS board value or primary Lockbox endpoint
+changes.
+
 ## v9
 
-Adds the prospective Lockbox-36 PBC-v2 validation as a separate evidence arm. The release includes 36 Broad and eight Deep per-protein reports, the frozen protocol and model contracts, the permanent PBC-v1 invalidation record, portable report hashes, BioKinema technical-NA accounting, disclosed-corpus overlap sensitivity, Extended Data Fig. 6 source data, post hoc leave-one-metric-family-out sensitivity and a discrete reportability-support summary. The ATLAS frozen board remains v8 and no historical board row is overwritten.
+Adds the prospective Lockbox-36 PBC-v2 validation as a separate evidence arm. The release includes 36 Broad and eight Deep per-protein reports, the frozen protocol and model contracts, the permanent PBC-v1 invalidation record, BioKinema technical-NA accounting, disclosed-corpus overlap sensitivity, Extended Data Fig. 6 source data, post hoc leave-one-metric-family-out sensitivity and a discrete reportability-support summary. The ATLAS frozen board remains v8 and no historical board row is overwritten.
 
 ## v8 (prepared for deposition; not yet public)
 
@@ -11,7 +20,7 @@ the frozen board: a replicate-referenced temporal-ruler sensitivity, one externa
 ConfRover mdCATH validation, a 15-cell contract-reportability grid, a held-out
 C-alpha angle audit with an explicitly inconclusive main-row result, and a mapping
 of prior published metrics to expected frame-shuffle behaviour. Each analysis
-includes its claim boundary and content hashes. The public `realdyn` key is retained
+includes its claim boundary. The public `realdyn` key is retained
 for compatibility and described in the manuscript as a contract-specific post-gate
 kinetic pass rate rather than a fraction of physical dynamics learned.
 

@@ -1,0 +1,19 @@
+{
+  "schema": "rate-distortion-ed7-figure-qa-v1",
+  "status": "CLEAN",
+  "width_mm": 180.0,
+  "height_mm": 64.0,
+  "backend": "python-matplotlib",
+  "editable_text": true,
+  "panels": 3,
+  "n_proteins": 82,
+  "seeds_per_protein": 5,
+  "bootstrap_draws": 2000,
+  "source_data": [
+    "ed7_rate_distortion_a_source_data.csv",
+    "ed7_rate_distortion_b_source_data.csv",
+    "ed7_rate_distortion_c_source_data.csv"
+  ],
+  "text_qa_problems": [],
+  "claim_boundary": "directional rate-error control; the fitted 1x MSM is not a physical rate oracle"
+}

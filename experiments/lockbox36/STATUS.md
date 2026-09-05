@@ -18,9 +18,8 @@ Last updated: 2026-08-28 CST
   after their removal.
 - The pre-PBC scoring matrix is invalidated and must never be used.
 - The PBC-v2 result and Extended Data Fig. 6 are integrated in the manuscript
-  and Dynbench 1.0.0 evidence release (internal evidence revision v9). The release contains 526 content-addressed files,
-  passes ZIP clean-room verification and carries a separate SHA-256 checksum
-  sidecar. The historical v8 board remains unchanged inside Dynbench 1.0.0.
+  and Dynbench 1.0.1 evidence release. The historical ATLAS v8 board remains
+  unchanged.
 - Canonical audit summary:
   `experiments/lockbox36/audits/pbc_v2/PBC_V2_RESULT_AUDIT.md`.
 

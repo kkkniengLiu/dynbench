@@ -1,10 +1,11 @@
 cff-version: 1.2.0
 message: "If you use dynbench, please cite the paper below."
 title: "dynbench: a metric-calibrated benchmark for protein conformational dynamics"
-version: "1.0.0"
+version: "1.0.1"
 license: MIT
 repository-code: "https://github.com/kkkniengLiu/dynbench"
-date-released: "2026-08-28"
+doi: "10.5281/zenodo.22146995"
+date-released: "2026-09-05"
 keywords:
   - conformational ensembles
   - molecular dynamics

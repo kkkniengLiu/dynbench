@@ -70,7 +70,14 @@ def msm_generative(fit_trajs, n_frames, n_modes=4, n_micro=20, lag=1, rng=None):
     return out
 
 
-def score_baselines(replicates, n_modes=10, seed=0):
+def score_baselines(
+    replicates,
+    n_modes=10,
+    seed=0,
+    validity_options=None,
+    temporal_stride=1,
+    temporal_operational_reference="class_specific",
+):
     """Score the built-in baseline ladder on a protein's replicate set.
 
     eval = last replicate; fit = the rest. Returns {name: evaluate_protein-result}. Requires
@@ -87,8 +94,28 @@ def score_baselines(replicates, n_modes=10, seed=0):
         "tica_ou":         tica_ou(fit, T, n_modes=min(n_modes, 10), rng=np.random.default_rng(seed)),
         "iid_equilibrium": iid_equilibrium(fit, T, rng=np.random.default_rng(seed)),
     }
-    return {name: evaluate_protein(name, g, None, replicates=reps, n_modes=n_modes, seed=seed)
-            for name, g in gens.items()}
+    if int(temporal_stride) != temporal_stride or int(temporal_stride) < 1:
+        raise ValueError("temporal_stride must be a positive integer")
+    temporal_stride = int(temporal_stride)
+    temporal_reps = [rep[::temporal_stride] for rep in reps]
+    if temporal_stride > 1 and min(len(rep) for rep in temporal_reps) < 2:
+        raise ValueError("temporal_stride leaves fewer than two reference frames")
+    return {
+        name: evaluate_protein(
+            name,
+            g,
+            None,
+            replicates=reps,
+            n_modes=n_modes,
+            seed=seed,
+            validity_options=validity_options,
+            temporal_model_pred=(g[::temporal_stride] if temporal_stride > 1 else None),
+            temporal_ref_ca=(temporal_reps[0] if temporal_stride > 1 else None),
+            temporal_replicates=(temporal_reps if temporal_stride > 1 else None),
+            temporal_operational_reference=temporal_operational_reference,
+        )
+        for name, g in gens.items()
+    }
 
 
 def _selftest():

@@ -1,6 +1,6 @@
 # dynbench — 动力学可学性 Benchmark(论文 A)
 
-把"判断生成式 MD 模型有没有学到动力学"的 oracle 方法做成 **model-agnostic** 的评测基准。设计依据见上级 [docs/benchmark_design_dynamics_learnability.md](../docs/benchmark_design_dynamics_learnability.md)。
+把“判断生成式 MD 模型是否提供了动力学证据”的校准方法做成 **model-agnostic** 的评测基准。
 
 ## 核心:三/四锚点可学性协议
 
@@ -10,12 +10,12 @@
 |---|---|
 | `trivial` | **类相关**:A 类(系综)=静态平均结构;B 类(动力学)=时间打乱(保留平衡分布、摧毁动力学)|
 | `model` | 被测模型输出 |
-| `oracle`(ceiling) | **类相关**:A 类=i.i.d. 平衡 resample(复现 marginal 是平衡学习器上限);B 类=cross-replicate per-mode OU(leaked,seam-safe)|
+| `operational reference` | **类相关**：A 类使用 i.i.d. 平衡 resample；多数 B 类使用 cross-replicate per-mode OU；转移与 MFPT 指标使用独立 MD replicate。它是操作参照，不是理论上限。|
 | `floor`(噪声底) | **pooled**:每个 fit replicate 单独 vs eval、取中位数(`protocol._floor`);单 replicate 无 seam。真 replicate 按定义即落此 → 永不 MODEL-FAILS |
 
 由间距判**失败模式**(`protocol.verdict_for_metric`,`closure=(trivial−X)/(trivial−floor)`):
 - `SATURATED` — trivial 已贴噪声底,指标无区分力(刚性蛋白的系综、或 1ns 内无可复现慢动力学)
-- `DATA-LIMITED` — 连 oracle ceiling 都打不过 trivial ⇒ **此数据/长度/表示/锚点设置下不可学**(B 类可迁移动力学落这里;A 类经修正后不再误落)
+- `DATA-LIMITED` — 操作参照不能充分拉开 trivial 与 replicate floor，说明当前数据、长度、表示或时间合同下证据不足。
 - `MODEL-OK / MODEL-LIMITED / MODEL-FAILS` — 有信号可学,模型分别为 抓住 / 部分 / ≈trivial
 
 ## 指标(`metrics.py`)
@@ -23,7 +23,7 @@
 - **L1 frame-level foil**(最容易过、最易高估模型):`nn_rmsd`(model 帧到参考集的最近 CA-RMSD 中位数,对齐到参考均结构后算)。低 ≠ 学到动力学——与 L3 的对比就是 foil(同模型 L1 MODEL-OK 而 L3 DATA-LIMITED)。trivial=静态(平衡学习器即可过)。
 - **A 类系综保真**(order-independent):`pdist_w1`、`rmsf_mae`、`rmsf_corr`、`contact_jsd`、`rg_w1`、`slowmode_var_w1`、`fes_jsd`(top-2 慢模式自由能面/状态占比 JSD;静态塌成单点=最差)
 - **B 类动力学保真**(需有序轨迹,shared TICA basis、PCA fallback):
-  - *learnability-type*(ceiling=cross-replicate OU):`timescale_logcorr`/`timescale_logw1`(implied-timescale 谱)、`tacf_w1`、`vamp2_reldiff`;**HKF 专用 ANM**:`anm_disp_w1`、`dir_predict_r2_absdiff`。前向/条件模型另有 `anchor_id_forward()`(忠实复刻 oracle anchored-decode anchor/id)。
+  - *learnability-type* (operational reference = cross-replicate OU): `timescale_logcorr`/`timescale_logw1`、`tacf_w1`、`vamp2_reldiff`; **HKF 专用 ANM**: `anm_disp_w1`、`dir_predict_r2_absdiff`。
   - *match-type 转移统计*(R1 要求;ceiling=真 replicate,非 OU——OU 单基态装不下多态转移矩阵):`transition_matrix_l1`(共享微态 MSM 转移矩阵 π-加权行 L1)、`mfpt_logw1`(2-macrostate MFPT 的 log 差)。微态 = 参考慢模式上 k-means、模型共享同一状态空间。
 - 扩展点:新观测量加进 `metrics.py` 的 ensemble/dynamics/anm 三个 distance 函数 + `METRIC_CLASS`,自动进协议。
 
@@ -38,8 +38,8 @@ rep_0, rep_1, ...          (可选) 参考 replicate;>=2 个时用最后一个�
 
 ## L4 仿真有效性 / 稳定性(`validity.py`)
 
-L4 不能纯靠 oracle 框架(静态结构 clash≈真 MD≈0 → match 会判 SATURATED 而放过满是 clash 的坏模型)。故**双输出**:
-- `match_verdict` — oracle-style,跑在 `rmsf_spread` 上(静态=零热运动=最差 match,被正确判 too-cold),履行"每层都有 oracle verdict"。
+L4 不能只靠相对校准框架（静态结构 clash 接近真 MD 时，match 可能判 SATURATED 而放过大量 clash）。故采用**双输出**：
+- `match_verdict` — 相对校准结果，运行在 `rmsf_spread` 上。
 - `validity_status`(**硬护栏,可覆盖 match**):`VALID` / `INVALID_GEOMETRY` / `TOO_COLD` / `TOO_HOT_OR_DIVERGED` / `NA_BY_DESIGN`。clash/bond/drift/rama 即使 match=SATURATED,只要 raw 超绝对阈或参考包络就 FAIL。
 
 指标(CA 可导:`clash_frac`/`ca_bad_bond`/`rmsf_spread`/`drift_ratio`;backbone `[N,CA,C,O]` 需要:`rama_outlier`,缺则 NA_BY_DESIGN)。报告结构:`{status, match_verdict, metrics:{name:{model_raw,ref_min,ref_max,dev,guardrail}}, skipped}`。`evaluate_protein` 加可选 `model_backbone`/`replicates_backbone`/`ordered`,缺省 CA-only,不影响 L1–L3。
@@ -97,6 +97,6 @@ python -m dynbench.bench_atlas --h5 data_external/atlas_mdgen_1ns/data.h5 \
 
 ## 现状 / 待办
 
-- 协议 + A/B + ANM 指标 + 类相关锚点 + pooled floor 齐全。本地自校验:`python -m dynbench.validate`(7/7 PROTOCOL_CALIBRATED)、`python -m dynbench.cond_shift --selftest`(CONDSHIFT_OK)、`pytest tests/test_dynbench.py`(self-calibration + fail-fast 契约 + split 边界 + 真-replicate 永不 MODEL-FAILS)。
+- 协议、A/B/ANM 指标、类相关参照与 pooled floor 齐全。本地自校验：`python -m dynbench.validate`、`python -m dynbench.cond_shift --selftest` 和 `pytest tests/test_dynbench.py`。
 - 集群已校准(ATLAS 12 蛋白 `selftest_cluster --repeats 8`):判决逐蛋白稳定;A 类无伪 DATA-LIMITED;真 replicate 退成 MODEL-OK/SATURATED 二分。
 - 待加:更多模型 adapter;移植 `src/p1/metrics.py` 风险比锚梯(MSM-cache adapter)作 transition-operator canonical C 类;mdCATH(K=5)接入做稳健 B 类正控;bootstrap CI;TICA-lag 扫描。

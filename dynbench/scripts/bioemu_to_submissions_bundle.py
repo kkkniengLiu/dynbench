@@ -66,7 +66,10 @@ def main():
             reps = bundle[key]
             if model_ca.shape[1] != reps[0].shape[1]:
                 raise ValueError(f"L mismatch model={model_ca.shape[1]} ref={reps[0].shape[1]}")
-            write_submission(os.path.join(out_dir, f"{key}.npz"), model_ca, reps, ordered=False)
+            write_submission(
+                os.path.join(out_dir, f"{key}.npz"), model_ca, reps,
+                ordered=False, time_semantics="none",
+            )
             ok.append(key); print(f"  ok {key} (n={model_ca.shape[0]}, L={model_ca.shape[1]})")
         except Exception as e:
             err.append((key, str(e))); print(f"  ERROR {key}: {e}")

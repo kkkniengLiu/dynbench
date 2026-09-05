@@ -58,8 +58,10 @@ def main():
             reps, reps_bb = atlas_reference(cli.h5, key, cli.ca_index, bb_slots)
             if model_ca.shape[1] != reps[0].shape[1]:
                 raise ValueError(f"L mismatch model={model_ca.shape[1]} ref={reps[0].shape[1]}")
-            write_submission(os.path.join(out_dir, f"{key}.npz"), model_ca, reps,
-                             replicates_bb=reps_bb, ordered=False)        # unordered ensemble
+            write_submission(
+                os.path.join(out_dir, f"{key}.npz"), model_ca, reps,
+                replicates_bb=reps_bb, ordered=False, time_semantics="none",
+            )
             ok.append(key); print(f"  ok {key}  (n_samples={model_ca.shape[0]}, L={model_ca.shape[1]})")
         except Exception as e:
             mismatch.append((key, str(e))); print(f"  ERROR {key}: {e}")

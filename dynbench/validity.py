@@ -47,15 +47,39 @@ def rmsf_spread(ca):
     return float(np.mean(rmsf_profile(np.asarray(ca, float))))
 
 
-def clash_frac(ca, thresh=CLASH_THRESH, sep=CLASH_SEP):
-    """Fraction of frames containing any non-adjacent CA-CA distance < thresh."""
+def clash_statistics(ca, thresh=CLASH_THRESH, sep=CLASH_SEP, frame_chunk=32):
+    """Return (frame-any fraction, eligible frame-pair violation rate)."""
     ca = np.asarray(ca, float)
     L = ca.shape[1]
     iu, ju = np.triu_indices(L, k=sep + 1)          # |i-j| > sep
-    if len(iu) == 0:
-        return 0.0
-    d = np.sqrt(((ca[:, iu] - ca[:, ju]) ** 2).sum(-1))
-    return float(np.mean((d < thresh).any(axis=1)))
+    if len(iu) == 0 or len(ca) == 0:
+        return 0.0, 0.0
+    n_any = 0
+    n_bad = 0
+    threshold2 = thresh ** 2
+    for start in range(0, len(ca), frame_chunk):
+        x = ca[start:start + frame_chunk]
+        bad = ((x[:, iu] - x[:, ju]) ** 2).sum(-1) < threshold2
+        n_any += int(np.count_nonzero(bad.any(axis=1)))
+        n_bad += int(np.count_nonzero(bad))
+    return float(n_any / len(ca)), float(n_bad / (len(ca) * len(iu)))
+
+
+def clash_frac(ca, thresh=CLASH_THRESH, sep=CLASH_SEP):
+    """Fraction of frames containing any non-adjacent CA-CA distance < thresh."""
+    return clash_statistics(ca, thresh=thresh, sep=sep)[0]
+
+
+def clash_pair_rate(ca, thresh=CLASH_THRESH, sep=CLASH_SEP, frame_chunk=32):
+    """Length-normalized fraction of eligible frame-pairs below the clash threshold.
+
+    Unlike clash_frac, this statistic does not turn every frame into a binary "any clash"
+    event, whose probability rises mechanically with the number of residue pairs. It is
+    used by protocol version 8 after calibration against reference MD. Earlier frozen boards
+    retain clash_frac as part of their historical scoring contract."""
+    return clash_statistics(
+        ca, thresh=thresh, sep=sep, frame_chunk=frame_chunk
+    )[1]
 
 
 def bad_bond_frac(ca, lo=BOND_LO, hi=BOND_HI):
@@ -112,7 +136,15 @@ def _entry(model_raw, ref_vals, fail):
             "guardrail": "FAIL" if fail else "PASS"}
 
 
-def evaluate_validity(model_ca, ref_ca_list, model_bb=None, ref_bb_list=None, ordered=True):
+def evaluate_validity(
+    model_ca,
+    ref_ca_list,
+    model_bb=None,
+    ref_bb_list=None,
+    ordered=True,
+    clash_statistic="frame_any",
+    clash_abs_ceiling=None,
+):
     """L4 report for one model vs the reference replicate set. ref_ca_list = all reference
     replicate CA arrays; ref_bb_list = matching backbone arrays (or None)."""
     model_ca = np.asarray(model_ca, float)
@@ -135,8 +167,30 @@ def evaluate_validity(model_ca, ref_ca_list, model_bb=None, ref_bb_list=None, or
                               "guardrail": "FAIL" if (too_cold or too_hot) else "PASS"}
 
     # --- hard geometry guardrails (oracle frame would mask these -> absolute + envelope)
-    mc = clash_frac(model_ca); rc = [clash_frac(r) for r in ref_ca_list]
-    metrics["clash_frac"] = _entry(mc, rc, mc > max(max(rc) * (1 + ENV_MARGIN), CLASH_ABS_CEIL))
+    if clash_statistic == "frame_any":
+        clash_key = "clash_frac"
+        clash_fn = clash_frac
+        clash_ceiling = CLASH_ABS_CEIL if clash_abs_ceiling is None else clash_abs_ceiling
+    elif clash_statistic == "pair_rate":
+        clash_key = "clash_pair_rate"
+        clash_fn = clash_pair_rate
+        if clash_abs_ceiling is None or not np.isfinite(clash_abs_ceiling):
+            raise ValueError(
+                "pair_rate clash guardrail requires a finite reference-calibrated "
+                "clash_abs_ceiling"
+            )
+        clash_ceiling = float(clash_abs_ceiling)
+    else:
+        raise ValueError(f"unknown clash_statistic {clash_statistic!r}")
+    if clash_ceiling < 0:
+        raise ValueError("clash_abs_ceiling must be non-negative")
+    mc = clash_fn(model_ca)
+    rc = [clash_fn(r) for r in ref_ca_list]
+    metrics[clash_key] = _entry(
+        mc,
+        rc,
+        mc > max(max(rc) * (1 + ENV_MARGIN), clash_ceiling),
+    )
     mb = bad_bond_frac(model_ca); rb = [bad_bond_frac(r) for r in ref_ca_list]
     metrics["ca_bad_bond"] = _entry(mb, rb, mb > max(max(rb) * (1 + ENV_MARGIN), BAD_BOND_ABS_CEIL))
 
@@ -162,7 +216,10 @@ def evaluate_validity(model_ca, ref_ca_list, model_bb=None, ref_bb_list=None, or
         skipped.append("rama_outlier: needs backbone [N,CA,C,O]")
 
     # --- status: hard guardrail OVERRIDES the match verdict
-    geom_keys = [k for k in ("clash_frac", "ca_bad_bond", "rama_outlier") if k in metrics]
+    geom_keys = [
+        k for k in ("clash_frac", "clash_pair_rate", "ca_bad_bond", "rama_outlier")
+        if k in metrics
+    ]
     geom_fail = any(metrics[k]["guardrail"] == "FAIL" for k in geom_keys)
     drift_fail = metrics.get("drift_ratio", {}).get("guardrail") == "FAIL"
     if not metrics:
@@ -175,8 +232,16 @@ def evaluate_validity(model_ca, ref_ca_list, model_bb=None, ref_bb_list=None, or
         status = "TOO_COLD"
     else:
         status = "VALID"
-    return {"status": status, "match_verdict": match_verdict, "metrics": metrics,
-            "skipped": skipped}
+    return {
+        "status": status,
+        "match_verdict": match_verdict,
+        "metrics": metrics,
+        "skipped": skipped,
+        "guardrail_contract": {
+            "clash_statistic": clash_statistic,
+            "clash_abs_ceiling": float(clash_ceiling),
+        },
+    }
 
 
 def _selftest():

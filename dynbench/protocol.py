@@ -32,7 +32,7 @@ from .anchors import split_trajectory, build_anchors
 REPLICATE_ORACLE_METRICS = {"transition_matrix_l1", "mfpt_logw1"}
 
 
-def compute_all_metrics(pred, ref_eval, n_modes=10):
+def compute_all_metrics(pred, ref_eval, n_modes=10, metric_scope="all"):
     """Merge ensemble (A) + dynamics (B) metrics for one prediction vs the reference eval set.
 
     FAILS FAST on a violated input contract (wrong ndim, residue-count mismatch, too few
@@ -49,31 +49,44 @@ def compute_all_metrics(pred, ref_eval, n_modes=10):
     if len(pred) < 2 or len(ref_eval) < 2:
         raise ValueError(f"need >=2 frames per trajectory; got pred T={len(pred)}, "
                          f"ref T={len(ref_eval)}")
+    if metric_scope not in {"all", "non_temporal", "temporal"}:
+        raise ValueError(f"unknown metric_scope {metric_scope!r}")
     out = {}
+    def _include(values):
+        if metric_scope == "all":
+            return values
+        if metric_scope == "temporal":
+            return {k: v for k, v in values.items() if k in TEMPORAL_METRICS}
+        return {k: v for k, v in values.items() if k not in TEMPORAL_METRICS}
+
+    if metric_scope in {"all", "non_temporal"}:
+        try:
+            out.update(ensemble_distance(pred, ref_eval))
+        except Exception as e:
+            out["_ensemble_error"] = str(e)
+        try:
+            out.update(frame_level_distance(pred, ref_eval))       # L1 foil
+        except Exception as e:
+            out["_frame_error"] = str(e)
+        try:
+            out.update(fes_distance(pred, ref_eval))               # L2 free-energy surface
+        except Exception as e:
+            out["_fes_error"] = str(e)
+    # dynamics_distance and anm_dynamics_distance each return a mixture of temporal and
+    # order-invariant observables, so both scopes compute them and retain only their own keys.
     try:
-        out.update(ensemble_distance(pred, ref_eval))
-    except Exception as e:
-        out["_ensemble_error"] = str(e)
-    try:
-        out.update(dynamics_distance(pred, ref_eval, n_modes=n_modes))
+        out.update(_include(dynamics_distance(pred, ref_eval, n_modes=n_modes)))
     except Exception as e:
         out["_dynamics_error"] = str(e)
     try:
-        out.update(anm_dynamics_distance(pred, ref_eval, n_modes=n_modes))
+        out.update(_include(anm_dynamics_distance(pred, ref_eval, n_modes=n_modes)))
     except Exception as e:
         out["_anm_error"] = str(e)
-    try:
-        out.update(frame_level_distance(pred, ref_eval))           # L1 foil
-    except Exception as e:
-        out["_frame_error"] = str(e)
-    try:
-        out.update(fes_distance(pred, ref_eval))                   # L2 free-energy surface
-    except Exception as e:
-        out["_fes_error"] = str(e)
-    try:
-        out.update(msm_distance(pred, ref_eval))                   # L3 MSM transition statistics
-    except Exception as e:
-        out["_msm_error"] = str(e)
+    if metric_scope in {"all", "temporal"}:
+        try:
+            out.update(msm_distance(pred, ref_eval))               # L3 transition statistics
+        except Exception as e:
+            out["_msm_error"] = str(e)
     return out
 
 
@@ -110,7 +123,10 @@ def verdict_for_metric(T, M, O, S, sat_tol=0.1, learn_tol=0.15):
 
 
 def evaluate_protein(name, model_pred, ref_ca, replicates=None, n_modes=10, seed=0,
-                     model_backbone=None, replicates_backbone=None, ordered=True):
+                     model_backbone=None, replicates_backbone=None, ordered=True,
+                     validity_options=None, temporal_model_pred=None,
+                     temporal_ref_ca=None, temporal_replicates=None,
+                     temporal_operational_reference="class_specific"):
     """Run the full three-anchor protocol on one protein.
 
     model_pred : (T, L, 3) model prediction (ordered trajectory for dynamics metrics;
@@ -122,14 +138,70 @@ def evaluate_protein(name, model_pred, ref_ca, replicates=None, n_modes=10, seed
     replicates_backbone : optional list of reference backbone arrays, aligned 1:1 with
                  `replicates`, used for the L4 reference envelope.
     ordered    : whether model_pred is a time-ordered trajectory (L4 drift needs this).
+    temporal_model_pred, temporal_ref_ca, temporal_replicates : optional physically
+                 aligned views used only for genuinely time-ordered metrics. Ensemble
+                 metrics and Layer 4 always use the complete submitted coordinates.
+    temporal_operational_reference : ``class_specific`` preserves the frozen protocol.
+                 ``replicate_standard_floor`` is an audit-only sensitivity in which every
+                 time-ordered metric uses one fit replicate as its operational reference
+                 while retaining the standard pooled replicate floor.
     """
+    if temporal_operational_reference not in {
+        "class_specific", "replicate_standard_floor"
+    }:
+        raise ValueError(
+            "temporal_operational_reference must be 'class_specific' or "
+            "'replicate_standard_floor'"
+        )
     rng = np.random.default_rng(seed)
     fit_list, ref_eval = split_trajectory(ref_ca, replicates=replicates)
     anchors = build_anchors(fit_list, ref_eval, n_modes=n_modes, rng=rng)
 
     preds = {"model": np.asarray(model_pred, float), **anchors}
-    metrics_by_pred = {k: compute_all_metrics(v, ref_eval, n_modes=n_modes)
+    full_metric_scope = "non_temporal" if temporal_model_pred is not None else "all"
+    metrics_by_pred = {k: compute_all_metrics(
+                           v, ref_eval, n_modes=n_modes,
+                           metric_scope=full_metric_scope)
                        for k, v in preds.items()}
+    temporal_floor_each = None
+    if temporal_model_pred is not None:
+        if temporal_ref_ca is None:
+            raise ValueError("temporal_ref_ca is required with temporal_model_pred")
+        temporal_fit_list, temporal_ref_eval = split_trajectory(
+            temporal_ref_ca, replicates=temporal_replicates
+        )
+        temporal_anchors = build_anchors(
+            temporal_fit_list,
+            temporal_ref_eval,
+            n_modes=n_modes,
+            rng=np.random.default_rng(seed),
+        )
+        temporal_preds = {
+            "model": np.asarray(temporal_model_pred, float),
+            **temporal_anchors,
+        }
+        temporal_metrics = {
+            k: compute_all_metrics(
+                v, temporal_ref_eval, n_modes=n_modes, metric_scope="temporal"
+            )
+            for k, v in temporal_preds.items()
+        }
+        for pred_name, pred_metrics in metrics_by_pred.items():
+            aligned_metrics = temporal_metrics[pred_name]
+            for metric in TEMPORAL_METRICS:
+                if metric in aligned_metrics:
+                    pred_metrics[metric] = aligned_metrics[metric]
+                else:
+                    pred_metrics.pop(metric, None)
+        temporal_floor_each = [
+            compute_all_metrics(
+                np.asarray(f, float),
+                temporal_ref_eval,
+                n_modes=n_modes,
+                metric_scope="temporal",
+            )
+            for f in temporal_fit_list
+        ]
 
     # Noise floor = WORST-CASE replicate reproducibility: each fit replicate is a "perfect
     # model" of the eval replicate, and we take the MAX of their distances to eval (the upper
@@ -141,11 +213,20 @@ def evaluate_protein(name, model_pred, ref_ca, replicates=None, n_modes=10, seed
     # -> triv_gap ~ 0 -> SATURATED, the honest "no reproducible kinetics at this length"
     # verdict. With many replicates (e.g. mdCATH K=5) swap max for a high quantile to be robust
     # to a single outlier. Falls back to the single self-consistency anchor if needed.
-    floor_each = [compute_all_metrics(np.asarray(f, float), ref_eval, n_modes=n_modes)
+    floor_each = [compute_all_metrics(
+                      np.asarray(f, float),
+                      ref_eval,
+                      n_modes=n_modes,
+                      metric_scope=full_metric_scope)
                   for f in fit_list]
 
     def _floor(metric):
-        vals = [_err(metric, fm.get(metric)) for fm in floor_each]
+        floor_source = (
+            temporal_floor_each
+            if temporal_floor_each is not None and metric in TEMPORAL_METRICS
+            else floor_each
+        )
+        vals = [_err(metric, fm.get(metric)) for fm in floor_source]
         vals = [v for v in vals if np.isfinite(v)]
         if vals:
             # worst-case band: max for few replicates (ATLAS K<=3); 90th percentile once there
@@ -176,6 +257,11 @@ def evaluate_protein(name, model_pred, ref_ca, replicates=None, n_modes=10, seed
         #   B (kinetics): T=time-shuffled (equilibrium-only); O=cross-replicate OU oracle.
         if METRIC_CLASS.get(m, "B") in ("A", "L1"):
             triv_key, oracle_key = "trivial_static", "trivial"
+        elif (m in TEMPORAL_METRICS
+              and temporal_operational_reference == "replicate_standard_floor"):
+            # Sensitivity only. O is one real fit replicate; the pooled replicate floor S
+            # remains unchanged, so this is explicitly floor-coupled, not fully decoupled.
+            triv_key, oracle_key = "trivial", "oracle_selfconsistency"
         elif m in REPLICATE_ORACLE_METRICS:
             # match-type kinetics: the operational reference is a real replicate (which reproduces
             # the transition matrix / MFPT), NOT the single-basin OU oracle (which structurally
@@ -195,9 +281,17 @@ def evaluate_protein(name, model_pred, ref_ca, replicates=None, n_modes=10, seed
         }
     # Surface any per-metric numerical errors at the report top level (don't let them vanish
     # as missing keys / NA). Contract violations already raised in compute_all_metrics.
+    error_sources = {
+        **metrics_by_pred,
+        **{f"floor[{i}]": fm for i, fm in enumerate(floor_each)},
+    }
+    if temporal_floor_each is not None:
+        error_sources.update({
+            f"temporal_floor[{i}]": fm
+            for i, fm in enumerate(temporal_floor_each)
+        })
     errors = sorted({f"{pred_name}.{k}: {d[k]}"
-                     for pred_name, d in {**metrics_by_pred,
-                                          **{f"floor[{i}]": fm for i, fm in enumerate(floor_each)}}.items()
+                     for pred_name, d in error_sources.items()
                      for k in d if k.startswith("_")})
 
     try:
@@ -218,13 +312,25 @@ def evaluate_protein(name, model_pred, ref_ca, replicates=None, n_modes=10, seed
         ref_bb = (replicates_backbone
                   if replicates_backbone and len(replicates_backbone) == len(ref_ca_list)
                   else None)
-        l4 = evaluate_validity(model_pred, ref_ca_list, model_bb=model_backbone,
-                               ref_bb_list=ref_bb, ordered=ordered)
+        l4 = evaluate_validity(
+            model_pred,
+            ref_ca_list,
+            model_bb=model_backbone,
+            ref_bb_list=ref_bb,
+            ordered=ordered,
+            **(validity_options or {}),
+        )
     except Exception as e:
         l4 = {"status": "NA_BY_DESIGN", "match_verdict": "NA", "metrics": {},
               "skipped": [f"l4_error: {e}"]}
 
     return {"name": name, "metrics": results, "errors": errors, "l4_validity": l4,
+            "operational_reference_protocol": {
+                "temporal": temporal_operational_reference,
+                "replicate_reference_floor_coupled": (
+                    temporal_operational_reference == "replicate_standard_floor"
+                ),
+            },
             "data_diagnostics": {"anm_dir_predict_r2_ref": ref_db,
                                  "ens_spread_rmsf_ref": ens_spread}}
 

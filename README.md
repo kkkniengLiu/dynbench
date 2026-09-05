@@ -61,15 +61,13 @@ temporal metrics and the Layer-4 guardrails. It is not the fraction of physical 
 The public JSON schema retains the historical field name `realdyn` for backward compatibility.
 Unordered submissions receive `NA` on temporal metrics rather than zero.
 
-## Dynbench 1.0.0 evidence release and frozen board v8
+## Dynbench 1.0.1 evidence release and frozen board v8
 
 The board contains thirteen rows on one frozen 82-protein ATLAS split: four calibration anchors
 and comparators, four unordered ensemble generators, and five ordered generators.
 
-- Split: `frozen_board_v8/official_split.json`, SHA-256-derived split identifier
-  `c42f261eb93b57fb` (the first 16 hexadecimal characters of the canonical split-content
-  digest; the manuscript table displays `c42f261e`). The serialized file digest is recorded in
-  the content manifest.
+- Split: `frozen_board_v8/official_split.json`. The content manifest records the frozen
+  evaluation-set identity and file integrity information.
 - Board and confidence intervals: `frozen_board_v8/leaderboard.json` and
   `frozen_board_v8/leaderboard_ci.json` (1,000 protein-cluster bootstrap draws, seed 0).
 - AlphaFlow provenance: `audits/alphaflow_v7_ci_provenance.json` records the v7 Layer-2
@@ -85,11 +83,11 @@ and comparators, four unordered ensemble generators, and five ordered generators
 - Reportability audit: `audits/native_contract_interpretability_v8.json` and
   `audits/contract_reportability_grid_v8.json` record the reference-to-floor separation and
   temporal support checks.
-- Figures: `figures/` contains five main and six Extended Data figures. Vector PDF/SVG and
+- Figures: `figures/` contains five main and seven Extended Data figures. Vector PDF/SVG and
   submission EPS/TIFF/PNG formats are included in the deposition archive together with source
   data and rendering scripts.
 
-Only the 1-ns ConfRover and MDGen contracts satisfy the operational reportability criteria.
+On the ATLAS-82 reference window, only the 1-ns ConfRover and MDGen contracts satisfy the operational reportability criteria.
 BioKinema and ProTDyn retain insufficient reference-to-floor range at their 10-ns contracts, and
 MarS-FM retains only three reference frames and a median of one informative temporal metric at
 approximately 50 ns. Their raw values remain diagnostic records and are not placed in a temporal
@@ -121,16 +119,17 @@ python audits/build_figure5_temporal_summary.py
 python verify_public_v9.py
 ```
 
-The release archive contains the exact inputs and additional scripts needed for the reported
-operational-reference, external mdCATH, temporal-resolution and reference-assisted diagnostic
-audits.
+The Zenodo record contains the evidence package and separate scoring-ready input archives for
+the available ATLAS-82 model submissions and the complete Lockbox-36 PBC-v2 scoring boundary.
+Documented exceptions are AlphaFlow coordinates and the pre-release PTM-85 coordinates; their
+derived reports and source tables remain in the evidence package.
 
 ## Citation and archive
 
-See `CITATION.cff`. Dynbench 1.0.0 is the first public data release and corresponds to internal
-evidence revision v9. It is prepared for deposition under reserved DOI
-`10.5281/zenodo.22146996`; its content manifest and SHA-256 sidecar identify the exact release.
+See `CITATION.cff`. Dynbench 1.0.1 corresponds to the manuscript and is publicly archived at
+https://doi.org/10.5281/zenodo.22146995.
 
 ## License
 
-MIT. See `LICENSE`.
+The Dynbench software is MIT licensed. Figures, source data and third-party-derived materials
+have component-specific terms; see `LICENSES.md` and `THIRD_PARTY_NOTICES.md`.

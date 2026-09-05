@@ -6,6 +6,8 @@ A model submission is one .npz per protein consumed by run.py:
     rep_0,...  (Tr, L, 3)       reference MD replicates (>=2 -> last is the eval split)
     model_bb   (T, L, 4, 3)     optional, canonical [N, CA, C, O] -> enables L4 rama
     rep_bb_0,...                optional reference backbones (1:1 with rep_*)
+    time_semantics              "physical", "index", or "none"
+    frame_dt_ns                 physical time between model frames when known
 
 Cluster workflow (model-agnostic; the benchmark never touches model internals):
     reps, reps_bb = atlas_reference("data.h5", key, ca_index=1, bb_slots=None)
@@ -40,13 +42,21 @@ def atlas_reference(h5_path, key, ca_index=1, bb_slots=None):
 
 
 def write_submission(path, model_ca, replicates, model_bb=None, replicates_bb=None,
-                     ordered=True):
+                     ordered=True, time_semantics=None, frame_dt_ns=None):
     """Write a contract-valid submission .npz. Fails fast on shape/residue mismatch (a broken
     adapter must not become a silent NA). replicates = list of reference replicate CA arrays.
 
     ordered: True for a time-ordered trajectory (MDGen-style forward sim); False for an i.i.d.
     ENSEMBLE generator (AlphaFlow / BioEmu) whose samples have no temporal order -> L4 drift is
-    skipped and L3 kinetics are read as absent (the honest result for an ensemble model)."""
+    skipped and L3 kinetics are read as absent (the honest result for an ensemble model).
+
+    time_semantics:
+      "physical" -- consecutive frames have a documented physical spacing; frame_dt_ns required.
+      "index"    -- order is meaningful, but a physical time mapping is not established.
+      "none"     -- unordered ensemble; required when ordered=False.
+
+    Legacy ordered adapters that omit time_semantics are written as "index", never silently as
+    a physically calibrated trajectory."""
     model_ca = np.asarray(model_ca, float)
     reps = [np.asarray(r, float) for r in replicates]
     if model_ca.ndim != 3 or model_ca.shape[2] != 3:
@@ -68,6 +78,21 @@ def write_submission(path, model_ca, replicates, model_bb=None, replicates_bb=No
     if model_ca.shape[1] != L:
         raise ValueError(f"model L={model_ca.shape[1]} != reference L={L} "
                          f"(residue order/count must match the reference)")
+    if time_semantics is None:
+        time_semantics = "index" if ordered else "none"
+    time_semantics = str(time_semantics).lower()
+    if time_semantics not in {"physical", "index", "none"}:
+        raise ValueError("time_semantics must be one of: physical, index, none")
+    if not ordered and time_semantics != "none":
+        raise ValueError("unordered submissions must use time_semantics='none'")
+    if ordered and time_semantics == "none":
+        raise ValueError("ordered submissions must use time_semantics='physical' or 'index'")
+    if time_semantics == "physical":
+        if frame_dt_ns is None or not np.isfinite(frame_dt_ns) or float(frame_dt_ns) <= 0:
+            raise ValueError("physical time_semantics requires a positive finite frame_dt_ns")
+        frame_dt_ns = float(frame_dt_ns)
+    elif frame_dt_ns is not None:
+        raise ValueError("frame_dt_ns is only valid with time_semantics='physical'")
     # Radius of gyration is a provenance/QC diagnostic, not an admission criterion. Both collapse
     # and blow-up can be genuine model failures, so contract-valid coordinates remain scoreable.
     # A confirmed pipeline fault may still be excluded later, but only on independent provenance.
@@ -91,6 +116,11 @@ def write_submission(path, model_ca, replicates, model_bb=None, replicates_bb=No
         "model_ca": model_ca,
         "ref_ca": reps[0],
         "ordered": np.array(bool(ordered)),
+        "submission_schema_version": np.array("dynbench-submission-v2"),
+        "time_semantics": np.array(time_semantics),
+        "frame_dt_ns": np.array(
+            frame_dt_ns if frame_dt_ns is not None else np.nan, dtype=float
+        ),
         "writer_rg_ratio": np.array(rg_ratio, dtype=float),
         "writer_geometry_flag": np.array(geometry_flag),
     }
@@ -214,8 +244,9 @@ def _selftest():
     bb = [rng.normal(size=(T, L, 4, 3)) for _ in range(3)]
     p = os.path.join(tempfile.gettempdir(), "sub.npz")
     write_submission(p, model_ca, reps, model_bb=bb[0], replicates_bb=bb)
-    name, mca, rca, r, mbb, rbb, ordered = _load_protein(p)
+    name, mca, rca, r, mbb, rbb, ordered, time_contract = _load_protein(p)
     assert mca.shape == (T, L, 3) and len(r) == 3 and mbb.shape == (T, L, 4, 3) and len(rbb) == 3
+    assert time_contract["time_semantics"] == "index"
     # fail-fast on residue mismatch
     try:
         write_submission(p, rng.normal(size=(T, L + 1, 3)), reps); raise SystemExit("no raise")

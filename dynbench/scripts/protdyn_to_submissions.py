@@ -54,6 +54,12 @@ def main():
     p.add_argument("--sample", type=int, default=0, help="which merged trajectory (sample) to score")
     p.add_argument("--ca_index", type=int, default=1)
     p.add_argument("--bb_slots", default=None)
+    p.add_argument(
+        "--frame_dt_ns",
+        type=float,
+        default=10.0,
+        help="physical interval represented by one ProTDyn dynamics step",
+    )
     cli = p.parse_args()
 
     bb_slots = [int(x) for x in cli.bb_slots.split(",")] if cli.bb_slots else None
@@ -75,8 +81,11 @@ def main():
                 model_ca = model_ca[:, 1:-1, :]
             if model_ca.shape[1] != refL:
                 raise ValueError(f"L mismatch model={model_ca.shape[1]} ref={refL}")
-            write_submission(os.path.join(out_dir, f"{key}.npz"), model_ca, reps,
-                             replicates_bb=reps_bb, ordered=True)        # ordered trajectory
+            write_submission(
+                os.path.join(out_dir, f"{key}.npz"), model_ca, reps,
+                replicates_bb=reps_bb, ordered=True, time_semantics="physical",
+                frame_dt_ns=cli.frame_dt_ns,
+            )
             ok.append(key); print(f"  ok {key}  (T={model_ca.shape[0]}, L={model_ca.shape[1]})")
         except Exception as e:
             mismatch.append((key, str(e))); print(f"  ERROR {key}: {e}")

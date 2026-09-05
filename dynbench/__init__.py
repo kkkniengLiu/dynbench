@@ -1,9 +1,9 @@
-"""dynbench — dynamics-learnability benchmark for generative MD models.
+"""Dynbench: calibrated evaluation of protein conformational dynamics generators.
 
-Core idea: for every metric, anchor the model against a trivial (equilibrium-only)
-baseline and a leaked oracle (best learnable from the reference's own data), so the
-benchmark reports a *learnability verdict* (saturated / data-limited / model-limited),
-not just a leaderboard number.
+Each metric is interpreted against a target-removed baseline, an operational
+reference and independent replicate agreement. The resulting verdict separates
+measurement limits from model performance instead of reporting an uncalibrated
+leaderboard score.
 """
 
 from .protocol import evaluate_protein, aggregate, verdict_for_metric

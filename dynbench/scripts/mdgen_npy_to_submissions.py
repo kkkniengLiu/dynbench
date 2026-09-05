@@ -28,6 +28,12 @@ def main():
                    help="subsample model trajectory by this stride before baking "
                         "(MDGen rollouts are one continuous autoregressive traj -> safe for slow kinetics; "
                         "caps memory for dynbench.run scoring). 10000-frame native -> stride 5 = 2000 frames.")
+    p.add_argument(
+        "--native_frame_dt_ns",
+        type=float,
+        default=0.01,
+        help="physical spacing of native MDGen rollout frames (ATLAS training grid: 0.01 ns)",
+    )
     cli = p.parse_args()
 
     bb_slots = [int(x) for x in cli.bb_slots.split(",")] if cli.bb_slots else None
@@ -48,8 +54,11 @@ def main():
             reps, reps_bb = atlas_reference(cli.h5, key, cli.ca_index, bb_slots)
             if model_ca.shape[1] != reps[0].shape[1]:
                 raise ValueError(f"L mismatch model={model_ca.shape[1]} ref={reps[0].shape[1]}")
-            write_submission(os.path.join(out_dir, f"{key}.npz"), model_ca, reps,
-                             replicates_bb=reps_bb, ordered=True)
+            write_submission(
+                os.path.join(out_dir, f"{key}.npz"), model_ca, reps,
+                replicates_bb=reps_bb, ordered=True, time_semantics="physical",
+                frame_dt_ns=cli.native_frame_dt_ns * cli.stride,
+            )
             ok.append(key); print(f"  ok {key}  (T={model_ca.shape[0]}, L={model_ca.shape[1]})")
         except Exception as e:
             mismatch.append((key, str(e))); print(f"  ERROR {key}: {e}")

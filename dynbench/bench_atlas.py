@@ -21,7 +21,13 @@ from .leaderboard import build_leaderboard, format_leaderboard
 _BASELINES = ("classical_md", "msm_generative", "tica_ou", "iid_equilibrium")
 
 
-def run_baseline_leaderboard(reps_by_key, n_modes=10, seed=0):
+def run_baseline_leaderboard(
+    reps_by_key,
+    n_modes=10,
+    seed=0,
+    validity_options=None,
+    temporal_stride=1,
+):
     """reps_by_key = {protein_key: [replicate CA arrays]}. Score the baseline ladder on each
     protein (needs >= 2 replicates) and aggregate. Returns (board, reports, used_keys)."""
     reports = {b: [] for b in _BASELINES}
@@ -31,11 +37,20 @@ def run_baseline_leaderboard(reps_by_key, n_modes=10, seed=0):
             print(f"  skip {key}: needs >= 2 replicates (got {len(reps)})")
             continue
         try:
-            res = score_baselines(reps, n_modes=n_modes, seed=seed)
+            res = score_baselines(
+                reps,
+                n_modes=n_modes,
+                seed=seed,
+                validity_options=validity_options,
+                temporal_stride=temporal_stride,
+            )
         except Exception as e:
             print(f"  skip {key}: {e}")
             continue
         for b, r in res.items():
+            # The outer mapping already records the baseline identity. Keep
+            # the protein ID in each row so reports can be joined and audited.
+            r["name"] = key
             reports[b].append(r)
         used.append(key)
         print(f"  scored {key} ({len(reps)} reps, L={reps[0].shape[1]})")
@@ -45,9 +60,16 @@ def run_baseline_leaderboard(reps_by_key, n_modes=10, seed=0):
 def _parse_keys(cli):
     if cli.keys_file:
         with open(cli.keys_file, newline="") as f:
-            rows = list(csv.DictReader(f))
-        col = "name" if rows and "name" in rows[0] else list(rows[0].keys())[0]
-        return [r[col].strip() for r in rows]
+            raw = [line.strip() for line in f if line.strip()]
+        if not raw:
+            return []
+        if "," not in raw[0] and raw[0].lower() != "name":
+            return raw
+        rows = list(csv.DictReader(raw))
+        if not rows:
+            return []
+        col = "name" if "name" in rows[0] else list(rows[0].keys())[0]
+        return [r[col].strip() for r in rows if r.get(col, "").strip()]
     return [k.strip() for k in cli.keys.split(",") if k.strip()]
 
 
@@ -61,7 +83,31 @@ def main():
     p.add_argument("--n_modes", type=int, default=10)
     p.add_argument("--seed", type=int, default=0)
     p.add_argument("--out_dir", default="bench_out")
+    p.add_argument(
+        "--temporal_stride",
+        type=int,
+        default=1,
+        help=(
+            "reference/model stride used only for temporal metrics; "
+            "L2 and Layer 4 retain the full coordinates"
+        ),
+    )
+    p.add_argument(
+        "--clash_statistic",
+        choices=("frame_any", "pair_rate"),
+        default="frame_any",
+    )
+    p.add_argument(
+        "--clash_abs_ceiling",
+        type=float,
+        default=None,
+        help="required with --clash_statistic pair_rate",
+    )
     cli = p.parse_args()
+    if cli.clash_statistic == "pair_rate" and cli.clash_abs_ceiling is None:
+        p.error("--clash_abs_ceiling is required with --clash_statistic pair_rate")
+    if cli.temporal_stride < 1:
+        p.error("--temporal_stride must be >= 1")
 
     from .adapters import atlas_reference
     bb_slots = [int(x) for x in cli.bb_slots.split(",")] if cli.bb_slots else None
@@ -80,7 +126,16 @@ def main():
         raise SystemExit("no proteins loaded")
 
     print(f"\nscoring baseline ladder on {len(reps_by_key)} protein(s)...")
-    board, reports, used = run_baseline_leaderboard(reps_by_key, n_modes=cli.n_modes, seed=cli.seed)
+    board, reports, used = run_baseline_leaderboard(
+        reps_by_key,
+        n_modes=cli.n_modes,
+        seed=cli.seed,
+        validity_options={
+            "clash_statistic": cli.clash_statistic,
+            "clash_abs_ceiling": cli.clash_abs_ceiling,
+        },
+        temporal_stride=cli.temporal_stride,
+    )
 
     print(f"\n==================== DYNBENCH LEADERBOARD (baselines, {len(used)} proteins) ====================")
     print(format_leaderboard(board))
@@ -90,7 +145,17 @@ def main():
     os.makedirs(cli.out_dir, exist_ok=True)
     nan_safe = lambda o: None if isinstance(o, float) and not np.isfinite(o) else o
     with open(os.path.join(cli.out_dir, "leaderboard.json"), "w") as f:
-        json.dump({"board": board, "proteins": used, "n_modes": cli.n_modes}, f, indent=2,
+        json.dump({"board": board, "proteins": used, "n_modes": cli.n_modes,
+                   "temporal_protocol": {
+                       "reference_frame_dt_ns": 1.0,
+                       "temporal_stride": cli.temporal_stride,
+                       "effective_frame_dt_ns": float(cli.temporal_stride),
+                       "view": "temporal_only" if cli.temporal_stride > 1 else "identity",
+                   },
+                   "validity_protocol": {
+                       "clash_statistic": cli.clash_statistic,
+                       "clash_abs_ceiling": cli.clash_abs_ceiling,
+                   }}, f, indent=2,
                   default=nan_safe)
     with open(os.path.join(cli.out_dir, "reports.json"), "w") as f:
         json.dump(reports, f, indent=2, default=nan_safe)

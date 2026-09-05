@@ -60,8 +60,10 @@ def main():
             refL = reps[0].shape[1]
             if model_ca.shape[1] != refL:
                 raise ValueError(f"L mismatch model={model_ca.shape[1]} ref={refL}")
-            write_submission(os.path.join(out_dir, f"{key}.npz"), model_ca, reps,
-                             replicates_bb=reps_bb, ordered=False)       # i.i.d. ensemble
+            write_submission(
+                os.path.join(out_dir, f"{key}.npz"), model_ca, reps,
+                replicates_bb=reps_bb, ordered=False, time_semantics="none",
+            )
             ok.append(key); print(f"  ok {key}  (n_samples={model_ca.shape[0]}, L={model_ca.shape[1]})")
         except Exception as e:
             mismatch.append((key, str(e))); print(f"  ERROR {key}: {e}")
