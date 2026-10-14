@@ -1,0 +1,45 @@
+{
+  "status": "ALL_EIGHT_OLD_CELLS_RESERVED",
+  "time": 1791514717.0687618,
+  "markers": [
+    {
+      "path": "/data/hdd/liukaining/dynbench_a2_direct_parallel_20261008/lane_gpu0/9KVU_1/MDGen/draw04/delegated.json",
+      "sha256": "55815d7871af9488e98d5c73212c647732b6a3726f1601999b20f4f2629c4529"
+    },
+    {
+      "path": "/data/hdd/liukaining/dynbench_a2_direct_parallel_20261008/lane_gpu0/9KVU_1/MDGen/draw08/delegated.json",
+      "sha256": "cc357afaca1a400a9a41306017fd2a82ed4376b412600da5a87eaae0064216c9"
+    },
+    {
+      "path": "/data/hdd/liukaining/dynbench_a2_direct_parallel_20261008/lane_gpu0/9V62_1/MDGen/draw04/delegated.json",
+      "sha256": "b16fb8b694fe816e412a1702753c56a5dcfe85a975e691136525eaf7a8437ba6"
+    },
+    {
+      "path": "/data/hdd/liukaining/dynbench_a2_direct_parallel_20261008/lane_gpu0/9V62_1/MDGen/draw08/delegated.json",
+      "sha256": "d835530733a4b8e1f26fce918240055e300957897289a0689ff4fb5dee20afad"
+    },
+    {
+      "path": "/data/hdd/liukaining/dynbench_a2_direct_parallel_20261008/lane_gpu0/9KVU_1/ConfRover/draw04/delegated.json",
+      "sha256": "e3c5f1d912296e43e9b17de6953f3c93c9c5059d483135f7e4c7cfe3820f1f42"
+    },
+    {
+      "path": "/data/hdd/liukaining/dynbench_a2_direct_parallel_20261008/lane_gpu0/9KVU_1/ConfRover/draw08/delegated.json",
+      "sha256": "b8033b51e94a7fc18aab6eca5e287a58231d78a2df590928ecc414fd4563e19f"
+    },
+    {
+      "path": "/data/hdd/liukaining/dynbench_a2_direct_parallel_20261008/lane_gpu0/9V62_1/ConfRover/draw04/delegated.json",
+      "sha256": "286b938d8d79dbdd39b83dd853133491fcb6cb8484da8ad9724855b1527ed352"
+    },
+    {
+      "path": "/data/hdd/liukaining/dynbench_a2_direct_parallel_20261008/lane_gpu0/9V62_1/ConfRover/draw08/delegated.json",
+      "sha256": "89a340f59e045067994d62bea4269a397106fed5897ac2a1ae0091f8045cc2ed"
+    }
+  ],
+  "retained_MD_pid": 784296,
+  "retained_supervisor_pid": 784265,
+  "expected_old_stop": {
+    "branch_id": "9KVU_1/MDGen/04",
+    "error_type": "FileExistsError",
+    "classification": "EXPECTED_SCHEDULING_HANDOFF_NOT_SCIENTIFIC_FAILURE"
+  }
+}

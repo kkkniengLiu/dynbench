@@ -1,0 +1,26 @@
+{
+  "status": "MD_PRODUCTION_VERIFIED",
+  "branch_id": "9V62_1/MD/08",
+  "frames": 2001,
+  "duration_ns": 20.0,
+  "common_frame_indices": [
+    0,
+    200,
+    400,
+    600,
+    800,
+    1000,
+    1200,
+    1400,
+    1600,
+    1800,
+    2000
+  ],
+  "native_box_unwrapped": true,
+  "frame0_contact_mismatches": 0,
+  "contacts": 64,
+  "ca_sha256": "4207a47e2453dd59993d8491c2ab2b5abf0b60f85bd52ecc1784bc8c68244f7c",
+  "times_sha256": "88e8ad5df26b44cca1dff2d215dcb53aecdf810d4f8cc845f5acd4e98f3b80b5",
+  "xtc_sha256": "cb6b764a6130011b8ab2d40b14e5ae8f019582e8b5c6743652f78a42fab834b2",
+  "scientific_draw": true
+}

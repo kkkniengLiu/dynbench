@@ -1,0 +1,24 @@
+{
+  "status": "PASS_DETERMINISTIC_REPORT_REPLAY",
+  "native_rows": 8,
+  "grid_labels": 75,
+  "reference_conditions": 12,
+  "protein_raw_checks": 1376,
+  "protected_inputs_unchanged": 37,
+  "support_rule_label_changes": 0,
+  "formal_counts": {
+    "PASS": 291,
+    "NON_PASS": 28,
+    "NR": 1057
+  },
+  "reference_resolved_conditions": [
+    "reference:fixed_horizon:1ns",
+    "reference:fixed_horizon:2ns"
+  ],
+  "CI_logic_gap": "native_table_builder_omits_CI_check; isolated_wrapper_includes_it; archived_scripts_unchanged",
+  "bootstrap_recomputed": false,
+  "coordinates_rescored": false,
+  "model_outputs_evaluated": false,
+  "full_gate_statistically_calibrated": false,
+  "scope": "saved reference records only; current scorer hash records interpreter context, not proof of historical execution version"
+}

@@ -1,0 +1,11 @@
+{
+  "pid": 906000,
+  "supervisor": 888578,
+  "command": [
+    "/data/hdd/liukaining/dynbench_a2_migration_20261006/base/runtime/envs/confrover2/bin/python",
+    "/data/hdd/liukaining/dynbench_a2_migration_20261006/production_runtime/verify_native.py",
+    "/data/hdd/liukaining/dynbench_a2_tail_rebalance_20261009/lane_gpu3/9KVU_1/ConfRover/draw04"
+  ],
+  "started": 1791522756.0516088,
+  "timeout_seconds": 300
+}

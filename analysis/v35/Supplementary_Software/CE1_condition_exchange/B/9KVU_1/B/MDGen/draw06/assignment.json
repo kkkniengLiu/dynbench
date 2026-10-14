@@ -1,0 +1,11 @@
+{
+  "protein": "9KVU_1",
+  "model": "MDGen",
+  "draw": 6,
+  "seed": 1610090106,
+  "role": "additional",
+  "branch_id": "9KVU_1/B/MDGen/06",
+  "cell": "9KVU_1/B/MDGen/draw06",
+  "scientific_draw": true,
+  "technical_seed": false
+}

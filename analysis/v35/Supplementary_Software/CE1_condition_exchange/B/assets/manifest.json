@@ -1,0 +1,1116 @@
+{
+  "status": "B_INPUTS_AND_SMOKES_REUSED_NATIVE_PREFLIGHT_PENDING",
+  "protocol_sha256": "04c806f76d73ac9bddb7637a05ce364083912bd4aff9bdb9b4cb9eadd7513bb7",
+  "jobs": [
+    {
+      "protein": "9KVU_1",
+      "model": "MD",
+      "draw": 1,
+      "seed": 1010090101,
+      "role": "reference",
+      "branch_id": "9KVU_1/B/MD/01",
+      "cell": "9KVU_1/B/MD/draw01",
+      "tpr": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9KVU_1/branch01/branch.tpr",
+      "tpr_sha256": "6e9b281c0e78c38a879eacc7a83083647bacd9c6716d45c925b093d3712b2a12",
+      "source_gro_sha256": "c56f72773048554aae6b990482477b2a6a452a6f8249ce1c4178173446f989cd"
+    },
+    {
+      "protein": "9KVU_1",
+      "model": "MD",
+      "draw": 2,
+      "seed": 1010090102,
+      "role": "reference",
+      "branch_id": "9KVU_1/B/MD/02",
+      "cell": "9KVU_1/B/MD/draw02",
+      "tpr": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9KVU_1/branch02/branch.tpr",
+      "tpr_sha256": "44e6dba8ba95bd1cfc3b8b509611987e7389dfed53d71c19461d249cac013276",
+      "source_gro_sha256": "c56f72773048554aae6b990482477b2a6a452a6f8249ce1c4178173446f989cd"
+    },
+    {
+      "protein": "9KVU_1",
+      "model": "MD",
+      "draw": 3,
+      "seed": 1010090103,
+      "role": "reference",
+      "branch_id": "9KVU_1/B/MD/03",
+      "cell": "9KVU_1/B/MD/draw03",
+      "tpr": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9KVU_1/branch03/branch.tpr",
+      "tpr_sha256": "9f77d0b3a37cd53197ad40f5f1ec8dfa63e9d663e31b91d662f20a0bf0d3ff84",
+      "source_gro_sha256": "c56f72773048554aae6b990482477b2a6a452a6f8249ce1c4178173446f989cd"
+    },
+    {
+      "protein": "9KVU_1",
+      "model": "MD",
+      "draw": 4,
+      "seed": 1010090104,
+      "role": "reference",
+      "branch_id": "9KVU_1/B/MD/04",
+      "cell": "9KVU_1/B/MD/draw04",
+      "tpr": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9KVU_1/branch04/branch.tpr",
+      "tpr_sha256": "5c59302eba3c31dd704d0fc65836f6c877dd26d55fc0e0eaf7480ed014b0794a",
+      "source_gro_sha256": "c56f72773048554aae6b990482477b2a6a452a6f8249ce1c4178173446f989cd"
+    },
+    {
+      "protein": "9KVU_1",
+      "model": "MD",
+      "draw": 5,
+      "seed": 1010090105,
+      "role": "evaluation",
+      "branch_id": "9KVU_1/B/MD/05",
+      "cell": "9KVU_1/B/MD/draw05",
+      "tpr": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9KVU_1/branch05/branch.tpr",
+      "tpr_sha256": "e4eadd34ca31741e4cfa1a324369ce472a5c14925ad34a12df99fadd8e90fe63",
+      "source_gro_sha256": "c56f72773048554aae6b990482477b2a6a452a6f8249ce1c4178173446f989cd"
+    },
+    {
+      "protein": "9KVU_1",
+      "model": "MD",
+      "draw": 6,
+      "seed": 1010090106,
+      "role": "evaluation",
+      "branch_id": "9KVU_1/B/MD/06",
+      "cell": "9KVU_1/B/MD/draw06",
+      "tpr": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9KVU_1/branch06/branch.tpr",
+      "tpr_sha256": "30e458f7608404b4b3e33ff6f9c6724cc08b8ab6364784aa3d22c4bc3a738ef3",
+      "source_gro_sha256": "c56f72773048554aae6b990482477b2a6a452a6f8249ce1c4178173446f989cd"
+    },
+    {
+      "protein": "9KVU_1",
+      "model": "MD",
+      "draw": 7,
+      "seed": 1010090107,
+      "role": "evaluation",
+      "branch_id": "9KVU_1/B/MD/07",
+      "cell": "9KVU_1/B/MD/draw07",
+      "tpr": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9KVU_1/branch07/branch.tpr",
+      "tpr_sha256": "4fa8ce082ed1a97506cfe8f200ddeab5e5c1906fcc8ddec57a396e7fdc00641e",
+      "source_gro_sha256": "c56f72773048554aae6b990482477b2a6a452a6f8249ce1c4178173446f989cd"
+    },
+    {
+      "protein": "9KVU_1",
+      "model": "MD",
+      "draw": 8,
+      "seed": 1010090108,
+      "role": "evaluation",
+      "branch_id": "9KVU_1/B/MD/08",
+      "cell": "9KVU_1/B/MD/draw08",
+      "tpr": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9KVU_1/branch08/branch.tpr",
+      "tpr_sha256": "54399b68215f221a2d82cbee0e057cdb63bc6dedfb39f79443c8bcbb3ca37040",
+      "source_gro_sha256": "c56f72773048554aae6b990482477b2a6a452a6f8249ce1c4178173446f989cd"
+    },
+    {
+      "protein": "9KVU_1",
+      "model": "MDGen",
+      "draw": 1,
+      "seed": 1610090101,
+      "role": "primary",
+      "branch_id": "9KVU_1/B/MDGen/01",
+      "cell": "9KVU_1/B/MDGen/draw01"
+    },
+    {
+      "protein": "9KVU_1",
+      "model": "MDGen",
+      "draw": 2,
+      "seed": 1610090102,
+      "role": "primary",
+      "branch_id": "9KVU_1/B/MDGen/02",
+      "cell": "9KVU_1/B/MDGen/draw02"
+    },
+    {
+      "protein": "9KVU_1",
+      "model": "MDGen",
+      "draw": 3,
+      "seed": 1610090103,
+      "role": "primary",
+      "branch_id": "9KVU_1/B/MDGen/03",
+      "cell": "9KVU_1/B/MDGen/draw03"
+    },
+    {
+      "protein": "9KVU_1",
+      "model": "MDGen",
+      "draw": 4,
+      "seed": 1610090104,
+      "role": "primary",
+      "branch_id": "9KVU_1/B/MDGen/04",
+      "cell": "9KVU_1/B/MDGen/draw04"
+    },
+    {
+      "protein": "9KVU_1",
+      "model": "MDGen",
+      "draw": 5,
+      "seed": 1610090105,
+      "role": "additional",
+      "branch_id": "9KVU_1/B/MDGen/05",
+      "cell": "9KVU_1/B/MDGen/draw05"
+    },
+    {
+      "protein": "9KVU_1",
+      "model": "MDGen",
+      "draw": 6,
+      "seed": 1610090106,
+      "role": "additional",
+      "branch_id": "9KVU_1/B/MDGen/06",
+      "cell": "9KVU_1/B/MDGen/draw06"
+    },
+    {
+      "protein": "9KVU_1",
+      "model": "MDGen",
+      "draw": 7,
+      "seed": 1610090107,
+      "role": "additional",
+      "branch_id": "9KVU_1/B/MDGen/07",
+      "cell": "9KVU_1/B/MDGen/draw07"
+    },
+    {
+      "protein": "9KVU_1",
+      "model": "MDGen",
+      "draw": 8,
+      "seed": 1610090108,
+      "role": "additional",
+      "branch_id": "9KVU_1/B/MDGen/08",
+      "cell": "9KVU_1/B/MDGen/draw08"
+    },
+    {
+      "protein": "9KVU_1",
+      "model": "ConfRover",
+      "draw": 1,
+      "seed": 610090101,
+      "role": "primary",
+      "branch_id": "9KVU_1/B/ConfRover/01",
+      "cell": "9KVU_1/B/ConfRover/draw01"
+    },
+    {
+      "protein": "9KVU_1",
+      "model": "ConfRover",
+      "draw": 2,
+      "seed": 610090102,
+      "role": "primary",
+      "branch_id": "9KVU_1/B/ConfRover/02",
+      "cell": "9KVU_1/B/ConfRover/draw02"
+    },
+    {
+      "protein": "9KVU_1",
+      "model": "ConfRover",
+      "draw": 3,
+      "seed": 610090103,
+      "role": "primary",
+      "branch_id": "9KVU_1/B/ConfRover/03",
+      "cell": "9KVU_1/B/ConfRover/draw03"
+    },
+    {
+      "protein": "9KVU_1",
+      "model": "ConfRover",
+      "draw": 4,
+      "seed": 610090104,
+      "role": "primary",
+      "branch_id": "9KVU_1/B/ConfRover/04",
+      "cell": "9KVU_1/B/ConfRover/draw04"
+    },
+    {
+      "protein": "9KVU_1",
+      "model": "ConfRover",
+      "draw": 5,
+      "seed": 610090105,
+      "role": "additional",
+      "branch_id": "9KVU_1/B/ConfRover/05",
+      "cell": "9KVU_1/B/ConfRover/draw05"
+    },
+    {
+      "protein": "9KVU_1",
+      "model": "ConfRover",
+      "draw": 6,
+      "seed": 610090106,
+      "role": "additional",
+      "branch_id": "9KVU_1/B/ConfRover/06",
+      "cell": "9KVU_1/B/ConfRover/draw06"
+    },
+    {
+      "protein": "9KVU_1",
+      "model": "ConfRover",
+      "draw": 7,
+      "seed": 610090107,
+      "role": "additional",
+      "branch_id": "9KVU_1/B/ConfRover/07",
+      "cell": "9KVU_1/B/ConfRover/draw07"
+    },
+    {
+      "protein": "9KVU_1",
+      "model": "ConfRover",
+      "draw": 8,
+      "seed": 610090108,
+      "role": "additional",
+      "branch_id": "9KVU_1/B/ConfRover/08",
+      "cell": "9KVU_1/B/ConfRover/draw08"
+    },
+    {
+      "protein": "9V62_1",
+      "model": "MD",
+      "draw": 1,
+      "seed": 1010090201,
+      "role": "reference",
+      "branch_id": "9V62_1/B/MD/01",
+      "cell": "9V62_1/B/MD/draw01",
+      "tpr": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9V62_1/branch01/branch.tpr",
+      "tpr_sha256": "ab3f7e155159b3269a9b39b5595c56abbc9acebf690549a9fe255570a767ad7c",
+      "source_gro_sha256": "1783093960871c3f025b70ffeabe8b6ce8354d40c6077483f3a3fe22ecf6bf1e"
+    },
+    {
+      "protein": "9V62_1",
+      "model": "MD",
+      "draw": 2,
+      "seed": 1010090202,
+      "role": "reference",
+      "branch_id": "9V62_1/B/MD/02",
+      "cell": "9V62_1/B/MD/draw02",
+      "tpr": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9V62_1/branch02/branch.tpr",
+      "tpr_sha256": "b6835280341859efc1c3b79b11f4b62bfa3b57c12ca8ca79b669794526261ab5",
+      "source_gro_sha256": "1783093960871c3f025b70ffeabe8b6ce8354d40c6077483f3a3fe22ecf6bf1e"
+    },
+    {
+      "protein": "9V62_1",
+      "model": "MD",
+      "draw": 3,
+      "seed": 1010090203,
+      "role": "reference",
+      "branch_id": "9V62_1/B/MD/03",
+      "cell": "9V62_1/B/MD/draw03",
+      "tpr": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9V62_1/branch03/branch.tpr",
+      "tpr_sha256": "a627a9ac9917e666869701d732d8685d090b517f30e32965f28672d918f1eff2",
+      "source_gro_sha256": "1783093960871c3f025b70ffeabe8b6ce8354d40c6077483f3a3fe22ecf6bf1e"
+    },
+    {
+      "protein": "9V62_1",
+      "model": "MD",
+      "draw": 4,
+      "seed": 1010090204,
+      "role": "reference",
+      "branch_id": "9V62_1/B/MD/04",
+      "cell": "9V62_1/B/MD/draw04",
+      "tpr": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9V62_1/branch04/branch.tpr",
+      "tpr_sha256": "4f77783858da5bb0d4cea04d22c3ad197af1c51b588436a0c78da64213564be6",
+      "source_gro_sha256": "1783093960871c3f025b70ffeabe8b6ce8354d40c6077483f3a3fe22ecf6bf1e"
+    },
+    {
+      "protein": "9V62_1",
+      "model": "MD",
+      "draw": 5,
+      "seed": 1010090205,
+      "role": "evaluation",
+      "branch_id": "9V62_1/B/MD/05",
+      "cell": "9V62_1/B/MD/draw05",
+      "tpr": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9V62_1/branch05/branch.tpr",
+      "tpr_sha256": "c1e711a2bd84e2e874d1eb5e742d8084ca1f4feb15f5acf748bee8d5249b7bff",
+      "source_gro_sha256": "1783093960871c3f025b70ffeabe8b6ce8354d40c6077483f3a3fe22ecf6bf1e"
+    },
+    {
+      "protein": "9V62_1",
+      "model": "MD",
+      "draw": 6,
+      "seed": 1010090206,
+      "role": "evaluation",
+      "branch_id": "9V62_1/B/MD/06",
+      "cell": "9V62_1/B/MD/draw06",
+      "tpr": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9V62_1/branch06/branch.tpr",
+      "tpr_sha256": "5b9990c6ad8f6c7bb0d3665b1dd65b7883d7cb9aa0699b475960333db37cadc3",
+      "source_gro_sha256": "1783093960871c3f025b70ffeabe8b6ce8354d40c6077483f3a3fe22ecf6bf1e"
+    },
+    {
+      "protein": "9V62_1",
+      "model": "MD",
+      "draw": 7,
+      "seed": 1010090207,
+      "role": "evaluation",
+      "branch_id": "9V62_1/B/MD/07",
+      "cell": "9V62_1/B/MD/draw07",
+      "tpr": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9V62_1/branch07/branch.tpr",
+      "tpr_sha256": "577183e23510be601810901a21bd8136a77784b6d5b10f0241b141f10f65fe1e",
+      "source_gro_sha256": "1783093960871c3f025b70ffeabe8b6ce8354d40c6077483f3a3fe22ecf6bf1e"
+    },
+    {
+      "protein": "9V62_1",
+      "model": "MD",
+      "draw": 8,
+      "seed": 1010090208,
+      "role": "evaluation",
+      "branch_id": "9V62_1/B/MD/08",
+      "cell": "9V62_1/B/MD/draw08",
+      "tpr": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9V62_1/branch08/branch.tpr",
+      "tpr_sha256": "88c9fcd76367244d94b41cbb627d5eefbc1c24e5e732546740005f78d4a3e3f5",
+      "source_gro_sha256": "1783093960871c3f025b70ffeabe8b6ce8354d40c6077483f3a3fe22ecf6bf1e"
+    },
+    {
+      "protein": "9V62_1",
+      "model": "MDGen",
+      "draw": 1,
+      "seed": 1610090201,
+      "role": "primary",
+      "branch_id": "9V62_1/B/MDGen/01",
+      "cell": "9V62_1/B/MDGen/draw01"
+    },
+    {
+      "protein": "9V62_1",
+      "model": "MDGen",
+      "draw": 2,
+      "seed": 1610090202,
+      "role": "primary",
+      "branch_id": "9V62_1/B/MDGen/02",
+      "cell": "9V62_1/B/MDGen/draw02"
+    },
+    {
+      "protein": "9V62_1",
+      "model": "MDGen",
+      "draw": 3,
+      "seed": 1610090203,
+      "role": "primary",
+      "branch_id": "9V62_1/B/MDGen/03",
+      "cell": "9V62_1/B/MDGen/draw03"
+    },
+    {
+      "protein": "9V62_1",
+      "model": "MDGen",
+      "draw": 4,
+      "seed": 1610090204,
+      "role": "primary",
+      "branch_id": "9V62_1/B/MDGen/04",
+      "cell": "9V62_1/B/MDGen/draw04"
+    },
+    {
+      "protein": "9V62_1",
+      "model": "MDGen",
+      "draw": 5,
+      "seed": 1610090205,
+      "role": "additional",
+      "branch_id": "9V62_1/B/MDGen/05",
+      "cell": "9V62_1/B/MDGen/draw05"
+    },
+    {
+      "protein": "9V62_1",
+      "model": "MDGen",
+      "draw": 6,
+      "seed": 1610090206,
+      "role": "additional",
+      "branch_id": "9V62_1/B/MDGen/06",
+      "cell": "9V62_1/B/MDGen/draw06"
+    },
+    {
+      "protein": "9V62_1",
+      "model": "MDGen",
+      "draw": 7,
+      "seed": 1610090207,
+      "role": "additional",
+      "branch_id": "9V62_1/B/MDGen/07",
+      "cell": "9V62_1/B/MDGen/draw07"
+    },
+    {
+      "protein": "9V62_1",
+      "model": "MDGen",
+      "draw": 8,
+      "seed": 1610090208,
+      "role": "additional",
+      "branch_id": "9V62_1/B/MDGen/08",
+      "cell": "9V62_1/B/MDGen/draw08"
+    },
+    {
+      "protein": "9V62_1",
+      "model": "ConfRover",
+      "draw": 1,
+      "seed": 610090201,
+      "role": "primary",
+      "branch_id": "9V62_1/B/ConfRover/01",
+      "cell": "9V62_1/B/ConfRover/draw01"
+    },
+    {
+      "protein": "9V62_1",
+      "model": "ConfRover",
+      "draw": 2,
+      "seed": 610090202,
+      "role": "primary",
+      "branch_id": "9V62_1/B/ConfRover/02",
+      "cell": "9V62_1/B/ConfRover/draw02"
+    },
+    {
+      "protein": "9V62_1",
+      "model": "ConfRover",
+      "draw": 3,
+      "seed": 610090203,
+      "role": "primary",
+      "branch_id": "9V62_1/B/ConfRover/03",
+      "cell": "9V62_1/B/ConfRover/draw03"
+    },
+    {
+      "protein": "9V62_1",
+      "model": "ConfRover",
+      "draw": 4,
+      "seed": 610090204,
+      "role": "primary",
+      "branch_id": "9V62_1/B/ConfRover/04",
+      "cell": "9V62_1/B/ConfRover/draw04"
+    },
+    {
+      "protein": "9V62_1",
+      "model": "ConfRover",
+      "draw": 5,
+      "seed": 610090205,
+      "role": "additional",
+      "branch_id": "9V62_1/B/ConfRover/05",
+      "cell": "9V62_1/B/ConfRover/draw05"
+    },
+    {
+      "protein": "9V62_1",
+      "model": "ConfRover",
+      "draw": 6,
+      "seed": 610090206,
+      "role": "additional",
+      "branch_id": "9V62_1/B/ConfRover/06",
+      "cell": "9V62_1/B/ConfRover/draw06"
+    },
+    {
+      "protein": "9V62_1",
+      "model": "ConfRover",
+      "draw": 7,
+      "seed": 610090207,
+      "role": "additional",
+      "branch_id": "9V62_1/B/ConfRover/07",
+      "cell": "9V62_1/B/ConfRover/draw07"
+    },
+    {
+      "protein": "9V62_1",
+      "model": "ConfRover",
+      "draw": 8,
+      "seed": 610090208,
+      "role": "additional",
+      "branch_id": "9V62_1/B/ConfRover/08",
+      "cell": "9V62_1/B/ConfRover/draw08"
+    }
+  ],
+  "proteins": [
+    {
+      "protein": "9KVU_1",
+      "smoke": {
+        "status": "CPU_SMOKE_PASS",
+        "protein": "9KVU_1",
+        "seed": 1010090901,
+        "length": 94,
+        "full_atoms": 26871,
+        "atom14_real_slots": 679,
+        "atom14_dtype": "float32",
+        "aliases": [],
+        "max_source_ca_error_A": 0.0004128190426989252,
+        "ca_spacing_A": [
+          3.0145139694213867,
+          3.968173027038574
+        ],
+        "short_CA_peptide_checks": [
+          {
+            "index": 10,
+            "ca_A": 3.0145139694213867,
+            "CN_A": 1.3458825647830963,
+            "omega_degrees": 10.612480701214535
+          },
+          {
+            "index": 54,
+            "ca_A": 3.0581214427948,
+            "CN_A": 1.2858468294143677,
+            "omega_degrees": -35.13199665640395
+          }
+        ],
+        "mdp_changes": {
+          "nsteps": "10000",
+          "continuation": "no",
+          "gen-vel": "yes",
+          "gen-temp": "300",
+          "gen-seed": "1010090901",
+          "tinit": "0",
+          "nstxout-compressed": "500",
+          "nstenergy": "500",
+          "nstlog": "500"
+        },
+        "known_grompp_warning": "You are generating velocities so I am assuming you are equilibrating a system. You are using Parrinello-Rahman pressure coupling, but this can be unstable for equilibration. If your system crashes, try equilibrating first with Berendsen pressure coupling. If you are not equilibrating the system, you can probably ignore this warning.",
+        "frames": 21,
+        "endpoint_ps": 20.0,
+        "max_initial_ca_displacement_A": 7.152557373046875e-06,
+        "energy_columns": [
+          "time_ps",
+          "potential_kJ_mol",
+          "temperature_K",
+          "pressure_bar"
+        ],
+        "energy_min": [
+          0.0,
+          -376001.59375,
+          296.815948,
+          -489.462006
+        ],
+        "energy_max": [
+          20.0,
+          -372630.96875,
+          304.023773,
+          333.77536
+        ],
+        "scientific_sampling_validated": false,
+        "gpu_model_inference": "NOT_RUN"
+      },
+      "contacts": 64,
+      "initial_bit_equal": 41,
+      "initial_bit_different": 23,
+      "source_time_ns": 100
+    },
+    {
+      "protein": "9V62_1",
+      "smoke": {
+        "status": "CPU_SMOKE_PASS",
+        "protein": "9V62_1",
+        "seed": 1010090902,
+        "length": 106,
+        "full_atoms": 19841,
+        "atom14_real_slots": 862,
+        "atom14_dtype": "float32",
+        "aliases": [],
+        "max_source_ca_error_A": 0.00040355529785947693,
+        "ca_spacing_A": [
+          3.697542667388916,
+          4.077414512634277
+        ],
+        "short_CA_peptide_checks": [],
+        "mdp_changes": {
+          "nsteps": "10000",
+          "continuation": "no",
+          "gen-vel": "yes",
+          "gen-temp": "300",
+          "gen-seed": "1010090902",
+          "tinit": "0",
+          "nstxout-compressed": "500",
+          "nstenergy": "500",
+          "nstlog": "500"
+        },
+        "known_grompp_warning": "You are generating velocities so I am assuming you are equilibrating a system. You are using Parrinello-Rahman pressure coupling, but this can be unstable for equilibration. If your system crashes, try equilibrating first with Berendsen pressure coupling. If you are not equilibrating the system, you can probably ignore this warning.",
+        "frames": 21,
+        "endpoint_ps": 20.0,
+        "max_initial_ca_displacement_A": 7.152557373046875e-06,
+        "energy_columns": [
+          "time_ps",
+          "potential_kJ_mol",
+          "temperature_K",
+          "pressure_bar"
+        ],
+        "energy_min": [
+          0.0,
+          -283212.875,
+          297.213898,
+          -416.779175
+        ],
+        "energy_max": [
+          20.0,
+          -280645.9375,
+          304.132507,
+          481.547333
+        ],
+        "scientific_sampling_validated": false,
+        "gpu_model_inference": "NOT_RUN"
+      },
+      "contacts": 64,
+      "initial_bit_equal": 37,
+      "initial_bit_different": 27,
+      "source_time_ns": 100
+    }
+  ],
+  "caches": {
+    "9KVU_1": {
+      "protein": "9KVU_1",
+      "sequence_length": 94,
+      "pdb_sha256": "a6974df2551163ea504859e47613a4e3d3fc2eeb65e0272c1d06ec6414cc7646",
+      "atom14_sha256": "4a89f18ab12b8173359c224a5a228d3bdb960fc8e3d00991e25b2d8fb4b9eee5",
+      "event_sha256": "999a578671775692631d2802897540f88ffd201606b74cd33d425f8d048046bb",
+      "cache_root": "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/cache/confrover/9KVU_1",
+      "cache_files": [
+        {
+          "path": "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/cache/confrover/9KVU_1/msa/seqres_to_index.csv",
+          "sha256": "2099bfb325900baedd1910be1b4647a95d80b23eb3b0810a2a7b8dd12f434e3f"
+        },
+        {
+          "path": "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/cache/confrover/9KVU_1/folding_repr/seqres_to_index.csv",
+          "sha256": "2099bfb325900baedd1910be1b4647a95d80b23eb3b0810a2a7b8dd12f434e3f"
+        },
+        {
+          "path": "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/cache/confrover/9KVU_1/msa/9K/9KVU_1/a3m/9KVU_1.a3m",
+          "sha256": "94b7e0e14c112a2964ffe521dc8fbe4f7136001cc2be5674b7aa60e8dd3cddf3"
+        },
+        {
+          "path": "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/cache/confrover/9KVU_1/folding_repr/9K/9KVU_1/9KVU_1_meta.json",
+          "sha256": "c6feb35d53df5bafddf6cf5902d2425aae262377d84f25a10d137a41d770ac63"
+        },
+        {
+          "path": "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/cache/confrover/9KVU_1/folding_repr/9K/9KVU_1/9KVU_1_recycle3_pair_repr.npy",
+          "sha256": "5ba73f1c8f2e3effa9f4323011210b87e1cbb695088f99df70ef71795afd2f38"
+        },
+        {
+          "path": "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/cache/confrover/9KVU_1/folding_repr/9K/9KVU_1/9KVU_1_recycle3_single_repr.npy",
+          "sha256": "88cc19f4332bd68ded47176b2e433d9fbf76fff267eca51a55f035e773c40b82"
+        }
+      ]
+    },
+    "9V62_1": {
+      "protein": "9V62_1",
+      "sequence_length": 106,
+      "pdb_sha256": "3b5bdffef93d008877d5b7d1a5fbb3e3efb191d06d63d7d28166d52b025ece3f",
+      "atom14_sha256": "4da544792a68ffeaab1d4559843423fb407fec7c2eb466ef48f7e5cef6e5d749",
+      "event_sha256": "05cfa020f453bc5ff3aaaa39af75ce6e0964fd7aebec208f81708b1502cd4867",
+      "cache_root": "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/cache/confrover/9V62_1",
+      "cache_files": [
+        {
+          "path": "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/cache/confrover/9V62_1/msa/seqres_to_index.csv",
+          "sha256": "63f9b9be91a9f044ef246f5133554fda0e9321be48f9681af3be14fbf56bea91"
+        },
+        {
+          "path": "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/cache/confrover/9V62_1/folding_repr/seqres_to_index.csv",
+          "sha256": "63f9b9be91a9f044ef246f5133554fda0e9321be48f9681af3be14fbf56bea91"
+        },
+        {
+          "path": "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/cache/confrover/9V62_1/msa/9V/9V62_1/a3m/9V62_1.a3m",
+          "sha256": "50d3eccaa35785fd47a7884a1e0307ff7c7f130161a7fcb3061db9ccbeaa6f36"
+        },
+        {
+          "path": "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/cache/confrover/9V62_1/folding_repr/9V/9V62_1/9V62_1_meta.json",
+          "sha256": "7a34894513eda9f27972389b4925624b202cf38e6da9ff552e202fe0e6c67f27"
+        },
+        {
+          "path": "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/cache/confrover/9V62_1/folding_repr/9V/9V62_1/9V62_1_recycle3_pair_repr.npy",
+          "sha256": "28ceb9dbc747083328381e41341f09e34c2d2c35578b035bdfa10b70c53a82ca"
+        },
+        {
+          "path": "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/cache/confrover/9V62_1/folding_repr/9V/9V62_1/9V62_1_recycle3_single_repr.npy",
+          "sha256": "a7fd0feddd7265f497bdcdc012b5fcbfbae33b86ed380e9aed0068402d706299"
+        }
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "/home/liukaining/dynbench_a2_resume_20261008/runtime_v2/production.py",
+      "sha256": "5eeebe678cdc50f8a3bd475f0bd15ffa36bd83be15d3d731af5e1519d405fb66"
+    },
+    {
+      "path": "/home/liukaining/dynbench_a2_resume_20261008/runtime_v2/same_start_score.py",
+      "sha256": "0e31d988aa426754bbf4cb2a3f66039a9cc0030b4782b8b3435a0b35477a7962"
+    },
+    {
+      "path": "/home/liukaining/dynbench_a2_resume_20261008/runtime_v2/verify_md.py",
+      "sha256": "ad84d6c8077a4cbf8da63554b0ed68e9f9cb4da796012593343c83e78cc7681d"
+    },
+    {
+      "path": "/home/liukaining/dynbench_a2_resume_20261008/runtime_v2/verify_native.py",
+      "sha256": "89ef4655207eb2d2917a297353bd6953818cfc791466af39de20e505ec2a8bcf"
+    },
+    {
+      "path": "/home/liukaining/dynbench_a2_resume_20261008/runtime_v2/worker.py",
+      "sha256": "49ea8c9c53d4e17aa54a8231c00ede18cd6434115ef8844e14fc70612c2f97ee"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/controller_failed.json",
+      "sha256": "da4ede6c2c86ea19fa68049f3bb92cf0c5eea3548bcf478fca1a206d4d24f48b"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/preparation_failed.json",
+      "sha256": "de9ee0340ba7ad98c406cf78c0d1956412f2b7b505fe41c95b61465709536358"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/prepare_b.py",
+      "sha256": "e21f0acb35b70393899e4d6569fc6fd5751f529d48c7d2912aa136e66a500e6c"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/9KVU_1.gro",
+      "sha256": "c56f72773048554aae6b990482477b2a6a452a6f8249ce1c4178173446f989cd"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/9V62_1.gro",
+      "sha256": "1783093960871c3f025b70ffeabe8b6ce8354d40c6077483f3a3fe22ecf6bf1e"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/PROTOCOL.md",
+      "sha256": "04c806f76d73ac9bddb7637a05ce364083912bd4aff9bdb9b4cb9eadd7513bb7"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/REPAIR.md",
+      "sha256": "828aa9f12713233f9d730058f6fbf9620b5ba8ee42aedbbbd4c47301d049edf0"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/attempt_03/9KVU_1/9KVU_1.npy",
+      "sha256": "a52b1b3103c617a890b1ca1d1c84463c42a7e84195b3e4b9d34c88b73b11f0ed"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/attempt_03/9KVU_1/model_start.pdb",
+      "sha256": "8cc32e55dd0cec7e22a438f60c47fec686d0b6df5bd77825f4fc4d79cac4f8c9"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/attempt_03/9KVU_1/preparation.json",
+      "sha256": "2f775a37ecb995eb26c661f6a1437847c72c29628db10efda27181c3d2e1c026"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/attempt_03/9KVU_1/result.json",
+      "sha256": "21a7d2eb9c5f4764f72b710df1298acb4f106e71c418fb643b1cc13b16b9afbc"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/attempt_03/9KVU_1/split.csv",
+      "sha256": "abd3feea109f993ad98425da7e8aa8004df9acc70f58a9e4a5960e800a2c4a25"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/attempt_03/9V62_1/9V62_1.npy",
+      "sha256": "a21514fa2339803ee39a2546dd2baad8d7000efceafaeeefd1168106aa743033"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/attempt_03/9V62_1/model_start.pdb",
+      "sha256": "c4a8a1d6c342f5dae9ac186369728a85445fd96d31210e6ff0147c665cb91288"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/attempt_03/9V62_1/preparation.json",
+      "sha256": "ab3ed5aca71b5a841a5ab3d7b78ca6eefde9e7e68459cf3b89d177b675c510c2"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/attempt_03/9V62_1/result.json",
+      "sha256": "7e67f1441a0804f56b9f8c0dd9602fa5adbf397856ec73dc993745c2fc9299de"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/attempt_03/9V62_1/split.csv",
+      "sha256": "9588465435f8eea784aa3255d526422c8c3532f11df937cd69e12d19dab1486e"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/exchange_score.py",
+      "sha256": "1d146d1ffd65d9f2b0923253ac1f3377cef46763d75ea1301efa87fa59c16ab0"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/execution.py",
+      "sha256": "7d7e05466d543fc29923c043d43e9e486fcb7b2c8e98431ffd97cf29b0458b2c"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9KVU_1/branch01/branch.mdp",
+      "sha256": "adfa9f7b5154b550cef5c5db438cffcba41032fdb5f51e7a112154f53e514a22"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9KVU_1/branch01/branch.tpr",
+      "sha256": "6e9b281c0e78c38a879eacc7a83083647bacd9c6716d45c925b093d3712b2a12"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9KVU_1/branch02/branch.mdp",
+      "sha256": "01080cef227d6a5b7b58917ee4a70376a74c95398d82e0adb1a25b502417cf07"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9KVU_1/branch02/branch.tpr",
+      "sha256": "44e6dba8ba95bd1cfc3b8b509611987e7389dfed53d71c19461d249cac013276"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9KVU_1/branch03/branch.mdp",
+      "sha256": "a8615d1e0e18146a6f2424a59475d776c9cde83673f90783be3a367a31ff907b"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9KVU_1/branch03/branch.tpr",
+      "sha256": "9f77d0b3a37cd53197ad40f5f1ec8dfa63e9d663e31b91d662f20a0bf0d3ff84"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9KVU_1/branch04/branch.mdp",
+      "sha256": "c65480f91fe1b5fb1762229f668ce8f4b199e28a0ba27947cc1b9f3fc358baee"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9KVU_1/branch04/branch.tpr",
+      "sha256": "5c59302eba3c31dd704d0fc65836f6c877dd26d55fc0e0eaf7480ed014b0794a"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9KVU_1/branch05/branch.mdp",
+      "sha256": "7d3dbea48d8c1a9ca8ff61680617ff6fc50ad1739706b2d37952b8a209e7943f"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9KVU_1/branch05/branch.tpr",
+      "sha256": "e4eadd34ca31741e4cfa1a324369ce472a5c14925ad34a12df99fadd8e90fe63"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9KVU_1/branch06/branch.mdp",
+      "sha256": "a66f2ddf73358fabbfb57a3597bfa91d3836509f02f35df3b2ac835fac97c6c2"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9KVU_1/branch06/branch.tpr",
+      "sha256": "30e458f7608404b4b3e33ff6f9c6724cc08b8ab6364784aa3d22c4bc3a738ef3"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9KVU_1/branch07/branch.mdp",
+      "sha256": "32faa6696e969e2eeb98e68f6ca9fa1df05e742b90164fc32d5ffa8f89cf85bc"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9KVU_1/branch07/branch.tpr",
+      "sha256": "4fa8ce082ed1a97506cfe8f200ddeab5e5c1906fcc8ddec57a396e7fdc00641e"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9KVU_1/branch08/branch.mdp",
+      "sha256": "c00839ea8bb58929b28e68aa3b6ca688c5f2494663f2059c9cc11ff8b00024a6"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9KVU_1/branch08/branch.tpr",
+      "sha256": "54399b68215f221a2d82cbee0e057cdb63bc6dedfb39f79443c8bcbb3ca37040"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9V62_1/branch01/branch.mdp",
+      "sha256": "fb0874c3a580ad2a37e0efc2a8fe8c1135e902b9675549b33e0dd1967e6052e2"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9V62_1/branch01/branch.tpr",
+      "sha256": "ab3f7e155159b3269a9b39b5595c56abbc9acebf690549a9fe255570a767ad7c"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9V62_1/branch02/branch.mdp",
+      "sha256": "6aad42bb9d6a50171473db7a4697659e8be8772f731099559f3680d4b72e6e8c"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9V62_1/branch02/branch.tpr",
+      "sha256": "b6835280341859efc1c3b79b11f4b62bfa3b57c12ca8ca79b669794526261ab5"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9V62_1/branch03/branch.mdp",
+      "sha256": "5ea11e077218497dd2a592d6a94616b647fc581e1bc5ea07112dd8663f1c9668"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9V62_1/branch03/branch.tpr",
+      "sha256": "a627a9ac9917e666869701d732d8685d090b517f30e32965f28672d918f1eff2"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9V62_1/branch04/branch.mdp",
+      "sha256": "1c46fd35396cfe7fee01c0a8b60de6bf8b7ba82dc9f8f635b30c2f187322feab"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9V62_1/branch04/branch.tpr",
+      "sha256": "4f77783858da5bb0d4cea04d22c3ad197af1c51b588436a0c78da64213564be6"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9V62_1/branch05/branch.mdp",
+      "sha256": "6193ae3612d9de5c0ec33b7ebc3affcc9c9e180a593392b571e151a6e8fa72e2"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9V62_1/branch05/branch.tpr",
+      "sha256": "c1e711a2bd84e2e874d1eb5e742d8084ca1f4feb15f5acf748bee8d5249b7bff"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9V62_1/branch06/branch.mdp",
+      "sha256": "d198502361f4e77240b3b118487063638cdd36b223615f9bd6782f7debb41a7f"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9V62_1/branch06/branch.tpr",
+      "sha256": "5b9990c6ad8f6c7bb0d3665b1dd65b7883d7cb9aa0699b475960333db37cadc3"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9V62_1/branch07/branch.mdp",
+      "sha256": "409477a66cfa87859723596fa9c89498fe4e3a3d14f40e3999db5ae0f7b14fd3"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9V62_1/branch07/branch.tpr",
+      "sha256": "577183e23510be601810901a21bd8136a77784b6d5b10f0241b141f10f65fe1e"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9V62_1/branch08/branch.mdp",
+      "sha256": "216f54e453a255ea3a0b78901e66354e3d69166c363c6d03e65703f9c70d3379"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9V62_1/branch08/branch.tpr",
+      "sha256": "88c9fcd76367244d94b41cbb627d5eefbc1c24e5e732546740005f78d4a3e3f5"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/resume_preparation.py",
+      "sha256": "1e49392342993cfaef790b8d1a3aee374480acccfb3d565cf0d479e47c8e9568"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/same_start_score.py",
+      "sha256": "0e31d988aa426754bbf4cb2a3f66039a9cc0030b4782b8b3435a0b35477a7962"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/science_v1/9KVU_1_events.npz",
+      "sha256": "9685deb5e793312f535c176d45a114f5472d327b9312eb724cc9c2c8a428d91c"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/science_v1/9V62_1_events.npz",
+      "sha256": "a0d80aa9441f84f8cc51ba076d9746018d7a8a461b9ec09b9bcc2eff309bc3b6"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/sources/manifest.json",
+      "sha256": "869c154033d1e6a8c1bd6fe9299651ceb59ded7372e4f87965f49012307aa719"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/technical.py",
+      "sha256": "a9643829510a9199b62849e2cd16807e6452c4bee6db100276e7d0053e41d0ce"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/test_exchange.py",
+      "sha256": "69e9ee8e0798e9bc6b90f0a61665116b19b90ff8f0dc74f2cab962c9811f8743"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/verify_md.py",
+      "sha256": "fd03476b51313ec576afbdf436e82d29c7daa05953788b3a958b9172fe3e5bc6"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/verify_native.py",
+      "sha256": "89ef4655207eb2d2917a297353bd6953818cfc791466af39de20e505ec2a8bcf"
+    },
+    {
+      "path": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/worker.py",
+      "sha256": "aa7d35a1178c31638138985a151932ff9cc8269f0170c3466c210c972c168597"
+    },
+    {
+      "path": "/home/liukaining/dynbench_same_start_20260929/preflight.py",
+      "sha256": "7d3941bbdc1f82044052a32f2d4e9e9b4cdd3b16ef785c70caed0a6c7e0d5e6b"
+    },
+    {
+      "path": "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/assets/confrover/confrover_base_20m_v1_0.pt",
+      "sha256": "4ba22c4a83c21fc139b689cfb63ff48bbf451346ff3995d658cf158907f4c4c6"
+    },
+    {
+      "path": "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/assets/mdgen/atlas.ckpt",
+      "sha256": "bc90c66e7539f52c9d0514aeddd96c552061150a1eef3b10c120bc3aaff08015"
+    },
+    {
+      "path": "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/cache/confrover/9KVU_1/folding_repr/9K/9KVU_1/9KVU_1_meta.json",
+      "sha256": "c6feb35d53df5bafddf6cf5902d2425aae262377d84f25a10d137a41d770ac63"
+    },
+    {
+      "path": "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/cache/confrover/9KVU_1/folding_repr/9K/9KVU_1/9KVU_1_recycle3_pair_repr.npy",
+      "sha256": "5ba73f1c8f2e3effa9f4323011210b87e1cbb695088f99df70ef71795afd2f38"
+    },
+    {
+      "path": "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/cache/confrover/9KVU_1/folding_repr/9K/9KVU_1/9KVU_1_recycle3_single_repr.npy",
+      "sha256": "88cc19f4332bd68ded47176b2e433d9fbf76fff267eca51a55f035e773c40b82"
+    },
+    {
+      "path": "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/cache/confrover/9KVU_1/folding_repr/seqres_to_index.csv",
+      "sha256": "2099bfb325900baedd1910be1b4647a95d80b23eb3b0810a2a7b8dd12f434e3f"
+    },
+    {
+      "path": "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/cache/confrover/9KVU_1/msa/9K/9KVU_1/a3m/9KVU_1.a3m",
+      "sha256": "94b7e0e14c112a2964ffe521dc8fbe4f7136001cc2be5674b7aa60e8dd3cddf3"
+    },
+    {
+      "path": "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/cache/confrover/9KVU_1/msa/seqres_to_index.csv",
+      "sha256": "2099bfb325900baedd1910be1b4647a95d80b23eb3b0810a2a7b8dd12f434e3f"
+    },
+    {
+      "path": "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/cache/confrover/9V62_1/folding_repr/9V/9V62_1/9V62_1_meta.json",
+      "sha256": "7a34894513eda9f27972389b4925624b202cf38e6da9ff552e202fe0e6c67f27"
+    },
+    {
+      "path": "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/cache/confrover/9V62_1/folding_repr/9V/9V62_1/9V62_1_recycle3_pair_repr.npy",
+      "sha256": "28ceb9dbc747083328381e41341f09e34c2d2c35578b035bdfa10b70c53a82ca"
+    },
+    {
+      "path": "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/cache/confrover/9V62_1/folding_repr/9V/9V62_1/9V62_1_recycle3_single_repr.npy",
+      "sha256": "a7fd0feddd7265f497bdcdc012b5fcbfbae33b86ed380e9aed0068402d706299"
+    },
+    {
+      "path": "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/cache/confrover/9V62_1/folding_repr/seqres_to_index.csv",
+      "sha256": "63f9b9be91a9f044ef246f5133554fda0e9321be48f9681af3be14fbf56bea91"
+    },
+    {
+      "path": "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/cache/confrover/9V62_1/msa/9V/9V62_1/a3m/9V62_1.a3m",
+      "sha256": "50d3eccaa35785fd47a7884a1e0307ff7c7f130161a7fcb3061db9ccbeaa6f36"
+    },
+    {
+      "path": "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/cache/confrover/9V62_1/msa/seqres_to_index.csv",
+      "sha256": "63f9b9be91a9f044ef246f5133554fda0e9321be48f9681af3be14fbf56bea91"
+    }
+  ],
+  "MD_ns": 320,
+  "model_draws": 32,
+  "sources": {
+    "status": "EXTRACTED_FIXED_B",
+    "protocol_sha256": "04c806f76d73ac9bddb7637a05ce364083912bd4aff9bdb9b4cb9eadd7513bb7",
+    "records": [
+      {
+        "protein": "9KVU_1",
+        "snapshot_ps": 100000,
+        "selection": "fixed historical midpoint, no outcome selection",
+        "gro_sha256": "c56f72773048554aae6b990482477b2a6a452a6f8249ce1c4178173446f989cd",
+        "archived_checks": [
+          {
+            "path": "/data/hdd/liukaining/lockbox36_v1/runs/9KVU_1/rep1/md.xtc",
+            "sha256": "c4afbb6912219a70a77baba09d7e4a538b20bec4c0e2f0d9106590cb7cd76121"
+          },
+          {
+            "path": "/data/hdd/liukaining/lockbox36_v1/runs/9KVU_1/rep1/md.cpt",
+            "sha256": "d3aecfd9b4d79789360278d46439f77dfc537dc4e93a8690478d6bf62615d9fa"
+          }
+        ]
+      },
+      {
+        "protein": "9V62_1",
+        "snapshot_ps": 100000,
+        "selection": "fixed historical midpoint, no outcome selection",
+        "gro_sha256": "1783093960871c3f025b70ffeabe8b6ce8354d40c6077483f3a3fe22ecf6bf1e",
+        "archived_checks": [
+          {
+            "path": "/data/hdd/liukaining/lockbox36_v1/runs/9V62_1/rep1/md.xtc",
+            "sha256": "fe7988587c331ebc95d1975baeac68239114ae7f7b35145e0298721231bfefc7"
+          },
+          {
+            "path": "/data/hdd/liukaining/lockbox36_v1/runs/9V62_1/rep1/md.cpt",
+            "sha256": "dac05050fe3300ac4011c5f31c429673b73747f0329f3fa9d7a4556b2f3cb331"
+          }
+        ]
+      }
+    ],
+    "files": {
+      "9KVU_1/system_prepared.json": "8a7334ac84abf85e8e93ebd9148f79771cff39ade8637ad255e4d28be0ead474",
+      "9KVU_1/extraction.log": "5f17a2c9b875ed9fa42a32afb59fccb559c018da491af0bb98e5a11572aefdb5",
+      "9KVU_1/topol.top": "0c27f179b4407df930a32bfe8715259b0268b13ff7e3f369d0c943a412c9324c",
+      "9KVU_1/repaired_chain.pdb": "307b42b25b8f55031996f20a2df5ddf89035bdc606cdd1f826a96b0e7115f2e0",
+      "9KVU_1/md_target.mdp": "b232de0fefa7d13184e334e3e9ab3c28931e23d5b2890abd8ca4e7044494d1cf",
+      "9KVU_1/completed_200ns.json": "e414cefb20dbecc47e5b89729f19d6b2aec13bc8f63f3a878a40ac1f15a2d688",
+      "9KVU_1/posre.itp": "d89ab9a200afd0330d255b7499f51e64bc66ec934e4bc3d15eaa5c3b6482a9d7",
+      "9KVU_1/md.tpr": "7276902ca3940c878c79ecf0c21dfbb9aba1683e292659a0f4837a7d08a81f5b",
+      "9KVU_1/md.gro": "c56f72773048554aae6b990482477b2a6a452a6f8249ce1c4178173446f989cd",
+      "9KVU_1/extraction_receipt.json": "34e560fea088d1b0569206fbd4351b7ef1d34d6a4884aaa95d58c0bc3b683446",
+      "charmm36-jul2020.ff/merged.c.tdb": "46503d5b654ec76e8ecd89936bf491819a4009a0c39b3db8f079dfca260cdcd3",
+      "charmm36-jul2020.ff/merged.r2b": "8af60fc0c27ad5e9b8470f3dbc8c2c9ee5beaa887934d5fa58a8ef7e13dba75d",
+      "charmm36-jul2020.ff/cmap.itp": "e458027fcf39c7b2bea3d98afbe0ddc8b60c3d13a4f3fe6259c9e49c7e585241",
+      "charmm36-jul2020.ff/tip3p.itp": "9ad5e7cbf08c82c59d9173141802e6601ffec4f74ed303a3276b2cd9f67228c5",
+      "charmm36-jul2020.ff/ffnonbonded.itp": "46d767047a18a1d0081b7207601743d809f361daa5e82795dc053805eab1a01e",
+      "charmm36-jul2020.ff/gb.itp": "f52bf473c68c3116131a7f041dbb596c316b8718a12d542575e38582fb57f284",
+      "charmm36-jul2020.ff/merged.n.tdb": "4fb4a3a8004a5c8fcbc7b8aeea12a829adb57198e1739718f8a74379e344cf6b",
+      "charmm36-jul2020.ff/watermodels.dat": "46b7afe5f33e8353d3cce4a615dcfe4119cda9f01fb7cbd08d7ffd27a42ebe1a",
+      "charmm36-jul2020.ff/tip4p.itp": "dcb5363aca163b8dcc9e69d5cadda0d3708ebcd2ba0157499da2189aec0732ba",
+      "charmm36-jul2020.ff/nbfix.itp": "50cec9395a30fa8338e612b468e499f2f83ed09d790b91689f4e52d0ade3eedc",
+      "charmm36-jul2020.ff/merged.vsd": "7d012b350964ac4d2490a950eb191aadbc2946c0a60931931d8177ff13deb01c",
+      "charmm36-jul2020.ff/spc.itp": "322005f9af5398ae6ebf502ae8e00ad877ce6036a39d751040c50c98b35b2f47",
+      "charmm36-jul2020.ff/merged.hdb": "0650c0f1584cb74c6f3f485b7679c6a342b51d4bef56bdae46a2b06446bc7cd8",
+      "charmm36-jul2020.ff/spce.itp": "7b9f79b2d6d03bfbcdf8de2e9eb80f707acec7285fc2b4029c3849ba45851d14",
+      "charmm36-jul2020.ff/forcefield.itp": "fa4bd60d5a16bdaaeea078a7532ed9bd1b4bb4c3a1ce065f1f8074c4b14b3796",
+      "charmm36-jul2020.ff/merged.arn": "3f932f441307ef90c024c50e80d1c3afa786c37b5f1a19c6ecf3e5ff30199a9b",
+      "charmm36-jul2020.ff/old_c36_cmap.itp": "0ce42fd9ee0bc34e802207542cd6c6ddbd939aa1644024c9772e90990f1f4165",
+      "charmm36-jul2020.ff/ffbonded.itp": "c523f2f1c5482f3884cf7dba02cf7dbfeb7858a2f161c062592f90bb6be474cc",
+      "charmm36-jul2020.ff/ions.itp": "739ee08ddac7b07ba4c00f40252f924521c5ae0a5b04d97a7a9128181a7b2d43",
+      "charmm36-jul2020.ff/merged.rtp": "a1af35d25eda0bdf7cec29d666b148e0e99cfed11ea2c1525688d399287c038d",
+      "charmm36-jul2020.ff/atomtypes.atp": "6a0b57cde3eb0784d4481f7b25291cd7a95696ed5d3b67afb73e9a6d92544ecd",
+      "charmm36-jul2020.ff/forcefield.doc": "64fe10e4bfe7036def8b811bf3af61af81f5562038bcbd213eaac930fcc4ae55",
+      "9V62_1/system_prepared.json": "631ec8cab071b2f093e311af7daf74194d3c0210c4d4e9f47dde0d6c86106305",
+      "9V62_1/extraction.log": "5e99dea308e22916b83d531329d967c99fc33c8cce177b6e69c58166c9b766e7",
+      "9V62_1/topol.top": "f65415bc8e5e012525d1dd0b8644a46f3c74ae3a66173df12d6baaf01e068379",
+      "9V62_1/repaired_chain.pdb": "f3d0a65653929582def757ae4f1d1bbdbe989921930db133304175287415df13",
+      "9V62_1/md_target.mdp": "b232de0fefa7d13184e334e3e9ab3c28931e23d5b2890abd8ca4e7044494d1cf",
+      "9V62_1/completed_200ns.json": "e0d0ed916e5ba4301bbabe13a46bdbb01bee0cc8c4f1cbe709efc2924d0f65bb",
+      "9V62_1/posre.itp": "618e4376d090c855917bec73f5db8cee8cc219765615d72884af4c63b7a899ac",
+      "9V62_1/md.tpr": "7003e27419e1087050baca0b5e21522d982626d11d6830f7632813aff8e53d82",
+      "9V62_1/md.gro": "1783093960871c3f025b70ffeabe8b6ce8354d40c6077483f3a3fe22ecf6bf1e",
+      "9V62_1/extraction_receipt.json": "95c569c003b717213cb0ae13051f6ac4cda68ca27ad5d88b382e0c875867fe68"
+    }
+  },
+  "repair": "OLD import adaptation only",
+  "velocity_fingerprints": [
+    "b4b3c12809dd50304aea1004fa2666a3879b09234a40602567a536db0c415b72",
+    "b97622b424a8ac4a9f1783edf2d56ce0fb5f2836b882a0005634139d1d540079",
+    "6472ff8fd07fb4b3dc89782e3fda97531c1a5241521fb1d75eaa22e7d30d9d69",
+    "d747c960be7bae614e59d3398f8af5741221c48487c98e0445ea463500670f81",
+    "686357faffc22c5daadaa0848be7e978c79809a48e08b90acf4aae8388e81635",
+    "18851b4984d2d0ffb85566d9140d4b8c047ebf10205da4cc04975ff8d1faa7c9",
+    "a5804c0420a4aeb57d7eddc51173a95afca34a7beb2bc10d4ecc745c66b40044",
+    "e74a44b3808ca22095d9abba17cf4a61deeaebb114133f543f614fb610992243",
+    "46fda86d93f75405ff83c1e8609ac4429ab9022e813819cc93ae3bae56d560bd",
+    "9fa87b6cd3b2391c658fbb9c882332a3fc8da9d85801d4ce85a93aa5efbf0434",
+    "fd14f84a0e0caf791fdf31c596939c3e327f3e18e383710e3616510cdba59046",
+    "0356fb41762fe3c5b342454b296d2e445e24f27b83e94cbc1e1f95eba617911c",
+    "cb46a8bd8a0a87beca74792b27698ae256b1016e73d11eecb1ead3ded33610da",
+    "f48cf62d4401086404d70ac8f166185c027d0ee319344cdd9360f15d0283e3e9",
+    "d4fcdc6b628ffe43e8e5ba1603144d1afeea448cc1dc1f150314e6ce5453c342",
+    "793e4aeb4a1040898f9779dd681887c4c188d1c5a82ce381010ea935401f3a8a"
+  ]
+}

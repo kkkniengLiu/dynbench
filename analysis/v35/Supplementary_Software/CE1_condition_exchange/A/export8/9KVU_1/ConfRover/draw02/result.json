@@ -1,0 +1,27 @@
+{
+  "status": "NATIVE_GPU_OUTPUT_SAVED",
+  "model": "confrover",
+  "protein": "9KVU_1",
+  "seed": 29095002,
+  "shape": [
+    100,
+    94,
+    3
+  ],
+  "native_dt_ns": 1.0,
+  "ca_sha256": "fca105a5d6a8f03a69696f8b32ad7181774feeee45fc3ad4e971b40b232e8426",
+  "times_sha256": "58f7ff185532f17f3f90402a77724b1203f17b444e528d767de7dcfb254c349b",
+  "native_sources": [
+    {
+      "path": "/data/hdd/liukaining/dynbench_a2_direct_parallel_20261008/lane_gpu2/9KVU_1/ConfRover/draw02/output/job/9KVU_1/9KVU_1_sample0.pdb",
+      "sha256": "e0162173ff7f43537f453a8061538d0dae74bd72fc898e58bf5d53e79f4ca619"
+    },
+    {
+      "path": "/data/hdd/liukaining/dynbench_a2_direct_parallel_20261008/lane_gpu2/9KVU_1/ConfRover/draw02/output/job/9KVU_1/9KVU_1_sample0.xtc",
+      "sha256": "739fdf29fae2e7414535e0c134ce415561cf8732c719a015ee76d4f851a5598f"
+    }
+  ],
+  "seconds": 2039.274539232254,
+  "scientific_draw": true,
+  "output_modified": false
+}

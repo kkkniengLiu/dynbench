@@ -1,0 +1,11 @@
+{
+  "protein": "9KVU_1",
+  "model": "ConfRover",
+  "draw": 6,
+  "seed": 610090106,
+  "role": "additional",
+  "branch_id": "9KVU_1/B/ConfRover/06",
+  "cell": "9KVU_1/B/ConfRover/draw06",
+  "scientific_draw": true,
+  "technical_seed": false
+}

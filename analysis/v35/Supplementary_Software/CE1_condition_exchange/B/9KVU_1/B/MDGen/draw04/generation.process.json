@@ -1,0 +1,18 @@
+{
+  "pid": 407476,
+  "supervisor": 304317,
+  "command": [
+    "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/runtime/envs/mdgen/bin/python",
+    "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/worker.py",
+    "--model",
+    "mdgen",
+    "--protein",
+    "9KVU_1",
+    "--seed",
+    "1610090104",
+    "--cell",
+    "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/lane_gpu3/9KVU_1/B/MDGen/draw04"
+  ],
+  "started": 1791544033.989036,
+  "timeout_seconds": 14400
+}

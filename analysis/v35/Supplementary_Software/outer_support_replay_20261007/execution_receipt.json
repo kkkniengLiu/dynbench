@@ -1,0 +1,20 @@
+{
+  "status": "FAILED_NO_RETRY",
+  "error": "RuntimeError('replay failed with exit 1; no retry')",
+  "steps": [
+    {
+      "step": "tests",
+      "pid": 81980,
+      "exit_code": 0
+    },
+    {
+      "step": "replay",
+      "pid": 89908,
+      "exit_code": 1
+    }
+  ],
+  "elapsed_seconds": 1.1024490999989212,
+  "executable": "C:\\Users\\lkn\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+  "utc": "2026-10-07T05:32:35.844586+00:00",
+  "analysis_type": "software unit tests and saved report inspection only"
+}

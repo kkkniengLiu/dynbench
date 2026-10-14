@@ -1,0 +1,514 @@
+[
+  {
+    "n": 50,
+    "role": "calibration",
+    "i": 0,
+    "input_sha256": "330f3f200935b9ceb0d63bcda869f10768e0ff549b79ec70924eb7214c1050e7",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/calibration_50_0.npz",
+    "seeds": {
+      "ref0": 3569686148130142528,
+      "ref1": 16636770974905047229,
+      "ref2": 5489505813563954106,
+      "matched": 6400774427912200028,
+      "iid0": 11960011224238869006,
+      "iid1": 14351911212255019568,
+      "iid2": 16234250983100556548,
+      "iid3": 5922567062078103929
+    }
+  },
+  {
+    "n": 50,
+    "role": "calibration",
+    "i": 1,
+    "input_sha256": "21108f345afdd324f1881767565783f882efdbefdd4a2a7fafd369164041cc37",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/calibration_50_1.npz",
+    "seeds": {
+      "ref0": 17498520083303043040,
+      "ref1": 6895852881250833039,
+      "ref2": 13436535373212916851,
+      "matched": 4459658937216335317,
+      "iid0": 14522721071316220458,
+      "iid1": 9340325526252028553,
+      "iid2": 9321543134839005849,
+      "iid3": 7791288559175468861
+    }
+  },
+  {
+    "n": 50,
+    "role": "calibration",
+    "i": 2,
+    "input_sha256": "e1c5b372a0e64cfe26e3ea4e398792994b188413ec49f540113f92d0fd99143d",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/calibration_50_2.npz",
+    "seeds": {
+      "ref0": 12872700877488169179,
+      "ref1": 10293725301221308031,
+      "ref2": 8319852769233806053,
+      "matched": 4633375427954429498,
+      "iid0": 7741201901704840973,
+      "iid1": 10868056489269670527,
+      "iid2": 709782506883626005,
+      "iid3": 441850105430132378
+    }
+  },
+  {
+    "n": 50,
+    "role": "calibration",
+    "i": 3,
+    "input_sha256": "8b054cf55a7aebb38d91b785757ea83c5ab14c9d2bfc52ad5dd62162f17ea8af",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/calibration_50_3.npz",
+    "seeds": {
+      "ref0": 15163413044506659233,
+      "ref1": 6410424017484522635,
+      "ref2": 5978111673630509856,
+      "matched": 7984237130935914781,
+      "iid0": 8278208635964599586,
+      "iid1": 10119057764644022561,
+      "iid2": 11369167241959342349,
+      "iid3": 3887492609975404782
+    }
+  },
+  {
+    "n": 50,
+    "role": "calibration",
+    "i": 4,
+    "input_sha256": "581ec99d64f77064efa4b7f883015d47f7d416bcf63dc55925ea437705fb933a",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/calibration_50_4.npz",
+    "seeds": {
+      "ref0": 7547404414284380046,
+      "ref1": 7398263789254222939,
+      "ref2": 10634829472201253797,
+      "matched": 7644721231431111631,
+      "iid0": 4176342539090295167,
+      "iid1": 2113132540219972948,
+      "iid2": 8976726404490132181,
+      "iid3": 14372620009530029892
+    }
+  },
+  {
+    "n": 50,
+    "role": "calibration",
+    "i": 5,
+    "input_sha256": "2dd0ff6290e717ba9a9c88d4f7332c67409b76c4600a930a2c3490076e688384",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/calibration_50_5.npz",
+    "seeds": {
+      "ref0": 712127013471556318,
+      "ref1": 6090465220947914054,
+      "ref2": 8909805117614781558,
+      "matched": 10055148749622558640,
+      "iid0": 11393426431534700295,
+      "iid1": 11079228808615809998,
+      "iid2": 16200399944076427117,
+      "iid3": 14000203576086914126
+    }
+  },
+  {
+    "n": 50,
+    "role": "calibration",
+    "i": 6,
+    "input_sha256": "cbd91007a8d7800eef90d5562392490ca7559e097147ddabb4f03210b79aa018",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/calibration_50_6.npz",
+    "seeds": {
+      "ref0": 8993192866916945333,
+      "ref1": 14834177989446112162,
+      "ref2": 2406551465390511242,
+      "matched": 2425556493325511592,
+      "iid0": 16028152843571582542,
+      "iid1": 3096137496838712593,
+      "iid2": 330050122686062124,
+      "iid3": 1482261466613111595
+    }
+  },
+  {
+    "n": 50,
+    "role": "calibration",
+    "i": 7,
+    "input_sha256": "53bfe5964066c1fd129364060d5c991ce931ea528a38e6eb42aecb2efc08454d",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/calibration_50_7.npz",
+    "seeds": {
+      "ref0": 10666024802968847036,
+      "ref1": 16944506718090181397,
+      "ref2": 1788239591101367356,
+      "matched": 8338220397565743155,
+      "iid0": 1163548930777702752,
+      "iid1": 1989931441543888540,
+      "iid2": 17302089719803253424,
+      "iid3": 4421612452135427576
+    }
+  },
+  {
+    "n": 50,
+    "role": "evaluation",
+    "i": 0,
+    "input_sha256": "41d9f35fd28fa25db7ac21cbecb0628c384ee1dcf9a5702893715cd2df9c6faa",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/evaluation_50_0.npz",
+    "seeds": {
+      "ref0": 1200224208499733504,
+      "ref1": 10118818640314367656,
+      "ref2": 6268906458993600346,
+      "matched": 1606247568724641497,
+      "half_rate": 16908759072443751099,
+      "shuffle": 7012704235231782361
+    }
+  },
+  {
+    "n": 50,
+    "role": "evaluation",
+    "i": 1,
+    "input_sha256": "c8f97d61d2100d2bfe95dd2be85f1c296618d7fad25e7be1e031a79ec0061fd7",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/evaluation_50_1.npz",
+    "seeds": {
+      "ref0": 15612643801980149578,
+      "ref1": 15180344511298215632,
+      "ref2": 16315846394701091130,
+      "matched": 16932129556404957480,
+      "half_rate": 2553902101404004709,
+      "shuffle": 9847673971797019572
+    }
+  },
+  {
+    "n": 50,
+    "role": "evaluation",
+    "i": 2,
+    "input_sha256": "f040c04868cddb04b6d50a82991a436d3ef21bea979ce9b44a8daaff084b460f",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/evaluation_50_2.npz",
+    "seeds": {
+      "ref0": 3796099136651527592,
+      "ref1": 15954119562056253133,
+      "ref2": 1044372254764872785,
+      "matched": 3110599064269568552,
+      "half_rate": 1652845638987902159,
+      "shuffle": 8046458012891970844
+    }
+  },
+  {
+    "n": 50,
+    "role": "evaluation",
+    "i": 3,
+    "input_sha256": "d798eae27300544b23311e57ab33cb588f18884c898d43d0705c641d01b20e86",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/evaluation_50_3.npz",
+    "seeds": {
+      "ref0": 6833015353723414109,
+      "ref1": 8975777479122471760,
+      "ref2": 18031911195331226608,
+      "matched": 1580928295161979768,
+      "half_rate": 9427961666519585741,
+      "shuffle": 13726377485110186863
+    }
+  },
+  {
+    "n": 50,
+    "role": "evaluation",
+    "i": 4,
+    "input_sha256": "8c4ee1ba7dad2752398e86e32c2cf6ca558f18c2b97773dc999cbeb8f763fb95",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/evaluation_50_4.npz",
+    "seeds": {
+      "ref0": 3486130218969922184,
+      "ref1": 9725023697287224042,
+      "ref2": 5066354604280745138,
+      "matched": 1966758956218669859,
+      "half_rate": 8756877615582985850,
+      "shuffle": 156354059988837759
+    }
+  },
+  {
+    "n": 50,
+    "role": "evaluation",
+    "i": 5,
+    "input_sha256": "f40ace8a968ad25cf8a592505413365a81b23817e9643d0827a805270e225ac1",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/evaluation_50_5.npz",
+    "seeds": {
+      "ref0": 13833450789755439966,
+      "ref1": 17823598247335758027,
+      "ref2": 2886743415047659140,
+      "matched": 13710716296444256343,
+      "half_rate": 3224608679857830949,
+      "shuffle": 379743098219909760
+    }
+  },
+  {
+    "n": 50,
+    "role": "evaluation",
+    "i": 6,
+    "input_sha256": "19c672dfc02dbde8b4b16e1f35253c3db5956d20c7b7e45a42d7b69be61def8c",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/evaluation_50_6.npz",
+    "seeds": {
+      "ref0": 7079005446601917644,
+      "ref1": 13203575955614346633,
+      "ref2": 12489590110816315307,
+      "matched": 17875623751463176556,
+      "half_rate": 7571430936313817328,
+      "shuffle": 7285653561427610753
+    }
+  },
+  {
+    "n": 50,
+    "role": "evaluation",
+    "i": 7,
+    "input_sha256": "ee4aa78d0cbedc36085801f4a4304c20180a7a5d007b684c9aef41ad68647193",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/evaluation_50_7.npz",
+    "seeds": {
+      "ref0": 10684210261488871654,
+      "ref1": 11610106763149749184,
+      "ref2": 2410976992537792179,
+      "matched": 17945620387705258045,
+      "half_rate": 10676111020068527118,
+      "shuffle": 13301888967821342978
+    }
+  },
+  {
+    "n": 250,
+    "role": "calibration",
+    "i": 0,
+    "input_sha256": "58e7920bd6e52e1deeaab000c065f5b0164321e0c9110d31d5601652e0118e7a",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/calibration_250_0.npz",
+    "seeds": {
+      "ref0": 1208948841392134941,
+      "ref1": 13907624287876295365,
+      "ref2": 10856786648863911424,
+      "matched": 3361565377920824834,
+      "iid0": 7879404233749437655,
+      "iid1": 3810922451798599598,
+      "iid2": 15512042680261293460,
+      "iid3": 17934519021978094764
+    }
+  },
+  {
+    "n": 250,
+    "role": "calibration",
+    "i": 1,
+    "input_sha256": "fa1adc36ff1f3a94f4f3dffa50b59b3f574492c738b73ddf681854c513663075",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/calibration_250_1.npz",
+    "seeds": {
+      "ref0": 14332430200690130878,
+      "ref1": 11053702996214340238,
+      "ref2": 12973284787698523292,
+      "matched": 8920017521602439583,
+      "iid0": 6115090634895589243,
+      "iid1": 59366557743381683,
+      "iid2": 11426041906257188426,
+      "iid3": 6918445060774027599
+    }
+  },
+  {
+    "n": 250,
+    "role": "calibration",
+    "i": 2,
+    "input_sha256": "2bd51c61222aa3e7b28ff15ab79f32adf368201b21a84b318eb871b6902bf52a",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/calibration_250_2.npz",
+    "seeds": {
+      "ref0": 3277857096185080053,
+      "ref1": 11228755459438870192,
+      "ref2": 7700594647602041312,
+      "matched": 4117707377340318731,
+      "iid0": 10816078355380456590,
+      "iid1": 7754787986896794681,
+      "iid2": 7728516842577530401,
+      "iid3": 10740936760739363474
+    }
+  },
+  {
+    "n": 250,
+    "role": "calibration",
+    "i": 3,
+    "input_sha256": "9f390582c5120d998cb644cfd8d9650246b006aa23d662eb0f3dd78ece66f71e",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/calibration_250_3.npz",
+    "seeds": {
+      "ref0": 10844459947253993139,
+      "ref1": 10408802871486749435,
+      "ref2": 12623064140895764753,
+      "matched": 15339968900917679019,
+      "iid0": 14007976379931828705,
+      "iid1": 17167340941406728106,
+      "iid2": 8793698106554163934,
+      "iid3": 5351060420793791910
+    }
+  },
+  {
+    "n": 250,
+    "role": "calibration",
+    "i": 4,
+    "input_sha256": "5d779b0be7b060d1fc3f6ee98f7492ae26e8344d66fcbcf43859445f10f7e0f1",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/calibration_250_4.npz",
+    "seeds": {
+      "ref0": 14814778371994170238,
+      "ref1": 9327593936454007488,
+      "ref2": 9546703250997034451,
+      "matched": 12951512035217307431,
+      "iid0": 11543856174020327082,
+      "iid1": 13652929486230829054,
+      "iid2": 7978353951260256487,
+      "iid3": 3070187770643529400
+    }
+  },
+  {
+    "n": 250,
+    "role": "calibration",
+    "i": 5,
+    "input_sha256": "250ebb58dc668b07a7da0ec3546cf342e70585bd2cea16a85cf4f4a34863657a",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/calibration_250_5.npz",
+    "seeds": {
+      "ref0": 6583806281290021321,
+      "ref1": 9660286861656346643,
+      "ref2": 18332161051549406679,
+      "matched": 15046275137275398789,
+      "iid0": 10843767456375495968,
+      "iid1": 14333563683388034458,
+      "iid2": 16620658141294332381,
+      "iid3": 2376478035912428652
+    }
+  },
+  {
+    "n": 250,
+    "role": "calibration",
+    "i": 6,
+    "input_sha256": "8ab3ca2bcf479d0947c0b5a71ba71f83110bc2fb987be567fd1ab738bb8db898",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/calibration_250_6.npz",
+    "seeds": {
+      "ref0": 2686880932806692379,
+      "ref1": 11621815491868724522,
+      "ref2": 729517672319706853,
+      "matched": 17185507755331162003,
+      "iid0": 16347281438873139519,
+      "iid1": 10109860388388603409,
+      "iid2": 3266001637497546067,
+      "iid3": 13094499535609430966
+    }
+  },
+  {
+    "n": 250,
+    "role": "calibration",
+    "i": 7,
+    "input_sha256": "8c0cda957e67703859843451168db907f3c82a462595afa43b3e3151ff56f596",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/calibration_250_7.npz",
+    "seeds": {
+      "ref0": 7747701607813331377,
+      "ref1": 12486868744661175304,
+      "ref2": 13813449870382745428,
+      "matched": 14247629012440142630,
+      "iid0": 4470090553538360833,
+      "iid1": 14422588512592166229,
+      "iid2": 6036744231922282895,
+      "iid3": 15033133683457419630
+    }
+  },
+  {
+    "n": 250,
+    "role": "evaluation",
+    "i": 0,
+    "input_sha256": "f04f2b1ded6f0ce3fd44b5870512cf2aef494c70eca090be3ba368554c0146f2",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/evaluation_250_0.npz",
+    "seeds": {
+      "ref0": 7142439403112374750,
+      "ref1": 8218684198861115265,
+      "ref2": 1686686302477955818,
+      "matched": 8610977582942070899,
+      "half_rate": 12167817623521282660,
+      "shuffle": 9685295221324528110
+    }
+  },
+  {
+    "n": 250,
+    "role": "evaluation",
+    "i": 1,
+    "input_sha256": "7ba91b9814146a06acca77daba9a6f6c85f02482d1654275e34cf7260e6691c6",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/evaluation_250_1.npz",
+    "seeds": {
+      "ref0": 1547516442970128430,
+      "ref1": 2833653972664708094,
+      "ref2": 16353007868993176701,
+      "matched": 3028718816200292191,
+      "half_rate": 13183348474606938052,
+      "shuffle": 7748543271648966619
+    }
+  },
+  {
+    "n": 250,
+    "role": "evaluation",
+    "i": 2,
+    "input_sha256": "a85ba64eb0cd4b19c4c3243ddafda9ba82e3483688234e352f70b4402c709f10",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/evaluation_250_2.npz",
+    "seeds": {
+      "ref0": 277702948929119237,
+      "ref1": 17806770028013521104,
+      "ref2": 3184934913687867547,
+      "matched": 1503334267363966639,
+      "half_rate": 15051525574286825117,
+      "shuffle": 7707281439259891796
+    }
+  },
+  {
+    "n": 250,
+    "role": "evaluation",
+    "i": 3,
+    "input_sha256": "28855b394003209cf79b3915b84ec86d8597ad3edc6e24026a8b984588102765",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/evaluation_250_3.npz",
+    "seeds": {
+      "ref0": 4656953930914069538,
+      "ref1": 8817820077489438503,
+      "ref2": 14113763917915711198,
+      "matched": 9533545167731858461,
+      "half_rate": 103336074838876531,
+      "shuffle": 15440887342024340459
+    }
+  },
+  {
+    "n": 250,
+    "role": "evaluation",
+    "i": 4,
+    "input_sha256": "68e3a7dc5a4c3c81b6c1d9275a33d3f262a42b01b2d92d68abe332f256c34a94",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/evaluation_250_4.npz",
+    "seeds": {
+      "ref0": 9491348665081772635,
+      "ref1": 8332145145634891687,
+      "ref2": 8127735609656490209,
+      "matched": 14759035017498927059,
+      "half_rate": 6303993426164228196,
+      "shuffle": 10730308483541630475
+    }
+  },
+  {
+    "n": 250,
+    "role": "evaluation",
+    "i": 5,
+    "input_sha256": "ed1b6e82ccc4e4ff40da232432e3e79f73e73f489b6571a1e440f6adad8e283f",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/evaluation_250_5.npz",
+    "seeds": {
+      "ref0": 17436464793849131283,
+      "ref1": 11773447866625967395,
+      "ref2": 9149315492042949709,
+      "matched": 7570103142733932312,
+      "half_rate": 10208730511711171756,
+      "shuffle": 2997608537695629678
+    }
+  },
+  {
+    "n": 250,
+    "role": "evaluation",
+    "i": 6,
+    "input_sha256": "0f12ac77daae92d3aacfff1e552836192bc5e9fb0cbcf1cb196cee46c8c4da10",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/evaluation_250_6.npz",
+    "seeds": {
+      "ref0": 7766568900883224441,
+      "ref1": 2535895984892601751,
+      "ref2": 6547427066914853702,
+      "matched": 5354762955353354784,
+      "half_rate": 3526021388959456652,
+      "shuffle": 15800889863611020034
+    }
+  },
+  {
+    "n": 250,
+    "role": "evaluation",
+    "i": 7,
+    "input_sha256": "acd2a9d7a3f380cfe94917995c2c1361d084e5779e2bdea3bd8c88108e44f571",
+    "path": "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/inputs/evaluation_250_7.npz",
+    "seeds": {
+      "ref0": 10292191939999094126,
+      "ref1": 17161205968550765416,
+      "ref2": 7993732969679073642,
+      "matched": 9227270884338085470,
+      "half_rate": 16691828546602451348,
+      "shuffle": 2452802212271631684
+    }
+  }
+]

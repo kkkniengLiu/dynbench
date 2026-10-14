@@ -1,0 +1,1579 @@
+{
+  "job": {
+    "n": 50,
+    "role": "evaluation",
+    "i": 5,
+    "regime": "class_specific",
+    "input_sha256": "f40ace8a968ad25cf8a592505413365a81b23817e9643d0827a805270e225ac1"
+  },
+  "rows": [
+    {
+      "arm": "matched",
+      "seconds": 0.23365402221679688,
+      "constructive_geometry": {
+        "max_bond_error_A": 3.9968028886505635e-15,
+        "min_forward_increment_A": 3.563567459852017
+      },
+      "raw": {
+        "raw_post_gate_pass": false,
+        "n_informative": 5,
+        "n_ok": 2
+      },
+      "result": {
+        "name": "JG1_evaluation_50_5_matched",
+        "metrics": {
+          "anm_disp_w1": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 0.029139626974244923,
+            "model": 0.004996984481263962,
+            "oracle_ou": 0.01843517094013389,
+            "oracle_self": 0.005171875874697044,
+            "ou_closure": 0.4466191254094322,
+            "model_closure": 1.0072969463303705,
+            "verdict": "MODEL-OK"
+          },
+          "contact_jsd": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.0,
+            "model": 0.0,
+            "oracle_ou": 0.0,
+            "oracle_self": 0.0,
+            "ou_closure": null,
+            "model_closure": null,
+            "verdict": "SATURATED"
+          },
+          "dir_predict_r2_absdiff": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 0.3574387620348983,
+            "model": 0.35172807878768564,
+            "oracle_ou": 0.09237812308110682,
+            "oracle_self": 0.17294762837643862,
+            "ou_closure": 1.4367120722694813,
+            "model_closure": 0.030953700234639052,
+            "verdict": "MODEL-FAILS"
+          },
+          "fes_jsd": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.6931471497634893,
+            "model": 0.4920089123332935,
+            "oracle_ou": 0.3120117295665627,
+            "oracle_self": 0.2715037325723757,
+            "ou_closure": 0.9039283068521703,
+            "model_closure": 0.47703397996850055,
+            "verdict": "MODEL-LIMITED"
+          },
+          "mfpt_logw1": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_selfconsistency",
+            "trivial": 1.586965056582042,
+            "model": 11.330603908176274,
+            "oracle_ou": 1.3862943611198908,
+            "oracle_self": 1.3862943611198908,
+            "ou_closure": 1.0,
+            "model_closure": -5.0,
+            "verdict": "MODEL-FAILS"
+          },
+          "nn_rmsd": {
+            "class": "L1",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.8924619085312362,
+            "model": 0.051018450834155245,
+            "oracle_ou": 0.04870865701686676,
+            "oracle_self": 0.05060907364008648,
+            "ou_closure": 1.0022574214214832,
+            "model_closure": 0.9995137188150923,
+            "verdict": "MODEL-OK"
+          },
+          "pdist_w1": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.11334486178937353,
+            "model": 0.06493389152697196,
+            "oracle_ou": 0.013499480008187187,
+            "oracle_self": 0.02477748889656613,
+            "ou_closure": 1.1273381892226684,
+            "model_closure": 0.5466004994976321,
+            "verdict": "MODEL-LIMITED"
+          },
+          "rg_w1": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.04669790952322984,
+            "model": 0.0591865980484998,
+            "oracle_ou": 0.01235200817774178,
+            "oracle_self": 0.02138338068577049,
+            "ou_closure": 1.3567663678837454,
+            "model_closure": -0.4933407453663424,
+            "verdict": "MODEL-FAILS"
+          },
+          "rmsf_corr": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.10610327357710249,
+            "model": -0.7825427467708282,
+            "oracle_ou": -0.8050132349006778,
+            "oracle_self": -0.6488780597123804,
+            "ou_closure": 1.2068066696536859,
+            "model_closure": 1.1770436978568273,
+            "verdict": "MODEL-OK"
+          },
+          "rmsf_mae": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.9810887430073392,
+            "model": 0.5559772303843749,
+            "oracle_ou": 0.11776732804741478,
+            "oracle_self": 0.24568774665278328,
+            "ou_closure": 1.1739464853045898,
+            "model_closure": 0.5780676321221722,
+            "verdict": "MODEL-LIMITED"
+          },
+          "slowmode_var_w1": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 1.1374880807574632,
+            "model": 0.8741931500519818,
+            "oracle_ou": 0.17423842360142136,
+            "oracle_self": 0.507846890931564,
+            "ou_closure": 1.5298390142207627,
+            "model_closure": 0.4181666240391365,
+            "verdict": "MODEL-LIMITED"
+          },
+          "tacf_w1": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 0.09670077455869622,
+            "model": 0.09963109919398025,
+            "oracle_ou": 0.08780172577581699,
+            "oracle_self": 0.14192274788375722,
+            "ou_closure": null,
+            "model_closure": null,
+            "verdict": "SATURATED"
+          },
+          "timescale_logcorr": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 0.01990872697462334,
+            "model": -0.9321091531213301,
+            "oracle_ou": -0.5404469078811154,
+            "oracle_self": -0.7898358555838662,
+            "ou_closure": 0.6920152933721704,
+            "model_closure": 1.1757014503115706,
+            "verdict": "MODEL-OK"
+          },
+          "timescale_logw1": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 1.7775079833138576,
+            "model": 2.1309362101182936,
+            "oracle_ou": 0.7549187565980947,
+            "oracle_self": 1.710218962399041,
+            "ou_closure": null,
+            "model_closure": null,
+            "verdict": "SATURATED"
+          },
+          "transition_matrix_l1": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_selfconsistency",
+            "trivial": 1.6817744783294044,
+            "model": 1.3077081289229762,
+            "oracle_ou": 1.381564463079563,
+            "oracle_self": 1.381564463079563,
+            "ou_closure": 1.0,
+            "model_closure": 1.2460155571263067,
+            "verdict": "MODEL-OK"
+          },
+          "vamp2_reldiff": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 0.6552655876301693,
+            "model": 0.6328050215985321,
+            "oracle_ou": 0.4536736969930698,
+            "oracle_self": 0.5200955801975524,
+            "ou_closure": 1.491395128742553,
+            "model_closure": 0.16616530884511413,
+            "verdict": "MODEL-LIMITED"
+          }
+        },
+        "errors": [],
+        "l4_validity": {
+          "status": "VALID",
+          "match_verdict": "MODEL-LIMITED",
+          "metrics": {
+            "rmsf_spread": {
+              "model_raw": 0.4251115126229754,
+              "ref_min": 0.769871951302035,
+              "ref_max": 0.9810887430073503,
+              "dev": 0.4315781961862779,
+              "match_verdict": "MODEL-LIMITED",
+              "guardrail": "PASS"
+            },
+            "clash_pair_rate": {
+              "model_raw": 0.0,
+              "ref_min": 0.0,
+              "ref_max": 0.0,
+              "dev": 0.0,
+              "guardrail": "PASS"
+            },
+            "ca_bad_bond": {
+              "model_raw": 0.0,
+              "ref_min": 0.0,
+              "ref_max": 0.0,
+              "dev": 0.0,
+              "guardrail": "PASS"
+            },
+            "drift_ratio": {
+              "model_raw": 0.5486536468927276,
+              "ref_min": 0.9535740260369421,
+              "ref_max": 1.4887508555506435,
+              "dev": 0.6582112221576154,
+              "guardrail": "PASS"
+            }
+          },
+          "skipped": [
+            "rama_outlier: needs backbone [N,CA,C,O]"
+          ],
+          "guardrail_contract": {
+            "clash_statistic": "pair_rate",
+            "clash_abs_ceiling": 0.0007579705338954948
+          }
+        },
+        "operational_reference_protocol": {
+          "temporal": "class_specific",
+          "replicate_reference_floor_coupled": false
+        },
+        "data_diagnostics": {
+          "anm_dir_predict_r2_ref": 0.2313280609723446,
+          "ens_spread_rmsf_ref": 0.9810887430073503
+        }
+      }
+    },
+    {
+      "arm": "half_rate",
+      "seconds": 0.2338273525238037,
+      "constructive_geometry": {
+        "max_bond_error_A": 3.9968028886505635e-15,
+        "min_forward_increment_A": 3.562754302951106
+      },
+      "raw": {
+        "raw_post_gate_pass": true,
+        "n_informative": 5,
+        "n_ok": 5
+      },
+      "result": {
+        "name": "JG1_evaluation_50_5_half_rate",
+        "metrics": {
+          "anm_disp_w1": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 0.029139626974244923,
+            "model": 0.005304047906915944,
+            "oracle_ou": 0.01843517094013389,
+            "oracle_self": 0.005171875874697044,
+            "ou_closure": 0.4466191254094322,
+            "model_closure": 0.9944854220293787,
+            "verdict": "MODEL-OK"
+          },
+          "contact_jsd": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.0,
+            "model": 0.0,
+            "oracle_ou": 0.0,
+            "oracle_self": 0.0,
+            "ou_closure": null,
+            "model_closure": null,
+            "verdict": "SATURATED"
+          },
+          "dir_predict_r2_absdiff": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 0.3574387620348983,
+            "model": 0.16631944344747118,
+            "oracle_ou": 0.09237812308110682,
+            "oracle_self": 0.17294762837643862,
+            "ou_closure": 1.4367120722694813,
+            "model_closure": 1.0359268480686876,
+            "verdict": "MODEL-OK"
+          },
+          "fes_jsd": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.6931471497634893,
+            "model": 0.3207234086784654,
+            "oracle_ou": 0.3120117295665627,
+            "oracle_self": 0.2715037325723757,
+            "ou_closure": 0.9039283068521703,
+            "model_closure": 0.883267059085188,
+            "verdict": "MODEL-OK"
+          },
+          "mfpt_logw1": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_selfconsistency",
+            "trivial": 1.586965056582042,
+            "model": 1.0116009116784799,
+            "oracle_ou": 1.3862943611198908,
+            "oracle_self": 1.3862943611198908,
+            "ou_closure": 1.0,
+            "model_closure": 2.867205615540823,
+            "verdict": "MODEL-OK"
+          },
+          "nn_rmsd": {
+            "class": "L1",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.8924619085312362,
+            "model": 0.048704076899153625,
+            "oracle_ou": 0.04870865701686676,
+            "oracle_self": 0.05060907364008648,
+            "ou_closure": 1.0022574214214832,
+            "model_closure": 1.0022628619421103,
+            "verdict": "MODEL-OK"
+          },
+          "pdist_w1": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.11334486178937353,
+            "model": 0.020476241666880182,
+            "oracle_ou": 0.013499480008187187,
+            "oracle_self": 0.02477748889656613,
+            "ou_closure": 1.1273381892226684,
+            "model_closure": 1.0485646924956409,
+            "verdict": "MODEL-OK"
+          },
+          "rg_w1": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.04669790952322984,
+            "model": 0.01751043860244778,
+            "oracle_ou": 0.01235200817774178,
+            "oracle_self": 0.02138338068577049,
+            "ou_closure": 1.3567663678837454,
+            "model_closure": 1.1529928567183798,
+            "verdict": "MODEL-OK"
+          },
+          "rmsf_corr": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.10610327357710249,
+            "model": -0.4877824972784162,
+            "oracle_ou": -0.8050132349006778,
+            "oracle_self": -0.6488780597123804,
+            "ou_closure": 1.2068066696536859,
+            "model_closure": 0.7866231185716015,
+            "verdict": "MODEL-OK"
+          },
+          "rmsf_mae": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.9810887430073392,
+            "model": 0.21398397860534635,
+            "oracle_ou": 0.11776732804741478,
+            "oracle_self": 0.24568774665278328,
+            "ou_closure": 1.1739464853045898,
+            "model_closure": 1.0431108581639066,
+            "verdict": "MODEL-OK"
+          },
+          "slowmode_var_w1": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 1.1374880807574632,
+            "model": 0.335872881151616,
+            "oracle_ou": 0.17423842360142136,
+            "oracle_self": 0.507846890931564,
+            "ou_closure": 1.5298390142207627,
+            "model_closure": 1.2731301772482517,
+            "verdict": "MODEL-OK"
+          },
+          "tacf_w1": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 0.09670077455869622,
+            "model": 0.13924967896254611,
+            "oracle_ou": 0.08780172577581699,
+            "oracle_self": 0.14192274788375722,
+            "ou_closure": null,
+            "model_closure": null,
+            "verdict": "SATURATED"
+          },
+          "timescale_logcorr": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 0.01990872697462334,
+            "model": -0.9401002778898271,
+            "oracle_ou": -0.5404469078811154,
+            "oracle_self": -0.7898358555838662,
+            "ou_closure": 0.6920152933721704,
+            "model_closure": 1.1855701483437922,
+            "verdict": "MODEL-OK"
+          },
+          "timescale_logw1": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 1.7775079833138576,
+            "model": 1.7917518550229332,
+            "oracle_ou": 0.7549187565980947,
+            "oracle_self": 1.710218962399041,
+            "ou_closure": null,
+            "model_closure": null,
+            "verdict": "SATURATED"
+          },
+          "transition_matrix_l1": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_selfconsistency",
+            "trivial": 1.6817744783294044,
+            "model": 1.1866648887070808,
+            "oracle_ou": 1.381564463079563,
+            "oracle_self": 1.381564463079563,
+            "ou_closure": 1.0,
+            "model_closure": 1.6492107673699108,
+            "verdict": "MODEL-OK"
+          },
+          "vamp2_reldiff": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 0.6552655876301693,
+            "model": 0.4319541906720274,
+            "oracle_ou": 0.4536736969930698,
+            "oracle_self": 0.5200955801975524,
+            "ou_closure": 1.491395128742553,
+            "model_closure": 1.6520780104969963,
+            "verdict": "MODEL-OK"
+          }
+        },
+        "errors": [],
+        "l4_validity": {
+          "status": "VALID",
+          "match_verdict": "MODEL-OK",
+          "metrics": {
+            "rmsf_spread": {
+              "model_raw": 0.8681650056837725,
+              "ref_min": 0.769871951302035,
+              "ref_max": 0.9810887430073503,
+              "dev": 0.011475296874519203,
+              "match_verdict": "MODEL-OK",
+              "guardrail": "PASS"
+            },
+            "clash_pair_rate": {
+              "model_raw": 0.0,
+              "ref_min": 0.0,
+              "ref_max": 0.0,
+              "dev": 0.0,
+              "guardrail": "PASS"
+            },
+            "ca_bad_bond": {
+              "model_raw": 0.0,
+              "ref_min": 0.0,
+              "ref_max": 0.0,
+              "dev": 0.0,
+              "guardrail": "PASS"
+            },
+            "drift_ratio": {
+              "model_raw": 1.2798222237918586,
+              "ref_min": 0.9535740260369421,
+              "ref_max": 1.4887508555506435,
+              "dev": 0.07295735474151566,
+              "guardrail": "PASS"
+            }
+          },
+          "skipped": [
+            "rama_outlier: needs backbone [N,CA,C,O]"
+          ],
+          "guardrail_contract": {
+            "clash_statistic": "pair_rate",
+            "clash_abs_ceiling": 0.0007579705338954948
+          }
+        },
+        "operational_reference_protocol": {
+          "temporal": "class_specific",
+          "replicate_reference_floor_coupled": false
+        },
+        "data_diagnostics": {
+          "anm_dir_predict_r2_ref": 0.2313280609723446,
+          "ens_spread_rmsf_ref": 0.9810887430073503
+        }
+      }
+    },
+    {
+      "arm": "path_change",
+      "seconds": 0.23351550102233887,
+      "constructive_geometry": {
+        "max_bond_error_A": 3.9968028886505635e-15,
+        "min_forward_increment_A": 3.563567459852017
+      },
+      "raw": {
+        "raw_post_gate_pass": false,
+        "n_informative": 5,
+        "n_ok": 3
+      },
+      "result": {
+        "name": "JG1_evaluation_50_5_path_change",
+        "metrics": {
+          "anm_disp_w1": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 0.029139626974244923,
+            "model": 0.004226198355721248,
+            "oracle_ou": 0.01843517094013389,
+            "oracle_self": 0.005171875874697044,
+            "ou_closure": 0.4466191254094322,
+            "model_closure": 1.0394562474822109,
+            "verdict": "MODEL-OK"
+          },
+          "contact_jsd": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.0,
+            "model": 0.0,
+            "oracle_ou": 0.0,
+            "oracle_self": 0.0,
+            "ou_closure": null,
+            "model_closure": null,
+            "verdict": "SATURATED"
+          },
+          "dir_predict_r2_absdiff": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 0.3574387620348983,
+            "model": 0.2720698346491758,
+            "oracle_ou": 0.09237812308110682,
+            "oracle_self": 0.17294762837643862,
+            "ou_closure": 1.4367120722694813,
+            "model_closure": 0.46272645027897263,
+            "verdict": "MODEL-LIMITED"
+          },
+          "fes_jsd": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.6931471497634893,
+            "model": 0.4801445731218488,
+            "oracle_ou": 0.3120117295665627,
+            "oracle_self": 0.2715037325723757,
+            "ou_closure": 0.9039283068521703,
+            "model_closure": 0.5051723042674594,
+            "verdict": "MODEL-LIMITED"
+          },
+          "mfpt_logw1": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_selfconsistency",
+            "trivial": 1.586965056582042,
+            "model": 1.4488147181012248,
+            "oracle_ou": 1.3862943611198908,
+            "oracle_self": 1.3862943611198908,
+            "ou_closure": 1.0,
+            "model_closure": 0.6884430143756289,
+            "verdict": "MODEL-OK"
+          },
+          "nn_rmsd": {
+            "class": "L1",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.8924619085312362,
+            "model": 0.05313728045263279,
+            "oracle_ou": 0.04870865701686676,
+            "oracle_self": 0.05060907364008648,
+            "ou_closure": 1.0022574214214832,
+            "model_closure": 0.9969968541914179,
+            "verdict": "MODEL-OK"
+          },
+          "pdist_w1": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.11334486178937353,
+            "model": 0.01677970364112387,
+            "oracle_ou": 0.013499480008187187,
+            "oracle_self": 0.02477748889656613,
+            "ou_closure": 1.1273381892226684,
+            "model_closure": 1.090301710372757,
+            "verdict": "MODEL-OK"
+          },
+          "rg_w1": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.04669790952322984,
+            "model": 0.018177155595106954,
+            "oracle_ou": 0.01235200817774178,
+            "oracle_self": 0.02138338068577049,
+            "ou_closure": 1.3567663678837454,
+            "model_closure": 1.1266555309502384,
+            "verdict": "MODEL-OK"
+          },
+          "rmsf_corr": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.10610327357710249,
+            "model": -0.6504490960586176,
+            "oracle_ou": -0.8050132349006778,
+            "oracle_self": -0.6488780597123804,
+            "ou_closure": 1.2068066696536859,
+            "model_closure": 1.002080894290978,
+            "verdict": "MODEL-OK"
+          },
+          "rmsf_mae": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.9810887430073392,
+            "model": 0.7115828289523667,
+            "oracle_ou": 0.11776732804741478,
+            "oracle_self": 0.24568774665278328,
+            "ou_closure": 1.1739464853045898,
+            "model_closure": 0.366474774158501,
+            "verdict": "MODEL-LIMITED"
+          },
+          "slowmode_var_w1": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 1.1374880807574632,
+            "model": 0.5257880075111602,
+            "oracle_ou": 0.17423842360142136,
+            "oracle_self": 0.507846890931564,
+            "ou_closure": 1.5298390142207627,
+            "model_closure": 0.9715058085946425,
+            "verdict": "MODEL-OK"
+          },
+          "tacf_w1": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 0.09670077455869622,
+            "model": 0.10157152156019902,
+            "oracle_ou": 0.08780172577581699,
+            "oracle_self": 0.14192274788375722,
+            "ou_closure": null,
+            "model_closure": null,
+            "verdict": "SATURATED"
+          },
+          "timescale_logcorr": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 0.01990872697462334,
+            "model": -0.857856593332504,
+            "oracle_ou": -0.5404469078811154,
+            "oracle_self": -0.7898358555838662,
+            "ou_closure": 0.6920152933721704,
+            "model_closure": 1.084002708031362,
+            "verdict": "MODEL-OK"
+          },
+          "timescale_logw1": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 1.7775079833138576,
+            "model": 2.086206252488773,
+            "oracle_ou": 0.7549187565980947,
+            "oracle_self": 1.710218962399041,
+            "ou_closure": null,
+            "model_closure": null,
+            "verdict": "SATURATED"
+          },
+          "transition_matrix_l1": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_selfconsistency",
+            "trivial": 1.6817744783294044,
+            "model": 1.3878516303488313,
+            "oracle_ou": 1.381564463079563,
+            "oracle_self": 1.381564463079563,
+            "ou_closure": 1.0,
+            "model_closure": 0.979057436628035,
+            "verdict": "MODEL-OK"
+          },
+          "vamp2_reldiff": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 0.6552655876301693,
+            "model": 0.6049028833635985,
+            "oracle_ou": 0.4536736969930698,
+            "oracle_self": 0.5200955801975524,
+            "ou_closure": 1.491395128742553,
+            "model_closure": 0.37258786341102246,
+            "verdict": "MODEL-LIMITED"
+          }
+        },
+        "errors": [],
+        "l4_validity": {
+          "status": "TOO_COLD",
+          "match_verdict": "MODEL-LIMITED",
+          "metrics": {
+            "rmsf_spread": {
+              "model_raw": 0.2695059140549835,
+              "ref_min": 0.769871951302035,
+              "ref_max": 0.9810887430073503,
+              "dev": 0.5871837947542698,
+              "match_verdict": "MODEL-LIMITED",
+              "guardrail": "FAIL"
+            },
+            "clash_pair_rate": {
+              "model_raw": 0.0,
+              "ref_min": 0.0,
+              "ref_max": 0.0,
+              "dev": 0.0,
+              "guardrail": "PASS"
+            },
+            "ca_bad_bond": {
+              "model_raw": 0.0,
+              "ref_min": 0.0,
+              "ref_max": 0.0,
+              "dev": 0.0,
+              "guardrail": "PASS"
+            },
+            "drift_ratio": {
+              "model_raw": 0.9016228735159355,
+              "ref_min": 0.9535740260369421,
+              "ref_max": 1.4887508555506435,
+              "dev": 0.30524199553440745,
+              "guardrail": "PASS"
+            }
+          },
+          "skipped": [
+            "rama_outlier: needs backbone [N,CA,C,O]"
+          ],
+          "guardrail_contract": {
+            "clash_statistic": "pair_rate",
+            "clash_abs_ceiling": 0.0007579705338954948
+          }
+        },
+        "operational_reference_protocol": {
+          "temporal": "class_specific",
+          "replicate_reference_floor_coupled": false
+        },
+        "data_diagnostics": {
+          "anm_dir_predict_r2_ref": 0.2313280609723446,
+          "ens_spread_rmsf_ref": 0.9810887430073503
+        }
+      }
+    },
+    {
+      "arm": "shuffled",
+      "seconds": 0.2334296703338623,
+      "constructive_geometry": {
+        "max_bond_error_A": 3.9968028886505635e-15,
+        "min_forward_increment_A": 3.563567459852017
+      },
+      "raw": {
+        "raw_post_gate_pass": false,
+        "n_informative": 5,
+        "n_ok": 1
+      },
+      "result": {
+        "name": "JG1_evaluation_50_5_shuffled",
+        "metrics": {
+          "anm_disp_w1": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 0.029139626974244923,
+            "model": 0.0026952799397288994,
+            "oracle_ou": 0.01843517094013389,
+            "oracle_self": 0.005171875874697044,
+            "ou_closure": 0.4466191254094322,
+            "model_closure": 1.1033303427043208,
+            "verdict": "MODEL-OK"
+          },
+          "contact_jsd": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.0,
+            "model": 0.0,
+            "oracle_ou": 0.0,
+            "oracle_self": 0.0,
+            "ou_closure": null,
+            "model_closure": null,
+            "verdict": "SATURATED"
+          },
+          "dir_predict_r2_absdiff": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 0.3574387620348983,
+            "model": 0.431977954644999,
+            "oracle_ou": 0.09237812308110682,
+            "oracle_self": 0.17294762837643862,
+            "ou_closure": 1.4367120722694813,
+            "model_closure": -0.40402587989996197,
+            "verdict": "MODEL-FAILS"
+          },
+          "fes_jsd": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.6931471497634893,
+            "model": 0.4920089123332935,
+            "oracle_ou": 0.3120117295665627,
+            "oracle_self": 0.2715037325723757,
+            "ou_closure": 0.9039283068521703,
+            "model_closure": 0.47703397996850055,
+            "verdict": "MODEL-LIMITED"
+          },
+          "mfpt_logw1": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_selfconsistency",
+            "trivial": 1.586965056582042,
+            "model": 11.330603908176274,
+            "oracle_ou": 1.3862943611198908,
+            "oracle_self": 1.3862943611198908,
+            "ou_closure": 1.0,
+            "model_closure": -5.0,
+            "verdict": "MODEL-FAILS"
+          },
+          "nn_rmsd": {
+            "class": "L1",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.8924619085312362,
+            "model": 0.051018450834155245,
+            "oracle_ou": 0.04870865701686676,
+            "oracle_self": 0.05060907364008648,
+            "ou_closure": 1.0022574214214832,
+            "model_closure": 0.9995137188150923,
+            "verdict": "MODEL-OK"
+          },
+          "pdist_w1": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.11334486178937353,
+            "model": 0.06493389152697196,
+            "oracle_ou": 0.013499480008187187,
+            "oracle_self": 0.02477748889656613,
+            "ou_closure": 1.1273381892226684,
+            "model_closure": 0.5466004994976321,
+            "verdict": "MODEL-LIMITED"
+          },
+          "rg_w1": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.04669790952322984,
+            "model": 0.0591865980484998,
+            "oracle_ou": 0.01235200817774178,
+            "oracle_self": 0.02138338068577049,
+            "ou_closure": 1.3567663678837454,
+            "model_closure": -0.4933407453663424,
+            "verdict": "MODEL-FAILS"
+          },
+          "rmsf_corr": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.10610327357710249,
+            "model": -0.7825427467708279,
+            "oracle_ou": -0.8050132349006778,
+            "oracle_self": -0.6488780597123804,
+            "ou_closure": 1.2068066696536859,
+            "model_closure": 1.1770436978568268,
+            "verdict": "MODEL-OK"
+          },
+          "rmsf_mae": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.9810887430073392,
+            "model": 0.5559772303843749,
+            "oracle_ou": 0.11776732804741478,
+            "oracle_self": 0.24568774665278328,
+            "ou_closure": 1.1739464853045898,
+            "model_closure": 0.5780676321221722,
+            "verdict": "MODEL-LIMITED"
+          },
+          "slowmode_var_w1": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 1.1374880807574632,
+            "model": 0.8741931500519818,
+            "oracle_ou": 0.17423842360142136,
+            "oracle_self": 0.507846890931564,
+            "ou_closure": 1.5298390142207627,
+            "model_closure": 0.4181666240391365,
+            "verdict": "MODEL-LIMITED"
+          },
+          "tacf_w1": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 0.09670077455869622,
+            "model": 0.13306846448426543,
+            "oracle_ou": 0.08780172577581699,
+            "oracle_self": 0.14192274788375722,
+            "ou_closure": null,
+            "model_closure": null,
+            "verdict": "SATURATED"
+          },
+          "timescale_logcorr": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 0.01990872697462334,
+            "model": 1.0,
+            "oracle_ou": -0.5404469078811154,
+            "oracle_self": -0.7898358555838662,
+            "ou_closure": 0.6920152933721704,
+            "model_closure": -1.2103708924222198,
+            "verdict": "MODEL-FAILS"
+          },
+          "timescale_logw1": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 1.7775079833138576,
+            "model": 2.777414198204193,
+            "oracle_ou": 0.7549187565980947,
+            "oracle_self": 1.710218962399041,
+            "ou_closure": null,
+            "model_closure": null,
+            "verdict": "SATURATED"
+          },
+          "transition_matrix_l1": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_selfconsistency",
+            "trivial": 1.6817744783294044,
+            "model": 1.488330312871066,
+            "oracle_ou": 1.381564463079563,
+            "oracle_self": 1.381564463079563,
+            "ou_closure": 1.0,
+            "model_closure": 0.644362798147656,
+            "verdict": "MODEL-OK"
+          },
+          "vamp2_reldiff": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 0.6552655876301693,
+            "model": 0.6267371091399518,
+            "oracle_ou": 0.4536736969930698,
+            "oracle_self": 0.5200955801975524,
+            "ou_closure": 1.491395128742553,
+            "model_closure": 0.21105627669983726,
+            "verdict": "MODEL-LIMITED"
+          }
+        },
+        "errors": [],
+        "l4_validity": {
+          "status": "VALID",
+          "match_verdict": "MODEL-LIMITED",
+          "metrics": {
+            "rmsf_spread": {
+              "model_raw": 0.4251115126229754,
+              "ref_min": 0.769871951302035,
+              "ref_max": 0.9810887430073503,
+              "dev": 0.4315781961862779,
+              "match_verdict": "MODEL-LIMITED",
+              "guardrail": "PASS"
+            },
+            "clash_pair_rate": {
+              "model_raw": 0.0,
+              "ref_min": 0.0,
+              "ref_max": 0.0,
+              "dev": 0.0,
+              "guardrail": "PASS"
+            },
+            "ca_bad_bond": {
+              "model_raw": 0.0,
+              "ref_min": 0.0,
+              "ref_max": 0.0,
+              "dev": 0.0,
+              "guardrail": "PASS"
+            },
+            "drift_ratio": {
+              "model_raw": 0.9693114281045092,
+              "ref_min": 0.9535740260369421,
+              "ref_max": 1.4887508555506435,
+              "dev": 0.23755344094583375,
+              "guardrail": "PASS"
+            }
+          },
+          "skipped": [
+            "rama_outlier: needs backbone [N,CA,C,O]"
+          ],
+          "guardrail_contract": {
+            "clash_statistic": "pair_rate",
+            "clash_abs_ceiling": 0.0007579705338954948
+          }
+        },
+        "operational_reference_protocol": {
+          "temporal": "class_specific",
+          "replicate_reference_floor_coupled": false
+        },
+        "data_diagnostics": {
+          "anm_dir_predict_r2_ref": 0.2313280609723446,
+          "ens_spread_rmsf_ref": 0.9810887430073503
+        }
+      }
+    },
+    {
+      "arm": "broken_geometry",
+      "seconds": 0.2333071231842041,
+      "constructive_geometry": {
+        "max_bond_error_A": 11.988587724711632,
+        "min_forward_increment_A": -8.282211872383556
+      },
+      "raw": {
+        "raw_post_gate_pass": false,
+        "n_informative": 5,
+        "n_ok": 0
+      },
+      "result": {
+        "name": "JG1_evaluation_50_5_broken_geometry",
+        "metrics": {
+          "anm_disp_w1": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 0.029139626974244923,
+            "model": 0.0051082573474605176,
+            "oracle_ou": 0.01843517094013389,
+            "oracle_self": 0.005171875874697044,
+            "ou_closure": 0.4466191254094322,
+            "model_closure": 1.002654338614094,
+            "verdict": "MODEL-OK"
+          },
+          "contact_jsd": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.0,
+            "model": 0.03465734931765687,
+            "oracle_ou": 0.0,
+            "oracle_self": 0.0,
+            "ou_closure": null,
+            "model_closure": null,
+            "verdict": "SATURATED"
+          },
+          "dir_predict_r2_absdiff": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 0.3574387620348983,
+            "model": 0.3618546488944242,
+            "oracle_ou": 0.09237812308110682,
+            "oracle_self": 0.17294762837643862,
+            "ou_closure": 1.4367120722694813,
+            "model_closure": -0.02393549636754258,
+            "verdict": "MODEL-FAILS"
+          },
+          "fes_jsd": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.6931471497634893,
+            "model": 0.34657356065015177,
+            "oracle_ou": 0.3120117295665627,
+            "oracle_self": 0.2715037325723757,
+            "ou_closure": 0.9039283068521703,
+            "model_closure": 0.8219589705019633,
+            "verdict": "MODEL-OK"
+          },
+          "mfpt_logw1": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_selfconsistency",
+            "trivial": 1.586965056582042,
+            "model": 11.330603908176274,
+            "oracle_ou": 1.3862943611198908,
+            "oracle_self": 1.3862943611198908,
+            "ou_closure": 1.0,
+            "model_closure": -5.0,
+            "verdict": "MODEL-FAILS"
+          },
+          "nn_rmsd": {
+            "class": "L1",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.8924619085312362,
+            "model": 2.9039791458987625,
+            "oracle_ou": 0.04870865701686676,
+            "oracle_self": 0.05060907364008648,
+            "ou_closure": 1.0022574214214832,
+            "model_closure": -2.3893929603831676,
+            "verdict": "MODEL-FAILS"
+          },
+          "pdist_w1": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.11334486178937353,
+            "model": 0.5728859697036899,
+            "oracle_ou": 0.013499480008187187,
+            "oracle_self": 0.02477748889656613,
+            "ou_closure": 1.1273381892226684,
+            "model_closure": -5.0,
+            "verdict": "MODEL-FAILS"
+          },
+          "rg_w1": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.04669790952322984,
+            "model": 0.3823883460601564,
+            "oracle_ou": 0.01235200817774178,
+            "oracle_self": 0.02138338068577049,
+            "ou_closure": 1.3567663678837454,
+            "model_closure": -5.0,
+            "verdict": "MODEL-FAILS"
+          },
+          "rmsf_corr": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.10610327357710249,
+            "model": -0.7112678866608134,
+            "oracle_ou": -0.8050132349006778,
+            "oracle_self": -0.6488780597123804,
+            "ou_closure": 1.2068066696536859,
+            "model_closure": 1.082637575523355,
+            "verdict": "MODEL-OK"
+          },
+          "rmsf_mae": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.9810887430073392,
+            "model": 0.5693450754262517,
+            "oracle_ou": 0.11776732804741478,
+            "oracle_self": 0.24568774665278328,
+            "ou_closure": 1.1739464853045898,
+            "model_closure": 0.5598900050749662,
+            "verdict": "MODEL-LIMITED"
+          },
+          "slowmode_var_w1": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 1.1374880807574632,
+            "model": 28.613962083510064,
+            "oracle_ou": 0.17423842360142136,
+            "oracle_self": 0.507846890931564,
+            "ou_closure": 1.5298390142207627,
+            "model_closure": -5.0,
+            "verdict": "MODEL-FAILS"
+          },
+          "tacf_w1": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 0.09670077455869622,
+            "model": 0.07645932701660065,
+            "oracle_ou": 0.08780172577581699,
+            "oracle_self": 0.14192274788375722,
+            "ou_closure": null,
+            "model_closure": null,
+            "verdict": "SATURATED"
+          },
+          "timescale_logcorr": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 0.01990872697462334,
+            "model": 0.23618728955077442,
+            "oracle_ou": -0.5404469078811154,
+            "oracle_self": -0.7898358555838662,
+            "ou_closure": 0.6920152933721704,
+            "model_closure": -0.26709479412976356,
+            "verdict": "MODEL-FAILS"
+          },
+          "timescale_logw1": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 1.7775079833138576,
+            "model": 0.8762768251694778,
+            "oracle_ou": 0.7549187565980947,
+            "oracle_self": 1.710218962399041,
+            "ou_closure": null,
+            "model_closure": null,
+            "verdict": "SATURATED"
+          },
+          "transition_matrix_l1": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_selfconsistency",
+            "trivial": 1.6817744783294044,
+            "model": 1.5079972706196783,
+            "oracle_ou": 1.381564463079563,
+            "oracle_self": 1.381564463079563,
+            "ou_closure": 1.0,
+            "model_closure": 0.5788521331145627,
+            "verdict": "MODEL-LIMITED"
+          },
+          "vamp2_reldiff": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 0.6552655876301693,
+            "model": 0.5867250735994674,
+            "oracle_ou": 0.4536736969930698,
+            "oracle_self": 0.5200955801975524,
+            "ou_closure": 1.491395128742553,
+            "model_closure": 0.5070689521480557,
+            "verdict": "MODEL-LIMITED"
+          }
+        },
+        "errors": [],
+        "l4_validity": {
+          "status": "INVALID_GEOMETRY",
+          "match_verdict": "MODEL-LIMITED",
+          "metrics": {
+            "rmsf_spread": {
+              "model_raw": 0.4117436675810986,
+              "ref_min": 0.769871951302035,
+              "ref_max": 0.9810887430073503,
+              "dev": 0.44494604122815473,
+              "match_verdict": "MODEL-LIMITED",
+              "guardrail": "PASS"
+            },
+            "clash_pair_rate": {
+              "model_raw": 0.02197802197802198,
+              "ref_min": 0.0,
+              "ref_max": 0.0,
+              "dev": 0.02197802197802198,
+              "guardrail": "FAIL"
+            },
+            "ca_bad_bond": {
+              "model_raw": 0.13333333333333333,
+              "ref_min": 0.0,
+              "ref_max": 0.0,
+              "dev": 0.13333333333333333,
+              "guardrail": "FAIL"
+            },
+            "drift_ratio": {
+              "model_raw": 0.5478524093587989,
+              "ref_min": 0.9535740260369421,
+              "ref_max": 1.4887508555506435,
+              "dev": 0.6590124596915441,
+              "guardrail": "PASS"
+            }
+          },
+          "skipped": [
+            "rama_outlier: needs backbone [N,CA,C,O]"
+          ],
+          "guardrail_contract": {
+            "clash_statistic": "pair_rate",
+            "clash_abs_ceiling": 0.0007579705338954948
+          }
+        },
+        "operational_reference_protocol": {
+          "temporal": "class_specific",
+          "replicate_reference_floor_coupled": false
+        },
+        "data_diagnostics": {
+          "anm_dir_predict_r2_ref": 0.2313280609723446,
+          "ens_spread_rmsf_ref": 0.9810887430073503
+        }
+      }
+    },
+    {
+      "arm": "combined",
+      "seconds": 0.23401093482971191,
+      "constructive_geometry": {
+        "max_bond_error_A": 11.980565656381092,
+        "min_forward_increment_A": -8.38348593369166
+      },
+      "raw": {
+        "raw_post_gate_pass": false,
+        "n_informative": 5,
+        "n_ok": 3
+      },
+      "result": {
+        "name": "JG1_evaluation_50_5_combined",
+        "metrics": {
+          "anm_disp_w1": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 0.029139626974244923,
+            "model": 0.005259681099180832,
+            "oracle_ou": 0.01843517094013389,
+            "oracle_self": 0.005171875874697044,
+            "ou_closure": 0.4466191254094322,
+            "model_closure": 0.9963365263549718,
+            "verdict": "MODEL-OK"
+          },
+          "contact_jsd": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.0,
+            "model": 0.03465734931765687,
+            "oracle_ou": 0.0,
+            "oracle_self": 0.0,
+            "ou_closure": null,
+            "model_closure": null,
+            "verdict": "SATURATED"
+          },
+          "dir_predict_r2_absdiff": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 0.3574387620348983,
+            "model": 0.14759376503279487,
+            "oracle_ou": 0.09237812308110682,
+            "oracle_self": 0.17294762837643862,
+            "ou_closure": 1.4367120722694813,
+            "model_closure": 1.1374259176626897,
+            "verdict": "MODEL-OK"
+          },
+          "fes_jsd": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.6931471497634893,
+            "model": 0.34657356065015177,
+            "oracle_ou": 0.3120117295665627,
+            "oracle_self": 0.2715037325723757,
+            "ou_closure": 0.9039283068521703,
+            "model_closure": 0.8219589705019633,
+            "verdict": "MODEL-OK"
+          },
+          "mfpt_logw1": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_selfconsistency",
+            "trivial": 1.586965056582042,
+            "model": 11.330603908176274,
+            "oracle_ou": 1.3862943611198908,
+            "oracle_self": 1.3862943611198908,
+            "ou_closure": 1.0,
+            "model_closure": -5.0,
+            "verdict": "MODEL-FAILS"
+          },
+          "nn_rmsd": {
+            "class": "L1",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.8924619085312362,
+            "model": 2.9039308873200316,
+            "oracle_ou": 0.04870865701686676,
+            "oracle_self": 0.05060907364008648,
+            "ou_closure": 1.0022574214214832,
+            "model_closure": -2.389335636137491,
+            "verdict": "MODEL-FAILS"
+          },
+          "pdist_w1": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.11334486178937353,
+            "model": 0.5265435700116774,
+            "oracle_ou": 0.013499480008187187,
+            "oracle_self": 0.02477748889656613,
+            "ou_closure": 1.1273381892226684,
+            "model_closure": -4.665360332211682,
+            "verdict": "MODEL-FAILS"
+          },
+          "rg_w1": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.04669790952322984,
+            "model": 0.34004451139019237,
+            "oracle_ou": 0.01235200817774178,
+            "oracle_self": 0.02138338068577049,
+            "ou_closure": 1.3567663678837454,
+            "model_closure": -5.0,
+            "verdict": "MODEL-FAILS"
+          },
+          "rmsf_corr": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.10610327357710249,
+            "model": -0.5017080512139208,
+            "oracle_ou": -0.8050132349006778,
+            "oracle_self": -0.6488780597123804,
+            "ou_closure": 1.2068066696536859,
+            "model_closure": 0.8050680169041607,
+            "verdict": "MODEL-OK"
+          },
+          "rmsf_mae": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 0.9810887430073392,
+            "model": 0.21051561824513781,
+            "oracle_ou": 0.11776732804741478,
+            "oracle_self": 0.24568774665278328,
+            "ou_closure": 1.1739464853045898,
+            "model_closure": 1.0478271427180499,
+            "verdict": "MODEL-OK"
+          },
+          "slowmode_var_w1": {
+            "class": "A",
+            "trivial_kind": "trivial_static",
+            "oracle_kind": "trivial",
+            "trivial": 1.1374880807574632,
+            "model": 28.030127969268637,
+            "oracle_ou": 0.17423842360142136,
+            "oracle_self": 0.507846890931564,
+            "ou_closure": 1.5298390142207627,
+            "model_closure": -5.0,
+            "verdict": "MODEL-FAILS"
+          },
+          "tacf_w1": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 0.09670077455869622,
+            "model": 0.23497071923729562,
+            "oracle_ou": 0.08780172577581699,
+            "oracle_self": 0.14192274788375722,
+            "ou_closure": null,
+            "model_closure": null,
+            "verdict": "SATURATED"
+          },
+          "timescale_logcorr": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 0.01990872697462334,
+            "model": -0.35409910623079494,
+            "oracle_ou": -0.5404469078811154,
+            "oracle_self": -0.7898358555838662,
+            "ou_closure": 0.6920152933721704,
+            "model_closure": 0.46188371155715996,
+            "verdict": "MODEL-OK"
+          },
+          "timescale_logw1": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 1.7775079833138576,
+            "model": 0.601587424983351,
+            "oracle_ou": 0.7549187565980947,
+            "oracle_self": 1.710218962399041,
+            "ou_closure": null,
+            "model_closure": null,
+            "verdict": "SATURATED"
+          },
+          "transition_matrix_l1": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_selfconsistency",
+            "trivial": 1.6817744783294044,
+            "model": 1.5079972706196783,
+            "oracle_ou": 1.381564463079563,
+            "oracle_self": 1.381564463079563,
+            "ou_closure": 1.0,
+            "model_closure": 0.5788521331145627,
+            "verdict": "MODEL-LIMITED"
+          },
+          "vamp2_reldiff": {
+            "class": "B",
+            "trivial_kind": "trivial",
+            "oracle_kind": "oracle_ou",
+            "trivial": 0.6552655876301693,
+            "model": 0.373289649757413,
+            "oracle_ou": 0.4536736969930698,
+            "oracle_self": 0.5200955801975524,
+            "ou_closure": 1.491395128742553,
+            "model_closure": 2.0860836159480356,
+            "verdict": "MODEL-OK"
+          }
+        },
+        "errors": [],
+        "l4_validity": {
+          "status": "INVALID_GEOMETRY",
+          "match_verdict": "MODEL-OK",
+          "metrics": {
+            "rmsf_spread": {
+              "model_raw": 0.8556895241306045,
+              "ref_min": 0.769871951302035,
+              "ref_max": 0.9810887430073503,
+              "dev": 0.0010001846786488189,
+              "match_verdict": "MODEL-OK",
+              "guardrail": "PASS"
+            },
+            "clash_pair_rate": {
+              "model_raw": 0.02197802197802198,
+              "ref_min": 0.0,
+              "ref_max": 0.0,
+              "dev": 0.02197802197802198,
+              "guardrail": "FAIL"
+            },
+            "ca_bad_bond": {
+              "model_raw": 0.13333333333333333,
+              "ref_min": 0.0,
+              "ref_max": 0.0,
+              "dev": 0.13333333333333333,
+              "guardrail": "FAIL"
+            },
+            "drift_ratio": {
+              "model_raw": 1.342324811141292,
+              "ref_min": 0.9535740260369421,
+              "ref_max": 1.4887508555506435,
+              "dev": 0.13545994209094903,
+              "guardrail": "PASS"
+            }
+          },
+          "skipped": [
+            "rama_outlier: needs backbone [N,CA,C,O]"
+          ],
+          "guardrail_contract": {
+            "clash_statistic": "pair_rate",
+            "clash_abs_ceiling": 0.0007579705338954948
+          }
+        },
+        "operational_reference_protocol": {
+          "temporal": "class_specific",
+          "replicate_reference_floor_coupled": false
+        },
+        "data_diagnostics": {
+          "anm_dir_predict_r2_ref": 0.2313280609723446,
+          "ens_spread_rmsf_ref": 0.9810887430073503
+        }
+      }
+    }
+  ],
+  "pid": 303636,
+  "finished": 1791536198.3059137
+}

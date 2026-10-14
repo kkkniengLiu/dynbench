@@ -1,0 +1,18 @@
+{
+  "pid": 889226,
+  "supervisor": 888578,
+  "command": [
+    "/data/hdd/liukaining/dynbench_a2_migration_20261006/base/runtime/envs/mdgen/bin/python",
+    "/data/hdd/liukaining/dynbench_a2_migration_20261006/production_runtime/worker.py",
+    "--model",
+    "mdgen",
+    "--protein",
+    "9V62_1",
+    "--seed",
+    "29094108",
+    "--cell",
+    "/data/hdd/liukaining/dynbench_a2_tail_rebalance_20261009/lane_gpu3/9V62_1/MDGen/draw08"
+  ],
+  "started": 1791514773.6832159,
+  "timeout_seconds": 14400
+}

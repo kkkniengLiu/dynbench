@@ -1,0 +1,314 @@
+[
+  {
+    "n": 50,
+    "regime": "class_specific",
+    "independent_matched_usable": 8,
+    "iid_usable": 32,
+    "median_support": 3.0,
+    "support_counts": [
+      3,
+      4,
+      3,
+      5,
+      2,
+      3,
+      2,
+      2
+    ],
+    "raw_reference": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "raw_floor": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0
+      ]
+    ],
+    "status": "resolved",
+    "gap": 0.625,
+    "ci95": [
+      0.21875,
+      0.96875
+    ],
+    "bootstrap_defined": 2000,
+    "bootstrap_undefined": 0,
+    "interval_scope": "conditional pilot; whole calibration units and iid indices; not proteins"
+  },
+  {
+    "n": 50,
+    "regime": "replicate_standard_floor",
+    "independent_matched_usable": 8,
+    "iid_usable": 32,
+    "median_support": 3.0,
+    "support_counts": [
+      3,
+      4,
+      3,
+      5,
+      2,
+      3,
+      2,
+      2
+    ],
+    "raw_reference": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "raw_floor": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0
+      ]
+    ],
+    "status": "resolved",
+    "gap": 0.625,
+    "ci95": [
+      0.25,
+      0.96875
+    ],
+    "bootstrap_defined": 2000,
+    "bootstrap_undefined": 0,
+    "interval_scope": "conditional pilot; whole calibration units and iid indices; not proteins"
+  },
+  {
+    "n": 250,
+    "regime": "class_specific",
+    "independent_matched_usable": 8,
+    "iid_usable": 32,
+    "median_support": 7.0,
+    "support_counts": [
+      7,
+      6,
+      7,
+      6,
+      7,
+      7,
+      6,
+      7
+    ],
+    "raw_reference": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "raw_floor": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "status": "resolved",
+    "gap": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "bootstrap_defined": 2000,
+    "bootstrap_undefined": 0,
+    "interval_scope": "conditional pilot; whole calibration units and iid indices; not proteins"
+  },
+  {
+    "n": 250,
+    "regime": "replicate_standard_floor",
+    "independent_matched_usable": 8,
+    "iid_usable": 32,
+    "median_support": 7.0,
+    "support_counts": [
+      7,
+      6,
+      7,
+      6,
+      7,
+      7,
+      6,
+      7
+    ],
+    "raw_reference": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "raw_floor": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "status": "resolved",
+    "gap": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "bootstrap_defined": 2000,
+    "bootstrap_undefined": 0,
+    "interval_scope": "conditional pilot; whole calibration units and iid indices; not proteins"
+  }
+]

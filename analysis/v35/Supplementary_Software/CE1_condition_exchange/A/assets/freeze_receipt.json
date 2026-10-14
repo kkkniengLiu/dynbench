@@ -1,0 +1,426 @@
+{
+  "status": "EVENTS_FROZEN",
+  "protocol_sha256": "67362329936d635ef4ff69dd885fc18724c2a83641bb4f6095c58da0edf98155",
+  "code_sha256": "44d16299898a41982f976d3bb1a2c8b5e81a11c64b06b270f38692d6627c1a4e",
+  "scorer_sha256": "7930b3e7917ae934680442991af5fddb38cb1d6f6ff8dd75c447911aee3656bc",
+  "old_selector_sha256": "7db4a66d05b63c36b544bd4131069c801726db5923c311fa5ec11784befa3ead",
+  "proteins": [
+    {
+      "protein": "9KVU_1",
+      "contacts": 64,
+      "source_npz": "/home/liukaining/dynbench_parallel_20260914/deep_inputs/references/9KVU_1.npz",
+      "source_sha256": "abe43e45d4fc366e3a84f69db883a0fe6d19612b7ed75f7a0d360dff9198fe70",
+      "source_pdb": "/home/liukaining/dynbench_same_start_20260929/attempt_03/9KVU_1/model_start.pdb",
+      "source_pdb_sha256": "a6974df2551163ea504859e47613a4e3d3fc2eeb65e0272c1d06ec6414cc7646",
+      "old_selection_sha256": "4372a54d34fdfe4e163c95bd54e05299651885de7dd2c20d69aaf28c9088593c",
+      "event_file_sha256": "999a578671775692631d2802897540f88ffd201606b74cd33d425f8d048046bb",
+      "minimum_start_cutoff_margin_A": 0.0056285858154296875,
+      "contacts_within_001A_of_cutoff": 1,
+      "source_vs_history_end_max_distance_difference_A": 0.009055614471435547,
+      "reference_initial_state_matches": true,
+      "branches": [
+        {
+          "branch_id": "9KVU_1/MD/01",
+          "model": "MD",
+          "draw": 1,
+          "seed": 29093001,
+          "role": "reference",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9KVU_1/MD/02",
+          "model": "MD",
+          "draw": 2,
+          "seed": 29093002,
+          "role": "reference",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9KVU_1/MD/03",
+          "model": "MD",
+          "draw": 3,
+          "seed": 29093003,
+          "role": "reference",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9KVU_1/MD/04",
+          "model": "MD",
+          "draw": 4,
+          "seed": 29093004,
+          "role": "reference",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9KVU_1/MD/05",
+          "model": "MD",
+          "draw": 5,
+          "seed": 29093005,
+          "role": "evaluation",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9KVU_1/MD/06",
+          "model": "MD",
+          "draw": 6,
+          "seed": 29093006,
+          "role": "evaluation",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9KVU_1/MD/07",
+          "model": "MD",
+          "draw": 7,
+          "seed": 29093007,
+          "role": "evaluation",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9KVU_1/MD/08",
+          "model": "MD",
+          "draw": 8,
+          "seed": 29093008,
+          "role": "evaluation",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9KVU_1/MDGen/01",
+          "model": "MDGen",
+          "draw": 1,
+          "seed": 29094001,
+          "role": "primary",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9KVU_1/MDGen/02",
+          "model": "MDGen",
+          "draw": 2,
+          "seed": 29094002,
+          "role": "primary",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9KVU_1/MDGen/03",
+          "model": "MDGen",
+          "draw": 3,
+          "seed": 29094003,
+          "role": "primary",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9KVU_1/MDGen/04",
+          "model": "MDGen",
+          "draw": 4,
+          "seed": 29094004,
+          "role": "primary",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9KVU_1/MDGen/05",
+          "model": "MDGen",
+          "draw": 5,
+          "seed": 29094005,
+          "role": "additional",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9KVU_1/MDGen/06",
+          "model": "MDGen",
+          "draw": 6,
+          "seed": 29094006,
+          "role": "additional",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9KVU_1/MDGen/07",
+          "model": "MDGen",
+          "draw": 7,
+          "seed": 29094007,
+          "role": "additional",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9KVU_1/MDGen/08",
+          "model": "MDGen",
+          "draw": 8,
+          "seed": 29094008,
+          "role": "additional",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9KVU_1/ConfRover/01",
+          "model": "ConfRover",
+          "draw": 1,
+          "seed": 29095001,
+          "role": "primary",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9KVU_1/ConfRover/02",
+          "model": "ConfRover",
+          "draw": 2,
+          "seed": 29095002,
+          "role": "primary",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9KVU_1/ConfRover/03",
+          "model": "ConfRover",
+          "draw": 3,
+          "seed": 29095003,
+          "role": "primary",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9KVU_1/ConfRover/04",
+          "model": "ConfRover",
+          "draw": 4,
+          "seed": 29095004,
+          "role": "primary",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9KVU_1/ConfRover/05",
+          "model": "ConfRover",
+          "draw": 5,
+          "seed": 29095005,
+          "role": "additional",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9KVU_1/ConfRover/06",
+          "model": "ConfRover",
+          "draw": 6,
+          "seed": 29095006,
+          "role": "additional",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9KVU_1/ConfRover/07",
+          "model": "ConfRover",
+          "draw": 7,
+          "seed": 29095007,
+          "role": "additional",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9KVU_1/ConfRover/08",
+          "model": "ConfRover",
+          "draw": 8,
+          "seed": 29095008,
+          "role": "additional",
+          "status": "NOT_LAUNCHED"
+        }
+      ]
+    },
+    {
+      "protein": "9V62_1",
+      "contacts": 64,
+      "source_npz": "/home/liukaining/dynbench_parallel_20260914/deep_inputs/references/9V62_1.npz",
+      "source_sha256": "8da7fd3bb6e5223a8f93e37ba099fcec2247842bb8d20f5b87da4bdc0321d466",
+      "source_pdb": "/home/liukaining/dynbench_same_start_20260929/attempt_03/9V62_1/model_start.pdb",
+      "source_pdb_sha256": "3b5bdffef93d008877d5b7d1a5fbb3e3efb191d06d63d7d28166d52b025ece3f",
+      "old_selection_sha256": "2bf9b67b3d0ac9dfedd4fd71f279cc75024c4cc45d33c1de025dc5f4ff6f2d3a",
+      "event_file_sha256": "05cfa020f453bc5ff3aaaa39af75ce6e0964fd7aebec208f81708b1502cd4867",
+      "minimum_start_cutoff_margin_A": 0.020946025848388672,
+      "contacts_within_001A_of_cutoff": 0,
+      "source_vs_history_end_max_distance_difference_A": 0.015679359436035156,
+      "reference_initial_state_matches": true,
+      "branches": [
+        {
+          "branch_id": "9V62_1/MD/01",
+          "model": "MD",
+          "draw": 1,
+          "seed": 29093101,
+          "role": "reference",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9V62_1/MD/02",
+          "model": "MD",
+          "draw": 2,
+          "seed": 29093102,
+          "role": "reference",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9V62_1/MD/03",
+          "model": "MD",
+          "draw": 3,
+          "seed": 29093103,
+          "role": "reference",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9V62_1/MD/04",
+          "model": "MD",
+          "draw": 4,
+          "seed": 29093104,
+          "role": "reference",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9V62_1/MD/05",
+          "model": "MD",
+          "draw": 5,
+          "seed": 29093105,
+          "role": "evaluation",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9V62_1/MD/06",
+          "model": "MD",
+          "draw": 6,
+          "seed": 29093106,
+          "role": "evaluation",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9V62_1/MD/07",
+          "model": "MD",
+          "draw": 7,
+          "seed": 29093107,
+          "role": "evaluation",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9V62_1/MD/08",
+          "model": "MD",
+          "draw": 8,
+          "seed": 29093108,
+          "role": "evaluation",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9V62_1/MDGen/01",
+          "model": "MDGen",
+          "draw": 1,
+          "seed": 29094101,
+          "role": "primary",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9V62_1/MDGen/02",
+          "model": "MDGen",
+          "draw": 2,
+          "seed": 29094102,
+          "role": "primary",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9V62_1/MDGen/03",
+          "model": "MDGen",
+          "draw": 3,
+          "seed": 29094103,
+          "role": "primary",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9V62_1/MDGen/04",
+          "model": "MDGen",
+          "draw": 4,
+          "seed": 29094104,
+          "role": "primary",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9V62_1/MDGen/05",
+          "model": "MDGen",
+          "draw": 5,
+          "seed": 29094105,
+          "role": "additional",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9V62_1/MDGen/06",
+          "model": "MDGen",
+          "draw": 6,
+          "seed": 29094106,
+          "role": "additional",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9V62_1/MDGen/07",
+          "model": "MDGen",
+          "draw": 7,
+          "seed": 29094107,
+          "role": "additional",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9V62_1/MDGen/08",
+          "model": "MDGen",
+          "draw": 8,
+          "seed": 29094108,
+          "role": "additional",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9V62_1/ConfRover/01",
+          "model": "ConfRover",
+          "draw": 1,
+          "seed": 29095101,
+          "role": "primary",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9V62_1/ConfRover/02",
+          "model": "ConfRover",
+          "draw": 2,
+          "seed": 29095102,
+          "role": "primary",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9V62_1/ConfRover/03",
+          "model": "ConfRover",
+          "draw": 3,
+          "seed": 29095103,
+          "role": "primary",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9V62_1/ConfRover/04",
+          "model": "ConfRover",
+          "draw": 4,
+          "seed": 29095104,
+          "role": "primary",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9V62_1/ConfRover/05",
+          "model": "ConfRover",
+          "draw": 5,
+          "seed": 29095105,
+          "role": "additional",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9V62_1/ConfRover/06",
+          "model": "ConfRover",
+          "draw": 6,
+          "seed": 29095106,
+          "role": "additional",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9V62_1/ConfRover/07",
+          "model": "ConfRover",
+          "draw": 7,
+          "seed": 29095107,
+          "role": "additional",
+          "status": "NOT_LAUNCHED"
+        },
+        {
+          "branch_id": "9V62_1/ConfRover/08",
+          "model": "ConfRover",
+          "draw": 8,
+          "seed": 29095108,
+          "role": "additional",
+          "status": "NOT_LAUNCHED"
+        }
+      ]
+    }
+  ],
+  "scientific_futures_launched": 0
+}

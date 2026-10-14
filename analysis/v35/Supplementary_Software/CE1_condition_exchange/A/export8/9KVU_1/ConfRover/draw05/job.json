@@ -1,0 +1,14 @@
+{
+  "name": "9KVU_1",
+  "task_mode": "forward",
+  "n_replicates": 1,
+  "n_frames": 100,
+  "cases": [
+    {
+      "case_id": "9KVU_1",
+      "seqres": "GNQDPTVSIISPSNGANFDIGTSIQIKANANDPDGSVTKVEFFKGSTRLGQDTSAPYSYTINNASEGTYALTARATDNDGAITTSSIINVTVSG",
+      "stride_in_10ps": 100,
+      "conditions": "/data/hdd/liukaining/dynbench_a2_migration_20261006/old/attempt_03/9KVU_1/model_start.pdb"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "pid": 569695,
+  "supervisor": 304314,
+  "command": [
+    "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/runtime/envs/confrover2/bin/python",
+    "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/worker.py",
+    "--model",
+    "confrover",
+    "--protein",
+    "9V62_1",
+    "--seed",
+    "610090201",
+    "--cell",
+    "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/lane_gpu0/9V62_1/B/ConfRover/draw01"
+  ],
+  "started": 1791551995.1599998,
+  "timeout_seconds": 14400
+}

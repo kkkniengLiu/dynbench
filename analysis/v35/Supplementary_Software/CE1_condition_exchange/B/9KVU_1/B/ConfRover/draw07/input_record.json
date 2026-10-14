@@ -1,0 +1,11 @@
+{
+  "protein": "9KVU_1",
+  "seed": 610090107,
+  "input_sha256": "8cc32e55dd0cec7e22a438f60c47fec686d0b6df5bd77825f4fc4d79cac4f8c9",
+  "checkpoint_sha256": "4ba22c4a83c21fc139b689cfb63ff48bbf451346ff3995d658cf158907f4c4c6",
+  "torch": "2.1.2+cu121",
+  "device": "cuda",
+  "native_dt_ns": 1.0,
+  "frames": 100,
+  "diffusion_steps": 200
+}

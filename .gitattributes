@@ -3,6 +3,8 @@ frozen_board_v5/** -text
 frozen_board_v8/** -text
 experiments/lockbox36/** -text
 source_data/** -text
+analysis/v35/Supplementary_Software/** -text
+analysis/v35/Source_Data.zip -text -diff
 
 # Figure files must be stored byte-for-byte as delivered, so the GitHub copies
 # stay identical to the Zenodo archive (SVG/EPS are text-like and would

@@ -1,0 +1,11 @@
+{
+  "pid": 4085021,
+  "supervisor": 3864125,
+  "command": [
+    "/data/hdd/liukaining/dynbench_a2_migration_20261006/base/runtime/envs/mdgen/bin/python",
+    "/data/hdd/liukaining/dynbench_a2_migration_20261006/production_runtime/verify_md.py",
+    "/data/hdd/liukaining/dynbench_a2_migration_20261006/production_v1/9KVU_1/MD/draw02"
+  ],
+  "started": 1791314460.3344707,
+  "timeout_seconds": 900
+}

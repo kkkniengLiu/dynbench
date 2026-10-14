@@ -1,0 +1,578 @@
+[
+  {
+    "n": 50,
+    "regime": "class_specific",
+    "arm": "matched",
+    "total_units": 8,
+    "counts": {
+      "PASS": 6,
+      "NON_PASS": 2,
+      "NR": 0,
+      "UNDEFINED": 0,
+      "UNEVALUABLE": 0,
+      "NA": 0
+    },
+    "raw_pass": 6,
+    "raw_defined": 8,
+    "raw_undefined": 0,
+    "conditional_PASS": 6,
+    "conditional_denominator": 8,
+    "conditional_pass_wilson95": [
+      0.40927543031016883,
+      0.9285207872478909
+    ],
+    "interval_scope": "conditional on this calibration sample, exploratory marginal not familywise"
+  },
+  {
+    "n": 50,
+    "regime": "class_specific",
+    "arm": "half_rate",
+    "total_units": 8,
+    "counts": {
+      "PASS": 4,
+      "NON_PASS": 4,
+      "NR": 0,
+      "UNDEFINED": 0,
+      "UNEVALUABLE": 0,
+      "NA": 0
+    },
+    "raw_pass": 4,
+    "raw_defined": 8,
+    "raw_undefined": 0,
+    "conditional_PASS": 4,
+    "conditional_denominator": 8,
+    "conditional_pass_wilson95": [
+      0.21521606221387757,
+      0.7847839377861224
+    ],
+    "interval_scope": "conditional on this calibration sample, exploratory marginal not familywise"
+  },
+  {
+    "n": 50,
+    "regime": "class_specific",
+    "arm": "path_change",
+    "total_units": 8,
+    "counts": {
+      "PASS": 5,
+      "NON_PASS": 3,
+      "NR": 0,
+      "UNDEFINED": 0,
+      "UNEVALUABLE": 0,
+      "NA": 0
+    },
+    "raw_pass": 5,
+    "raw_defined": 8,
+    "raw_undefined": 0,
+    "conditional_PASS": 5,
+    "conditional_denominator": 8,
+    "conditional_pass_wilson95": [
+      0.30574239460262737,
+      0.8631557141764026
+    ],
+    "interval_scope": "conditional on this calibration sample, exploratory marginal not familywise"
+  },
+  {
+    "n": 50,
+    "regime": "class_specific",
+    "arm": "shuffled",
+    "total_units": 8,
+    "counts": {
+      "PASS": 1,
+      "NON_PASS": 7,
+      "NR": 0,
+      "UNDEFINED": 0,
+      "UNEVALUABLE": 0,
+      "NA": 0
+    },
+    "raw_pass": 1,
+    "raw_defined": 8,
+    "raw_undefined": 0,
+    "conditional_PASS": 1,
+    "conditional_denominator": 8,
+    "conditional_pass_wilson95": [
+      0.02241749145005667,
+      0.4708881822128535
+    ],
+    "interval_scope": "conditional on this calibration sample, exploratory marginal not familywise"
+  },
+  {
+    "n": 50,
+    "regime": "class_specific",
+    "arm": "broken_geometry",
+    "total_units": 8,
+    "counts": {
+      "PASS": 0,
+      "NON_PASS": 8,
+      "NR": 0,
+      "UNDEFINED": 0,
+      "UNEVALUABLE": 0,
+      "NA": 0
+    },
+    "raw_pass": 0,
+    "raw_defined": 8,
+    "raw_undefined": 0,
+    "conditional_PASS": 0,
+    "conditional_denominator": 8,
+    "conditional_pass_wilson95": [
+      0.0,
+      0.32440756488388023
+    ],
+    "interval_scope": "conditional on this calibration sample, exploratory marginal not familywise"
+  },
+  {
+    "n": 50,
+    "regime": "class_specific",
+    "arm": "combined",
+    "total_units": 8,
+    "counts": {
+      "PASS": 0,
+      "NON_PASS": 8,
+      "NR": 0,
+      "UNDEFINED": 0,
+      "UNEVALUABLE": 0,
+      "NA": 0
+    },
+    "raw_pass": 0,
+    "raw_defined": 8,
+    "raw_undefined": 0,
+    "conditional_PASS": 0,
+    "conditional_denominator": 8,
+    "conditional_pass_wilson95": [
+      0.0,
+      0.32440756488388023
+    ],
+    "interval_scope": "conditional on this calibration sample, exploratory marginal not familywise"
+  },
+  {
+    "n": 50,
+    "regime": "replicate_standard_floor",
+    "arm": "matched",
+    "total_units": 8,
+    "counts": {
+      "PASS": 7,
+      "NON_PASS": 1,
+      "NR": 0,
+      "UNDEFINED": 0,
+      "UNEVALUABLE": 0,
+      "NA": 0
+    },
+    "raw_pass": 7,
+    "raw_defined": 8,
+    "raw_undefined": 0,
+    "conditional_PASS": 7,
+    "conditional_denominator": 8,
+    "conditional_pass_wilson95": [
+      0.5291118177871464,
+      0.9775825085499433
+    ],
+    "interval_scope": "conditional on this calibration sample, exploratory marginal not familywise"
+  },
+  {
+    "n": 50,
+    "regime": "replicate_standard_floor",
+    "arm": "half_rate",
+    "total_units": 8,
+    "counts": {
+      "PASS": 5,
+      "NON_PASS": 3,
+      "NR": 0,
+      "UNDEFINED": 0,
+      "UNEVALUABLE": 0,
+      "NA": 0
+    },
+    "raw_pass": 5,
+    "raw_defined": 8,
+    "raw_undefined": 0,
+    "conditional_PASS": 5,
+    "conditional_denominator": 8,
+    "conditional_pass_wilson95": [
+      0.30574239460262737,
+      0.8631557141764026
+    ],
+    "interval_scope": "conditional on this calibration sample, exploratory marginal not familywise"
+  },
+  {
+    "n": 50,
+    "regime": "replicate_standard_floor",
+    "arm": "path_change",
+    "total_units": 8,
+    "counts": {
+      "PASS": 7,
+      "NON_PASS": 1,
+      "NR": 0,
+      "UNDEFINED": 0,
+      "UNEVALUABLE": 0,
+      "NA": 0
+    },
+    "raw_pass": 7,
+    "raw_defined": 8,
+    "raw_undefined": 0,
+    "conditional_PASS": 7,
+    "conditional_denominator": 8,
+    "conditional_pass_wilson95": [
+      0.5291118177871464,
+      0.9775825085499433
+    ],
+    "interval_scope": "conditional on this calibration sample, exploratory marginal not familywise"
+  },
+  {
+    "n": 50,
+    "regime": "replicate_standard_floor",
+    "arm": "shuffled",
+    "total_units": 8,
+    "counts": {
+      "PASS": 2,
+      "NON_PASS": 6,
+      "NR": 0,
+      "UNDEFINED": 0,
+      "UNEVALUABLE": 0,
+      "NA": 0
+    },
+    "raw_pass": 2,
+    "raw_defined": 8,
+    "raw_undefined": 0,
+    "conditional_PASS": 2,
+    "conditional_denominator": 8,
+    "conditional_pass_wilson95": [
+      0.071479212752109,
+      0.5907245696898311
+    ],
+    "interval_scope": "conditional on this calibration sample, exploratory marginal not familywise"
+  },
+  {
+    "n": 50,
+    "regime": "replicate_standard_floor",
+    "arm": "broken_geometry",
+    "total_units": 8,
+    "counts": {
+      "PASS": 0,
+      "NON_PASS": 8,
+      "NR": 0,
+      "UNDEFINED": 0,
+      "UNEVALUABLE": 0,
+      "NA": 0
+    },
+    "raw_pass": 0,
+    "raw_defined": 8,
+    "raw_undefined": 0,
+    "conditional_PASS": 0,
+    "conditional_denominator": 8,
+    "conditional_pass_wilson95": [
+      0.0,
+      0.32440756488388023
+    ],
+    "interval_scope": "conditional on this calibration sample, exploratory marginal not familywise"
+  },
+  {
+    "n": 50,
+    "regime": "replicate_standard_floor",
+    "arm": "combined",
+    "total_units": 8,
+    "counts": {
+      "PASS": 0,
+      "NON_PASS": 8,
+      "NR": 0,
+      "UNDEFINED": 0,
+      "UNEVALUABLE": 0,
+      "NA": 0
+    },
+    "raw_pass": 0,
+    "raw_defined": 8,
+    "raw_undefined": 0,
+    "conditional_PASS": 0,
+    "conditional_denominator": 8,
+    "conditional_pass_wilson95": [
+      0.0,
+      0.32440756488388023
+    ],
+    "interval_scope": "conditional on this calibration sample, exploratory marginal not familywise"
+  },
+  {
+    "n": 250,
+    "regime": "class_specific",
+    "arm": "matched",
+    "total_units": 8,
+    "counts": {
+      "PASS": 8,
+      "NON_PASS": 0,
+      "NR": 0,
+      "UNDEFINED": 0,
+      "UNEVALUABLE": 0,
+      "NA": 0
+    },
+    "raw_pass": 8,
+    "raw_defined": 8,
+    "raw_undefined": 0,
+    "conditional_PASS": 8,
+    "conditional_denominator": 8,
+    "conditional_pass_wilson95": [
+      0.6755924351161198,
+      1.0
+    ],
+    "interval_scope": "conditional on this calibration sample, exploratory marginal not familywise"
+  },
+  {
+    "n": 250,
+    "regime": "class_specific",
+    "arm": "half_rate",
+    "total_units": 8,
+    "counts": {
+      "PASS": 8,
+      "NON_PASS": 0,
+      "NR": 0,
+      "UNDEFINED": 0,
+      "UNEVALUABLE": 0,
+      "NA": 0
+    },
+    "raw_pass": 8,
+    "raw_defined": 8,
+    "raw_undefined": 0,
+    "conditional_PASS": 8,
+    "conditional_denominator": 8,
+    "conditional_pass_wilson95": [
+      0.6755924351161198,
+      1.0
+    ],
+    "interval_scope": "conditional on this calibration sample, exploratory marginal not familywise"
+  },
+  {
+    "n": 250,
+    "regime": "class_specific",
+    "arm": "path_change",
+    "total_units": 8,
+    "counts": {
+      "PASS": 8,
+      "NON_PASS": 0,
+      "NR": 0,
+      "UNDEFINED": 0,
+      "UNEVALUABLE": 0,
+      "NA": 0
+    },
+    "raw_pass": 8,
+    "raw_defined": 8,
+    "raw_undefined": 0,
+    "conditional_PASS": 8,
+    "conditional_denominator": 8,
+    "conditional_pass_wilson95": [
+      0.6755924351161198,
+      1.0
+    ],
+    "interval_scope": "conditional on this calibration sample, exploratory marginal not familywise"
+  },
+  {
+    "n": 250,
+    "regime": "class_specific",
+    "arm": "shuffled",
+    "total_units": 8,
+    "counts": {
+      "PASS": 0,
+      "NON_PASS": 8,
+      "NR": 0,
+      "UNDEFINED": 0,
+      "UNEVALUABLE": 0,
+      "NA": 0
+    },
+    "raw_pass": 0,
+    "raw_defined": 8,
+    "raw_undefined": 0,
+    "conditional_PASS": 0,
+    "conditional_denominator": 8,
+    "conditional_pass_wilson95": [
+      0.0,
+      0.32440756488388023
+    ],
+    "interval_scope": "conditional on this calibration sample, exploratory marginal not familywise"
+  },
+  {
+    "n": 250,
+    "regime": "class_specific",
+    "arm": "broken_geometry",
+    "total_units": 8,
+    "counts": {
+      "PASS": 0,
+      "NON_PASS": 8,
+      "NR": 0,
+      "UNDEFINED": 0,
+      "UNEVALUABLE": 0,
+      "NA": 0
+    },
+    "raw_pass": 0,
+    "raw_defined": 8,
+    "raw_undefined": 0,
+    "conditional_PASS": 0,
+    "conditional_denominator": 8,
+    "conditional_pass_wilson95": [
+      0.0,
+      0.32440756488388023
+    ],
+    "interval_scope": "conditional on this calibration sample, exploratory marginal not familywise"
+  },
+  {
+    "n": 250,
+    "regime": "class_specific",
+    "arm": "combined",
+    "total_units": 8,
+    "counts": {
+      "PASS": 0,
+      "NON_PASS": 8,
+      "NR": 0,
+      "UNDEFINED": 0,
+      "UNEVALUABLE": 0,
+      "NA": 0
+    },
+    "raw_pass": 0,
+    "raw_defined": 8,
+    "raw_undefined": 0,
+    "conditional_PASS": 0,
+    "conditional_denominator": 8,
+    "conditional_pass_wilson95": [
+      0.0,
+      0.32440756488388023
+    ],
+    "interval_scope": "conditional on this calibration sample, exploratory marginal not familywise"
+  },
+  {
+    "n": 250,
+    "regime": "replicate_standard_floor",
+    "arm": "matched",
+    "total_units": 8,
+    "counts": {
+      "PASS": 8,
+      "NON_PASS": 0,
+      "NR": 0,
+      "UNDEFINED": 0,
+      "UNEVALUABLE": 0,
+      "NA": 0
+    },
+    "raw_pass": 8,
+    "raw_defined": 8,
+    "raw_undefined": 0,
+    "conditional_PASS": 8,
+    "conditional_denominator": 8,
+    "conditional_pass_wilson95": [
+      0.6755924351161198,
+      1.0
+    ],
+    "interval_scope": "conditional on this calibration sample, exploratory marginal not familywise"
+  },
+  {
+    "n": 250,
+    "regime": "replicate_standard_floor",
+    "arm": "half_rate",
+    "total_units": 8,
+    "counts": {
+      "PASS": 8,
+      "NON_PASS": 0,
+      "NR": 0,
+      "UNDEFINED": 0,
+      "UNEVALUABLE": 0,
+      "NA": 0
+    },
+    "raw_pass": 8,
+    "raw_defined": 8,
+    "raw_undefined": 0,
+    "conditional_PASS": 8,
+    "conditional_denominator": 8,
+    "conditional_pass_wilson95": [
+      0.6755924351161198,
+      1.0
+    ],
+    "interval_scope": "conditional on this calibration sample, exploratory marginal not familywise"
+  },
+  {
+    "n": 250,
+    "regime": "replicate_standard_floor",
+    "arm": "path_change",
+    "total_units": 8,
+    "counts": {
+      "PASS": 8,
+      "NON_PASS": 0,
+      "NR": 0,
+      "UNDEFINED": 0,
+      "UNEVALUABLE": 0,
+      "NA": 0
+    },
+    "raw_pass": 8,
+    "raw_defined": 8,
+    "raw_undefined": 0,
+    "conditional_PASS": 8,
+    "conditional_denominator": 8,
+    "conditional_pass_wilson95": [
+      0.6755924351161198,
+      1.0
+    ],
+    "interval_scope": "conditional on this calibration sample, exploratory marginal not familywise"
+  },
+  {
+    "n": 250,
+    "regime": "replicate_standard_floor",
+    "arm": "shuffled",
+    "total_units": 8,
+    "counts": {
+      "PASS": 0,
+      "NON_PASS": 8,
+      "NR": 0,
+      "UNDEFINED": 0,
+      "UNEVALUABLE": 0,
+      "NA": 0
+    },
+    "raw_pass": 0,
+    "raw_defined": 8,
+    "raw_undefined": 0,
+    "conditional_PASS": 0,
+    "conditional_denominator": 8,
+    "conditional_pass_wilson95": [
+      0.0,
+      0.32440756488388023
+    ],
+    "interval_scope": "conditional on this calibration sample, exploratory marginal not familywise"
+  },
+  {
+    "n": 250,
+    "regime": "replicate_standard_floor",
+    "arm": "broken_geometry",
+    "total_units": 8,
+    "counts": {
+      "PASS": 0,
+      "NON_PASS": 8,
+      "NR": 0,
+      "UNDEFINED": 0,
+      "UNEVALUABLE": 0,
+      "NA": 0
+    },
+    "raw_pass": 0,
+    "raw_defined": 8,
+    "raw_undefined": 0,
+    "conditional_PASS": 0,
+    "conditional_denominator": 8,
+    "conditional_pass_wilson95": [
+      0.0,
+      0.32440756488388023
+    ],
+    "interval_scope": "conditional on this calibration sample, exploratory marginal not familywise"
+  },
+  {
+    "n": 250,
+    "regime": "replicate_standard_floor",
+    "arm": "combined",
+    "total_units": 8,
+    "counts": {
+      "PASS": 0,
+      "NON_PASS": 8,
+      "NR": 0,
+      "UNDEFINED": 0,
+      "UNEVALUABLE": 0,
+      "NA": 0
+    },
+    "raw_pass": 0,
+    "raw_defined": 8,
+    "raw_undefined": 0,
+    "conditional_PASS": 0,
+    "conditional_denominator": 8,
+    "conditional_pass_wilson95": [
+      0.0,
+      0.32440756488388023
+    ],
+    "interval_scope": "conditional on this calibration sample, exploratory marginal not familywise"
+  }
+]

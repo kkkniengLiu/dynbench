@@ -1,0 +1,81 @@
+{
+  "time": 1791462352.3588805,
+  "gpu": 0,
+  "expected_uuid": "GPU-c83d5a9f-54f6-8392-681c-98fffa6a0e24",
+  "samples": [
+    {
+      "index": 0,
+      "uuid": "GPU-c83d5a9f-54f6-8392-681c-98fffa6a0e24",
+      "free_MiB": 41552,
+      "utilization": 0,
+      "compute_mode": "Default",
+      "processes": [
+        {
+          "uuid": "GPU-c83d5a9f-54f6-8392-681c-98fffa6a0e24",
+          "pid": 2699206,
+          "memory_MiB": 6936,
+          "user": "zhaomake"
+        }
+      ],
+      "time": 1791462351.357191
+    }
+  ],
+  "host": {
+    "cpu_count": 152,
+    "load1": 33.2060546875,
+    "cpu_busy_percent": 22.117600579442943,
+    "available_MiB": 457769.13671875,
+    "disk_free_GiB": 1775.862003326416
+  },
+  "prior_samples": [
+    {
+      "index": 0,
+      "uuid": "GPU-c83d5a9f-54f6-8392-681c-98fffa6a0e24",
+      "free_MiB": 41552,
+      "utilization": 0,
+      "compute_mode": "Default",
+      "processes": [
+        {
+          "uuid": "GPU-c83d5a9f-54f6-8392-681c-98fffa6a0e24",
+          "pid": 2699206,
+          "memory_MiB": 6936,
+          "user": "zhaomake"
+        }
+      ],
+      "time": 1791462339.9927104
+    },
+    {
+      "index": 0,
+      "uuid": "GPU-c83d5a9f-54f6-8392-681c-98fffa6a0e24",
+      "free_MiB": 41552,
+      "utilization": 0,
+      "compute_mode": "Default",
+      "processes": [
+        {
+          "uuid": "GPU-c83d5a9f-54f6-8392-681c-98fffa6a0e24",
+          "pid": 2699206,
+          "memory_MiB": 6936,
+          "user": "zhaomake"
+        }
+      ],
+      "time": 1791462345.1040685
+    },
+    {
+      "index": 0,
+      "uuid": "GPU-c83d5a9f-54f6-8392-681c-98fffa6a0e24",
+      "free_MiB": 41552,
+      "utilization": 0,
+      "compute_mode": "Default",
+      "processes": [
+        {
+          "uuid": "GPU-c83d5a9f-54f6-8392-681c-98fffa6a0e24",
+          "pid": 2699206,
+          "memory_MiB": 6936,
+          "user": "zhaomake"
+        }
+      ],
+      "time": 1791462350.2176774
+    }
+  ],
+  "eligible": true
+}

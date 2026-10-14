@@ -1,0 +1,23 @@
+{
+  "status": "NATIVE_GPU_OUTPUT_SAVED",
+  "model": "mdgen",
+  "protein": "9KVU_1",
+  "seed": 29094006,
+  "shape": [
+    250,
+    94,
+    3
+  ],
+  "native_dt_ns": 0.4,
+  "ca_sha256": "cf2ee36b77e64b3a33a29fcb03380497e8bb42f1d098414109280a641d4a8515",
+  "times_sha256": "fd204ba200f46100936459823c604c7be89ed97cc476e59dc5a3df4852264288",
+  "native_sources": [
+    {
+      "path": "/data/hdd/liukaining/dynbench_a2_direct_parallel_20261008/lane_gpu2/9KVU_1/MDGen/draw06/native_atom14.npy",
+      "sha256": "36f6a54648066d44197d2097a8df06798d9b919fc5cf46f02f0c04b1a714dee3"
+    }
+  ],
+  "seconds": 42.68674635887146,
+  "scientific_draw": true,
+  "output_modified": false
+}

@@ -1,0 +1,18 @@
+{
+  "pid": 889108,
+  "supervisor": 888577,
+  "command": [
+    "/data/hdd/liukaining/dynbench_a2_migration_20261006/base/runtime/envs/confrover2/bin/python",
+    "/data/hdd/liukaining/dynbench_a2_migration_20261006/production_runtime/worker.py",
+    "--model",
+    "confrover",
+    "--protein",
+    "9V62_1",
+    "--seed",
+    "29095108",
+    "--cell",
+    "/data/hdd/liukaining/dynbench_a2_tail_rebalance_20261009/lane_gpu2/9V62_1/ConfRover/draw08"
+  ],
+  "started": 1791514766.1603165,
+  "timeout_seconds": 14400
+}

@@ -1,0 +1,27 @@
+{
+  "status": "NATIVE_OUTPUT_TECHNICALLY_VERIFIED",
+  "protein": "9V62_1",
+  "model": "mdgen",
+  "native_frames": 250,
+  "native_dt_ns": 0.4,
+  "common_frame_indices": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50
+  ],
+  "first_frame_aligned_CA_RMSD_A": 0.04406027558641992,
+  "first_frame_aligned_CA_max_A": 0.08825328499505966,
+  "first_frame_contact_mismatch_indices": [],
+  "selected_contacts": 64,
+  "initial_mismatch_is_diagnostic_not_exclusion": true,
+  "scientific_draw": true,
+  "output_modified": false
+}

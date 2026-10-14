@@ -1,0 +1,12 @@
+{
+  "branch_id": "9KVU_1/MDGen/03",
+  "model": "MDGen",
+  "draw": 3,
+  "seed": 29094003,
+  "role": "primary",
+  "status": "NOT_LAUNCHED",
+  "protein": "9KVU_1",
+  "cell": "9KVU_1/MDGen/draw03",
+  "scientific_draw": true,
+  "technical_seed": false
+}

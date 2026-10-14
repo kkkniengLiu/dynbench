@@ -1,0 +1,29 @@
+{
+  "status": "NATIVE_OUTPUT_TECHNICALLY_VERIFIED",
+  "protein": "9KVU_1",
+  "model": "mdgen",
+  "native_frames": 250,
+  "native_dt_ns": 0.4,
+  "common_frame_indices": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50
+  ],
+  "first_frame_aligned_CA_RMSD_A": 0.05785123138072837,
+  "first_frame_aligned_CA_max_A": 0.14052549122108898,
+  "first_frame_contact_mismatch_indices": [
+    8
+  ],
+  "selected_contacts": 64,
+  "initial_mismatch_is_diagnostic_not_exclusion": true,
+  "scientific_draw": true,
+  "output_modified": false
+}

@@ -1,0 +1,30 @@
+{
+  "pid": 2726614,
+  "supervisor": 2726177,
+  "command": [
+    "/usr/local/gromacs/bin/gmx",
+    "mdrun",
+    "-s",
+    "branch.tpr",
+    "-deffnm",
+    "branch",
+    "-ntmpi",
+    "1",
+    "-ntomp",
+    "4",
+    "-nb",
+    "gpu",
+    "-pme",
+    "gpu",
+    "-bonded",
+    "cpu",
+    "-update",
+    "cpu",
+    "-gpu_id",
+    "0",
+    "-pin",
+    "off"
+  ],
+  "started": 1791462352.3592918,
+  "timeout_seconds": 86400
+}

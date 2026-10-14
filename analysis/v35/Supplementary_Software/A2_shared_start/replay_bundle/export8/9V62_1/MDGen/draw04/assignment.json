@@ -1,0 +1,12 @@
+{
+  "branch_id": "9V62_1/MDGen/04",
+  "model": "MDGen",
+  "draw": 4,
+  "seed": 29094104,
+  "role": "primary",
+  "status": "NOT_LAUNCHED",
+  "protein": "9V62_1",
+  "cell": "9V62_1/MDGen/draw04",
+  "scientific_draw": true,
+  "technical_seed": false
+}

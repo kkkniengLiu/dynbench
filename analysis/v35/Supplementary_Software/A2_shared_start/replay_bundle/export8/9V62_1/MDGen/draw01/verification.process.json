@@ -1,0 +1,11 @@
+{
+  "pid": 785554,
+  "supervisor": 784267,
+  "command": [
+    "/data/hdd/liukaining/dynbench_a2_migration_20261006/base/runtime/envs/mdgen/bin/python",
+    "/data/hdd/liukaining/dynbench_a2_migration_20261006/production_runtime/verify_native.py",
+    "/data/hdd/liukaining/dynbench_a2_direct_parallel_20261008/lane_gpu1/9V62_1/MDGen/draw01"
+  ],
+  "started": 1791473882.8290763,
+  "timeout_seconds": 300
+}

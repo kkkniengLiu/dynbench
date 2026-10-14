@@ -1,135 +1,105 @@
-# dynbench
+# Dynbench
 
-**A metric-calibrated benchmark for protein conformational dynamics.** Dynbench is a
-measurement protocol, not a new generator or a single new metric. It reads every score against a
-target-removed floor and a metric-specific operational reference. Most temporal relaxation
-metrics use an Ornstein-Uhlenbeck operational reference; transition and mean-first-passage
-metrics use a held-out MD replicate. These references are empirical rulers rather than
-theoretical maxima. Dynbench also applies geometric and fluctuation guardrails defined separately
-from the temporal metrics, and enforces applicability by task so that unordered ensemble models
-are not assigned a temporal failure.
+**Evaluate protein conformational ensembles, temporal evidence and independent event predictions.**
 
-The central controlled result is that an i.i.d. resample of equilibrium frames attains an
-ensemble informative-pass fraction of 0.99 but a post-gate kinetic pass rate of 0.00. A held-out
-MD replicate reaches 0.95 under the same fixed-resolution test. Ensemble agreement therefore
-does not, by itself, establish learned temporal dynamics.
+Dynbench is an evaluation protocol, not a molecular generator. Summary measurements
+and geometric checks describe properties of an output; independent event scores
+test its predictions against common held-out molecular-dynamics (MD) outcomes.
+Unordered ensembles have no temporal claim and are not assigned a temporal failure.
 
-A prospective 36-protein Lockbox preserves the reference-to-floor separation while reversing
-the ATLAS ordering of the two reportable ordered-model contracts. This establishes the stable
-measurement result without promoting a universal model rank.
+## Current analysis snapshot — 14 October 2026
 
-## Install
+Start with **[the V35 reproduction entry](analysis/v35/README.md)**. It accompanies
+*Dynamical information does not establish predictive accuracy in protein
+conformational generators* and contains the manuscript-specific analysis software
+and numerical source data. This dated snapshot does not replace the archived
+v1.0.1 release or create a new release tag.
 
-```bash
-pip install -r dynbench/requirements.txt
+The primary comparison evaluates MDGen and ConfRover on 73 ATLAS and 36 Lockbox
+proteins. It distinguishes information provided by temporal order and starting
+geometry from accuracy relative to independent MD. Sampling budgets and probability
+estimators are examined separately; scores alone do not identify an architecture's
+causal error source.
+
+### Correct physical-time interpretation
+
+- MDGen's native frame interval is **0.4 ns**, not 1 ns.
+- Current two-model forecasts use **50 frames at 2 ns, spanning 0–98 ns**.
+  MDGen selects `0,5,...,245` from one continuous 250-frame block;
+  ConfRover and MD select `0,2,...,98` from their 1-ns records.
+- No event crosses a concatenated rollout boundary. The original 1-ns
+  MD/ConfRover summary analysis is separate; MDGen has no 1-ns temporal estimate.
+- The earlier mixed-clock MDGen/ConfRover ranking and rank-reversal interpretation
+  are withdrawn from current conclusions. Historical files remain records, not a
+  corrected common-time leaderboard.
+
+Read the [clock and version precedence](analysis/v35/Supplementary_Software/CLOCK_AND_VERSION_PRECEDENCE.md)
+before using an older report or script.
+
+## Quick start: numerical reproduction
+
+Python 3.10+ is required. These commands use local saved inputs: no model generation,
+MD, GPU use or trajectory download.
+
+```sh
+git clone https://github.com/kkkniengLiu/dynbench.git
+cd dynbench/analysis/v35
+python -m pip install numpy pandas
+python prepare_data.py
+python Supplementary_Software/verify_source_data.py --data Source_Data
+python Supplementary_Software/reference_sensitivity_20261014/reproduce.py --source-data Source_Data --out reference_sensitivity_replay_new
 ```
 
-## Score a submission
+Preparation checks the archive SHA-256 and every member before installing the data.
+The archive is approximately 54 MiB; one uncompressed JSON exceeds GitHub's
+individual-file limit. Existing data directories are verified, not overwritten.
 
-A submission is a per-protein NumPy archive containing C-alpha coordinates `(T, L, 3)`, the
-reference replicates and an `ordered` flag. The flag is `true` for a time-ordered trajectory and
-`false` for an unordered ensemble. The adapter also records the physical frame interval when a
-temporal claim is made.
-
-```bash
-python -m dynbench.run --input_dir submissions/<model> --out <model>_report.json --n_modes 10
-python -m dynbench.qc_model --report <model>_report.json --subs submissions/<model> \
-    --name <model> --official frozen_board_v8/official_split.json --out qc/<model>_qc.json
-```
-
-To score on a machine without the full ATLAS H5 file, first build a compact reference bundle on
-a machine that has the source trajectories:
-
-```bash
-python -m dynbench.scripts.make_ref_bundle --h5 data.h5 \
-    --split frozen_board_v8/official_split.json --out ref_bundle_eval.npz
-```
-
-Model-specific adapter examples are provided in `dynbench/scripts/`.
-
-## Measurement layers
-
-| Layer | Question |
+| Analysis | Reproduction entry |
 |---|---|
-| L1 frame | Is an individual frame distinguishable from a frame-level foil? |
-| L2 ensemble | Does the sample set reproduce the reference conformational ensemble? |
-| L3 temporal | For an ordered and supported contract, are temporal statistics reproduced? |
-| L4 admissibility | Does the rollout pass C-alpha geometric and fluctuation guardrails? |
+| Matched-time forecasts, order contrasts and seed summaries | [Source-data verifier](analysis/v35/Supplementary_Software/verify_source_data.py) |
+| Initial-state support | [Conditional support](analysis/v35/Supplementary_Software/conditional_support/README.md) |
+| Generation budget and same-protein reference length (A1/B3) | [Budget/reference guide](analysis/v35/Supplementary_Software/budget_reference_20260929/README.md) |
+| Shared starting geometry (A2) | [Shared-start replay](analysis/v35/Supplementary_Software/A2_shared_start/REPLAY_README.md) |
+| Complete summary-rule counterexample (JG1) | [Known-process replay](analysis/v35/Supplementary_Software/JG1_coordinate_pilot/REPLAY_README.md) |
+| Correct versus exchanged inputs (CE1) | [Condition-exchange replay](analysis/v35/Supplementary_Software/CE1_condition_exchange/README.md) |
+| Held-out-replica L4 and eight-protein omission checks | [V35 reproduction map](analysis/v35/Supplementary_Software/REPRODUCTION_MAP_V35.md) |
 
-The headline kinetic pass rate is the fraction of proteins that pass the majority of informative
-temporal metrics and the Layer-4 guardrails. It is not the fraction of physical dynamics learned.
-The public JSON schema retains the historical field name `realdyn` for backward compatibility.
-Unordered submissions receive `NA` on temporal metrics rather than zero.
+The [evaluation guide](analysis/v35/Supplementary_Software/EVALUATION_GUIDE.md)
+explains task applicability, reference roles, observation budgets and parallel
+prediction scoring. A **temporal-and-quality pass** does not certify an identical
+transition law or application-level predictive accuracy.
 
-## Dynbench 1.0.1 evidence release and frozen board v8
+V35's reference-only sensitivity accepts 243/246 held-out-replica evaluations,
+with 79/82 proteins passing all three folds. All failed cases remain included.
+These are repeated evaluations of 82 proteins, not 246 independent proteins;
+the original model scores are not replaced.
 
-The board contains thirteen rows on one frozen 82-protein ATLAS split: four calibration anchors
-and comparators, four unordered ensemble generators, and five ordered generators.
+## Archived release and legacy implementation
 
-- Split: `frozen_board_v8/official_split.json`. The content manifest records the frozen
-  evaluation-set identity and file integrity information.
-- Board and confidence intervals: `frozen_board_v8/leaderboard.json` and
-  `frozen_board_v8/leaderboard_ci.json` (1,000 protein-cluster bootstrap draws, seed 0).
-- AlphaFlow provenance: `audits/alphaflow_v7_ci_provenance.json` records the v7 Layer-2
-  confidence interval carried into Table 1. No v8 temporal or Layer-4 value is inferred for
-  AlphaFlow.
-- Matched coverage: `frozen_board_v8/matched_subset.json`.
-- Sequence-overlap sensitivity: the post hoc MMseqs2 audit is active; the earlier k-mer screen is
-  retained only as version history.
-- Content manifest: `frozen_board_v8/manifest.json` records the SHA-256 digest and byte count of
-  every frozen-board file.
-- Guardrail sweep: `frozen_board_v8/l4_guardrail_sweep.json` replays the Layer-4 constants and
-  exactly reproduces the frozen defaults.
-- Reportability audit: `audits/native_contract_interpretability_v8.json` and
-  `audits/contract_reportability_grid_v8.json` record the reference-to-floor separation and
-  temporal support checks.
-- Figures: `figures/` contains five main and seven Extended Data figures. Vector PDF/SVG and
-  submission EPS/TIFF/PNG formats are included in the deposition archive together with source
-  data and rendering scripts.
+The root `dynbench/` scorer, `frozen_board_v*`, historical figures and
+`experiments/lockbox36/` retain their archived versions. The JSON field `realdyn`
+is a historical name for the combined temporal/quality decision, not a fraction
+of physical dynamics learned. Full trajectory-level scoring requires separately
+obtained coordinates and the appropriate clock, snapshot and dependencies.
 
-On the ATLAS-82 reference window, only the 1-ns ConfRover and MDGen contracts satisfy the operational reportability criteria.
-BioKinema and ProTDyn retain insufficient reference-to-floor range at their 10-ns contracts, and
-MarS-FM retains only three reference frames and a median of one informative temporal metric at
-approximately 50 ns. Their raw values remain diagnostic records and are not placed in a temporal
-ranking. BioKinema is evaluated in verified intended-MSA mode; its model-specific overlap audit
-is included with the release.
+- [Historical v1.0.1 overview with correction notice](docs/archive/README_1.0.1.md)
+- [Version history](VERSION_LOG.md)
+- [Archived v1.0.1 evidence](https://doi.org/10.5281/zenodo.22146995)
 
-## Prospective Lockbox-36
+The prospective selection of Lockbox-36 does not make later analyses on that
+examined cohort a new independent confirmation. Keep each module's uncertainty
+unit and scope. Numerical replay is distinct from rerunning molecular generation
+or MD and from validating a new biological use.
 
-`experiments/lockbox36/` contains the protocol, frozen model contracts, portable scoring inputs,
-PBC-v1 invalidation, PBC-v2 Broad 36 and Deep 8 reports, technical-NA records, overlap analysis,
-metric-family sensitivity and analysis code. Broad held-out MD and the i.i.d. floor remain
-separated at 1.00 and 0.00. ConfRover and MDGen reverse their ATLAS order, and the direction is
-retained after removing nine proteins flagged against disclosed training corpora. Leaving out
-each temporal metric family in turn preserves both anchor separation and the paired model
-direction. BioKinema missing outputs remain technical NA rather than zero.
+## Citation and licences
 
-The release also includes `source_data/`, with the tables behind all main and Extended Data
-panels and the discrete reportability-support map.
+Use [CITATION.cff](CITATION.cff) for the archived software release. For current
+analyses also identify the exact Git commit and
+[`manuscript-v35-20261014`](analysis/v35/CITATION.cff) snapshot. No new DOI or formal
+software release was created by this synchronization.
 
-## Reproduce selected audits
-
-```bash
-python audits/realdyn_threshold_sweep.py
-python audits/l4_guardrail_sweep.py
-python audits/oracle_robustness.py
-python audits/contract_reportability_grid.py
-python audits/recompute_peptide_temporal_only.py
-python audits/build_figure5_temporal_summary.py
-python verify_public_v9.py
-```
-
-The Zenodo record contains the evidence package and separate scoring-ready input archives for
-the available ATLAS-82 model submissions and the complete Lockbox-36 PBC-v2 scoring boundary.
-Documented exceptions are AlphaFlow coordinates and the pre-release PTM-85 coordinates; their
-derived reports and source tables remain in the evidence package.
-
-## Citation and archive
-
-See `CITATION.cff`. Dynbench 1.0.1 corresponds to the manuscript and is publicly archived at
-https://doi.org/10.5281/zenodo.22146995.
-
-## License
-
-The Dynbench software is MIT licensed. Figures, source data and third-party-derived materials
-have component-specific terms; see `LICENSES.md` and `THIRD_PARTY_NOTICES.md`.
+Dynbench-authored software is MIT licensed; original documentation, figures and
+source tables are CC BY 4.0. Upstream dataset/model terms still apply to derived
+inputs; see [LICENSES.md](LICENSES.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Submission documents, author forms, model weights and private raw MD trajectories
+are not part of this update.

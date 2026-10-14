@@ -1,0 +1,12 @@
+{
+  "branch_id": "9V62_1/ConfRover/08",
+  "model": "ConfRover",
+  "draw": 8,
+  "seed": 29095108,
+  "role": "additional",
+  "status": "NOT_LAUNCHED",
+  "protein": "9V62_1",
+  "cell": "9V62_1/ConfRover/draw08",
+  "scientific_draw": true,
+  "technical_seed": false
+}

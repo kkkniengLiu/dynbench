@@ -1,0 +1,29 @@
+{
+  "status": "NATIVE_OUTPUT_TECHNICALLY_VERIFIED",
+  "protein": "9V62_1",
+  "model": "confrover",
+  "native_frames": 100,
+  "native_dt_ns": 1.0,
+  "common_frame_indices": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20
+  ],
+  "first_frame_aligned_CA_RMSD_A": 0.02209232159138386,
+  "first_frame_aligned_CA_max_A": 0.05296578757057933,
+  "first_frame_contact_mismatch_indices": [
+    34
+  ],
+  "selected_contacts": 64,
+  "initial_mismatch_is_diagnostic_not_exclusion": true,
+  "scientific_draw": true,
+  "output_modified": false
+}

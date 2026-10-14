@@ -1,0 +1,12 @@
+{
+  "pid": 303627,
+  "supervisor": 303621,
+  "command": [
+    "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/runtime/envs/mdgen/bin/python",
+    "-B",
+    "-u",
+    "/home/liukaining/dynbench_joint_gate_coordinate_pilot_20261009/run.py"
+  ],
+  "started": 1791536188.5355656,
+  "timeout_seconds": 14400
+}

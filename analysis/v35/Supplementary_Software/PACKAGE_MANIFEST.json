@@ -1,0 +1,487 @@
+[
+  {
+    "path": "README.md",
+    "sha256": "158788980b95ab82b7332af91b91022628064118ed1141ebb1131996c5bbcc1c",
+    "bytes": 2741
+  },
+  {
+    "path": "repair_figures.py",
+    "sha256": "002b59f53bc745b172cf8564e92b77495d90af9afed0d341c4f6c2226544f630",
+    "bytes": 2397
+  },
+  {
+    "path": "verify_source_data.py",
+    "sha256": "27e84e48f2110aeae6bd2f638ae93c9ffb51967131d3179566f7b57c5c1de35b",
+    "bytes": 2042
+  },
+  {
+    "path": "conditional_support/analyze.py",
+    "sha256": "25bc4e96660dbdfa4b742965df4e73fe042caf63f0bcd7acfe0e3ae5343a1fe5",
+    "bytes": 5986
+  },
+  {
+    "path": "conditional_support/PLAN.md",
+    "sha256": "1630103277d44006284f9d7f50da3d481f4fb6a30ed46825357c39ab812ef02a",
+    "bytes": 4738
+  },
+  {
+    "path": "conditional_support/README.md",
+    "sha256": "453da9e3ade9f77e3b8684ef2aea0594b17025e08558dc7a55efb560dde50657",
+    "bytes": 1100
+  },
+  {
+    "path": "conditional_support/reproduce.py",
+    "sha256": "c7d8235b37b62814cfb6726e4e44b26f3220f763510385b5d2ecaee64a3a5ce3",
+    "bytes": 1962
+  },
+  {
+    "path": "conditional_support/verify.py",
+    "sha256": "fc307b1e234e9a13d1b83c30fb7749ba7e6e15fe320b523851f382f39a2c8f90",
+    "bytes": 3819
+  },
+  {
+    "path": "repository/LICENSE",
+    "sha256": "61e64ad11f42b8b97978a33cd8ffa78cf282c79a3bdffde1948e9ac7f274cf15",
+    "bytes": 1077
+  },
+  {
+    "path": "repository/requirements.txt",
+    "sha256": "28dd51e98b3af4854ad07e86ea0747938c66a1d3340a63c692ac48abd3511863",
+    "bytes": 297
+  },
+  {
+    "path": "repository/dynbench/adapters.py",
+    "sha256": "3e3e92a23657c17b012c5ac1508206853cd93c599c2defb013c344ba0ae2cfbd",
+    "bytes": 13220
+  },
+  {
+    "path": "repository/dynbench/adk_path_order.py",
+    "sha256": "01ab0bed37f1ff6d037d03e85c873a1b00a5fa61de66422a35dd88bfb3ef1710",
+    "bytes": 11011
+  },
+  {
+    "path": "repository/dynbench/anchors.py",
+    "sha256": "6f8b05245e371d48389de497a4ed2147fcdd1b7842dfe03b21a2f77b77ce0eb1",
+    "bytes": 6690
+  },
+  {
+    "path": "repository/dynbench/audit_clash_length_bias.py",
+    "sha256": "0ae072b2f95a2b5860baf1b83b127ccb6a039556a1f24990b4dfbdf29f5ad515",
+    "bytes": 4717
+  },
+  {
+    "path": "repository/dynbench/baselines.py",
+    "sha256": "5ceb7b5075916d7a608a0ec0149ab0186361d0f51dc7ec57a01300d2409f9cb0",
+    "bytes": 6415
+  },
+  {
+    "path": "repository/dynbench/bench_atlas.py",
+    "sha256": "7e15ce77f7cba97ef0a58a2ef46fae8f76a7c87ea041f0417eb8dae4f371257b",
+    "bytes": 7535
+  },
+  {
+    "path": "repository/dynbench/bench_mdcath.py",
+    "sha256": "4c11c10d3420ea91cbc5a4f4c4724996a6424621f3ff2b814fb02c6acaeec8aa",
+    "bytes": 7024
+  },
+  {
+    "path": "repository/dynbench/bench_mdshare_ad.py",
+    "sha256": "94fe853ccac50b3df967c7f5af8164045809e1089dfdfcd0e359b80fa6feb193",
+    "bytes": 3155
+  },
+  {
+    "path": "repository/dynbench/bench_pentapeptide.py",
+    "sha256": "4c309b9be43754e83de77d9776bd4b257b61f556c34890e00334ad0fa885599e",
+    "bytes": 3057
+  },
+  {
+    "path": "repository/dynbench/bench_ptm.py",
+    "sha256": "4510e9b6e30bb9b7ff88ba326b591762a2763ab7988e5c2a763b92518f9f7bc9",
+    "bytes": 3932
+  },
+  {
+    "path": "repository/dynbench/bench_run.py",
+    "sha256": "14ac37c2ed22b466bc8f2e390fbd39e1a039e860a129d87cd498a72e69c5f8bc",
+    "bytes": 7184
+  },
+  {
+    "path": "repository/dynbench/bench_timewarp.py",
+    "sha256": "fe46843351dc3d62e4ebb526bb5f16757ebccc8fe9efaea7fd443dafb4477422",
+    "bytes": 10579
+  },
+  {
+    "path": "repository/dynbench/bootstrap.py",
+    "sha256": "8d2ad7a0c2b3809a24e5ad6580b9496e52a4b9c4e82809aa1e4f397345f45eff",
+    "bytes": 4397
+  },
+  {
+    "path": "repository/dynbench/bootstrap_ci.py",
+    "sha256": "64a9b674fba374f5631563eacd3edf1c764d168a69fbf136e4ab1d09c0d7e01e",
+    "bytes": 5100
+  },
+  {
+    "path": "repository/dynbench/calibrate_clash_pair_rate.py",
+    "sha256": "586f5a819a9ca83f69fc0617fea2c26e957cdb26c61e21a63bde82b91a23b01d",
+    "bytes": 3035
+  },
+  {
+    "path": "repository/dynbench/capabilities.py",
+    "sha256": "ad91f3a9391f60ef35d622d4fc43cef54979496ac13071d641acae0d25153d9c",
+    "bytes": 3807
+  },
+  {
+    "path": "repository/dynbench/cond_shift.py",
+    "sha256": "9bf46bb1e82dceb23cb55fc29ada9a4236e5881adf4f50e5c8bf39de0eaa5d8e",
+    "bytes": 7786
+  },
+  {
+    "path": "repository/dynbench/contact_order.py",
+    "sha256": "25a866001b78f297fe9d400a12eb0d57a3f1fab6daf97e5f45f6fb0f34111861",
+    "bytes": 7013
+  },
+  {
+    "path": "repository/dynbench/contact_paths.py",
+    "sha256": "35a65abf8a5dbbc3090d3d08504fa34e605b7f16dfaeda98c7b10cb35f1773dc",
+    "bytes": 5663
+  },
+  {
+    "path": "repository/dynbench/contact_profile.py",
+    "sha256": "7db4a66d05b63c36b544bd4131069c801726db5923c311fa5ec11784befa3ead",
+    "bytes": 5513
+  },
+  {
+    "path": "repository/dynbench/downstream_future_contacts.py",
+    "sha256": "ebce9667a85a392d23ff67ed8d1b4b5405761a97e2c22f862cc10fe50e60bef1",
+    "bytes": 23620
+  },
+  {
+    "path": "repository/dynbench/extend_downstream_model.py",
+    "sha256": "0f01efcd8bf8a1415a1768cade4acdbf0f51318da9aba6b5f7137c2744ed4187",
+    "bytes": 7195
+  },
+  {
+    "path": "repository/dynbench/fast_contact_profile.py",
+    "sha256": "c4f22dd0e7845c2e1c7953af2f3d7802d92903788becf52fd80510ff8b4b8fd8",
+    "bytes": 2227
+  },
+  {
+    "path": "repository/dynbench/functional_case.py",
+    "sha256": "448e3ba219363c090e778a55357350a0e665e7ea2a61521079d16c35647f3b0b",
+    "bytes": 26754
+  },
+  {
+    "path": "repository/dynbench/kinetic_profile.py",
+    "sha256": "a319a35e788d5ebe8796609df7656b8b91c0650d4c4678f84159454afcb235a2",
+    "bytes": 14309
+  },
+  {
+    "path": "repository/dynbench/l4_sweep.py",
+    "sha256": "f43aa3e978deb6af429e323e2e4ec42191fb36ef9fd731308e091c62336bb550",
+    "bytes": 4521
+  },
+  {
+    "path": "repository/dynbench/leaderboard.py",
+    "sha256": "5883ff7fd410b1e1d7f24b95ffdc3719d1320699ed3739df64ccc307e84ee43d",
+    "bytes": 10347
+  },
+  {
+    "path": "repository/dynbench/matched_subset.py",
+    "sha256": "94dcc7ed94d63006cf39a8286ed4a09645ce59baa0db4efce5e1e60a57e8cc6e",
+    "bytes": 4079
+  },
+  {
+    "path": "repository/dynbench/metrics.py",
+    "sha256": "a71e5ffb2968403e7c58afa9fd8c37b87600eb767e8368a33cf376011939af4f",
+    "bytes": 24026
+  },
+  {
+    "path": "repository/dynbench/model_leakage.py",
+    "sha256": "bd942b82a9ee91069b558183f8d3c0ba2ea7e583d761c297d51ab7b6d7c139cc",
+    "bytes": 7840
+  },
+  {
+    "path": "repository/dynbench/oracle_decoupled_control.py",
+    "sha256": "9e2ce4c2fc8f90c81a4b0478421e174b2649ddfc74241bb3ef538cf5455e2f29",
+    "bytes": 7634
+  },
+  {
+    "path": "repository/dynbench/oracle_replicate_jackknife.py",
+    "sha256": "7834e157e544f92f838cc44deda04ed10ff5039c480ff251b903555d30e40ba8",
+    "bytes": 11696
+  },
+  {
+    "path": "repository/dynbench/order_diagnostics.py",
+    "sha256": "bcb33fe13b9cecd7a557c2ee97252c8e2fadcf45bfbbb29c734d0ca52e0b1bd7",
+    "bytes": 2168
+  },
+  {
+    "path": "repository/dynbench/order_stack.py",
+    "sha256": "7084a6a830b04d1dcf324221a0beb07100b6a5210d48fd40680e94f397b4c0d8",
+    "bytes": 7653
+  },
+  {
+    "path": "repository/dynbench/path_diagnostics.py",
+    "sha256": "9126225c7441bf670d25706cfde70ad195add0e166dd492ca88b1b107d425d45",
+    "bytes": 2588
+  },
+  {
+    "path": "repository/dynbench/protocol.py",
+    "sha256": "de55ca78776920e0f312e1c37d0b0a4a4b8fdd25c250ae31a7d7582f59769af6",
+    "bytes": 18547
+  },
+  {
+    "path": "repository/dynbench/qc_model.py",
+    "sha256": "42f7f5dd22f7df6e466418ff389207e6d89ccf441e5dcef0faae02b0ce0a4926",
+    "bytes": 7400
+  },
+  {
+    "path": "repository/dynbench/reference_allocation.py",
+    "sha256": "c178b95c08b15b46936770ecdeaa05cdf3f4968d0af14937d866bc286b99a1b2",
+    "bytes": 2592
+  },
+  {
+    "path": "repository/dynbench/run.py",
+    "sha256": "83c7d208f5593b4ee3c88f71611378c32b455cae5b93f8eeb95ce22e0f445951",
+    "bytes": 16858
+  },
+  {
+    "path": "repository/dynbench/selftest_cluster.py",
+    "sha256": "0edf550337784ea2354beb249f4db65dc9e739ce7b30149b244e0cb69fccf661",
+    "bytes": 8645
+  },
+  {
+    "path": "repository/dynbench/splits.py",
+    "sha256": "f2de740a7d6a8f90f5c661901f6981177a4e38dbb5de51e42176b46785090f56",
+    "bytes": 11683
+  },
+  {
+    "path": "repository/dynbench/statistical_estimand_audit.py",
+    "sha256": "9770757549a54d44c5cfda32afa12dec386ceeed38de56edee0c459f5840bda9",
+    "bytes": 4390
+  },
+  {
+    "path": "repository/dynbench/temporal_support_audit.py",
+    "sha256": "d347680887c97334690ec22c867e2ec3d81caf5dff528f69e7d7716dc04e8018",
+    "bytes": 3700
+  },
+  {
+    "path": "repository/dynbench/threshold_sweep.py",
+    "sha256": "2d7dc9caa519bff821d1dfd2373d84a5e11a1dd88e9118c3bd15d22a6fa768cf",
+    "bytes": 3610
+  },
+  {
+    "path": "repository/dynbench/time_grid.py",
+    "sha256": "354f186fc79ea7ed1285a6ac088daa9460bc99b5aed626f0197c068dbd0fb861",
+    "bytes": 1278
+  },
+  {
+    "path": "repository/dynbench/validate.py",
+    "sha256": "bec312705e61a267d0422b77b4efc1ff0ae350aa1ddc11523709a55cb08b24d4",
+    "bytes": 3100
+  },
+  {
+    "path": "repository/dynbench/validity.py",
+    "sha256": "f3b7217d48ea27827cfbed2399d53cebcce090738772c9b324d19185b3d98eaf",
+    "bytes": 13120
+  },
+  {
+    "path": "repository/dynbench/__init__.py",
+    "sha256": "f0fb79813a31436c760fb8ec7f9da20d3075b1daf3c3ed1eb4fa9ba15deb3246",
+    "bytes": 555
+  },
+  {
+    "path": "repository/dynbench/scripts/alphaflow_to_submissions.py",
+    "sha256": "2a187a244164585d5cf4eaef05bf57e0314b7171787d5e9ff14486719eb67ce3",
+    "bytes": 2770
+  },
+  {
+    "path": "repository/dynbench/scripts/alphaflow_to_submissions_bundle.py",
+    "sha256": "bf9388ec3d2c006bc621f68b1a4e8713f478792c200276dcb7f5d26d47ec4011",
+    "bytes": 2706
+  },
+  {
+    "path": "repository/dynbench/scripts/bioemu_run.py",
+    "sha256": "c79bd02f17a4f6066ff73c1dd21720369e62f9a3479e49a7d46b3fdcd55842d8",
+    "bytes": 3261
+  },
+  {
+    "path": "repository/dynbench/scripts/bioemu_to_submissions.py",
+    "sha256": "1a98f0a553c2edd9ea134af73012117657e1939b1645fac4eaf42f347f92893a",
+    "bytes": 3358
+  },
+  {
+    "path": "repository/dynbench/scripts/bioemu_to_submissions_bundle.py",
+    "sha256": "ceea311ef30bc1c54146b698bed0fed18fd03b8dfba0cdf78b9e38d1464e755e",
+    "bytes": 3439
+  },
+  {
+    "path": "repository/dynbench/scripts/confrover_prep.py",
+    "sha256": "12d291f24e099baf52b1b3905dbe0e0703588af398c5af6054ab5d5ff758d7f1",
+    "bytes": 7470
+  },
+  {
+    "path": "repository/dynbench/scripts/confrover_to_submissions.py",
+    "sha256": "407cd01871dfe2e11b09ba725a5e73b26388566e8a7ff04f46b0d12aa62d4089",
+    "bytes": 3613
+  },
+  {
+    "path": "repository/dynbench/scripts/make_eval_keys.py",
+    "sha256": "0f135f6b953fb4754c2c5ccf2e7619076bde8437f0088141cf908385a73698f8",
+    "bytes": 3598
+  },
+  {
+    "path": "repository/dynbench/scripts/make_ref_bundle.py",
+    "sha256": "6871fc44418e8f0e1a6371d313a0e6489f3b7656b13865205ef79f71f34611d9",
+    "bytes": 3184
+  },
+  {
+    "path": "repository/dynbench/scripts/marsfm_to_submissions.py",
+    "sha256": "aa96a1fa936e6b937310e4d3218d36615b58290498f7818867b786f275da3136",
+    "bytes": 3827
+  },
+  {
+    "path": "repository/dynbench/scripts/mdgen_extract_ca.py",
+    "sha256": "49b2d27c9263060a4b3b5a9e658fbb81754b7084d76c0dcefd843e6c48455dbb",
+    "bytes": 2245
+  },
+  {
+    "path": "repository/dynbench/scripts/mdgen_npy_to_submissions.py",
+    "sha256": "9d45bc8e7e4626e8454d0a4a0a6cccc902a7a9dc11f5c3ee3fe196a1a0754bd3",
+    "bytes": 4417
+  },
+  {
+    "path": "repository/dynbench/scripts/p2dflow_to_submissions.py",
+    "sha256": "7d81359175f8c0742487c223bdab4f152326ac0a7de1615b990f726e1748a595",
+    "bytes": 4075
+  },
+  {
+    "path": "repository/dynbench/scripts/protdyn_run.py",
+    "sha256": "60a8bdd21a56047ce84a967110459b2a6abd10295ecf4b1ed4f3acc706c342e8",
+    "bytes": 5310
+  },
+  {
+    "path": "repository/dynbench/scripts/protdyn_to_submissions.py",
+    "sha256": "3ab41cbda2df517d93c3458ea2a18e3a729e11cb0a373d6505bf9c229bf12959",
+    "bytes": 4449
+  },
+  {
+    "path": "repository/dynbench/scripts/str2str_to_submissions.py",
+    "sha256": "ffd5e68a0b6a74a30c68f39ad356e395cfafab29ef1448c0f670e9095360b51d",
+    "bytes": 3518
+  },
+  {
+    "path": "repository/dynbench/scripts/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "repository/audits/known_truth_calibration/run_known_truth_calibration.py",
+    "sha256": "ebf3a927da812deb7f15d50572b0f0141acc8d663ebadd68891f10e2d838bc4d",
+    "bytes": 17150
+  },
+  {
+    "path": "repository/audits/paper_results_20260918/check_seed_gate_sensitivity.py",
+    "sha256": "a5e5d4f1a567cd9e76e37a48d1ac1f0681d4a27f3434a2597e523c2ef1e3a624",
+    "bytes": 2285
+  },
+  {
+    "path": "repository/audits/paper_results_20260918/confirm_calibration.py",
+    "sha256": "a817b7413bcf96dfc893b34465e7a53930aa4fd9df7ca4474b3d686fe3958ddc",
+    "bytes": 3532
+  },
+  {
+    "path": "repository/audits/paper_results_20260918/decompose_seed_gate.py",
+    "sha256": "67ab8ca7975ce8f68548bc1d10d0bce01ed6e48b279704aef1f1345aa23adc24",
+    "bytes": 4162
+  },
+  {
+    "path": "repository/audits/paper_results_20260918/diagnostic_calibration.py",
+    "sha256": "7656233d2d727612fdefd7632122ac3dbeb70f25b7dc2b1a8c9b1c0ec91ec59b",
+    "bytes": 6223
+  },
+  {
+    "path": "repository/audits/paper_results_20260918/event_table.py",
+    "sha256": "75673a68c24ff52ecf975660fcb2c67799ef09c8c10c739fc2f962e386a1cf28",
+    "bytes": 2719
+  },
+  {
+    "path": "repository/audits/paper_results_20260918/joint_forecast.py",
+    "sha256": "6a34aeef634b5190ced4e45db44e78d729325a721b896ad33fd8a34a2effaa82",
+    "bytes": 2731
+  },
+  {
+    "path": "repository/audits/paper_results_20260918/run_independent_seeds.py",
+    "sha256": "9e701274c48d998ec32cb470ef182ea9d4c443eb2ef545d7c577099fb5a28b90",
+    "bytes": 6757
+  },
+  {
+    "path": "repository/audits/paper_results_20260918/run_new_process.py",
+    "sha256": "edb304a7b6b78ee64fa1a4c44f8df47970e86f5f152d937d809f9abaf7c5f215",
+    "bytes": 5373
+  },
+  {
+    "path": "repository/audits/paper_results_20260918/score_independent_seeds.py",
+    "sha256": "c5af06afbb33c1cdc94dcf083ca05ffe1d56cff946db4304807e9ddc1a954cb8",
+    "bytes": 6091
+  },
+  {
+    "path": "repository/audits/paper_results_20260918/summarize_new_process.py",
+    "sha256": "5bdbb60c4d70fa3b566dabd9b8700b3d3d8c4757cb28f25b6b6c3ee7803488ed",
+    "bytes": 3480
+  },
+  {
+    "path": "repository/audits/paper_results_20260918/verify_calibration_confirmation_v2.py",
+    "sha256": "28677d48645d2b1286cd94d4243d9c1d014e4216f8084e8f73d22ff293073d89",
+    "bytes": 5185
+  },
+  {
+    "path": "repository/audits/paper_results_20260918/verify_diagnostic_calibration.py",
+    "sha256": "8ba2e266c524d337a0453c598fb3ceeedada36db124ed4bfa847520b2f56086f",
+    "bytes": 4416
+  },
+  {
+    "path": "repository/audits/paper_results_20260918/verify_event_table.py",
+    "sha256": "eac93cd95a2f613c90f0ea24f8d450e505629d1cc268becc0cb4486a98df4c47",
+    "bytes": 1569
+  },
+  {
+    "path": "repository/audits/paper_results_20260918/verify_joint_forecast.py",
+    "sha256": "643dd32bfcc1705cdf06f1a0529fbacaf80c566f4b11b517d5e70b856d7bd545",
+    "bytes": 2922
+  },
+  {
+    "path": "repository/audits/paper_results_20260918/verify_seed_gate.py",
+    "sha256": "a9510fcb8bdbfcf594fc168edde5e7e0c4a5004f0412cf9113cd2fcde3baac14",
+    "bytes": 2565
+  },
+  {
+    "path": "repository/audits/paper_results_20260918/verify_seed_scores.py",
+    "sha256": "dbea4fb5d24885877cbd92d348a9596981b913887e29dc00735026c49bc568ed",
+    "bytes": 2714
+  },
+  {
+    "path": "repository/audits/time_contract_20260918/atlas_events.py",
+    "sha256": "31e46ebf5a0c8648bfa86b7707596c93376b7ff13a6656830b8d064a4518311c",
+    "bytes": 5626
+  },
+  {
+    "path": "repository/audits/time_contract_20260918/launch.py",
+    "sha256": "cb6bcba97275460efb8133dcb3306c271d512ef9054562cb1adb822852f2d782",
+    "bytes": 2840
+  },
+  {
+    "path": "repository/audits/time_contract_20260918/run_corrected.py",
+    "sha256": "00d4860b68456fde106a96ce6edb975973f2522a06518c1b95429b5cf333b137",
+    "bytes": 6709
+  },
+  {
+    "path": "repository/audits/time_contract_20260918/verify_atlas_events.py",
+    "sha256": "095a775e644a77ec111d0fd0f1397d88a26a9c3b30336bbc5f20d58837401851",
+    "bytes": 4145
+  },
+  {
+    "path": "repository/audits/time_contract_20260918/verify_corrected.py",
+    "sha256": "dfe2afac0b1f444246cfbd4062c9c5958c83d22b6f99483ec4d37021250a326d",
+    "bytes": 5332
+  }
+]

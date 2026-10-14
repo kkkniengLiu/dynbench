@@ -1,0 +1,11 @@
+{
+  "pid": 607958,
+  "supervisor": 304314,
+  "command": [
+    "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/runtime/envs/confrover2/bin/python",
+    "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/verify_native.py",
+    "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/lane_gpu0/9V62_1/B/ConfRover/draw05"
+  ],
+  "started": 1791553263.1675313,
+  "timeout_seconds": 300
+}

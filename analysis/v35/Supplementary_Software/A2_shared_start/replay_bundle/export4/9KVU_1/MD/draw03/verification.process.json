@@ -1,0 +1,11 @@
+{
+  "pid": 1945857,
+  "supervisor": 1898040,
+  "command": [
+    "/mnt/sdb1/liukaining/lockbox36_model_eval_v1/runtime/envs/mdgen/bin/python",
+    "/home/liukaining/dynbench_a2_resume_20261008/runtime_v2/verify_md.py",
+    "/home/liukaining/dynbench_a2_resume_20261008/lane_gpu0/9KVU_1/MD/draw03"
+  ],
+  "started": 1791431335.909601,
+  "timeout_seconds": 900
+}

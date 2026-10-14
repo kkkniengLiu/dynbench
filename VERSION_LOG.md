@@ -1,5 +1,26 @@
 # Version log
 
+## 2026-10-14 — current analysis snapshot (not a new release tag)
+
+Adds `analysis/v35/` with current manuscript-specific Supplementary Software and
+a hash-verified Source Data archive. Old tags, frozen boards, historical figures
+and primary scores are not rewritten. The snapshot is separate from v1.0.1.
+
+The README now records MDGen's native 0.4-ns spacing and common 2-ns/50-frame/
+0–98-ns forecasts without cross-rollout events. Earlier mixed-clock rankings
+and rank-reversal interpretations are no longer current conclusions. Read the
+historical descriptions below with this correction and the snapshot's clock guide.
+
+The snapshot includes completed matched-time forecasts, support diagnostics,
+sampling/estimator and reference-budget analyses, shared-start/condition-exchange
+checks, known-process tests, and V35 reference sensitivities. Failed cases,
+missing outcomes and negative results remain included. No new simulations,
+holdouts, journal submission, software release tag or DOI are created.
+
+The root software citation retains its archived version and DOI but no longer
+asserts an unverified "under review" journal record. The snapshot citation has
+no invented publication venue or identifier.
+
 ## 1.0.1
 
 Synchronises the public code and manuscript evidence after the first public

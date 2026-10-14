@@ -1,0 +1,20 @@
+test_NR_overrides_raw_pass (test_policy.PolicyTests.test_NR_overrides_raw_pass) ... ok
+test_boundary_gap_and_support_inclusive (test_policy.PolicyTests.test_boundary_gap_and_support_inclusive) ... ok
+test_ci_requirement_legacy_counterexample (test_policy.PolicyTests.test_ci_requirement_legacy_counterexample) ... ok
+test_ci_touching_zero_is_unresolved (test_policy.PolicyTests.test_ci_touching_zero_is_unresolved) ... ok
+test_contract_fields_cannot_mix (test_policy.PolicyTests.test_contract_fields_cannot_mix) ... ok
+test_data_limited_in_denominator (test_policy.PolicyTests.test_data_limited_in_denominator) ... ok
+test_geometry_gate (test_policy.PolicyTests.test_geometry_gate) ... ok
+test_half_pass_inclusive (test_policy.PolicyTests.test_half_pass_inclusive) ... ok
+test_invalid_support_values (test_policy.PolicyTests.test_invalid_support_values) ... ok
+test_missing_geometry_explicit (test_policy.PolicyTests.test_missing_geometry_explicit) ... ok
+test_model_fails_valid_state (test_policy.PolicyTests.test_model_fails_valid_state) ... ok
+test_no_support_not_observed_failure (test_policy.PolicyTests.test_no_support_not_observed_failure) ... ok
+test_support_reason_precedes_range (test_policy.PolicyTests.test_support_reason_precedes_range) ... ok
+test_unknown_state_rejected (test_policy.PolicyTests.test_unknown_state_rejected) ... ok
+test_unordered_NA_even_with_votes (test_policy.PolicyTests.test_unordered_NA_even_with_votes) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.003s
+
+OK

@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use dynbench, please cite the paper below."
+message: "Cite this archived software release for v1.0.1. For later analyses also cite analysis/v35/CITATION.cff and the exact Git commit."
 title: "dynbench: a metric-calibrated benchmark for protein conformational dynamics"
 version: "1.0.1"
 license: MIT
@@ -23,18 +23,3 @@ authors:
   - family-names: "Chi"
     given-names: "Ying"
     orcid: "https://orcid.org/0000-0002-3020-7892"
-preferred-citation:
-  type: article
-  title: "Ensemble tests mask missing dynamics in protein conformational generators"
-  year: 2026
-  journal: "(under review)"
-  authors:
-    - family-names: "Liu"
-      given-names: "Kaining"
-      orcid: "https://orcid.org/0009-0000-9511-4307"
-    - family-names: "Qian"
-      given-names: "Qiuting"
-      orcid: "https://orcid.org/0000-0002-4364-2092"
-    - family-names: "Chi"
-      given-names: "Ying"
-      orcid: "https://orcid.org/0000-0002-3020-7892"

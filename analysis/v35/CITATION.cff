@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Cite this snapshot together with its exact Git commit; the archived v1.0.1 release is a separate resource."
+type: software
+title: "Dynbench manuscript-specific analysis snapshot"
+version: "manuscript-v35-20261014"
+date-released: "2026-10-14"
+repository-code: "https://github.com/kkkniengLiu/dynbench"
+url: "https://github.com/kkkniengLiu/dynbench/tree/main/analysis/v35"
+authors:
+  - family-names: "Liu"
+    given-names: "Kaining"
+    orcid: "https://orcid.org/0009-0000-9511-4307"
+  - family-names: "Qian"
+    given-names: "Qiuting"
+    orcid: "https://orcid.org/0000-0002-4364-2092"
+  - family-names: "Chi"
+    given-names: "Ying"
+    orcid: "https://orcid.org/0000-0002-3020-7892"

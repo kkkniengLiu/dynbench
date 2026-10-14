@@ -1,0 +1,14 @@
+torch>=2.1
+numpy>=1.24
+# MD / data pipeline (needed for real ATLAS trajectories, not for smoke test)
+mdtraj>=1.10
+biopython>=1.83
+h5py>=3.10
+# configs / experiment tracking
+pyyaml>=6.0
+einops>=0.7
+# evaluation
+deeptime>=0.4        # TICA / VAMP / MSM
+scipy>=1.11
+# viz (notebooks)
+matplotlib>=3.7

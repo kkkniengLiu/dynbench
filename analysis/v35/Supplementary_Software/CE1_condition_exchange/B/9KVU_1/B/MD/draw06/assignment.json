@@ -1,0 +1,14 @@
+{
+  "protein": "9KVU_1",
+  "model": "MD",
+  "draw": 6,
+  "seed": 1010090106,
+  "role": "evaluation",
+  "branch_id": "9KVU_1/B/MD/06",
+  "cell": "9KVU_1/B/MD/draw06",
+  "tpr": "/home/liukaining/dynbench_condition_exchange_20261009/recovery_v2/prepared_md/9KVU_1/branch06/branch.tpr",
+  "tpr_sha256": "30e458f7608404b4b3e33ff6f9c6724cc08b8ab6364784aa3d22c4bc3a738ef3",
+  "source_gro_sha256": "c56f72773048554aae6b990482477b2a6a452a6f8249ce1c4178173446f989cd",
+  "scientific_draw": true,
+  "technical_seed": false
+}

@@ -31,3 +31,8 @@ Thumbs.db
 
 # audit script run products (the authoritative copy lives in frozen_board_v8/)
 audits/l4_guardrail_sweep.json
+
+# Local extraction/replay outputs; the verified source archive is tracked.
+analysis/v35/Source_Data/
+analysis/v35/*_replay_new/
+analysis/v35/.source-data-unpack-*/

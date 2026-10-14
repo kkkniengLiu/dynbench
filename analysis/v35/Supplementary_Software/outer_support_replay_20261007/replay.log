@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\lkn\Desktop\Latant Space\audits\complete_gate_trace_20261007\replay.py", line 181, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\lkn\Desktop\Latant Space\audits\complete_gate_trace_20261007\replay.py", line 118, in main
+    f"saved_native_cohort_{r['model_key']}",before['dynbench/protocol.py'],
+                                            ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'dynbench/protocol.py'
