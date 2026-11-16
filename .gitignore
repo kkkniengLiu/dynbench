@@ -36,3 +36,8 @@ audits/l4_guardrail_sweep.json
 analysis/v35/Source_Data/
 analysis/v35/*_replay_new/
 analysis/v35/.source-data-unpack-*/
+
+# Synthetic quickstart: local environments, release extraction and generated outputs.
+.venv-demo/
+demo-software*/
+demo-output*/

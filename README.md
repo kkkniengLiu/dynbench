@@ -1,27 +1,123 @@
-# DynBench
+# 🧬 DynBench
 
-**Benchmarking structural, ensemble, dynamical and predictive protein generative models**
+### Nice frames. But does the order tell us anything? 👀
 
-DynBench evaluates structural quality, conformational ensembles, temporal diagnostics and independent event predictions. Temporal and predictive evaluations apply to outputs with a documented ordering and physical clock.
+Your model generates protein conformations. They look promising. Now comes the fun question: **what happens if we hit shuffle?** 🔀
 
-## Software distribution
+DynBench helps you check structure, ensembles, temporal behaviour and event predictions—and see what each kind of output can actually tell you.
 
-Download **DynBench_Code.zip** from the [fixed software release](https://github.com/kkkniengLiu/dynbench/releases/tag/v1.1.0). The attached ZIP is the manuscript software distribution; GitHub's automatic source archives also contain earlier repository implementations.
+**[🚀 Try it yourself](#run-the-synthetic-example)** · **[🛠️ Bring your model](docs/evaluate-your-model.md)** · **[📦 Get v1.1.0](https://github.com/kkkniengLiu/dynbench/releases/tag/v1.1.0)**
 
-The software ZIP contains scoring implementations, model adapters, analysis scripts, dependency specifications, configuration manifests and upstream licence notices. Verify the download with the release's SHA256SUMS.txt, then run:
+🖥️ CPU friendly · 🪶 Eight synthetic points · 🔓 No model weights · 🧪 Real scoring code
+
+---
+
+## 🔀 Same frames. A little chaos.
+
+Take a synthetic sequence, keep every frame, and scramble the order:
+
+> 🎬 **Before:** 🟣 → 🔵 → 🟢 → 🟡  
+> 🌀 **After:** 🟢 → 🟣 → 🟡 → 🔵  
+> Same cast. Different plot. 🍿
+
+An ensemble score sees the same collection of frames. A temporal score also cares about what follows what. Here's what the runnable example produces:
+
+| Synthetic example · lower is better ↓ | 🎬 Original | 🔀 Shuffled |
+|---|---:|---:|
+| Pair-distance W1 (Angstrom) | 0.048302 | 0.048302 |
+| Endpoint Brier score | 0.052090 | 0.071268 |
+| Persistence Brier score | 0.055810 | 0.101854 |
+
+**Distance distribution:** “Looks the same to me.” 😎  
+**Persistence score:** “Hang on…” 🧐
+
+🧸 **This is a toy example.** Eight analytical points, three synthetic references, and the published v1.1.0 scorer. The time labels are assigned for the demo; these are software-test scores, not molecular-dynamics evidence or results from the paper.
+
+<a id="run-the-synthetic-example"></a>
+
+## 🚀 Your turn—hit shuffle
+
+No GPU queue. No protein download. Just a small CPU run and a table you can inspect. ☕
+
+From the repository root, use **Python 3.10** and an isolated environment. The fixed scorer requires NumPy 1.26.4 and SciPy 1.15.3.
 
 ```sh
-cd DynBench_Code
-python verify_software.py
-python DynBench_Software/dynbench_reproduce.py inventory
+python -m venv .venv-demo
 ```
 
-The package README and component guides describe installation, input schemas and data-dependent reproduction commands. The public source download contains no manuscript-specific result arrays, empirical input tables, figure assets, submission documents or private access links. Complete saved inputs and associated analysis companions are provided confidentially to editors and reviewers through the journal submission.
+Activate on macOS/Linux:
 
-## Previous public resources
+```sh
+source .venv-demo/bin/activate
+```
 
-The [archived software and data release](https://doi.org/10.5281/zenodo.22326243) and earlier repository implementations remain available for reproducibility. Use the software release linked above for the current manuscript. Earlier analyses and data remain associated with their recorded protocols and input sets.
+Or in Windows PowerShell:
 
-## Licences
+```powershell
+.venv-demo\Scripts\Activate.ps1
+```
 
-DynBench-authored software is MIT licensed. Bundled upstream code retains its supplied terms. Dataset and model-weight licences are separate; see the distribution's EXTERNAL_ASSETS.md, component licences and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+**Three commands to the comparison** (either platform):
+
+```sh
+python -m pip install -r examples/synthetic/requirements.txt
+python examples/synthetic/prepare.py
+python examples/synthetic/run_demo.py
+```
+
+When you see **`Checks: PASS`**, you're there. 🎉 Open `demo-output/summary.json` to see the numbers. [Here's the output to expect →](examples/synthetic/EXPECTED_OUTPUT.md)
+
+Want another run? Use a fresh folder: `python examples/synthetic/run_demo.py --out demo-output-2`.
+
+<details markdown="1">
+<summary>🔍 What's downloaded, and where does everything go?</summary>
+
+`prepare.py` downloads the public **v1.1.0** ZIP (about 1 MB), checks its fixed SHA-256, and extracts it into `demo-software/`. The example verifies all 340 release files before scoring; it does not modify them. For an existing download, use `python examples/synthetic/prepare.py --archive /path/to/DynBench_Code.zip`.
+
+The run validates each input, evaluates both arms against three synthetic references, prints a comparison and writes:
+
+| File | What to inspect |
+|---|---|
+| `demo-output/summary.json` | Compared scores and automatic checks |
+| `demo-output/ordered/input.json` | Input schema, units, synthetic provenance and array hash |
+| `demo-output/ordered/arrays.npz` | Generated candidate, references, times and contact pairs |
+| `demo-output/ordered/scores/result.json` | Full scores, unavailable fields and reasons |
+| `demo-output/ordered/scores/receipt.json` | Runtime versions, hashes and evaluation receipt |
+| `demo-output/shuffled/` | Corresponding files for the exact frame permutation |
+
+</details>
+
+## 🛠️ Got a model? Bring its outputs.
+
+Start with what your model generates. The [input guide](docs/evaluate-your-model.md) takes you from there. 👇
+
+| Available output | Entry point and scope |
+|---|---|
+| 📸 Unordered conformations | Native backbone/heavy-atom scorer for descriptive structural and ensemble measurements |
+| 🎬 Ordered CA trajectory with a documented 2 ns grid | CA37 scorer for its registered temporal and event protocol, alongside CA diagnostics |
+| ⏱️ Ordered samples without a justified physical clock | Describe their ensemble; array order alone does not establish physical kinetics |
+
+The [model input guide](docs/evaluate-your-model.md) lists required files, shapes, reference roles, clock evidence and commands. Use the profile matching your representation and sampling protocol. There is no universal aggregate score across these interfaces.
+
+## 📦 Under the hood
+
+This example calls **v1.1.0**, schema `dynbench.coordinate.ca37.v1`, with a fixed synthetic generator and permutation seed. It reports raw measurements; `calibrated_verdicts` remains `false`.
+
+Download **DynBench_Code.zip** from the [fixed software release](https://github.com/kkkniengLiu/dynbench/releases/tag/v1.1.0). The attached ZIP is the manuscript software distribution; GitHub's automatic source archives also contain earlier repository implementations. The example deliberately imports the verified release, rather than the legacy source tree.
+
+For software verification and the component inventory:
+
+```sh
+python demo-software/DynBench_Code/verify_software.py
+python demo-software/DynBench_Code/DynBench_Software/dynbench_reproduce.py inventory
+```
+
+The public software includes scoring implementations, adapters, dependency specifications and licences. Manuscript-specific result arrays, empirical input tables, figure assets, submission documents and private access links are not included. Complete saved inputs and associated analysis companions are supplied confidentially to editors and reviewers through the journal submission. This example creates only synthetic inputs locally.
+
+## 📚 Looking for an earlier release?
+
+The [archived software and data release](https://doi.org/10.5281/zenodo.22326243) and earlier repository implementations remain available for reproducibility. Their results remain associated with their recorded protocols and input sets. Use the fixed software release above for the current manuscript.
+
+## 🤝 Licences & credits
+
+DynBench-authored software is MIT licensed. Bundled upstream code retains its supplied terms. Dataset and model-weight licences are separate; see the distribution's `DynBench_Software/EXTERNAL_ASSETS.md`, component licences and the repository's [third-party notices](https://github.com/kkkniengLiu/dynbench/blob/main/THIRD_PARTY_NOTICES.md).
