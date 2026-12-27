@@ -1,5 +1,27 @@
 # 🧬 DynBench
 
+[中文](README.zh-CN.md) &nbsp; / &nbsp; **English**
+
+<img src="docs/boards/art/cover.svg" width="100%" alt="DynBench | Protein dynamics leaderboards. Aligned ATLAS reference frames, 6L34 chain A.">
+
+**[Open interactive leaderboards ↗](https://kkkniengliu.github.io/dynbench/?lang=en)** &nbsp; · &nbsp; [Quickstart](#run-the-synthetic-example) · [Evaluate your model](docs/evaluate-your-model.md)
+
+**Combined 118** &nbsp; · &nbsp; ATLAS 82 + Retrospective 36 &nbsp; · &nbsp; 2026-12-26
+
+Lower scores are better within each board. The cards show the three lowest point estimates. Select a card for all ranks, cohort results and 95% intervals.
+
+<p align="center"><a href="docs/boards/L1.md"><img src="docs/boards/art/L1.svg" width="49%" alt="L1 Fold proximity, Nearest Cα RMSD (Å). ESMFlow + template distilled 1.180, AlphaFlow 12L + template distilled 1.187, AlphaFlow + template distilled 1.247."></a> <a href="docs/boards/L2.md"><img src="docs/boards/art/L2.svg" width="49%" alt="L2 Residue flexibility, RMSF MAE (Å). AlphaFlow + template base 0.288, aSAMc 0.317, ESMFlow + template base 0.320."></a></p>
+
+<p align="center"><a href="docs/boards/L3.md"><img src="docs/boards/art/L3.svg" width="49%" alt="L3 Motion memory, ACF discrepancy. BioEmu-2 0.11545, ProAR 0.11886, MDGen 0.14925."></a> <a href="docs/boards/L4.md"><img src="docs/boards/art/L4.svg" width="49%" alt="L4 Contact persistence, Persistence ΔBrier. BioEmu-2 0.03847, BioKinema · sqrt 1 ns 0.05252, ProAR 0.05402."></a></p>
+
+[Coverage](docs/boards/README.md#configuration-coverage) &nbsp; · &nbsp; [Methods](docs/boards/README.md#methods) &nbsp; · &nbsp; [L1 Fold proximity](docs/boards/L1.md) &nbsp; · &nbsp; [L2 Residue flexibility](docs/boards/L2.md) &nbsp; · &nbsp; [L3 Motion memory](docs/boards/L3.md) &nbsp; · &nbsp; [L4 Contact persistence](docs/boards/L4.md)
+
+Ranked configurations must have 50 frames and complete scores for every protein in the selected cohort. L3 and L4 require ordered trajectories. L4 measures excess Brier loss over independent MD. Zero indicates equal loss. Training overlap and input information vary across configurations. All four comparisons are descriptive.
+
+This snapshot covers 38 configurations in an expanded benchmark. Each cohort view has its own rankings. Rank differences do not imply statistical significance.
+
+---
+
 ### Nice frames. But does the order tell us anything? 👀
 
 Your model generates protein conformations. They look promising. Now comes the fun question: **what happens if we hit shuffle?** 🔀
