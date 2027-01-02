@@ -1,0 +1,55 @@
+﻿model,configuration,cohort,n,target,metric,value,unit,lower95,upper95,rank,ranked_configurations,horizon_ns
+BioKinema,BioKinema · sqrt 1 ns,Combined118,118,118,nn_rmsd,1.6974496246702315,Å,1.577424770792991,1.8397280948106325,11,25,
+BioKinema,BioKinema · sqrt 1 ns,Combined118,118,118,spacing_outliers,0.000,%,,,,,
+BioKinema,BioKinema · sqrt 1 ns,Combined118,118,118,clashes_per_million,21.64,,,,,,
+BioKinema,BioKinema · sqrt 1 ns,Combined118,118,118,rmsf_mae,0.35042746034974126,Å,0.3299864336288772,0.3744602037850162,5,25,
+BioKinema,BioKinema · sqrt 1 ns,Combined118,118,118,contact_jsd,0.001336,nats,,,,,
+BioKinema,BioKinema · sqrt 1 ns,Combined118,118,118,tacf_w1,0.14970644573703004,,0.1447416240437295,0.15440978364221208,4,8,
+BioKinema,BioKinema · sqrt 1 ns,Combined118,118,118,persist,0.052521998299620905,,0.04878226470411525,0.056381533428558325,2,8,
+BioKinema,BioKinema · sqrt 1 ns,Combined118,118,118,endpoint,0.03745,,,,,,
+BioKinema,BioKinema · sqrt 1 ns,Combined118,118,118,persistence,0.04325,,,,,,2
+BioKinema,BioKinema · sqrt 1 ns,Combined118,118,118,persistence,0.05227,,,,,,4
+BioKinema,BioKinema · sqrt 1 ns,Combined118,118,118,persistence,0.05764,,,,,,10
+BioKinema,BioKinema · sqrt 1 ns,Combined118,118,118,persistence,0.05693,,,,,,20
+BioKinema,BioKinema · sqrt 1 ns,Combined118,118,118,endpoint,0.04325,,,,,,2
+BioKinema,BioKinema · sqrt 1 ns,Combined118,118,118,endpoint,0.04023,,,,,,4
+BioKinema,BioKinema · sqrt 1 ns,Combined118,118,118,endpoint,0.03501,,,,,,10
+BioKinema,BioKinema · sqrt 1 ns,Combined118,118,118,endpoint,0.03130,,,,,,20
+BioKinema,BioKinema · sqrt 1 ns,ATLAS82,82,82,nn_rmsd,1.9726239664514145,Å,1.8397280948106325,2.2514671747468107,12,25,
+BioKinema,BioKinema · sqrt 1 ns,ATLAS82,82,82,spacing_outliers,0.000,%,,,,,
+BioKinema,BioKinema · sqrt 1 ns,ATLAS82,82,82,clashes_per_million,21.35,,,,,,
+BioKinema,BioKinema · sqrt 1 ns,ATLAS82,82,82,rmsf_mae,0.43979390873130264,Å,0.3627136535242116,0.5038523900357212,5,25,
+BioKinema,BioKinema · sqrt 1 ns,ATLAS82,82,82,contact_jsd,0.001285,nats,,,,,
+BioKinema,BioKinema · sqrt 1 ns,ATLAS82,82,82,tacf_w1,0.1538111274444826,,0.147580992963474,0.1601825608489566,4,8,
+BioKinema,BioKinema · sqrt 1 ns,ATLAS82,82,82,persist,0.04955739738494101,,0.04531276436758392,0.05392766549793496,3,8,
+BioKinema,BioKinema · sqrt 1 ns,ATLAS82,82,82,endpoint,0.03509,,,,,,
+BioKinema,BioKinema · sqrt 1 ns,ATLAS82,82,82,persistence,0.04201,,,,,,2
+BioKinema,BioKinema · sqrt 1 ns,ATLAS82,82,82,persistence,0.05039,,,,,,4
+BioKinema,BioKinema · sqrt 1 ns,ATLAS82,82,82,persistence,0.05390,,,,,,10
+BioKinema,BioKinema · sqrt 1 ns,ATLAS82,82,82,persistence,0.05194,,,,,,20
+BioKinema,BioKinema · sqrt 1 ns,ATLAS82,82,82,endpoint,0.04201,,,,,,2
+BioKinema,BioKinema · sqrt 1 ns,ATLAS82,82,82,endpoint,0.03824,,,,,,4
+BioKinema,BioKinema · sqrt 1 ns,ATLAS82,82,82,endpoint,0.03237,,,,,,10
+BioKinema,BioKinema · sqrt 1 ns,ATLAS82,82,82,endpoint,0.02773,,,,,,20
+BioKinema,BioKinema · sqrt 1 ns,Retrospective36,36,36,nn_rmsd,1.1508122166067918,Å,1.0650396980861263,1.3152545376179712,11,26,
+BioKinema,BioKinema · sqrt 1 ns,Retrospective36,36,36,spacing_outliers,0.000,%,,,,,
+BioKinema,BioKinema · sqrt 1 ns,Retrospective36,36,36,clashes_per_million,22.45,,,,,,
+BioKinema,BioKinema · sqrt 1 ns,Retrospective36,36,36,rmsf_mae,0.23494775381871705,Å,0.1901229868134629,0.2639866592900099,6,26,
+BioKinema,BioKinema · sqrt 1 ns,Retrospective36,36,36,contact_jsd,0.001371,nats,,,,,
+BioKinema,BioKinema · sqrt 1 ns,Retrospective36,36,36,tacf_w1,0.13853770292647222,,0.1287963883195905,0.14889464038159686,3,9,
+BioKinema,BioKinema · sqrt 1 ns,Retrospective36,36,36,persist,0.05927470038305844,,0.05179697068730401,0.06684890406747837,2,9,
+BioKinema,BioKinema · sqrt 1 ns,Retrospective36,36,36,endpoint,0.04283,,,,,,
+BioKinema,BioKinema · sqrt 1 ns,Retrospective36,36,36,persistence,0.04608,,,,,,2
+BioKinema,BioKinema · sqrt 1 ns,Retrospective36,36,36,persistence,0.05654,,,,,,4
+BioKinema,BioKinema · sqrt 1 ns,Retrospective36,36,36,persistence,0.06617,,,,,,10
+BioKinema,BioKinema · sqrt 1 ns,Retrospective36,36,36,persistence,0.06831,,,,,,20
+BioKinema,BioKinema · sqrt 1 ns,Retrospective36,36,36,endpoint,0.04608,,,,,,2
+BioKinema,BioKinema · sqrt 1 ns,Retrospective36,36,36,endpoint,0.04477,,,,,,4
+BioKinema,BioKinema · sqrt 1 ns,Retrospective36,36,36,endpoint,0.04103,,,,,,10
+BioKinema,BioKinema · sqrt 1 ns,Retrospective36,36,36,endpoint,0.03944,,,,,,20
+BioKinema,BioKinema · full,ATLAS82,80,82,spacing_outliers,0.008,%,,,,,
+BioKinema,BioKinema · full,ATLAS82,80,82,rmsf_mae,0.762,Å,,,,,
+BioKinema,BioKinema · full,ATLAS82,80,82,contact_jsd,0.002571,nats,,,,,
+BioKinema,BioKinema · intended MSA,ATLAS82,80,82,spacing_outliers,0.008,%,,,,,
+BioKinema,BioKinema · intended MSA,ATLAS82,80,82,rmsf_mae,0.438,Å,,,,,
+BioKinema,BioKinema · intended MSA,ATLAS82,80,82,contact_jsd,0.001588,nats,,,,,

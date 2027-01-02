@@ -1,0 +1,4 @@
+﻿model,configuration,cohort,n,target,metric,value,unit,lower95,upper95,rank,ranked_configurations,horizon_ns
+P2DFlow,P2DFlow,ATLAS82,81,82,spacing_outliers,0.000,%,,,,,
+P2DFlow,P2DFlow,ATLAS82,81,82,rmsf_mae,0.637,Å,,,,,
+P2DFlow,P2DFlow,ATLAS82,81,82,contact_jsd,0.001287,nats,,,,,

@@ -1,0 +1,4 @@
+﻿model,configuration,cohort,n,target,metric,value,unit,lower95,upper95,rank,ranked_configurations,horizon_ns
+BioEmu,BioEmu · non-recursive,ATLAS82,82,82,spacing_outliers,0.011,%,,,,,
+BioEmu,BioEmu · non-recursive,ATLAS82,82,82,rmsf_mae,1.469,Å,,,,,
+BioEmu,BioEmu · non-recursive,ATLAS82,82,82,contact_jsd,0.001891,nats,,,,,

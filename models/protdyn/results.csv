@@ -1,0 +1,7 @@
+﻿model,configuration,cohort,n,target,metric,value,unit,lower95,upper95,rank,ranked_configurations,horizon_ns
+ProTDyn,ProTDyn · dynamics,ATLAS82,82,82,spacing_outliers,5.940,%,,,,,
+ProTDyn,ProTDyn · dynamics,ATLAS82,82,82,rmsf_mae,12.250,Å,,,,,
+ProTDyn,ProTDyn · dynamics,ATLAS82,82,82,contact_jsd,0.015201,nats,,,,,
+ProTDyn,ProTDyn · thermo,ATLAS82,82,82,spacing_outliers,6.660,%,,,,,
+ProTDyn,ProTDyn · thermo,ATLAS82,82,82,rmsf_mae,12.877,Å,,,,,
+ProTDyn,ProTDyn · thermo,ATLAS82,82,82,contact_jsd,0.013998,nats,,,,,

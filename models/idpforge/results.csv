@@ -1,0 +1,3 @@
+﻿model,configuration,cohort,n,target,metric,value,unit,lower95,upper95,rank,ranked_configurations,horizon_ns
+IDPForge,IDPForge,IDP42,42,42,mae_nm,1.051753115934789,nm,,,,,
+IDPForge,IDPForge,IDP42,42,42,median_ae_nm,0.7184626055222709,nm,,,,,

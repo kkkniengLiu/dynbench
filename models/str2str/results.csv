@@ -1,0 +1,4 @@
+﻿model,configuration,cohort,n,target,metric,value,unit,lower95,upper95,rank,ranked_configurations,horizon_ns
+Str2Str,Str2Str,ATLAS82,82,82,spacing_outliers,0.000,%,,,,,
+Str2Str,Str2Str,ATLAS82,82,82,rmsf_mae,5.786,Å,,,,,
+Str2Str,Str2Str,ATLAS82,82,82,contact_jsd,0.008233,nats,,,,,

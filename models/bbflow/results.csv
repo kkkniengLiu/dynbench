@@ -1,0 +1,4 @@
+﻿model,configuration,cohort,n,target,metric,value,unit,lower95,upper95,rank,ranked_configurations,horizon_ns
+BBFlow,BBFlow,ATLAS82,82,82,spacing_outliers,0.000,%,,,,,
+BBFlow,BBFlow,ATLAS82,82,82,rmsf_mae,0.506,Å,,,,,
+BBFlow,BBFlow,ATLAS82,82,82,contact_jsd,0.001358,nats,,,,,

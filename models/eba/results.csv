@@ -1,0 +1,4 @@
+﻿model,configuration,cohort,n,target,metric,value,unit,lower95,upper95,rank,ranked_configurations,horizon_ns
+EBA,EBA,ATLAS82,82,82,spacing_outliers,0.054,%,,,,,
+EBA,EBA,ATLAS82,82,82,rmsf_mae,0.806,Å,,,,,
+EBA,EBA,ATLAS82,82,82,contact_jsd,0.001272,nats,,,,,

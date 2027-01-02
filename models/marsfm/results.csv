@@ -1,0 +1,4 @@
+﻿model,configuration,cohort,n,target,metric,value,unit,lower95,upper95,rank,ranked_configurations,horizon_ns
+MarS-FM,MarS-FM,ATLAS82,80,82,spacing_outliers,46.538,%,,,,,
+MarS-FM,MarS-FM,ATLAS82,80,82,rmsf_mae,64.045,Å,,,,,
+MarS-FM,MarS-FM,ATLAS82,80,82,contact_jsd,0.021444,nats,,,,,
