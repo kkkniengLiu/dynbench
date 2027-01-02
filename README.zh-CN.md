@@ -4,7 +4,9 @@
 
 **[打开交互排行榜 ↗](https://kkkniengliu.github.io/dynbench/?lang=zh)** &nbsp; · &nbsp; [运行示例](README.md#run-the-synthetic-example) · [评测自己的模型](docs/evaluate-your-model.md)
 
-**合并 118 个蛋白** &nbsp; · &nbsp; ATLAS 82 + 回顾队列 36 &nbsp; · &nbsp; 2026-12-26
+**[专项结果](docs/boards/Results.zh-CN.md)** · [aSAMc](docs/boards/L2.zh-CN.md#合并队列-118) · [STARLING 2](docs/boards/Results.zh-CN.md#idp) · [ATMOS & TEMPO](docs/boards/Results.zh-CN.md#transfer)
+
+**合并 118 个蛋白** &nbsp; · &nbsp; ATLAS 82 + 回顾队列 36 &nbsp; · &nbsp; 2027-01-02
 
 四项能力独立排名，每项的误差越低越好。下方列出点估计最低的三个配置。点选卡片可查看完整排名、分队列结果和 95% 区间。
 
@@ -14,6 +16,22 @@
 
 [覆盖情况](docs/boards/README.zh-CN.md#配置覆盖情况) &nbsp; · &nbsp; [评分方法](docs/boards/README.zh-CN.md#评分方法) &nbsp; · &nbsp; [L1 骨架构象](docs/boards/L1.zh-CN.md) &nbsp; · &nbsp; [L2 残基柔性](docs/boards/L2.zh-CN.md) &nbsp; · &nbsp; [L3 运动记忆](docs/boards/L3.zh-CN.md) &nbsp; · &nbsp; [L4 接触保持](docs/boards/L4.zh-CN.md)
 
-只有在所选队列每个蛋白上均提供 50 帧且评分完整的配置才能入榜。L3 和 L4 还要求轨迹具有时间顺序。L4 报告相对独立 MD 的 Brier 损失差，零表示两者损失相同。 不同配置的输入信息及训练集重叠情况有所不同，排名仅供描述性比较。
+只有在所选队列每个蛋白上均提供 50 帧且评分完整的配置才能入榜。L3 和 L4 还要求轨迹具有时间顺序。L4 报告相对独立 MD 的 Brier 损失差，零表示两者损失相同。不同配置的输入信息及训练集重叠情况有所不同，排名仅供描述性比较。
 
-本版榜单取自 2026-12-26 的扩展评测，纳入 38 个配置的覆盖情况。三个队列视图分别排序，名次差异不代表统计显著性。
+## 主榜以外的评测
+
+| 单列评测 | 模型 | 评测范围 |
+| :--- | ---: | ---: |
+| [无序蛋白尺寸](docs/boards/Results.zh-CN.md#idp) | STARLING 2 · IDPFold2 · IDPForge | 42 个实验 Rg |
+| [距离图](docs/boards/Results.zh-CN.md#macdiff) | Mac-Diff 128 / 256 | 35/35 与 14/44 条链 |
+| [轨迹迁移](docs/boards/Results.zh-CN.md#transfer) | ATMOS · TEMPO | 118 个蛋白 |
+| [原生动力学](docs/boards/Results.zh-CN.md#mdcath) | ATMOS · TEMPO | 62 个 mdCATH 域 |
+| [采样协议](docs/boards/Results.zh-CN.md#cli100) | DynaFold ES / FS · ProDy ANM | 118 个蛋白 |
+| [未满队列](docs/boards/Results.zh-CN.md#partial) | ConfDiff-MD · UniSim · ConfRover | 118 个中分别有 76、116、109 个 |
+| [原生预算](docs/boards/Results.zh-CN.md#native) | P2DFlow 等 12 个配置 | 80–82 个 ATLAS 蛋白 |
+
+## 预印本与本次更新的区别
+
+2026 年 9 月的 [bioRxiv](https://doi.org/10.64898/2026.09.02.748111) 预印本研究如何区分系综一致性与动力学保真度。置乱 MD 帧按定义保留与顺序无关的系综性质，可作为检验时间顺序的对照。此后新增了 aSAM、STARLING 2 等模型评测以及独立接触保持预测。这些新增结果单列于本次更新中。
+
+共 40 个常规配置。25 个在全部 118 个蛋白上完成 50 帧结构和系综评分，其中 8 个也进入两项时间榜。其余 3 个仅覆盖部分蛋白，12 个采用原生采样预算。专项评测各有独立的参考集。

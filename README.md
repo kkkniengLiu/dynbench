@@ -6,7 +6,9 @@
 
 **[Open interactive leaderboards ↗](https://kkkniengliu.github.io/dynbench/?lang=en)** &nbsp; · &nbsp; [Quickstart](#run-the-synthetic-example) · [Evaluate your model](docs/evaluate-your-model.md)
 
-**Combined 118** &nbsp; · &nbsp; ATLAS 82 + Retrospective 36 &nbsp; · &nbsp; 2026-12-26
+**[Specialist results](docs/boards/Results.md)** · [aSAMc](docs/boards/L2.md#combined118) · [STARLING 2](docs/boards/Results.md#idp) · [ATMOS & TEMPO](docs/boards/Results.md#transfer)
+
+**Combined 118** &nbsp; · &nbsp; ATLAS 82 + Retrospective 36 &nbsp; · &nbsp; 2027-01-02
 
 Lower scores are better within each board. The cards show the three lowest point estimates. Select a card for all ranks, cohort results and 95% intervals.
 
@@ -18,7 +20,23 @@ Lower scores are better within each board. The cards show the three lowest point
 
 Ranked configurations must have 50 frames and complete scores for every protein in the selected cohort. L3 and L4 require ordered trajectories. L4 measures excess Brier loss over independent MD. Zero indicates equal loss. Training overlap and input information vary across configurations. All four comparisons are descriptive.
 
-This snapshot covers 38 configurations in an expanded benchmark. Each cohort view has its own rankings. Rank differences do not imply statistical significance.
+## Beyond the four rankings
+
+| Separate evaluations | Models | Coverage |
+| :--- | ---: | ---: |
+| [IDP dimensions](docs/boards/Results.md#idp) | STARLING 2 · IDPFold2 · IDPForge | 42 experimental Rg values |
+| [Distance maps](docs/boards/Results.md#macdiff) | Mac-Diff 128 / 256 | 35/35 and 14/44 chains |
+| [Trajectory transfer](docs/boards/Results.md#transfer) | ATMOS · TEMPO | 118 proteins |
+| [Native dynamics](docs/boards/Results.md#mdcath) | ATMOS · TEMPO | 62 mdCATH domains |
+| [Sampling protocol](docs/boards/Results.md#cli100) | DynaFold ES / FS · ProDy ANM | 118 proteins |
+| [Partial scores](docs/boards/Results.md#partial) | ConfDiff-MD · UniSim · ConfRover | 76, 116 and 109 of 118 |
+| [Native budgets](docs/boards/Results.md#native) | 12 configurations incl. P2DFlow | 80–82 ATLAS proteins |
+
+## What changed since the preprint?
+
+The September 2026 [bioRxiv](https://doi.org/10.64898/2026.09.02.748111) preprint studied how to distinguish ensemble agreement from temporal fidelity. Shuffling MD frames preserves order-independent properties by construction. It provides a control for tests of time ordering. This update adds model evaluations, including aSAM and STARLING 2, and independent tests of contact persistence. The newer results are reported here separately from the preprint.
+
+Of 40 configurations, 25 cover all 118 proteins on the 50-frame structure and ensemble boards. Of those, 8 qualify for both temporal rankings. Three have partial coverage and 12 use native budgets. Each specialist task has its own reference set.
 
 ---
 

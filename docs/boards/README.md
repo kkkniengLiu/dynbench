@@ -2,9 +2,15 @@
 
 # DynBench · Protein properties
 
-**Snapshot · 2026-12-26 · Some configurations have partial coverage**
+**Snapshot · 2027-01-02 · Some configurations have partial coverage**
 
 Each board addresses a different property of generated proteins. Scores describe agreement with finite reference simulations. No overall winner is assigned.
+
+[Specialist and partial scores](Results.md) · [CSV](data/rankings.csv)
+
+The September 2026 [bioRxiv](https://doi.org/10.64898/2026.09.02.748111) preprint studied how to distinguish ensemble agreement from temporal fidelity. Shuffling MD frames preserves order-independent properties by construction. It provides a control for tests of time ordering. This update adds model evaluations, including aSAM and STARLING 2, and independent tests of contact persistence. The newer results are reported here separately from the preprint.
+
+Of 40 configurations, 25 cover all 118 proteins on the 50-frame structure and ensemble boards. Of those, 8 qualify for both temporal rankings. Three have partial coverage and 12 use native budgets. Each specialist task has its own reference set.
 
 | Level | Property | Question | Sort by ↓ | Lowest on 118 | Estimate |
 |:---|:---|:---|:---|:---|:---|
@@ -46,7 +52,9 @@ A dash means outside the current panel. Zero denotes no verified score yet. Miss
 | aSAMc | 82 | 36 | 118 | L1–L2 | R1 input |
 | aSAMt · 300 K | 82 | 36 | 118 | L1–L2 | Temperature extrapolation · R1 input |
 | OriDynamics | 82 | 36 | 118 | L1–L2 |  |
-| ConfDiff-MD | 32 | 20 | 52 | L1–L2 |  |
+| ConfDiff-MD | 44 | 32 | 76 | L1–L2 | [Subset scores](Results.md#partial) |
+| DynaProt · M + J | 82 | 36 | 118 | L1–L2 | Gaussian samples |
+| Boltz-2 · MD | 82 | 36 | 118 | L1–L2 | Ensemble |
 | BBFlow | 82 | — | — | L1 geometry, L2 | Native budget |
 | EBA | 82 | — | — | L1 geometry, L2 | Native budget |
 | SimpleFold | 82 | — | — | L1 geometry, L2 | Native budget |
@@ -79,17 +87,15 @@ A dash means outside the current panel. Zero denotes no verified score yet. Miss
 
 ## Other tasks
 
-| Configuration | Separate task | Complete | Eligible |
-|:---|:---|:---|:---|
-| IDPFold2 | IDP · Rg | 42 | 42 |
-| STARLING2 | IDP · Rg | 42 | 42 |
-| IDPForge | IDP · Rg | 42 | 42 |
-| Mac-Diff-128 | ATLAS · pseudo-Cβ | 26 | 26 |
-| Mac-Diff-256 | ATLAS · pseudo-Cβ | 0 | 22 |
-| Mac-Diff-128 | Retrospective · pseudo-Cβ | 9 | 9 |
-| Mac-Diff-256 | Retrospective · pseudo-Cβ | 4 | 22 |
-| ATMOS | mdCATH · 320 K | 62 | 62 |
-| TEMPO | mdCATH · 320 K | 62 | 62 |
+| Separate evaluations | Models | Coverage |
+| :--- | ---: | ---: |
+| [IDP dimensions](Results.md#idp) | STARLING 2 · IDPFold2 · IDPForge | 42 experimental Rg values |
+| [Distance maps](Results.md#macdiff) | Mac-Diff 128 / 256 | 35/35 and 14/44 chains |
+| [Trajectory transfer](Results.md#transfer) | ATMOS · TEMPO | 118 proteins |
+| [Native dynamics](Results.md#mdcath) | ATMOS · TEMPO | 62 mdCATH domains |
+| [Sampling protocol](Results.md#cli100) | DynaFold ES / FS · ProDy ANM | 118 proteins |
+| [Partial scores](Results.md#partial) | ConfDiff-MD · UniSim · ConfRover | 76, 116 and 109 of 118 |
+| [Native budgets](Results.md#native) | 12 configurations incl. P2DFlow | 80–82 ATLAS proteins |
 
 ## Methods
 
@@ -104,3 +110,5 @@ Each board requires complete records for its exact cohort. Combined118 weights e
 Outliers refer to adjacent Cα distances outside 3.0–4.5 Å. A clash requires Cα separation below 4 Å and a sequence separation greater than two residues. L1 proximity rewards closeness to the reference and can also reward a rigid near-start trajectory. L2 and L3 test other properties. Endpoint agreement permits a break followed by return. The L4 score targets uninterrupted persistence, without ranking return probabilities independently.
 
 PVB and UniSim have 57 exact ATLAS chain identifiers and two further PDB matches in their training lists. The AlphaFlow / ESMFlow panel includes one ATLAS chain identical in sequence to a training entry. Other pretraining overlap can remain. Retrospective36 was examined earlier. Treat all rankings as descriptive, with different initial information, input requirements and training exposure.
+
+DynaProt M + J draws 50 Gaussian samples around the first structure of replica 1. One ATLAS sequence matches a training sequence. The Boltz-2 MD configuration is treated as an ensemble.

@@ -1,0 +1,129 @@
+{
+  "scope": "ATMOS mdCATH 320 K, 62 domains. Values from the released evaluator applied to our 400-frame rollouts at 1 ns spacing. MD_control partly overlaps the reference pool. ATMOS_one_shuffle keeps the initial frame and shuffles once. Its TIC0 correlation is undefined because decorrelation times are constant. Cα coordinates do not support side-chain exposure metrics.",
+  "evaluator": "https://github.com/VectorShi/ATMOS/tree/64c2f2359bca4ec4de9ddfefca6585103a854859/atmos/evaluation/mdcath",
+  "evaluator_results": [
+    {
+      "metric": "Pairwise RMSD r",
+      "n": 62,
+      "unit": "dimensionless",
+      "ATMOS": 0.890953539426,
+      "MD_control": 0.923541467533,
+      "ATMOS_one_shuffle": 0.89095354474
+    },
+    {
+      "metric": "Global RMSF r",
+      "n": 62,
+      "unit": "dimensionless",
+      "ATMOS": 0.886620342731,
+      "MD_control": 0.915035367012,
+      "ATMOS_one_shuffle": 0.886620342731
+    },
+    {
+      "metric": "Per target RMSF r",
+      "n": 62,
+      "unit": "dimensionless",
+      "ATMOS": 0.89559617,
+      "MD_control": 0.92362307,
+      "ATMOS_one_shuffle": 0.8955962
+    },
+    {
+      "metric": "RMWD",
+      "n": 62,
+      "unit": "Å",
+      "ATMOS": 2.36482581899,
+      "MD_control": 2.20030478312,
+      "ATMOS_one_shuffle": 2.36482607673
+    },
+    {
+      "metric": "MD PCA W2",
+      "n": 62,
+      "unit": "Å",
+      "ATMOS": 1.724911,
+      "MD_control": 2.05084845,
+      "ATMOS_one_shuffle": 1.724911
+    },
+    {
+      "metric": "Joint PCA W2",
+      "n": 62,
+      "unit": "Å",
+      "ATMOS": 1.95070185,
+      "MD_control": 2.14194445,
+      "ATMOS_one_shuffle": 1.9507018
+    },
+    {
+      "metric": "PC sim > 0.5 %",
+      "n": 62,
+      "unit": "%",
+      "ATMOS": 48.3870967742,
+      "MD_control": 61.2903225806,
+      "ATMOS_one_shuffle": 48.3870967742
+    },
+    {
+      "metric": "Weak contacts J",
+      "n": 62,
+      "unit": "dimensionless",
+      "ATMOS": 0.636002932678,
+      "MD_control": 0.825756976836,
+      "ATMOS_one_shuffle": 0.636002932678
+    },
+    {
+      "metric": "Transient contacts J",
+      "n": 62,
+      "unit": "dimensionless",
+      "ATMOS": 0.372664731129,
+      "MD_control": 0.54302832244,
+      "ATMOS_one_shuffle": 0.372664731129
+    },
+    {
+      "metric": "rmse_of_rmsd",
+      "n": 62,
+      "unit": "Å",
+      "ATMOS": 1.81132575076,
+      "MD_control": 1.68228399105,
+      "ATMOS_one_shuffle": 2.02593593059
+    },
+    {
+      "metric": "TIC0 decorrelation Pearson r",
+      "n": 62,
+      "unit": "dimensionless",
+      "ATMOS": 0.109571649383,
+      "MD_control": 0.0772176083695,
+      "ATMOS_one_shuffle": null
+    },
+    {
+      "metric": "msm_tm_rmse",
+      "n": 62,
+      "unit": "dimensionless",
+      "ATMOS": 0.249199763618,
+      "MD_control": 0.237746596262,
+      "ATMOS_one_shuffle": 0.300727339123
+    },
+    {
+      "metric": "val_ca",
+      "n": 62,
+      "unit": "dimensionless",
+      "ATMOS": 0.986290322581,
+      "MD_control": 0.943306451613,
+      "ATMOS_one_shuffle": 0.986290322581
+    }
+  ],
+  "additional_path_test": "Independent reference rotations at 20 ns. This separate ATMOS analysis includes the initial two frames, uses the full 0–399 ns window (380 starting times) and requires at least ten starts per contact and state in ATMOS and fitted MD. Coverage is the fraction of held-out events retained. Biases are percentage points. The boundary ratio uses 19 boundary steps and 380 remaining steps. The 54 extensions are from the same published test set as the 8 pilots. The pooled 62 include the pilot data.",
+  "path_results": [
+    {
+      "n": 54,
+      "coverage": 0.9490086223448518,
+      "bias_pp_persist": 8.23927059745763,
+      "bias_pp_return": -9.164888647367704,
+      "bias_pp_same": -0.9256180499099259,
+      "R_paired": 1.23367736964
+    },
+    {
+      "n": 62,
+      "coverage": 0.9487204943625968,
+      "bias_pp_persist": 8.430737714032935,
+      "bias_pp_return": -9.30784550187784,
+      "bias_pp_same": -0.8771077878457851,
+      "R_paired": 1.231635214265
+    }
+  ]
+}

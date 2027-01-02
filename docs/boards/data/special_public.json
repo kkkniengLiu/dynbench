@@ -1,0 +1,105 @@
+{
+  "rg": [
+    {
+      "model": "IDPFold2",
+      "scored": 42,
+      "eligible": 42,
+      "samples_per_case": 50,
+      "mae_nm": 0.5830072908648735,
+      "median_ae_nm": 0.4995752120108685
+    },
+    {
+      "model": "IDPForge",
+      "scored": 42,
+      "eligible": 42,
+      "samples_per_case": 50,
+      "mae_nm": 1.051753115934789,
+      "median_ae_nm": 0.7184626055222709
+    },
+    {
+      "model": "STARLING2",
+      "scored": 42,
+      "eligible": 42,
+      "samples_per_case": 50,
+      "mae_nm": 0.24854008493067764,
+      "median_ae_nm": 0.16700152047526573
+    }
+  ],
+  "mac": [
+    {
+      "model": "Mac-Diff-128",
+      "cohort": "ATLAS82",
+      "min_length": 40,
+      "max_length": 128,
+      "scored": 26,
+      "eligible": 26,
+      "samples_per_case": 50,
+      "cb_capped_pair_w1": 1.5425363672142405,
+      "cb_contact_jsd": 0.013260516801790526,
+      "md_cb_capped_pair_w1": 0.3428953582532862,
+      "md_cb_contact_jsd": 0.0027976519676414318,
+      "raw_asymmetry": 0.7289388818193079
+    },
+    {
+      "model": "Mac-Diff-256",
+      "cohort": "ATLAS82",
+      "min_length": 129,
+      "max_length": 256,
+      "scored": 0,
+      "eligible": 22,
+      "samples_per_case": 50,
+      "cb_capped_pair_w1": null,
+      "cb_contact_jsd": null,
+      "md_cb_capped_pair_w1": null,
+      "md_cb_contact_jsd": null,
+      "raw_asymmetry": null
+    },
+    {
+      "model": "Mac-Diff-128",
+      "cohort": "Retrospective36",
+      "min_length": 40,
+      "max_length": 128,
+      "scored": 9,
+      "eligible": 9,
+      "samples_per_case": 50,
+      "cb_capped_pair_w1": 0.8439805140281411,
+      "cb_contact_jsd": 0.009645886725327818,
+      "md_cb_capped_pair_w1": 0.2095421586862528,
+      "md_cb_contact_jsd": 0.0014375053793154052,
+      "raw_asymmetry": 0.5000394423996062
+    },
+    {
+      "model": "Mac-Diff-256",
+      "cohort": "Retrospective36",
+      "min_length": 129,
+      "max_length": 256,
+      "scored": 14,
+      "eligible": 22,
+      "samples_per_case": 50,
+      "cb_capped_pair_w1": 1.0622592310633514,
+      "cb_contact_jsd": 0.011352130642268721,
+      "md_cb_capped_pair_w1": 0.20830311535614998,
+      "md_cb_contact_jsd": 0.0014663098324532284,
+      "raw_asymmetry": 0.3040910833699635
+    }
+  ],
+  "rg_info": {
+    "reference": "https://github.com/KULL-Centre/papers/blob/85979b1b4123b6b5391b617d16551969eda9f56e/2021/CG-IDPs-Tesei-et-al/optimization/code/analyse.py",
+    "cases": "42 distinct sequences in initProteinsRgs",
+    "min_length": 24,
+    "max_length": 334,
+    "metric": "Absolute error versus experimental Rg (nm) using the root mean square of 50 equal-weight Cα radii per sequence. Report the mean and median across sequences. Smaller is closer.",
+    "limits": "Exploratory. The Cα approximation does not model scattering in full. Conditioning differs across models and training overlap has not been excluded. No temporal inference.",
+    "IDPFold2": "Sequence input, Cα coordinates, EMA 0.999 (260114).",
+    "IDPForge": "Cα coordinates, secondary-structure library, no relaxation.",
+    "STARLING2": "STARLING v2.0.0 VAE and DDPM weights (2025-10-14). Direct Cα distance maps, no 3D reconstruction. Recorded ionic strengths in mM and 30 DDIM steps."
+  },
+  "mac_info": {
+    "metric": "Median across scored chains of each per-chain mean over three MD references. Compare equal-size sets of 50 maps over all off-diagonal residue pairs. Lower is closer.",
+    "cb_capped_pair_w1": "Mean pairwise 1-Wasserstein distance (Å), symmetrized predicted distances against pseudo-Cβ from MD backbone, both capped at 20 Å.",
+    "cb_contact_jsd": "Mean Jensen–Shannon divergence (nats) of binary contact probabilities (<8 Å).",
+    "md_": "Cyclic MD–MD comparison on exactly the same chains.",
+    "raw_asymmetry": "Mean absolute difference in Å between opposite matrix entries before symmetrization.",
+    "limits": "Sequence-conditioned raw maps. No PyRosetta reconstruction, Cα ranking or physical time. Length bins are disjoint. The 256 checkpoint has six missing tensors in a zero-output residual branch. Incomplete subsets are descriptive. Null means no scored chains."
+  }
+}

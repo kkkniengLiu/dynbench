@@ -1,0 +1,14 @@
+field,unit,aggregation,interpretation
+n,chains,count,Chains scored in the stated cohort
+target,chains,count,All chains in the stated cohort
+nn_rmsd,Å,median,L1 nearest reference Cα RMSD
+bad_bond,fraction,median,Adjacent Cα distances outside 3.0–4.5 Å
+clash_pair,fraction,median,Cα pairs closer than 4 Å at sequence separation greater than two
+rmsf_mae,Å,median,L2 mean absolute error of per-residue RMSF
+contact_jsd,nats,median,Mean Jensen–Shannon divergence of contact occupancy
+tacf_w1,dimensionless,median,L3 mean absolute discrepancy of averaged autocorrelation curves on ten reference slow modes at 0–24 ns
+persist,Brier score difference,mean,L4 persistence loss minus independent MD loss for uninterrupted retention of the initial contact state
+endpoint,Brier score difference,mean,Endpoint loss minus independent MD loss for occupying the initial contact state at the forecast horizon
+h_ns,ns,individual horizon,Forecast horizon for the separate temporal summaries
+lo,same as named metric,2.5th percentile,"10,000 whole-chain bootstrap draws stratified by cohort among completed chains"
+hi,same as named metric,97.5th percentile,"10,000 whole-chain bootstrap draws stratified by cohort among completed chains"
