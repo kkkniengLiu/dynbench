@@ -4,9 +4,35 @@
 
 <img src="docs/boards/art/cover.svg" width="100%" alt="DynBench | Protein dynamics leaderboards. Aligned ATLAS reference frames, 6L34 chain A.">
 
+<a href="https://kkkniengliu.github.io/dynbench/models/index.html"><img src="docs/boards/art/find-en.svg" width="100%" alt="Search models and authors"></a>
+
+The [model directory](https://kkkniengliu.github.io/dynbench/models/index.html) includes new evaluations added after our [September 2026 preprint](https://doi.org/10.64898/2026.09.02.748111). Each page lists scores, settings and a CSV download.
+
+<details><summary>All 32 models and ProDy ANM</summary>
+
+[AlphaFlow](https://kkkniengliu.github.io/dynbench/models/alphaflow/index.html) &nbsp; · &nbsp; [aSAM](https://kkkniengliu.github.io/dynbench/models/asam/index.html) &nbsp; · &nbsp; [ATMOS](https://kkkniengliu.github.io/dynbench/models/atmos/index.html) &nbsp; · &nbsp; [BBFlow](https://kkkniengliu.github.io/dynbench/models/bbflow/index.html)
+
+[BioEmu](https://kkkniengliu.github.io/dynbench/models/bioemu/index.html) &nbsp; · &nbsp; [BioEmu-2](https://kkkniengliu.github.io/dynbench/models/bioemu2/index.html) &nbsp; · &nbsp; [BioKinema](https://kkkniengliu.github.io/dynbench/models/biokinema/index.html) &nbsp; · &nbsp; [Boltz-2 MD](https://kkkniengliu.github.io/dynbench/models/boltz2/index.html)
+
+[ConfDiff-MD](https://kkkniengliu.github.io/dynbench/models/confdiff/index.html) &nbsp; · &nbsp; [ConfRover](https://kkkniengliu.github.io/dynbench/models/confrover/index.html) &nbsp; · &nbsp; [DynaFold](https://kkkniengliu.github.io/dynbench/models/dynafold/index.html) &nbsp; · &nbsp; [DynaProt](https://kkkniengliu.github.io/dynbench/models/dynaprot/index.html)
+
+[EBA](https://kkkniengliu.github.io/dynbench/models/eba/index.html) &nbsp; · &nbsp; [ESMFlow](https://kkkniengliu.github.io/dynbench/models/esmflow/index.html) &nbsp; · &nbsp; [IDPFold2](https://kkkniengliu.github.io/dynbench/models/idpfold2/index.html) &nbsp; · &nbsp; [IDPForge](https://kkkniengliu.github.io/dynbench/models/idpforge/index.html)
+
+[LQ-Molecule](https://kkkniengliu.github.io/dynbench/models/lq-molecule/index.html) &nbsp; · &nbsp; [Mac-Diff](https://kkkniengliu.github.io/dynbench/models/macdiff/index.html) &nbsp; · &nbsp; [MarS-FM](https://kkkniengliu.github.io/dynbench/models/marsfm/index.html) &nbsp; · &nbsp; [MDGen](https://kkkniengliu.github.io/dynbench/models/mdgen/index.html)
+
+[OriDynamics](https://kkkniengliu.github.io/dynbench/models/oridynamics/index.html) &nbsp; · &nbsp; [P2DFlow](https://kkkniengliu.github.io/dynbench/models/p2dflow/index.html) &nbsp; · &nbsp; [PLaTITO-3M](https://kkkniengliu.github.io/dynbench/models/platito/index.html) &nbsp; · &nbsp; [ProAR](https://kkkniengliu.github.io/dynbench/models/proar/index.html)
+
+[ProDy ANM](https://kkkniengliu.github.io/dynbench/models/prody-anm/index.html) &nbsp; · &nbsp; [ProTDyn](https://kkkniengliu.github.io/dynbench/models/protdyn/index.html) &nbsp; · &nbsp; [PVB](https://kkkniengliu.github.io/dynbench/models/pvb/index.html) &nbsp; · &nbsp; [SimpleFold](https://kkkniengliu.github.io/dynbench/models/simplefold/index.html)
+
+[STARLING 2](https://kkkniengliu.github.io/dynbench/models/starling2/index.html) &nbsp; · &nbsp; [Str2Str](https://kkkniengliu.github.io/dynbench/models/str2str/index.html) &nbsp; · &nbsp; [TEMPO](https://kkkniengliu.github.io/dynbench/models/tempo/index.html) &nbsp; · &nbsp; [trFlow](https://kkkniengliu.github.io/dynbench/models/trflow/index.html)
+
+[UniSim](https://kkkniengliu.github.io/dynbench/models/unisim/index.html)
+
+</details>
+
 **[Open interactive leaderboards ↗](https://kkkniengliu.github.io/dynbench/?lang=en)** &nbsp; · &nbsp; [Quickstart](#run-the-synthetic-example) · [Evaluate your model](docs/evaluate-your-model.md)
 
-**[Specialist results](docs/boards/Results.md)** · [aSAMc](docs/boards/L2.md#combined118) · [STARLING 2](docs/boards/Results.md#idp) · [ATMOS & TEMPO](docs/boards/Results.md#transfer)
+**[Specialist results](docs/boards/Results.md)**
 
 **Combined 118** &nbsp; · &nbsp; ATLAS 82 + Retrospective 36 &nbsp; · &nbsp; 2027-01-02
 

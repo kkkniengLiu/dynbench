@@ -2,9 +2,35 @@
 
 <img src="docs/boards/art/cover.zh-CN.svg" width="100%" alt="DynBench · 蛋白质动力学能力榜。ATLAS 6L34 A 链的 50 帧参考构象。">
 
+<a href="https://kkkniengliu.github.io/dynbench/models/zh.html"><img src="docs/boards/art/find-zh.svg" width="100%" alt="搜索模型或作者"></a>
+
+[模型目录](https://kkkniengliu.github.io/dynbench/models/zh.html) 收录了 [2026 年 9 月预印本](https://doi.org/10.64898/2026.09.02.748111) 之后新增的评测。各模型页面提供得分、评测设置和 CSV 下载。
+
+<details><summary>全部 32 个模型和 ProDy ANM 对照</summary>
+
+[AlphaFlow](https://kkkniengliu.github.io/dynbench/models/alphaflow/zh.html) &nbsp; · &nbsp; [aSAM](https://kkkniengliu.github.io/dynbench/models/asam/zh.html) &nbsp; · &nbsp; [ATMOS](https://kkkniengliu.github.io/dynbench/models/atmos/zh.html) &nbsp; · &nbsp; [BBFlow](https://kkkniengliu.github.io/dynbench/models/bbflow/zh.html)
+
+[BioEmu](https://kkkniengliu.github.io/dynbench/models/bioemu/zh.html) &nbsp; · &nbsp; [BioEmu-2](https://kkkniengliu.github.io/dynbench/models/bioemu2/zh.html) &nbsp; · &nbsp; [BioKinema](https://kkkniengliu.github.io/dynbench/models/biokinema/zh.html) &nbsp; · &nbsp; [Boltz-2 MD](https://kkkniengliu.github.io/dynbench/models/boltz2/zh.html)
+
+[ConfDiff-MD](https://kkkniengliu.github.io/dynbench/models/confdiff/zh.html) &nbsp; · &nbsp; [ConfRover](https://kkkniengliu.github.io/dynbench/models/confrover/zh.html) &nbsp; · &nbsp; [DynaFold](https://kkkniengliu.github.io/dynbench/models/dynafold/zh.html) &nbsp; · &nbsp; [DynaProt](https://kkkniengliu.github.io/dynbench/models/dynaprot/zh.html)
+
+[EBA](https://kkkniengliu.github.io/dynbench/models/eba/zh.html) &nbsp; · &nbsp; [ESMFlow](https://kkkniengliu.github.io/dynbench/models/esmflow/zh.html) &nbsp; · &nbsp; [IDPFold2](https://kkkniengliu.github.io/dynbench/models/idpfold2/zh.html) &nbsp; · &nbsp; [IDPForge](https://kkkniengliu.github.io/dynbench/models/idpforge/zh.html)
+
+[LQ-Molecule](https://kkkniengliu.github.io/dynbench/models/lq-molecule/zh.html) &nbsp; · &nbsp; [Mac-Diff](https://kkkniengliu.github.io/dynbench/models/macdiff/zh.html) &nbsp; · &nbsp; [MarS-FM](https://kkkniengliu.github.io/dynbench/models/marsfm/zh.html) &nbsp; · &nbsp; [MDGen](https://kkkniengliu.github.io/dynbench/models/mdgen/zh.html)
+
+[OriDynamics](https://kkkniengliu.github.io/dynbench/models/oridynamics/zh.html) &nbsp; · &nbsp; [P2DFlow](https://kkkniengliu.github.io/dynbench/models/p2dflow/zh.html) &nbsp; · &nbsp; [PLaTITO-3M](https://kkkniengliu.github.io/dynbench/models/platito/zh.html) &nbsp; · &nbsp; [ProAR](https://kkkniengliu.github.io/dynbench/models/proar/zh.html)
+
+[ProDy ANM](https://kkkniengliu.github.io/dynbench/models/prody-anm/zh.html) &nbsp; · &nbsp; [ProTDyn](https://kkkniengliu.github.io/dynbench/models/protdyn/zh.html) &nbsp; · &nbsp; [PVB](https://kkkniengliu.github.io/dynbench/models/pvb/zh.html) &nbsp; · &nbsp; [SimpleFold](https://kkkniengliu.github.io/dynbench/models/simplefold/zh.html)
+
+[STARLING 2](https://kkkniengliu.github.io/dynbench/models/starling2/zh.html) &nbsp; · &nbsp; [Str2Str](https://kkkniengliu.github.io/dynbench/models/str2str/zh.html) &nbsp; · &nbsp; [TEMPO](https://kkkniengliu.github.io/dynbench/models/tempo/zh.html) &nbsp; · &nbsp; [trFlow](https://kkkniengliu.github.io/dynbench/models/trflow/zh.html)
+
+[UniSim](https://kkkniengliu.github.io/dynbench/models/unisim/zh.html)
+
+</details>
+
 **[打开交互排行榜 ↗](https://kkkniengliu.github.io/dynbench/?lang=zh)** &nbsp; · &nbsp; [运行示例](README.md#run-the-synthetic-example) · [评测自己的模型](docs/evaluate-your-model.md)
 
-**[专项结果](docs/boards/Results.zh-CN.md)** · [aSAMc](docs/boards/L2.zh-CN.md#合并队列-118) · [STARLING 2](docs/boards/Results.zh-CN.md#idp) · [ATMOS & TEMPO](docs/boards/Results.zh-CN.md#transfer)
+**[专项结果](docs/boards/Results.zh-CN.md)**
 
 **合并 118 个蛋白** &nbsp; · &nbsp; ATLAS 82 + 回顾队列 36 &nbsp; · &nbsp; 2027-01-02
 
